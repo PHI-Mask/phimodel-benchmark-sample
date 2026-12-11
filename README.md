@@ -47,7 +47,8 @@ identifier, or any record ID, readable, in whole or in part (IPC guideline 2.1).
 3. **Stop at 10.**
 
 PHI Model's output played no part in the choice. As it happens, PHI Model fully de-identified all 1,009 files, so it
-passes every file whichever 10 are chosen.
+passes every file whichever 10 are chosen. PHI Model was developed against this benchmark, so these are not files it
+had never seen; phimodel.com also reports its score on newer files that were held back from development.
 
 | File | Document | All 5 open tools failed | Identifiers the 5 left readable |
 |---|---|---|---|
