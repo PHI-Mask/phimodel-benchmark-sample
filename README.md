@@ -135,6 +135,12 @@ benchmark's full scorer, row for row, for PHI Model and for each of the five ope
 
 ## About
 
-© 2026 PHI Mask, Inc. Synthetic data, provided for evaluating PHI Model.
+© 2026 PHI Mask, Inc. All people, places and records in these files are synthetic.
+
+## Licence
+
+The files, labels and PHI Model output (`files/`, `labels/`, `phimodel-output/`) are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use, share and adapt them with credit to PHI Mask, Inc.
+The scorer (`scorer/`) is licensed under the MIT licence. See [LICENSE](LICENSE).
 
 Questions: see [phimodel.com](https://phimodel.com).
