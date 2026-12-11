@@ -1,0 +1,15 @@
+Pine Hollow Health Centre, Kingston
+7 East census run 2026-09-03 at 06:10. Unit phone 613-555-0131.
+
+Bed	Name (export)	MRN	Ontario health card	DOB	Admitted	Attending	Problem	Code	Severity
+7E-701	SANDH, LATO	SYN-CHT-170435	SYN-2175 904 613 GT	1996-04-06	2026-09-01	Dr. Owen Foster	Hypertension with headache	Full code	Stable
+7E-703	HIN, LIA	SYN-CHT-716252	SYN-8402 176 359 LM	1984-06-08	2026-08-29	Dr. Yousef Watanabe	Asthma, on salbutamol	Full code	Stable
+7E-705	PAT, NAD	SYN-CHT-121018	SYN-5963 020 748 KA	1976-01-04	2026-09-02	Dr. Owen Foster	Pyelonephritis, on ciprofloxacin	Full code	Watcher
+7E-707	YO, KEIS	SYN-CHT-675107	SYN-3317 642 091 HR	1938-06-23	2026-08-27	Dr. Yousef Watanabe	Major depressive disorder, on sertraline	Full code	Stable
+7E-709	TRUJI, CAL	SYN-CHT-429481	SYN-7048 395 216 WP	1967-03-10	2026-08-31	Dr. Owen Foster	Hip osteoarthritis, awaiting surgery	Full code	Stable
+--- page 2 of 2 ---
+Bed	Name (export)	MRN	Ontario health card	DOB	Admitted	Attending	Problem	Code	Severity
+7E-711	ZHO, KEIT	SYN-CHT-257457	SYN-6524 831 407 NE	1938-06-04	2026-08-30	Dr. Yousef Watanabe	Gastroenteritis	Full code	Stable
+7E-713	PH, JOS	SYN-CHT-356912	SYN-9261 057 384 QY	1983-03-01	2026-09-01	Dr. Owen Foster	Chest pain, observation	Full code	Stable
+7E-715	RA, NO	SYN-CHT-126498	SYN-4136 920 578 JF	1966-02-20	2026-08-28	Dr. Yousef Watanabe	Diverticulitis	Full code	Watcher
+7E-717	IQB, WALT	SYN-CHT-675563	SYN-1809 463 762 BX	1978-01-25	2026-08-25	Dr. Owen Foster	Community-acquired pneumonia	Full code	Stable

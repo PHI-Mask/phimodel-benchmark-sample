@@ -1,0 +1,2418 @@
+{
+ "entry": "clinical-encounter-transcript-04-telehealth-pane-dermatology",
+ "pack": "clinical-encounter-transcripts-v1",
+ "file": "files/clinical-encounter-transcript-04-telehealth-pane-dermatology.txt",
+ "sha256": "9d77790fb8d1351b2238cd9d38f4d499590d218f6036b24ebd7c0b0ce5dc2106",
+ "chars": 4143,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 13,
+   "end": 35,
+   "text": "Quillfield Dermatology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     13,
+     23
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     13,
+     23
+    ],
+    [
+     24,
+     35
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 50,
+   "end": 68,
+   "text": "September 22, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     50,
+     59
+    ],
+    [
+     60,
+     62
+    ],
+    [
+     64,
+     68
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 74,
+   "end": 96,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     74,
+     81
+    ],
+    [
+     82,
+     88
+    ],
+    [
+     89,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 140,
+   "end": 154,
+   "text": "Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     140,
+     146
+    ],
+    [
+     147,
+     154
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 160,
+   "end": 182,
+   "text": "Quillfield Dermatology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     160,
+     170
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     160,
+     170
+    ],
+    [
+     171,
+     182
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 185,
+   "end": 206,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     185,
+     193
+    ],
+    [
+     194,
+     201
+    ],
+    [
+     202,
+     206
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 252,
+   "end": 274,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     252,
+     259
+    ],
+    [
+     260,
+     266
+    ],
+    [
+     267,
+     274
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 365,
+   "end": 386,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     365,
+     373
+    ],
+    [
+     374,
+     381
+    ],
+    [
+     382,
+     386
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 397,
+   "end": 418,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     397,
+     405
+    ],
+    [
+     406,
+     413
+    ],
+    [
+     414,
+     418
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 420,
+   "end": 456,
+   "text": "November second, nineteen ninety-one",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     420,
+     428
+    ],
+    [
+     429,
+     435
+    ],
+    [
+     437,
+     445
+    ],
+    [
+     446,
+     452
+    ],
+    [
+     453,
+     456
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 463,
+   "end": 485,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     463,
+     470
+    ],
+    [
+     471,
+     477
+    ],
+    [
+     478,
+     485
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 532,
+   "end": 543,
+   "text": "Ezeugu Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     532,
+     538
+    ],
+    [
+     539,
+     543
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 659,
+   "end": 680,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     659,
+     667
+    ],
+    [
+     668,
+     675
+    ],
+    [
+     676,
+     680
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 774,
+   "end": 796,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     774,
+     781
+    ],
+    [
+     782,
+     788
+    ],
+    [
+     789,
+     796
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 855,
+   "end": 876,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     855,
+     863
+    ],
+    [
+     864,
+     871
+    ],
+    [
+     872,
+     876
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 920,
+   "end": 925,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     920,
+     925
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 972,
+   "end": 977,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     972,
+     977
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1041,
+   "end": 1063,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1041,
+     1048
+    ],
+    [
+     1049,
+     1055
+    ],
+    [
+     1056,
+     1063
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1108,
+   "end": 1113,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1108,
+     1113
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1189,
+   "end": 1205,
+   "text": "irregular border",
+   "cls": "medical-finding",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1189,
+     1198
+    ],
+    [
+     1199,
+     1205
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1208,
+   "end": 1213,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1208,
+     1213
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1289,
+   "end": 1300,
+   "text": "July fourth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1289,
+     1293
+    ],
+    [
+     1294,
+     1300
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1353,
+   "end": 1375,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1353,
+     1360
+    ],
+    [
+     1361,
+     1367
+    ],
+    [
+     1368,
+     1375
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1471,
+   "end": 1485,
+   "text": "atypical nevus",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1471,
+     1479
+    ],
+    [
+     1480,
+     1485
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1506,
+   "end": 1518,
+   "text": "shave biopsy",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1506,
+     1511
+    ],
+    [
+     1512,
+     1518
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1545,
+   "end": 1553,
+   "text": "melanoma",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1545,
+     1553
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1556,
+   "end": 1577,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1556,
+     1564
+    ],
+    [
+     1565,
+     1572
+    ],
+    [
+     1573,
+     1577
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1588,
+   "end": 1596,
+   "text": "Melanoma",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1588,
+     1596
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1623,
+   "end": 1645,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1623,
+     1630
+    ],
+    [
+     1631,
+     1637
+    ],
+    [
+     1638,
+     1645
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1766,
+   "end": 1771,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1766,
+     1771
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1805,
+   "end": 1813,
+   "text": "melanoma",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1805,
+     1813
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1843,
+   "end": 1865,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1843,
+     1850
+    ],
+    [
+     1851,
+     1857
+    ],
+    [
+     1858,
+     1865
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1920,
+   "end": 1928,
+   "text": "Chidinma",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1920,
+     1928
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1972,
+   "end": 1993,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1972,
+     1980
+    ],
+    [
+     1981,
+     1988
+    ],
+    [
+     1989,
+     1993
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 2106,
+   "end": 2118,
+   "text": "August tenth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     2106,
+     2112
+    ],
+    [
+     2113,
+     2118
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2125,
+   "end": 2147,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2125,
+     2132
+    ],
+    [
+     2133,
+     2139
+    ],
+    [
+     2140,
+     2147
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2174,
+   "end": 2189,
+   "text": "hand dermatitis",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2174,
+     2178
+    ],
+    [
+     2179,
+     2189
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 2238,
+   "end": 2259,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2238,
+     2246
+    ],
+    [
+     2247,
+     2254
+    ],
+    [
+     2255,
+     2259
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 2325,
+   "end": 2347,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2325,
+     2332
+    ],
+    [
+     2333,
+     2339
+    ],
+    [
+     2340,
+     2347
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 2368,
+   "end": 2386,
+   "text": "dyshidrotic eczema",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2368,
+     2379
+    ],
+    [
+     2380,
+     2386
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 2411,
+   "end": 2430,
+   "text": "clobetasol ointment",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2411,
+     2421
+    ],
+    [
+     2422,
+     2430
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 2493,
+   "end": 2512,
+   "text": "petrolatum ointment",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2493,
+     2503
+    ],
+    [
+     2504,
+     2512
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 2581,
+   "end": 2602,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2581,
+     2589
+    ],
+    [
+     2590,
+     2597
+    ],
+    [
+     2598,
+     2602
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 2634,
+   "end": 2654,
+   "text": "hydrocortisone cream",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2634,
+     2648
+    ],
+    [
+     2649,
+     2654
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 2670,
+   "end": 2692,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2670,
+     2677
+    ],
+    [
+     2678,
+     2684
+    ],
+    [
+     2685,
+     2692
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2785,
+   "end": 2806,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2785,
+     2793
+    ],
+    [
+     2794,
+     2801
+    ],
+    [
+     2802,
+     2806
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 2853,
+   "end": 2875,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2853,
+     2860
+    ],
+    [
+     2861,
+     2867
+    ],
+    [
+     2868,
+     2875
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 3003,
+   "end": 3024,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3003,
+     3011
+    ],
+    [
+     3012,
+     3019
+    ],
+    [
+     3020,
+     3024
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 3110,
+   "end": 3132,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3110,
+     3117
+    ],
+    [
+     3118,
+     3124
+    ],
+    [
+     3125,
+     3132
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 3191,
+   "end": 3224,
+   "text": "Thursday, September twenty-fourth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     3191,
+     3199
+    ],
+    [
+     3201,
+     3210
+    ],
+    [
+     3211,
+     3217
+    ],
+    [
+     3218,
+     3224
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 3251,
+   "end": 3256,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3251,
+     3256
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 3333,
+   "end": 3355,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3333,
+     3340
+    ],
+    [
+     3341,
+     3347
+    ],
+    [
+     3348,
+     3355
+    ]
+   ]
+  },
+  {
+   "id": "target-000082",
+   "start": 3428,
+   "end": 3475,
+   "text": "three oh three, five five five, oh one two four",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3428,
+     3433
+    ],
+    [
+     3434,
+     3436
+    ],
+    [
+     3437,
+     3442
+    ],
+    [
+     3444,
+     3448
+    ],
+    [
+     3449,
+     3453
+    ],
+    [
+     3454,
+     3458
+    ],
+    [
+     3460,
+     3462
+    ],
+    [
+     3463,
+     3466
+    ],
+    [
+     3467,
+     3470
+    ],
+    [
+     3471,
+     3475
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 3478,
+   "end": 3499,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3478,
+     3486
+    ],
+    [
+     3487,
+     3494
+    ],
+    [
+     3495,
+     3499
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 3531,
+   "end": 3553,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3531,
+     3538
+    ],
+    [
+     3539,
+     3545
+    ],
+    [
+     3546,
+     3553
+    ]
+   ]
+  },
+  {
+   "id": "target-000087",
+   "start": 3583,
+   "end": 3588,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3583,
+     3588
+    ]
+   ]
+  },
+  {
+   "id": "target-000088",
+   "start": 3616,
+   "end": 3621,
+   "text": "Ngozi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3616,
+     3621
+    ]
+   ]
+  },
+  {
+   "id": "target-000090",
+   "start": 3666,
+   "end": 3713,
+   "text": "three oh three, five five five, oh one two five",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3666,
+     3671
+    ],
+    [
+     3672,
+     3674
+    ],
+    [
+     3675,
+     3680
+    ],
+    [
+     3682,
+     3686
+    ],
+    [
+     3687,
+     3691
+    ],
+    [
+     3692,
+     3696
+    ],
+    [
+     3698,
+     3700
+    ],
+    [
+     3701,
+     3704
+    ],
+    [
+     3705,
+     3708
+    ],
+    [
+     3709,
+     3713
+    ]
+   ]
+  },
+  {
+   "id": "target-000091",
+   "start": 3720,
+   "end": 3742,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3720,
+     3727
+    ],
+    [
+     3728,
+     3734
+    ],
+    [
+     3735,
+     3742
+    ]
+   ]
+  },
+  {
+   "id": "target-000093",
+   "start": 3828,
+   "end": 3876,
+   "text": "twenty-two eleven Larkspur Court, apartment four",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3828,
+     3834
+    ],
+    [
+     3835,
+     3838
+    ],
+    [
+     3839,
+     3845
+    ],
+    [
+     3846,
+     3854
+    ],
+    [
+     3855,
+     3860
+    ],
+    [
+     3862,
+     3871
+    ],
+    [
+     3872,
+     3876
+    ]
+   ]
+  },
+  {
+   "id": "target-000094",
+   "start": 3879,
+   "end": 3900,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3879,
+     3887
+    ],
+    [
+     3888,
+     3895
+    ],
+    [
+     3896,
+     3900
+    ]
+   ]
+  },
+  {
+   "id": "target-000096",
+   "start": 3935,
+   "end": 3957,
+   "text": "Sunniva Aldaba-Quental",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3935,
+     3942
+    ],
+    [
+     3943,
+     3949
+    ],
+    [
+     3950,
+     3957
+    ]
+   ]
+  },
+  {
+   "id": "target-000098",
+   "start": 4023,
+   "end": 4031,
+   "text": "Chidinma",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4023,
+     4031
+    ]
+   ]
+  },
+  {
+   "id": "target-000099",
+   "start": 4092,
+   "end": 4113,
+   "text": "Chidinma Ezeugwu-Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4092,
+     4100
+    ],
+    [
+     4101,
+     4108
+    ],
+    [
+     4109,
+     4113
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 10,
+   "text": "Transcript",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 98,
+   "end": 106,
+   "text": "00:00:03",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 208,
+   "end": 216,
+   "text": "00:00:08",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 276,
+   "end": 284,
+   "text": "00:00:12",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 388,
+   "end": 396,
+   "text": "00:00:19",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 487,
+   "end": 495,
+   "text": "00:00:22",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 682,
+   "end": 690,
+   "text": "00:00:34",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 798,
+   "end": 806,
+   "text": "00:00:40",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 878,
+   "end": 886,
+   "text": "00:00:45",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 936,
+   "end": 944,
+   "text": "00:00:49",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1065,
+   "end": 1073,
+   "text": "00:00:57",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 1224,
+   "end": 1232,
+   "text": "00:01:07",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1377,
+   "end": 1385,
+   "text": "00:01:17",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1579,
+   "end": 1587,
+   "text": "00:01:31",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 1647,
+   "end": 1655,
+   "text": "00:01:34",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 1782,
+   "end": 1790,
+   "text": "00:01:42",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1867,
+   "end": 1875,
+   "text": "00:01:46",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 1995,
+   "end": 2003,
+   "text": "00:01:53",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 2149,
+   "end": 2157,
+   "text": "00:02:02",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000058",
+   "start": 2261,
+   "end": 2269,
+   "text": "00:02:07",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000060",
+   "start": 2349,
+   "end": 2357,
+   "text": "00:02:11",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000065",
+   "start": 2604,
+   "end": 2612,
+   "text": "00:02:25",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 2694,
+   "end": 2702,
+   "text": "00:02:29",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000070",
+   "start": 2808,
+   "end": 2816,
+   "text": "00:02:36",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000072",
+   "start": 2877,
+   "end": 2885,
+   "text": "00:02:39",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000074",
+   "start": 3026,
+   "end": 3034,
+   "text": "00:02:48",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 3134,
+   "end": 3142,
+   "text": "00:02:54",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 3267,
+   "end": 3275,
+   "text": "00:03:02",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000081",
+   "start": 3357,
+   "end": 3365,
+   "text": "00:03:07",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000084",
+   "start": 3501,
+   "end": 3509,
+   "text": "00:03:16",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000086",
+   "start": 3555,
+   "end": 3563,
+   "text": "00:03:19",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000089",
+   "start": 3632,
+   "end": 3640,
+   "text": "00:03:24",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000092",
+   "start": 3744,
+   "end": 3752,
+   "text": "00:03:31",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000095",
+   "start": 3902,
+   "end": 3910,
+   "text": "00:03:40",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000097",
+   "start": 3959,
+   "end": 3967,
+   "text": "00:03:43",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000100",
+   "start": 4115,
+   "end": 4123,
+   "text": "00:03:52",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    50,
+    68
+   ],
+   [
+    98,
+    106
+   ],
+   [
+    208,
+    216
+   ],
+   [
+    276,
+    284
+   ],
+   [
+    388,
+    396
+   ],
+   [
+    487,
+    495
+   ],
+   [
+    682,
+    690
+   ],
+   [
+    798,
+    806
+   ],
+   [
+    878,
+    886
+   ],
+   [
+    936,
+    944
+   ],
+   [
+    1065,
+    1073
+   ],
+   [
+    1224,
+    1232
+   ],
+   [
+    1377,
+    1385
+   ],
+   [
+    1579,
+    1587
+   ],
+   [
+    1647,
+    1655
+   ],
+   [
+    1782,
+    1790
+   ],
+   [
+    1867,
+    1875
+   ],
+   [
+    1995,
+    2003
+   ],
+   [
+    2149,
+    2157
+   ],
+   [
+    2261,
+    2269
+   ],
+   [
+    2349,
+    2357
+   ],
+   [
+    2604,
+    2612
+   ],
+   [
+    2694,
+    2702
+   ],
+   [
+    2808,
+    2816
+   ],
+   [
+    2877,
+    2885
+   ],
+   [
+    3026,
+    3034
+   ],
+   [
+    3134,
+    3142
+   ],
+   [
+    3267,
+    3275
+   ],
+   [
+    3357,
+    3365
+   ],
+   [
+    3501,
+    3509
+   ],
+   [
+    3555,
+    3563
+   ],
+   [
+    3632,
+    3640
+   ],
+   [
+    3744,
+    3752
+   ],
+   [
+    3902,
+    3910
+   ],
+   [
+    3959,
+    3967
+   ],
+   [
+    4115,
+    4123
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     70,
+     72
+    ],
+    "text": "Dr",
+    "target": [
+     74,
+     96
+    ]
+   },
+   {
+    "word": [
+     136,
+     138
+    ],
+    "text": "Dr",
+    "target": [
+     140,
+     154
+    ]
+   },
+   {
+    "word": [
+     248,
+     250
+    ],
+    "text": "Dr",
+    "target": [
+     252,
+     274
+    ]
+   },
+   {
+    "word": [
+     459,
+     461
+    ],
+    "text": "Dr",
+    "target": [
+     463,
+     485
+    ]
+   },
+   {
+    "word": [
+     770,
+     772
+    ],
+    "text": "Dr",
+    "target": [
+     774,
+     796
+    ]
+   },
+   {
+    "word": [
+     1037,
+     1039
+    ],
+    "text": "Dr",
+    "target": [
+     1041,
+     1063
+    ]
+   },
+   {
+    "word": [
+     1349,
+     1351
+    ],
+    "text": "Dr",
+    "target": [
+     1353,
+     1375
+    ]
+   },
+   {
+    "word": [
+     1619,
+     1621
+    ],
+    "text": "Dr",
+    "target": [
+     1623,
+     1645
+    ]
+   },
+   {
+    "word": [
+     1839,
+     1841
+    ],
+    "text": "Dr",
+    "target": [
+     1843,
+     1865
+    ]
+   },
+   {
+    "word": [
+     2121,
+     2123
+    ],
+    "text": "Dr",
+    "target": [
+     2125,
+     2147
+    ]
+   },
+   {
+    "word": [
+     2321,
+     2323
+    ],
+    "text": "Dr",
+    "target": [
+     2325,
+     2347
+    ]
+   },
+   {
+    "word": [
+     2666,
+     2668
+    ],
+    "text": "Dr",
+    "target": [
+     2670,
+     2692
+    ]
+   },
+   {
+    "word": [
+     2849,
+     2851
+    ],
+    "text": "Dr",
+    "target": [
+     2853,
+     2875
+    ]
+   },
+   {
+    "word": [
+     3106,
+     3108
+    ],
+    "text": "Dr",
+    "target": [
+     3110,
+     3132
+    ]
+   },
+   {
+    "word": [
+     3329,
+     3331
+    ],
+    "text": "Dr",
+    "target": [
+     3333,
+     3355
+    ]
+   },
+   {
+    "word": [
+     3527,
+     3529
+    ],
+    "text": "Dr",
+    "target": [
+     3531,
+     3553
+    ]
+   },
+   {
+    "word": [
+     3716,
+     3718
+    ],
+    "text": "Dr",
+    "target": [
+     3720,
+     3742
+    ]
+   },
+   {
+    "word": [
+     3931,
+     3933
+    ],
+    "text": "Dr",
+    "target": [
+     3935,
+     3957
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

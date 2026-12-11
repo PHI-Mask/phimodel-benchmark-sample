@@ -1,0 +1,2285 @@
+{
+ "entry": "clinical-encounter-transcript-01-ambient-primary-care",
+ "pack": "clinical-encounter-transcripts-v1",
+ "file": "files/clinical-encounter-transcript-01-ambient-primary-care.txt",
+ "sha256": "992494959a602ad057673b22ee2e20039ab57bb85b6c80692dbdab2d5f0e5d70",
+ "chars": 4126,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 19,
+   "end": 51,
+   "text": "Larchmont Coombe Family Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     19,
+     28
+    ],
+    [
+     29,
+     35
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     19,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     51
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 53,
+   "end": 71,
+   "text": "September 14, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     53,
+     62
+    ],
+    [
+     63,
+     65
+    ],
+    [
+     67,
+     71
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 76,
+   "end": 82,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     76,
+     82
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 109,
+   "end": 118,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     109,
+     118
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 193,
+   "end": 215,
+   "text": "Arantxa Zubeldia-Prask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     193,
+     200
+    ],
+    [
+     201,
+     209
+    ],
+    [
+     210,
+     215
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 217,
+   "end": 248,
+   "text": "March third, nineteen sixty-two",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     217,
+     222
+    ],
+    [
+     223,
+     228
+    ],
+    [
+     230,
+     238
+    ],
+    [
+     239,
+     244
+    ],
+    [
+     245,
+     248
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 253,
+   "end": 259,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     253,
+     259
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 358,
+   "end": 373,
+   "text": "Z U B E L D I A",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     358,
+     359
+    ],
+    [
+     360,
+     361
+    ],
+    [
+     362,
+     363
+    ],
+    [
+     364,
+     365
+    ],
+    [
+     366,
+     367
+    ],
+    [
+     368,
+     369
+    ],
+    [
+     370,
+     371
+    ],
+    [
+     372,
+     373
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 395,
+   "end": 404,
+   "text": "P R A S K",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     395,
+     396
+    ],
+    [
+     397,
+     398
+    ],
+    [
+     399,
+     400
+    ],
+    [
+     401,
+     402
+    ],
+    [
+     403,
+     404
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 409,
+   "end": 415,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     409,
+     415
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 445,
+   "end": 496,
+   "text": "six one two, um, five five five ... oh one four two",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     445,
+     448
+    ],
+    [
+     449,
+     452
+    ],
+    [
+     453,
+     456
+    ],
+    [
+     458,
+     460
+    ],
+    [
+     462,
+     466
+    ],
+    [
+     467,
+     471
+    ],
+    [
+     472,
+     476
+    ],
+    [
+     481,
+     483
+    ],
+    [
+     484,
+     487
+    ],
+    [
+     488,
+     492
+    ],
+    [
+     493,
+     496
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 543,
+   "end": 549,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     543,
+     549
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 602,
+   "end": 608,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     602,
+     608
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 619,
+   "end": 666,
+   "text": "nine five two, five five five, oh one three six",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     619,
+     623
+    ],
+    [
+     624,
+     628
+    ],
+    [
+     629,
+     632
+    ],
+    [
+     634,
+     638
+    ],
+    [
+     639,
+     643
+    ],
+    [
+     644,
+     648
+    ],
+    [
+     650,
+     652
+    ],
+    [
+     653,
+     656
+    ],
+    [
+     657,
+     662
+    ],
+    [
+     663,
+     666
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 697,
+   "end": 703,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     697,
+     703
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 775,
+   "end": 826,
+   "text": "W B K four four one, two two seven, nine nine three",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     775,
+     776
+    ],
+    [
+     777,
+     778
+    ],
+    [
+     779,
+     780
+    ],
+    [
+     781,
+     785
+    ],
+    [
+     786,
+     790
+    ],
+    [
+     791,
+     794
+    ],
+    [
+     796,
+     799
+    ],
+    [
+     800,
+     803
+    ],
+    [
+     804,
+     809
+    ],
+    [
+     811,
+     815
+    ],
+    [
+     816,
+     820
+    ],
+    [
+     821,
+     826
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 895,
+   "end": 901,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     895,
+     901
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 933,
+   "end": 965,
+   "text": "one thirty-eight over eighty-six",
+   "cls": "medical-biometric",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     933,
+     936
+    ],
+    [
+     937,
+     943
+    ],
+    [
+     944,
+     949
+    ],
+    [
+     950,
+     954
+    ],
+    [
+     955,
+     961
+    ],
+    [
+     962,
+     965
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1028,
+   "end": 1037,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1028,
+     1037
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1060,
+   "end": 1069,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1060,
+     1069
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1089,
+   "end": 1103,
+   "text": "Zubeldia-Prask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1089,
+     1097
+    ],
+    [
+     1098,
+     1103
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1105,
+   "end": 1111,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1105,
+     1111
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1158,
+   "end": 1173,
+   "text": "type 2 diabetes",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1158,
+     1162
+    ],
+    [
+     1163,
+     1164
+    ],
+    [
+     1165,
+     1173
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1182,
+   "end": 1201,
+   "text": "high blood pressure",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1182,
+     1186
+    ],
+    [
+     1187,
+     1192
+    ],
+    [
+     1193,
+     1201
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1311,
+   "end": 1369,
+   "text": "one four two, one three eight, one five five, one two nine",
+   "cls": "medical-biometric",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1311,
+     1314
+    ],
+    [
+     1315,
+     1319
+    ],
+    [
+     1320,
+     1323
+    ],
+    [
+     1325,
+     1328
+    ],
+    [
+     1329,
+     1334
+    ],
+    [
+     1335,
+     1340
+    ],
+    [
+     1342,
+     1345
+    ],
+    [
+     1346,
+     1350
+    ],
+    [
+     1351,
+     1355
+    ],
+    [
+     1357,
+     1360
+    ],
+    [
+     1361,
+     1364
+    ],
+    [
+     1365,
+     1369
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1437,
+   "end": 1446,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1437,
+     1446
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1481,
+   "end": 1484,
+   "text": "A1c",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1481,
+     1484
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1492,
+   "end": 1509,
+   "text": "twelfth of August",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1492,
+     1499
+    ],
+    [
+     1500,
+     1502
+    ],
+    [
+     1503,
+     1509
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1578,
+   "end": 1611,
+   "text": "metformin five hundred milligrams",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1578,
+     1587
+    ],
+    [
+     1588,
+     1592
+    ],
+    [
+     1593,
+     1600
+    ],
+    [
+     1601,
+     1611
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 1667,
+   "end": 1676,
+   "text": "glipizide",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1667,
+     1676
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1700,
+   "end": 1709,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1700,
+     1709
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1739,
+   "end": 1748,
+   "text": "glipizide",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1739,
+     1748
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 1776,
+   "end": 1792,
+   "text": "September eighth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1776,
+     1785
+    ],
+    [
+     1786,
+     1792
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 1831,
+   "end": 1837,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1831,
+     1837
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 1868,
+   "end": 1874,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1868,
+     1874
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 1976,
+   "end": 1986,
+   "text": "fifty-four",
+   "cls": "medical-biometric",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1976,
+     1981
+    ],
+    [
+     1982,
+     1986
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 1992,
+   "end": 2001,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1992,
+     2001
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 2023,
+   "end": 2035,
+   "text": "hypoglycemia",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2023,
+     2035
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 2045,
+   "end": 2054,
+   "text": "glipizide",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2045,
+     2054
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 2247,
+   "end": 2256,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2247,
+     2256
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 2268,
+   "end": 2278,
+   "text": "chest pain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2268,
+     2273
+    ],
+    [
+     2274,
+     2278
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 2406,
+   "end": 2426,
+   "text": "diabetic retinopathy",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2406,
+     2414
+    ],
+    [
+     2415,
+     2426
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2453,
+   "end": 2462,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2453,
+     2462
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 2532,
+   "end": 2549,
+   "text": "monofilament test",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2532,
+     2544
+    ],
+    [
+     2545,
+     2549
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 2620,
+   "end": 2629,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2620,
+     2629
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 2743,
+   "end": 2764,
+   "text": "peripheral neuropathy",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2743,
+     2753
+    ],
+    [
+     2754,
+     2764
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 2793,
+   "end": 2799,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2793,
+     2799
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 2858,
+   "end": 2867,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2858,
+     2867
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 2913,
+   "end": 2922,
+   "text": "glipizide",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2913,
+     2922
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 2947,
+   "end": 2975,
+   "text": "empagliflozin ten milligrams",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2947,
+     2960
+    ],
+    [
+     2961,
+     2964
+    ],
+    [
+     2965,
+     2975
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 3102,
+   "end": 3112,
+   "text": "lisinopril",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     3102,
+     3112
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 3205,
+   "end": 3214,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3205,
+     3214
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 3237,
+   "end": 3255,
+   "text": "Corrowell Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     3237,
+     3246
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     3237,
+     3246
+    ],
+    [
+     3247,
+     3255
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 3270,
+   "end": 3288,
+   "text": "urine microalbumin",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     3270,
+     3275
+    ],
+    [
+     3276,
+     3288
+    ]
+   ]
+  },
+  {
+   "id": "target-000086",
+   "start": 3302,
+   "end": 3305,
+   "text": "A1c",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     3302,
+     3305
+    ]
+   ]
+  },
+  {
+   "id": "target-000087",
+   "start": 3380,
+   "end": 3417,
+   "text": "a dot zubeldia at example dot invalid",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3380,
+     3381
+    ],
+    [
+     3382,
+     3385
+    ],
+    [
+     3386,
+     3394
+    ],
+    [
+     3395,
+     3397
+    ],
+    [
+     3398,
+     3405
+    ],
+    [
+     3406,
+     3409
+    ],
+    [
+     3410,
+     3417
+    ]
+   ]
+  },
+  {
+   "id": "target-000090",
+   "start": 3444,
+   "end": 3450,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3444,
+     3450
+    ]
+   ]
+  },
+  {
+   "id": "target-000091",
+   "start": 3498,
+   "end": 3507,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3498,
+     3507
+    ]
+   ]
+  },
+  {
+   "id": "target-000093",
+   "start": 3676,
+   "end": 3682,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3676,
+     3682
+    ]
+   ]
+  },
+  {
+   "id": "target-000094",
+   "start": 3729,
+   "end": 3738,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3729,
+     3738
+    ]
+   ]
+  },
+  {
+   "id": "target-000095",
+   "start": 3807,
+   "end": 3813,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3807,
+     3813
+    ]
+   ]
+  },
+  {
+   "id": "target-000096",
+   "start": 3865,
+   "end": 3882,
+   "text": "October twentieth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     3865,
+     3872
+    ],
+    [
+     3873,
+     3882
+    ]
+   ]
+  },
+  {
+   "id": "target-000098",
+   "start": 3935,
+   "end": 3941,
+   "text": "Ondine",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3935,
+     3941
+    ]
+   ]
+  },
+  {
+   "id": "target-000099",
+   "start": 3950,
+   "end": 3976,
+   "text": "Tuesday, October twentieth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     3950,
+     3957
+    ],
+    [
+     3959,
+     3966
+    ],
+    [
+     3967,
+     3976
+    ]
+   ]
+  },
+  {
+   "id": "target-000100",
+   "start": 4002,
+   "end": 4016,
+   "text": "Zubeldia-Prask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4002,
+     4010
+    ],
+    [
+     4011,
+     4016
+    ]
+   ]
+  },
+  {
+   "id": "target-000103",
+   "start": 4052,
+   "end": 4058,
+   "text": "Itziar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4052,
+     4058
+    ]
+   ]
+  },
+  {
+   "id": "target-000104",
+   "start": 4083,
+   "end": 4092,
+   "text": "Fenwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     4083,
+     4092
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 17,
+   "text": "Ambient recording",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 73,
+   "end": 75,
+   "text": "MA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 178,
+   "end": 185,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 187,
+   "end": 191,
+   "text": "Sure",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 250,
+   "end": 252,
+   "text": "MA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 344,
+   "end": 351,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 353,
+   "end": 357,
+   "text": "It's",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 406,
+   "end": 408,
+   "text": "MA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 510,
+   "end": 517,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 519,
+   "end": 525,
+   "text": "Mm-hmm",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 592,
+   "end": 600,
+   "text": "Daughter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 694,
+   "end": 696,
+   "text": "MA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 828,
+   "end": 835,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 837,
+   "end": 840,
+   "text": "Yes",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 892,
+   "end": 894,
+   "text": "MA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1229,
+   "end": 1236,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1238,
+   "end": 1246,
+   "text": "Honestly",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 1625,
+   "end": 1632,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 1634,
+   "end": 1641,
+   "text": "Morning",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 1750,
+   "end": 1757,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000053",
+   "start": 1759,
+   "end": 1763,
+   "text": "Last",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000056",
+   "start": 1858,
+   "end": 1866,
+   "text": "Daughter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000062",
+   "start": 2168,
+   "end": 2175,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000063",
+   "start": 2177,
+   "end": 2179,
+   "text": "No",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 2327,
+   "end": 2334,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000067",
+   "start": 2336,
+   "end": 2340,
+   "text": "Only",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000071",
+   "start": 2591,
+   "end": 2598,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000072",
+   "start": 2600,
+   "end": 2604,
+   "text": "Will",
+   "reason": "clinical-word-homograph",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000075",
+   "start": 2783,
+   "end": 2791,
+   "text": "Daughter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000081",
+   "start": 3144,
+   "end": 3151,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000082",
+   "start": 3153,
+   "end": 3157,
+   "text": "Okay",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000088",
+   "start": 3419,
+   "end": 3426,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000089",
+   "start": 3428,
+   "end": 3434,
+   "text": "That's",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000092",
+   "start": 3666,
+   "end": 3674,
+   "text": "Daughter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000097",
+   "start": 3932,
+   "end": 3934,
+   "text": "MA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000101",
+   "start": 4034,
+   "end": 4041,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000102",
+   "start": 4043,
+   "end": 4050,
+   "text": "Perfect",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    53,
+    71
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     105,
+     107
+    ],
+    "text": "Dr",
+    "target": [
+     109,
+     118
+    ]
+   },
+   {
+    "word": [
+     1024,
+     1026
+    ],
+    "text": "Dr",
+    "target": [
+     1028,
+     1037
+    ]
+   },
+   {
+    "word": [
+     1056,
+     1058
+    ],
+    "text": "Dr",
+    "target": [
+     1060,
+     1069
+    ]
+   },
+   {
+    "word": [
+     1085,
+     1087
+    ],
+    "text": "Ms",
+    "target": [
+     1089,
+     1103
+    ]
+   },
+   {
+    "word": [
+     1433,
+     1435
+    ],
+    "text": "Dr",
+    "target": [
+     1437,
+     1446
+    ]
+   },
+   {
+    "word": [
+     1696,
+     1698
+    ],
+    "text": "Dr",
+    "target": [
+     1700,
+     1709
+    ]
+   },
+   {
+    "word": [
+     1988,
+     1990
+    ],
+    "text": "Dr",
+    "target": [
+     1992,
+     2001
+    ]
+   },
+   {
+    "word": [
+     2243,
+     2245
+    ],
+    "text": "Dr",
+    "target": [
+     2247,
+     2256
+    ]
+   },
+   {
+    "word": [
+     2449,
+     2451
+    ],
+    "text": "Dr",
+    "target": [
+     2453,
+     2462
+    ]
+   },
+   {
+    "word": [
+     2616,
+     2618
+    ],
+    "text": "Dr",
+    "target": [
+     2620,
+     2629
+    ]
+   },
+   {
+    "word": [
+     2854,
+     2856
+    ],
+    "text": "Dr",
+    "target": [
+     2858,
+     2867
+    ]
+   },
+   {
+    "word": [
+     3201,
+     3203
+    ],
+    "text": "Dr",
+    "target": [
+     3205,
+     3214
+    ]
+   },
+   {
+    "word": [
+     3494,
+     3496
+    ],
+    "text": "Dr",
+    "target": [
+     3498,
+     3507
+    ]
+   },
+   {
+    "word": [
+     3725,
+     3727
+    ],
+    "text": "Dr",
+    "target": [
+     3729,
+     3738
+    ]
+   },
+   {
+    "word": [
+     3998,
+     4000
+    ],
+    "text": "Ms",
+    "target": [
+     4002,
+     4016
+    ]
+   },
+   {
+    "word": [
+     4079,
+     4081
+    ],
+    "text": "Dr",
+    "target": [
+     4083,
+     4092
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

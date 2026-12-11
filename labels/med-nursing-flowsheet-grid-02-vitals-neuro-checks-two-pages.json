@@ -1,0 +1,1514 @@
+{
+ "entry": "med-nursing-flowsheet-grid-02-vitals-neuro-checks-two-pages",
+ "pack": "med-nursing-flowsheet-grid-v1",
+ "file": "files/med-nursing-flowsheet-grid-02-vitals-neuro-checks-two-pages.txt",
+ "sha256": "dd8093f0ec7892e4ae376c5483b0e9cff7e0ff5f2cea2f4280add278d45d324f",
+ "chars": 1802,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 34,
+   "end": 63,
+   "text": "Halvorsen Ridge Health Centre",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     34,
+     43
+    ],
+    [
+     44,
+     49
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     34,
+     43
+    ],
+    [
+     44,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 73,
+   "end": 117,
+   "text": "1140 Maple Grove Road, Kitchener, ON N2G 3L4",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     73,
+     77
+    ],
+    [
+     78,
+     83
+    ],
+    [
+     84,
+     89
+    ],
+    [
+     90,
+     94
+    ],
+    [
+     96,
+     105
+    ],
+    [
+     110,
+     113
+    ],
+    [
+     114,
+     117
+    ]
+   ],
+   "regionParts": [
+    [
+     107,
+     109
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 127,
+   "end": 140,
+   "text": "Samuel Dunbar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     127,
+     133
+    ],
+    [
+     134,
+     140
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 146,
+   "end": 156,
+   "text": "1946-03-02",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     146,
+     150
+    ],
+    [
+     151,
+     153
+    ],
+    [
+     154,
+     156
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 162,
+   "end": 175,
+   "text": "SYN-NF-517064",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     162,
+     165
+    ],
+    [
+     166,
+     168
+    ],
+    [
+     169,
+     175
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 187,
+   "end": 202,
+   "text": "SYN-ENC-6280135",
+   "cls": "encounter-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     187,
+     190
+    ],
+    [
+     191,
+     194
+    ],
+    [
+     195,
+     202
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 216,
+   "end": 235,
+   "text": "SYN-5136 084 219 RW",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     216,
+     219
+    ],
+    [
+     220,
+     224
+    ],
+    [
+     225,
+     228
+    ],
+    [
+     229,
+     232
+    ],
+    [
+     233,
+     235
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 246,
+   "end": 256,
+   "text": "2026-09-08",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     246,
+     250
+    ],
+    [
+     251,
+     253
+    ],
+    [
+     254,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 278,
+   "end": 288,
+   "text": "2026-09-10",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     278,
+     282
+    ],
+    [
+     283,
+     285
+    ],
+    [
+     286,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 299,
+   "end": 304,
+   "text": "07:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     299,
+     301
+    ],
+    [
+     302,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 314,
+   "end": 319,
+   "text": "11:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     314,
+     316
+    ],
+    [
+     317,
+     319
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 329,
+   "end": 334,
+   "text": "15:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     329,
+     331
+    ],
+    [
+     332,
+     334
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 344,
+   "end": 349,
+   "text": "19:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     344,
+     346
+    ],
+    [
+     347,
+     349
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 359,
+   "end": 364,
+   "text": "23:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     359,
+     361
+    ],
+    [
+     362,
+     364
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 374,
+   "end": 379,
+   "text": "01:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     374,
+     376
+    ],
+    [
+     377,
+     379
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 948,
+   "end": 950,
+   "text": "PC",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     948,
+     950
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 963,
+   "end": 965,
+   "text": "PC",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     963,
+     965
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 978,
+   "end": 980,
+   "text": "PC",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     978,
+     980
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 993,
+   "end": 995,
+   "text": "PC",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     993,
+     995
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 1008,
+   "end": 1010,
+   "text": "SP",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1008,
+     1010
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 1023,
+   "end": 1025,
+   "text": "SP",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1023,
+     1025
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 1027,
+   "end": 1033,
+   "text": "Samuel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1027,
+     1033
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 1071,
+   "end": 1076,
+   "text": "15:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     1071,
+     1073
+    ],
+    [
+     1074,
+     1076
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1111,
+   "end": 1116,
+   "text": "23:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     1111,
+     1113
+    ],
+    [
+     1114,
+     1116
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 1258,
+   "end": 1263,
+   "text": "01:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     1258,
+     1260
+    ],
+    [
+     1261,
+     1263
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 1289,
+   "end": 1294,
+   "text": "03:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     1289,
+     1291
+    ],
+    [
+     1292,
+     1294
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 1318,
+   "end": 1320,
+   "text": "PC",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1318,
+     1320
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 1322,
+   "end": 1339,
+   "text": "Priscilla Crowell",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1322,
+     1331
+    ],
+    [
+     1332,
+     1339
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 1367,
+   "end": 1380,
+   "text": "Samuel Dunbar",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1367,
+     1373
+    ],
+    [
+     1374,
+     1380
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 1386,
+   "end": 1396,
+   "text": "1946-03-02",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1386,
+     1390
+    ],
+    [
+     1391,
+     1393
+    ],
+    [
+     1394,
+     1396
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 1402,
+   "end": 1415,
+   "text": "SYN-NF-517064",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1402,
+     1405
+    ],
+    [
+     1406,
+     1408
+    ],
+    [
+     1409,
+     1415
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 1429,
+   "end": 1448,
+   "text": "SYN-5136 084 219 RW",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1429,
+     1432
+    ],
+    [
+     1433,
+     1437
+    ],
+    [
+     1438,
+     1441
+    ],
+    [
+     1442,
+     1445
+    ],
+    [
+     1446,
+     1448
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 1459,
+   "end": 1464,
+   "text": "03:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     1459,
+     1461
+    ],
+    [
+     1462,
+     1464
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 1474,
+   "end": 1479,
+   "text": "07:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     1474,
+     1476
+    ],
+    [
+     1477,
+     1479
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 1655,
+   "end": 1657,
+   "text": "SP",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1655,
+     1657
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 1670,
+   "end": 1672,
+   "text": "SP",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1670,
+     1672
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 1711,
+   "end": 1713,
+   "text": "SP",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1711,
+     1713
+    ]
+   ]
+  },
+  {
+   "id": "target-000086",
+   "start": 1731,
+   "end": 1743,
+   "text": "Sanjay Patel",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1731,
+     1737
+    ],
+    [
+     1738,
+     1743
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000009",
+   "start": 262,
+   "end": 264,
+   "text": "80",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000017",
+   "start": 389,
+   "end": 399,
+   "text": "36.8 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 404,
+   "end": 414,
+   "text": "37.0 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 419,
+   "end": 429,
+   "text": "37.4 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 434,
+   "end": 444,
+   "text": "37.2 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 449,
+   "end": 459,
+   "text": "36.9 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 464,
+   "end": 474,
+   "text": "36.7 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 484,
+   "end": 490,
+   "text": "74 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 499,
+   "end": 505,
+   "text": "78 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 514,
+   "end": 520,
+   "text": "81 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 529,
+   "end": 535,
+   "text": "76 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 544,
+   "end": 550,
+   "text": "70 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 559,
+   "end": 565,
+   "text": "72 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 575,
+   "end": 581,
+   "text": "16/min",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 590,
+   "end": 596,
+   "text": "18/min",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 605,
+   "end": 611,
+   "text": "18/min",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 620,
+   "end": 626,
+   "text": "16/min",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 635,
+   "end": 641,
+   "text": "16/min",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 650,
+   "end": 656,
+   "text": "16/min",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 666,
+   "end": 677,
+   "text": "142/84 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 681,
+   "end": 692,
+   "text": "138/80 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 696,
+   "end": 707,
+   "text": "130/78 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 711,
+   "end": 722,
+   "text": "134/82 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 726,
+   "end": 737,
+   "text": "128/74 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 741,
+   "end": 752,
+   "text": "124/74 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 762,
+   "end": 765,
+   "text": "95%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 777,
+   "end": 780,
+   "text": "96%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 792,
+   "end": 795,
+   "text": "96%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 807,
+   "end": 810,
+   "text": "97%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 822,
+   "end": 825,
+   "text": "97%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 837,
+   "end": 840,
+   "text": "97%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 850,
+   "end": 863,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 865,
+   "end": 878,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 880,
+   "end": 893,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 895,
+   "end": 908,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 910,
+   "end": 923,
+   "text": "14 (E4 V4 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 925,
+   "end": 938,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 1341,
+   "end": 1343,
+   "text": "RN",
+   "reason": "professional-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000073",
+   "start": 1489,
+   "end": 1499,
+   "text": "36.6 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000074",
+   "start": 1504,
+   "end": 1514,
+   "text": "36.8 deg C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000075",
+   "start": 1524,
+   "end": 1530,
+   "text": "68 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 1539,
+   "end": 1545,
+   "text": "75 bpm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000077",
+   "start": 1555,
+   "end": 1566,
+   "text": "126/76 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000078",
+   "start": 1570,
+   "end": 1581,
+   "text": "130/78 mmHg",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 1591,
+   "end": 1604,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000080",
+   "start": 1606,
+   "end": 1619,
+   "text": "15 (E4 V5 M6)",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000081",
+   "start": 1629,
+   "end": 1630,
+   "text": "0",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000082",
+   "start": 1644,
+   "end": 1645,
+   "text": "0",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000087",
+   "start": 1745,
+   "end": 1747,
+   "text": "RN",
+   "reason": "professional-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    146,
+    156
+   ],
+   [
+    246,
+    256
+   ],
+   [
+    278,
+    288
+   ],
+   [
+    299,
+    304
+   ],
+   [
+    314,
+    319
+   ],
+   [
+    329,
+    334
+   ],
+   [
+    344,
+    349
+   ],
+   [
+    359,
+    364
+   ],
+   [
+    374,
+    379
+   ],
+   [
+    1071,
+    1076
+   ],
+   [
+    1111,
+    1116
+   ],
+   [
+    1258,
+    1263
+   ],
+   [
+    1289,
+    1294
+   ],
+   [
+    1386,
+    1396
+   ],
+   [
+    1459,
+    1464
+   ],
+   [
+    1474,
+    1479
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     1341,
+     1343
+    ],
+    "text": "RN",
+    "target": [
+     1322,
+     1339
+    ]
+   },
+   {
+    "word": [
+     1745,
+     1747
+    ],
+    "text": "RN",
+    "target": [
+     1731,
+     1743
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

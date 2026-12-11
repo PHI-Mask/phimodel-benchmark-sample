@@ -1,0 +1,1343 @@
+{
+ "entry": "clinical-portal-message-02-proxy-parent-minor",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-02-proxy-parent-minor.txt",
+ "sha256": "34491231c8d8b52e51f87f4ee9d4180211b042799afc16f87fe7c1efe83f4aaf",
+ "chars": 2466,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 6,
+   "end": 24,
+   "text": "Ximena Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6,
+     12
+    ],
+    [
+     13,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 36,
+   "end": 60,
+   "text": "Tadeo Quispe-Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     36,
+     41
+    ],
+    [
+     42,
+     48
+    ],
+    [
+     49,
+     60
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 63,
+   "end": 97,
+   "text": "ximena.ochandarena@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-emails",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     63,
+     69
+    ],
+    [
+     70,
+     81
+    ],
+    [
+     82,
+     85
+    ],
+    [
+     86,
+     93
+    ],
+    [
+     94,
+     97
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 103,
+   "end": 123,
+   "text": "Merrivane Pediatrics",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     103,
+     112
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     103,
+     112
+    ],
+    [
+     113,
+     123
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 141,
+   "end": 154,
+   "text": "Sat 8/22/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     141,
+     144
+    ],
+    [
+     145,
+     146
+    ],
+    [
+     147,
+     149
+    ],
+    [
+     150,
+     154
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 172,
+   "end": 177,
+   "text": "Tadeo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     172,
+     177
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 212,
+   "end": 217,
+   "text": "Tadeo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     212,
+     217
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 225,
+   "end": 243,
+   "text": "Ximena Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     225,
+     231
+    ],
+    [
+     232,
+     243
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 245,
+   "end": 250,
+   "text": "Tadeo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     245,
+     250
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 316,
+   "end": 330,
+   "text": "fever of 102.4",
+   "cls": "medical-finding",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     316,
+     321
+    ],
+    [
+     322,
+     324
+    ],
+    [
+     325,
+     328
+    ],
+    [
+     329,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 538,
+   "end": 558,
+   "text": "children's ibuprofen",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     538,
+     546
+    ],
+    [
+     547,
+     548
+    ],
+    [
+     549,
+     558
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 701,
+   "end": 704,
+   "text": "8/4",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     701,
+     702
+    ],
+    [
+     703,
+     704
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 730,
+   "end": 754,
+   "text": "children's acetaminophen",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     730,
+     738
+    ],
+    [
+     739,
+     740
+    ],
+    [
+     741,
+     754
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 764,
+   "end": 776,
+   "text": "otitis media",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     764,
+     770
+    ],
+    [
+     771,
+     776
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 799,
+   "end": 810,
+   "text": "amoxicillin",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     799,
+     810
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 900,
+   "end": 908,
+   "text": "Sat 8/29",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     900,
+     903
+    ],
+    [
+     904,
+     905
+    ],
+    [
+     906,
+     908
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 966,
+   "end": 978,
+   "text": "413-555-0131",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     966,
+     969
+    ],
+    [
+     970,
+     973
+    ],
+    [
+     974,
+     978
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 980,
+   "end": 998,
+   "text": "Ximena Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     980,
+     986
+    ],
+    [
+     987,
+     998
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 1014,
+   "end": 1032,
+   "text": "Ximena Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1014,
+     1020
+    ],
+    [
+     1021,
+     1032
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1037,
+   "end": 1061,
+   "text": "Tadeo Quispe-Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1037,
+     1042
+    ],
+    [
+     1043,
+     1049
+    ],
+    [
+     1050,
+     1061
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1067,
+   "end": 1077,
+   "text": "05/14/2020",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1067,
+     1069
+    ],
+    [
+     1070,
+     1072
+    ],
+    [
+     1073,
+     1077
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1083,
+   "end": 1093,
+   "text": "Q-204817-1",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1083,
+     1084
+    ],
+    [
+     1085,
+     1091
+    ],
+    [
+     1092,
+     1093
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1102,
+   "end": 1118,
+   "text": "Crispin Yarrowby",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1102,
+     1109
+    ],
+    [
+     1110,
+     1118
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1127,
+   "end": 1145,
+   "text": "Ximena Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1127,
+     1133
+    ],
+    [
+     1134,
+     1145
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1157,
+   "end": 1181,
+   "text": "Tadeo Quispe-Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1157,
+     1162
+    ],
+    [
+     1163,
+     1169
+    ],
+    [
+     1170,
+     1181
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1189,
+   "end": 1202,
+   "text": "Sat 8/22/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1189,
+     1192
+    ],
+    [
+     1193,
+     1194
+    ],
+    [
+     1195,
+     1197
+    ],
+    [
+     1198,
+     1202
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1224,
+   "end": 1229,
+   "text": "Tadeo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1224,
+     1229
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1269,
+   "end": 1280,
+   "text": "Ochandarena",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1269,
+     1280
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1320,
+   "end": 1325,
+   "text": "Tadeo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1320,
+     1325
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1336,
+   "end": 1356,
+   "text": "children's ibuprofen",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1336,
+     1344
+    ],
+    [
+     1345,
+     1346
+    ],
+    [
+     1347,
+     1356
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1469,
+   "end": 1493,
+   "text": "children's acetaminophen",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1469,
+     1477
+    ],
+    [
+     1478,
+     1479
+    ],
+    [
+     1480,
+     1493
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1714,
+   "end": 1728,
+   "text": "Nwachukwu-Dale",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1714,
+     1723
+    ],
+    [
+     1724,
+     1728
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1758,
+   "end": 1766,
+   "text": "Sat 8/22",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1758,
+     1761
+    ],
+    [
+     1762,
+     1763
+    ],
+    [
+     1764,
+     1766
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1855,
+   "end": 1867,
+   "text": "413-555-0154",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1855,
+     1858
+    ],
+    [
+     1859,
+     1862
+    ],
+    [
+     1863,
+     1867
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1936,
+   "end": 1947,
+   "text": "amoxicillin",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1936,
+     1947
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 2135,
+   "end": 2151,
+   "text": "Crispin Yarrowby",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2135,
+     2142
+    ],
+    [
+     2143,
+     2151
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 2156,
+   "end": 2176,
+   "text": "Merrivane Pediatrics",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2156,
+     2165
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2156,
+     2165
+    ],
+    [
+     2166,
+     2176
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 2188,
+   "end": 2200,
+   "text": "413-555-0154",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2188,
+     2191
+    ],
+    [
+     2192,
+     2195
+    ],
+    [
+     2196,
+     2200
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 2207,
+   "end": 2219,
+   "text": "413-555-0155",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2207,
+     2210
+    ],
+    [
+     2211,
+     2214
+    ],
+    [
+     2215,
+     2219
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 2221,
+   "end": 2241,
+   "text": "Merrivane Pediatrics",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2221,
+     2230
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2221,
+     2230
+    ],
+    [
+     2231,
+     2241
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2243,
+   "end": 2298,
+   "text": "62 Brookhollow Lane, Suite 4, Merrivane Falls, MA 01070",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2243,
+     2245
+    ],
+    [
+     2246,
+     2257
+    ],
+    [
+     2258,
+     2262
+    ],
+    [
+     2264,
+     2269
+    ],
+    [
+     2270,
+     2271
+    ],
+    [
+     2273,
+     2282
+    ],
+    [
+     2283,
+     2288
+    ],
+    [
+     2293,
+     2298
+    ]
+   ],
+   "regionParts": [
+    [
+     2290,
+     2292
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2418,
+   "end": 2430,
+   "text": "413-555-0154",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2418,
+     2421
+    ],
+    [
+     2422,
+     2425
+    ],
+    [
+     2426,
+     2430
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 4,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 99,
+   "end": 101,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 135,
+   "end": 139,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 163,
+   "end": 170,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 1063,
+   "end": 1066,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 1079,
+   "end": 1082,
+   "text": "MRN",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1096,
+   "end": 1100,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1120,
+   "end": 1122,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1123,
+   "end": 1125,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 1183,
+   "end": 1187,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1211,
+   "end": 1218,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 2130,
+   "end": 2132,
+   "text": "ER",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 2153,
+   "end": 2155,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 2361,
+   "end": 2378,
+   "text": "Lanternway Portal",
+   "reason": "professional-vendor-name",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    145,
+    154
+   ],
+   [
+    155,
+    162
+   ],
+   [
+    1067,
+    1077
+   ],
+   [
+    1193,
+    1202
+   ],
+   [
+    1203,
+    1210
+   ],
+   [
+    1790,
+    1798
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     1120,
+     1122
+    ],
+    "text": "RN",
+    "target": [
+     1102,
+     1118
+    ]
+   },
+   {
+    "word": [
+     1265,
+     1267
+    ],
+    "text": "Ms",
+    "target": [
+     1269,
+     1280
+    ]
+   },
+   {
+    "word": [
+     1710,
+     1712
+    ],
+    "text": "Dr",
+    "target": [
+     1714,
+     1728
+    ]
+   },
+   {
+    "word": [
+     2153,
+     2155
+    ],
+    "text": "RN",
+    "target": [
+     2135,
+     2151
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

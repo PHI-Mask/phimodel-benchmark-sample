@@ -1,0 +1,15 @@
+[Facility], Kingston
+7 East census run [2026-09] at 06:10. Unit phone [Phone].
+
+Bed	Name (export)	MRN	Ontario health card	DOB	Admitted	Attending	Problem	Code	Severity
+7E-701	[Patient]	[MRN]	[PHN]	[Age 18–45]	[2026-09]	Dr. [Clinician]	Hypertension with headache	Full code	Stable
+7E-703	[Patient]	[MRN]	[PHN]	[Age 18–45]	[2026-08]	Dr. [Clinician]	Asthma, on salbutamol	Full code	Stable
+7E-705	[Patient]	[MRN]	[PHN]	[Age 46–64]	[2026-09]	Dr. [Clinician]	Pyelonephritis, on ciprofloxacin	Full code	Watcher
+7E-707	[Patient]	[MRN]	[PHN]	[Age 85+]	[2026-08]	Dr. [Clinician]	Major depressive disorder, on sertraline	Full code	Stable
+7E-709	[Patient]	[MRN]	[PHN]	[Age 46–64]	[2026-08]	Dr. [Clinician]	Hip osteoarthritis, awaiting surgery	Full code	Stable
+--- page 2 of 2 ---
+Bed	Name (export)	MRN	Ontario health card	DOB	Admitted	Attending	Problem	Code	Severity
+7E-711	[Patient]	[MRN]	[PHN]	[Age 85+]	[2026-08]	Dr. [Clinician]	Gastroenteritis	Full code	Stable
+7E-713	[Patient]	[MRN]	[PHN]	[Age 18–45]	[2026-09]	Dr. [Clinician]	Chest pain, observation	Full code	Stable
+7E-715	[Patient]	[MRN]	[PHN]	[Age 46–64]	[2026-08]	Dr. [Clinician]	Diverticulitis	Full code	Watcher
+7E-717	[Patient]	[MRN]	[PHN]	[Age 46–64]	[2026-08]	Dr. [Clinician]	Community-acquired pneumonia	Full code	Stable

@@ -1,0 +1,2207 @@
+{
+ "entry": "med-census-signout-roster-13-truncated-export-tabs-page-break",
+ "pack": "med-census-signout-roster-v1",
+ "file": "files/med-census-signout-roster-13-truncated-export-tabs-page-break.txt",
+ "sha256": "aa4a15cbe20b7c6708e3066e08dbd8a3b9edca2637e0244f4e35e176d2027054",
+ "chars": 1515,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 25,
+   "text": "Pine Hollow Health Centre",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     0,
+     4
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     4
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     12,
+     18
+    ],
+    [
+     19,
+     25
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 54,
+   "end": 64,
+   "text": "2026-09-03",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     54,
+     58
+    ],
+    [
+     59,
+     61
+    ],
+    [
+     62,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 68,
+   "end": 73,
+   "text": "06:10",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     68,
+     70
+    ],
+    [
+     71,
+     73
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 86,
+   "end": 98,
+   "text": "613-555-0131",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     86,
+     89
+    ],
+    [
+     90,
+     93
+    ],
+    [
+     94,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 195,
+   "end": 206,
+   "text": "SANDH, LATO",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     195,
+     200
+    ],
+    [
+     202,
+     206
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 207,
+   "end": 221,
+   "text": "SYN-CHT-170435",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     207,
+     210
+    ],
+    [
+     211,
+     214
+    ],
+    [
+     215,
+     221
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 222,
+   "end": 241,
+   "text": "SYN-2175 904 613 GT",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     222,
+     225
+    ],
+    [
+     226,
+     230
+    ],
+    [
+     231,
+     234
+    ],
+    [
+     235,
+     238
+    ],
+    [
+     239,
+     241
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 242,
+   "end": 252,
+   "text": "1996-04-06",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     242,
+     246
+    ],
+    [
+     247,
+     249
+    ],
+    [
+     250,
+     252
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 253,
+   "end": 263,
+   "text": "2026-09-01",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     253,
+     257
+    ],
+    [
+     258,
+     260
+    ],
+    [
+     261,
+     263
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 268,
+   "end": 279,
+   "text": "Owen Foster",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     268,
+     272
+    ],
+    [
+     273,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 331,
+   "end": 339,
+   "text": "HIN, LIA",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     331,
+     334
+    ],
+    [
+     336,
+     339
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 340,
+   "end": 354,
+   "text": "SYN-CHT-716252",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     340,
+     343
+    ],
+    [
+     344,
+     347
+    ],
+    [
+     348,
+     354
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 355,
+   "end": 374,
+   "text": "SYN-8402 176 359 LM",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     355,
+     358
+    ],
+    [
+     359,
+     363
+    ],
+    [
+     364,
+     367
+    ],
+    [
+     368,
+     371
+    ],
+    [
+     372,
+     374
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 375,
+   "end": 385,
+   "text": "1984-06-08",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     375,
+     379
+    ],
+    [
+     380,
+     382
+    ],
+    [
+     383,
+     385
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 386,
+   "end": 396,
+   "text": "2026-08-29",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     386,
+     390
+    ],
+    [
+     391,
+     393
+    ],
+    [
+     394,
+     396
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 401,
+   "end": 416,
+   "text": "Yousef Watanabe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     401,
+     407
+    ],
+    [
+     408,
+     416
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 463,
+   "end": 471,
+   "text": "PAT, NAD",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     463,
+     466
+    ],
+    [
+     468,
+     471
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 472,
+   "end": 486,
+   "text": "SYN-CHT-121018",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     472,
+     475
+    ],
+    [
+     476,
+     479
+    ],
+    [
+     480,
+     486
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 487,
+   "end": 506,
+   "text": "SYN-5963 020 748 KA",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     487,
+     490
+    ],
+    [
+     491,
+     495
+    ],
+    [
+     496,
+     499
+    ],
+    [
+     500,
+     503
+    ],
+    [
+     504,
+     506
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 507,
+   "end": 517,
+   "text": "1976-01-04",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     507,
+     511
+    ],
+    [
+     512,
+     514
+    ],
+    [
+     515,
+     517
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 518,
+   "end": 528,
+   "text": "2026-09-02",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     518,
+     522
+    ],
+    [
+     523,
+     525
+    ],
+    [
+     526,
+     528
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 533,
+   "end": 544,
+   "text": "Owen Foster",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     533,
+     537
+    ],
+    [
+     538,
+     544
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 603,
+   "end": 611,
+   "text": "YO, KEIS",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     603,
+     605
+    ],
+    [
+     607,
+     611
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 612,
+   "end": 626,
+   "text": "SYN-CHT-675107",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     612,
+     615
+    ],
+    [
+     616,
+     619
+    ],
+    [
+     620,
+     626
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 627,
+   "end": 646,
+   "text": "SYN-3317 642 091 HR",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     627,
+     630
+    ],
+    [
+     631,
+     635
+    ],
+    [
+     636,
+     639
+    ],
+    [
+     640,
+     643
+    ],
+    [
+     644,
+     646
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 647,
+   "end": 657,
+   "text": "1938-06-23",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     647,
+     651
+    ],
+    [
+     652,
+     654
+    ],
+    [
+     655,
+     657
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 658,
+   "end": 668,
+   "text": "2026-08-27",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     658,
+     662
+    ],
+    [
+     663,
+     665
+    ],
+    [
+     666,
+     668
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 673,
+   "end": 688,
+   "text": "Yousef Watanabe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     673,
+     679
+    ],
+    [
+     680,
+     688
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 754,
+   "end": 764,
+   "text": "TRUJI, CAL",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     754,
+     759
+    ],
+    [
+     761,
+     764
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 765,
+   "end": 779,
+   "text": "SYN-CHT-429481",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     765,
+     768
+    ],
+    [
+     769,
+     772
+    ],
+    [
+     773,
+     779
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 780,
+   "end": 799,
+   "text": "SYN-7048 395 216 WP",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     780,
+     783
+    ],
+    [
+     784,
+     788
+    ],
+    [
+     789,
+     792
+    ],
+    [
+     793,
+     796
+    ],
+    [
+     797,
+     799
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 800,
+   "end": 810,
+   "text": "1967-03-10",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     800,
+     804
+    ],
+    [
+     805,
+     807
+    ],
+    [
+     808,
+     810
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 811,
+   "end": 821,
+   "text": "2026-08-31",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     811,
+     815
+    ],
+    [
+     816,
+     818
+    ],
+    [
+     819,
+     821
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 826,
+   "end": 837,
+   "text": "Owen Foster",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     826,
+     830
+    ],
+    [
+     831,
+     837
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 1006,
+   "end": 1015,
+   "text": "ZHO, KEIT",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1006,
+     1009
+    ],
+    [
+     1011,
+     1015
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1016,
+   "end": 1030,
+   "text": "SYN-CHT-257457",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1016,
+     1019
+    ],
+    [
+     1020,
+     1023
+    ],
+    [
+     1024,
+     1030
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 1031,
+   "end": 1050,
+   "text": "SYN-6524 831 407 NE",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1031,
+     1034
+    ],
+    [
+     1035,
+     1039
+    ],
+    [
+     1040,
+     1043
+    ],
+    [
+     1044,
+     1047
+    ],
+    [
+     1048,
+     1050
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 1051,
+   "end": 1061,
+   "text": "1938-06-04",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1051,
+     1055
+    ],
+    [
+     1056,
+     1058
+    ],
+    [
+     1059,
+     1061
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 1062,
+   "end": 1072,
+   "text": "2026-08-30",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1062,
+     1066
+    ],
+    [
+     1067,
+     1069
+    ],
+    [
+     1070,
+     1072
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 1077,
+   "end": 1092,
+   "text": "Yousef Watanabe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1077,
+     1083
+    ],
+    [
+     1084,
+     1092
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 1133,
+   "end": 1140,
+   "text": "PH, JOS",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1133,
+     1135
+    ],
+    [
+     1137,
+     1140
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 1141,
+   "end": 1155,
+   "text": "SYN-CHT-356912",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1141,
+     1144
+    ],
+    [
+     1145,
+     1148
+    ],
+    [
+     1149,
+     1155
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 1156,
+   "end": 1175,
+   "text": "SYN-9261 057 384 QY",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1156,
+     1159
+    ],
+    [
+     1160,
+     1164
+    ],
+    [
+     1165,
+     1168
+    ],
+    [
+     1169,
+     1172
+    ],
+    [
+     1173,
+     1175
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 1176,
+   "end": 1186,
+   "text": "1983-03-01",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1176,
+     1180
+    ],
+    [
+     1181,
+     1183
+    ],
+    [
+     1184,
+     1186
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 1187,
+   "end": 1197,
+   "text": "2026-09-01",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1187,
+     1191
+    ],
+    [
+     1192,
+     1194
+    ],
+    [
+     1195,
+     1197
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 1202,
+   "end": 1213,
+   "text": "Owen Foster",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1202,
+     1206
+    ],
+    [
+     1207,
+     1213
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 1262,
+   "end": 1268,
+   "text": "RA, NO",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1262,
+     1264
+    ],
+    [
+     1266,
+     1268
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 1269,
+   "end": 1283,
+   "text": "SYN-CHT-126498",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1269,
+     1272
+    ],
+    [
+     1273,
+     1276
+    ],
+    [
+     1277,
+     1283
+    ]
+   ]
+  },
+  {
+   "id": "target-000082",
+   "start": 1284,
+   "end": 1303,
+   "text": "SYN-4136 920 578 JF",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1284,
+     1287
+    ],
+    [
+     1288,
+     1292
+    ],
+    [
+     1293,
+     1296
+    ],
+    [
+     1297,
+     1300
+    ],
+    [
+     1301,
+     1303
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 1304,
+   "end": 1314,
+   "text": "1966-02-20",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1304,
+     1308
+    ],
+    [
+     1309,
+     1311
+    ],
+    [
+     1312,
+     1314
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 1315,
+   "end": 1325,
+   "text": "2026-08-28",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1315,
+     1319
+    ],
+    [
+     1320,
+     1322
+    ],
+    [
+     1323,
+     1325
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 1330,
+   "end": 1345,
+   "text": "Yousef Watanabe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1330,
+     1336
+    ],
+    [
+     1337,
+     1345
+    ]
+   ]
+  },
+  {
+   "id": "target-000090",
+   "start": 1386,
+   "end": 1395,
+   "text": "IQB, WALT",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1386,
+     1389
+    ],
+    [
+     1391,
+     1395
+    ]
+   ]
+  },
+  {
+   "id": "target-000091",
+   "start": 1396,
+   "end": 1410,
+   "text": "SYN-CHT-675563",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1396,
+     1399
+    ],
+    [
+     1400,
+     1403
+    ],
+    [
+     1404,
+     1410
+    ]
+   ]
+  },
+  {
+   "id": "target-000092",
+   "start": 1411,
+   "end": 1430,
+   "text": "SYN-1809 463 762 BX",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1411,
+     1414
+    ],
+    [
+     1415,
+     1419
+    ],
+    [
+     1420,
+     1423
+    ],
+    [
+     1424,
+     1427
+    ],
+    [
+     1428,
+     1430
+    ]
+   ]
+  },
+  {
+   "id": "target-000093",
+   "start": 1431,
+   "end": 1441,
+   "text": "1978-01-25",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1431,
+     1435
+    ],
+    [
+     1436,
+     1438
+    ],
+    [
+     1439,
+     1441
+    ]
+   ]
+  },
+  {
+   "id": "target-000094",
+   "start": 1442,
+   "end": 1452,
+   "text": "2026-08-25",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1442,
+     1446
+    ],
+    [
+     1447,
+     1449
+    ],
+    [
+     1450,
+     1452
+    ]
+   ]
+  },
+  {
+   "id": "target-000095",
+   "start": 1457,
+   "end": 1468,
+   "text": "Owen Foster",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1457,
+     1461
+    ],
+    [
+     1462,
+     1468
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 36,
+   "end": 42,
+   "text": "7 East",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 188,
+   "end": 194,
+   "text": "7E-701",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 280,
+   "end": 292,
+   "text": "Hypertension",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 307,
+   "end": 316,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 317,
+   "end": 323,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 324,
+   "end": 330,
+   "text": "7E-703",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 417,
+   "end": 423,
+   "text": "Asthma",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 428,
+   "end": 438,
+   "text": "salbutamol",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 439,
+   "end": 448,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 449,
+   "end": 455,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 456,
+   "end": 462,
+   "text": "7E-705",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 545,
+   "end": 559,
+   "text": "Pyelonephritis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 564,
+   "end": 577,
+   "text": "ciprofloxacin",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 578,
+   "end": 587,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 588,
+   "end": 595,
+   "text": "Watcher",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 596,
+   "end": 602,
+   "text": "7E-707",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 689,
+   "end": 714,
+   "text": "Major depressive disorder",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 719,
+   "end": 729,
+   "text": "sertraline",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 730,
+   "end": 739,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 740,
+   "end": 746,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 747,
+   "end": 753,
+   "text": "7E-709",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000056",
+   "start": 838,
+   "end": 856,
+   "text": "Hip osteoarthritis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000057",
+   "start": 875,
+   "end": 884,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000058",
+   "start": 885,
+   "end": 891,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 999,
+   "end": 1005,
+   "text": "7E-711",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 1093,
+   "end": 1108,
+   "text": "Gastroenteritis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000067",
+   "start": 1109,
+   "end": 1118,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 1119,
+   "end": 1125,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000069",
+   "start": 1126,
+   "end": 1132,
+   "text": "7E-713",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 1214,
+   "end": 1224,
+   "text": "Chest pain",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000077",
+   "start": 1238,
+   "end": 1247,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000078",
+   "start": 1248,
+   "end": 1254,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 1255,
+   "end": 1261,
+   "text": "7E-715",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000086",
+   "start": 1346,
+   "end": 1360,
+   "text": "Diverticulitis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000087",
+   "start": 1361,
+   "end": 1370,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000088",
+   "start": 1371,
+   "end": 1378,
+   "text": "Watcher",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000089",
+   "start": 1379,
+   "end": 1385,
+   "text": "7E-717",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000096",
+   "start": 1469,
+   "end": 1497,
+   "text": "Community-acquired pneumonia",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000097",
+   "start": 1498,
+   "end": 1507,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000098",
+   "start": 1508,
+   "end": 1514,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    54,
+    64
+   ],
+   [
+    68,
+    73
+   ],
+   [
+    242,
+    252
+   ],
+   [
+    253,
+    263
+   ],
+   [
+    375,
+    385
+   ],
+   [
+    386,
+    396
+   ],
+   [
+    507,
+    517
+   ],
+   [
+    518,
+    528
+   ],
+   [
+    647,
+    657
+   ],
+   [
+    658,
+    668
+   ],
+   [
+    800,
+    810
+   ],
+   [
+    811,
+    821
+   ],
+   [
+    1051,
+    1061
+   ],
+   [
+    1062,
+    1072
+   ],
+   [
+    1176,
+    1186
+   ],
+   [
+    1187,
+    1197
+   ],
+   [
+    1304,
+    1314
+   ],
+   [
+    1315,
+    1325
+   ],
+   [
+    1431,
+    1441
+   ],
+   [
+    1442,
+    1452
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     264,
+     266
+    ],
+    "text": "Dr",
+    "target": [
+     268,
+     279
+    ]
+   },
+   {
+    "word": [
+     397,
+     399
+    ],
+    "text": "Dr",
+    "target": [
+     401,
+     416
+    ]
+   },
+   {
+    "word": [
+     529,
+     531
+    ],
+    "text": "Dr",
+    "target": [
+     533,
+     544
+    ]
+   },
+   {
+    "word": [
+     669,
+     671
+    ],
+    "text": "Dr",
+    "target": [
+     673,
+     688
+    ]
+   },
+   {
+    "word": [
+     822,
+     824
+    ],
+    "text": "Dr",
+    "target": [
+     826,
+     837
+    ]
+   },
+   {
+    "word": [
+     1073,
+     1075
+    ],
+    "text": "Dr",
+    "target": [
+     1077,
+     1092
+    ]
+   },
+   {
+    "word": [
+     1198,
+     1200
+    ],
+    "text": "Dr",
+    "target": [
+     1202,
+     1213
+    ]
+   },
+   {
+    "word": [
+     1326,
+     1328
+    ],
+    "text": "Dr",
+    "target": [
+     1330,
+     1345
+    ]
+   },
+   {
+    "word": [
+     1453,
+     1455
+    ],
+    "text": "Dr",
+    "target": [
+     1457,
+     1468
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     65,
+     67
+    ],
+    "text": "at",
+    "left": 64,
+    "right": 68,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,1150 @@
+{
+ "entry": "med-nursing-flowsheet-grid-13-shift-checklist-initials",
+ "pack": "med-nursing-flowsheet-grid-v1",
+ "file": "files/med-nursing-flowsheet-grid-13-shift-checklist-initials.txt",
+ "sha256": "f360c510d90c57fa2929fd9810d167eceda4d1f90cecdacae163643d752317e9",
+ "chars": 975,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 50,
+   "end": 64,
+   "text": "Keisha Ellison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 72,
+   "end": 85,
+   "text": "March 9, 1986",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     72,
+     77
+    ],
+    [
+     78,
+     79
+    ],
+    [
+     81,
+     85
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 93,
+   "end": 106,
+   "text": "SYN-NF-835604",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     93,
+     96
+    ],
+    [
+     97,
+     99
+    ],
+    [
+     100,
+     106
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 120,
+   "end": 135,
+   "text": "SYN-FIN-6613058",
+   "cls": "encounter-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     120,
+     123
+    ],
+    [
+     124,
+     127
+    ],
+    [
+     128,
+     135
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 158,
+   "end": 176,
+   "text": "September 23, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     158,
+     167
+    ],
+    [
+     168,
+     170
+    ],
+    [
+     172,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 178,
+   "end": 207,
+   "text": "Harborlight Regional Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     178,
+     189
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     178,
+     189
+    ],
+    [
+     190,
+     198
+    ],
+    [
+     199,
+     207
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 209,
+   "end": 249,
+   "text": "1402 Summit Ridge Road, Austin, TX 78746",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     209,
+     213
+    ],
+    [
+     214,
+     220
+    ],
+    [
+     221,
+     226
+    ],
+    [
+     227,
+     231
+    ],
+    [
+     233,
+     239
+    ],
+    [
+     244,
+     249
+    ]
+   ],
+   "regionParts": [
+    [
+     241,
+     243
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 262,
+   "end": 280,
+   "text": "September 26, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     262,
+     271
+    ],
+    [
+     272,
+     274
+    ],
+    [
+     276,
+     280
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 304,
+   "end": 309,
+   "text": "07:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     304,
+     306
+    ],
+    [
+     307,
+     309
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 314,
+   "end": 319,
+   "text": "09:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     314,
+     316
+    ],
+    [
+     317,
+     319
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 324,
+   "end": 329,
+   "text": "11:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     324,
+     326
+    ],
+    [
+     327,
+     329
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 334,
+   "end": 339,
+   "text": "13:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     334,
+     336
+    ],
+    [
+     337,
+     339
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 344,
+   "end": 349,
+   "text": "15:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     344,
+     346
+    ],
+    [
+     347,
+     349
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 354,
+   "end": 359,
+   "text": "19:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     354,
+     356
+    ],
+    [
+     357,
+     359
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 382,
+   "end": 387,
+   "text": "07:40",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     382,
+     384
+    ],
+    [
+     385,
+     387
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 388,
+   "end": 390,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     388,
+     390
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 466,
+   "end": 471,
+   "text": "09:05",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     466,
+     468
+    ],
+    [
+     469,
+     471
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 472,
+   "end": 474,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     472,
+     474
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 486,
+   "end": 491,
+   "text": "13:10",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     486,
+     488
+    ],
+    [
+     489,
+     491
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 492,
+   "end": 494,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     492,
+     494
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 506,
+   "end": 511,
+   "text": "19:20",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     506,
+     508
+    ],
+    [
+     509,
+     511
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 512,
+   "end": 514,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     512,
+     514
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 557,
+   "end": 562,
+   "text": "11:30",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     557,
+     559
+    ],
+    [
+     560,
+     562
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 563,
+   "end": 565,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     563,
+     565
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 577,
+   "end": 582,
+   "text": "15:15",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     577,
+     579
+    ],
+    [
+     580,
+     582
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 583,
+   "end": 585,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     583,
+     585
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 621,
+   "end": 626,
+   "text": "09:20",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     621,
+     623
+    ],
+    [
+     624,
+     626
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 627,
+   "end": 629,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     627,
+     629
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 641,
+   "end": 646,
+   "text": "13:25",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     641,
+     643
+    ],
+    [
+     644,
+     646
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 647,
+   "end": 649,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     647,
+     649
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 661,
+   "end": 666,
+   "text": "19:30",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     661,
+     663
+    ],
+    [
+     664,
+     666
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 667,
+   "end": 669,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     667,
+     669
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 702,
+   "end": 707,
+   "text": "09:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     702,
+     704
+    ],
+    [
+     705,
+     707
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 708,
+   "end": 710,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     708,
+     710
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 722,
+   "end": 727,
+   "text": "13:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     722,
+     724
+    ],
+    [
+     725,
+     727
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 728,
+   "end": 730,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     728,
+     730
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 742,
+   "end": 747,
+   "text": "19:00",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     742,
+     744
+    ],
+    [
+     745,
+     747
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 748,
+   "end": 750,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     748,
+     750
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 842,
+   "end": 844,
+   "text": "SM",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     842,
+     844
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 847,
+   "end": 861,
+   "text": "Shelley Mosley",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     847,
+     854
+    ],
+    [
+     855,
+     861
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 893,
+   "end": 898,
+   "text": "11:30",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": [
+    [
+     893,
+     895
+    ],
+    [
+     896,
+     898
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 900,
+   "end": 906,
+   "text": "Keisha",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     900,
+     906
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000005",
+   "start": 143,
+   "end": 145,
+   "text": "40",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000040",
+   "start": 783,
+   "end": 786,
+   "text": "97%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 823,
+   "end": 826,
+   "text": "96%",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 863,
+   "end": 866,
+   "text": "CNA",
+   "reason": "professional-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    72,
+    85
+   ],
+   [
+    158,
+    176
+   ],
+   [
+    262,
+    280
+   ],
+   [
+    304,
+    309
+   ],
+   [
+    314,
+    319
+   ],
+   [
+    324,
+    329
+   ],
+   [
+    334,
+    339
+   ],
+   [
+    344,
+    349
+   ],
+   [
+    354,
+    359
+   ],
+   [
+    382,
+    387
+   ],
+   [
+    466,
+    471
+   ],
+   [
+    486,
+    491
+   ],
+   [
+    506,
+    511
+   ],
+   [
+    557,
+    562
+   ],
+   [
+    577,
+    582
+   ],
+   [
+    621,
+    626
+   ],
+   [
+    641,
+    646
+   ],
+   [
+    661,
+    666
+   ],
+   [
+    702,
+    707
+   ],
+   [
+    722,
+    727
+   ],
+   [
+    742,
+    747
+   ],
+   [
+    893,
+    898
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

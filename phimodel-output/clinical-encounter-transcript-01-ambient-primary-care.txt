@@ -1,0 +1,37 @@
+Ambient recording, [Facility], [2026-09]
+
+MA [Clinician]: Good morning. Before Dr. [Clinician] comes in, can I get your full name and your date of birth?
+Patient: Sure. [Patient], [DOB].
+MA [Clinician]: And the last name, can you spell it for me? The new system keeps dropping letters.
+Patient: It's [Patient], then a hyphen, then [Patient].
+MA [Clinician]: Got it. I have your cell as [Phone]. Still good?
+Patient: Mm-hmm, that's my cell. [Patient]'s number is on there too for emergencies.
+Daughter ([Patient]): Mine is [Phone], if you need to update it.
+MA [Clinician]: Perfect. And your insurance changed over the summer? I have member ID [ID].
+Patient: Yes, that's the new card from my husband's union plan.
+MA [Clinician]: Great. Your blood pressure is one thirty-eight over eighty-six on the first try, and your weight is up about two pounds. Dr. [Clinician] will be right in.
+Dr. [Clinician]: Good morning, Ms. [Patient]. [Patient], nice to see you again. So we're here for the type 2 diabetes and the high blood pressure. How have the sugars been?
+Patient: Honestly, the mornings are mostly okay. I wrote them down. Last week was one four two, one three eight, one five five, one two nine, and then one sixty-one on Saturday after my grandson's party.
+Dr. [Clinician]: That's not bad at all. Your last A1c on the [August] was seven point eight, so we're close to goal. Are you still on the metformin five hundred milligrams twice a day?
+Patient: Morning and night with food. The glipizide I stopped, though.
+Dr. [Clinician]: Okay. When did you stop the glipizide?
+Patient: [Patient]. I got shaky at the grocery store and [Patient] had to come get me.
+Daughter ([Patient]): She was sweating and kind of confused. I checked her with her meter in the parking lot and it said fifty-four.
+Dr. [Clinician]: That's a low sugar, hypoglycemia, and the glipizide is the likely cause, especially with skipped lunches. Stopping it was the right call. Did you go to urgent care?
+Patient: No, I drank some orange juice and sat in the car until it passed.
+Dr. [Clinician]: Good. Any chest pain, swelling in the legs, or numbness in the feet?
+Patient: Only the tingling in my feet at night. And the eye doctor said I have diabetic retinopathy, early, back in June.
+Dr. [Clinician]: I'll get those notes. Let me look at your feet. I'm going to do the monofilament test on both sides. Tell me when you feel it.
+Patient: Will that hurt?
+Dr. [Clinician]: Not at all, it's a little nylon string. Okay, you're missing a couple of spots on the left forefoot, which fits peripheral neuropathy. Pulses are good.
+Daughter ([Patient]): Is that from the sugar? Her mom had the same thing.
+Dr. [Clinician]: It usually is. Here is my plan. We stop the glipizide for good. I want to add empagliflozin ten milligrams once a day, which won't drop her sugar low the way the other one did and helps the kidneys. For the pressure, we go up on the lisinopril from ten to twenty milligrams.
+Patient: Okay. Does the new one go to the same pharmacy?
+Dr. [Clinician]: Yes, I'll send it to [Facility]. And I want a urine microalbumin and a repeat A1c today before you leave. Do you still use the portal? I have your email as [Email].
+Patient: That's the one. [Patient] reads the messages to me most of the time.
+Dr. [Clinician]: That works. I'll also put in a referral to podiatry for the feet. If you get another low, sweating or shaky, check it, take juice, and call us the same day.
+Daughter ([Patient]): Should we keep writing the sugars down?
+Dr. [Clinician]: Yes, mornings and any time she feels off. Bring the log next time. [Clinician] will set up the visit. I'd like to see you back on [October], and we'll check the pressure and the labs then.
+MA [Clinician]: I have [October] at ten fifteen open. Ms. [Patient], does that work?
+Patient: Perfect. [Patient] is off on Tuesdays.
+Dr. [Clinician]: Then we're set. Thank you both.

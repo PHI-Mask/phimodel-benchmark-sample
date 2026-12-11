@@ -1,0 +1,21 @@
+Cobbler Ridge Community Hospital, Kitchener, Ontario
+Surgical census for unit 3 South, as of 2026-09-01. Printed 05:55. Unit phone 519-555-0177.
+Charge RN Carlos Sandhu, RN.
+
+| Bed | Patient | MRN | DOB | Age | Admitted | Attending | Procedure or problem | Code | Severity | Ontario health card |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3S-301A | WATANABE, Carlos | SYN-CHT-565237 | 1941-11-24 | 84 | 2026-08-30 | Dr. Leonard Reddy | Post-operative day 2 after right hemicolectomy | Full code | Stable | SYN-7384 615 029 AK |
+| 3S-301B | FOSTER, Nikolai | SYN-CHT-143885 | 1965-05-12 | 61 | 2026-08-31 | Dr. Shanice Chang | Post-operative day 1 after laparoscopic cholecystectomy | Full code | Stable | SYN-2947 380 516 PL |
+| 3S-303A | WEBER, Clarence | SYN-CHT-526333 | 1978-10-13 | 47 | 2026-08-27 | Dr. Leonard Reddy | Cellulitis, right foot | Full code | Watcher | SYN-5019 264 873 GQ |
+| 3S-303B | CHOI, Zainab | SYN-CHT-959362 | 1943-06-06 | 83 | 2026-08-24 | Dr. Shanice Chang | Post-operative day 4 after right hip hemiarthroplasty | DNR | Stable | SYN-8630 741 195 FH |
+| 3S-305A | IQBAL, Leila | SYN-CHT-995636 | 1988-12-04 | 37 | 2026-08-31 | Dr. Leonard Reddy | Post-operative day 1 after laparoscopic appendectomy | Full code | Stable | SYN-1756 029 448 NW |
+
+--- continued on page 2 of 2 ---
+| Bed | Patient | MRN | DOB | Age | Admitted | Attending | Procedure or problem | Code | Severity | Ontario health card |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3S-305B | REYES, Declan | SYN-CHT-366803 | 1946-10-03 | 79 | 2026-08-26 | Dr. Shanice Chang | Small bowel obstruction, resolving | Full code | Watcher | SYN-4208 953 672 ZB |
+| 3S-307A | FISCHER, Thu | SYN-CHT-312753 | 1936-11-18 | 89 | 2026-08-31 | Dr. Leonard Reddy | Anemia, post-operative blood loss | Full code | Stable | SYN-6571 382 904 CR |
+| 3S-307B | GREENE, Tyrone | SYN-CHT-417894 | 1955-09-21 | 70 | 2026-08-30 | Dr. Shanice Chang | Atrial fibrillation, on apixaban | Full code | Stable | SYN-3193 627 058 UJ |
+| 3S-309A | RUSSELL, Leonard | SYN-CHT-471050 | 1950-09-22 | 75 | 2026-08-29 | Dr. Leonard Reddy | Acute pancreatitis, resolving | Full code | Stable | SYN-7825 146 390 TA |
+
+Notes: NPO after midnight for 3S-309A. Bed 3S-303B has a DNR order on the chart. Recheck CBC for 3S-307A at 06:00.

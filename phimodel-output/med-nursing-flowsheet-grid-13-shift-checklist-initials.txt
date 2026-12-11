@@ -1,0 +1,16 @@
+SHIFT CARE CHECKLIST: INITIALS AND TIMES
+Patient: [Patient] | DOB: [Age 18–45] | MRN: [MRN] | Encounter: [Health ID] | Age: [Age 18–45] | Admitted: [2026-09]
+
+[Facility], [Address]
+Shift date: [2026-09]
+
+Task                  07:00     09:00     11:00     13:00     15:00     19:00
+Hygiene and bathing   07:40 [Person]  -         -         -         -         -
+Incentive spirometer  -         09:05 [Person]  -         13:10 [Person]  -         19:20 [Person]
+Walked in hallway     -         -         11:30 [Person]  -         15:15 [Person]  -
+Mouth care            -         09:20 [Person]  -         13:25 [Person]  -         19:30 [Person]
+Fluids offered        -         09:00 [Person]  -         13:00 [Person]  -         19:00 [Person]
+SpO2                  -         97%       -         -         -         96%
+
+Initials key: [Person] = [Person], CNA.
+With a standby assist at 11:30, [Patient] walked two laps and rested afterwards with the call light in reach.

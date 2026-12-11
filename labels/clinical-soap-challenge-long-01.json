@@ -1,0 +1,2240 @@
+{
+ "entry": "clinical-soap-challenge-long-01",
+ "pack": "clinical-long-notes-v1",
+ "file": "files/clinical-soap-challenge-long-01.txt",
+ "sha256": "af3ecac82df3ecf5d7707d5723f6611f4228f4bdc0a9b05773d851c4b63d6dfb",
+ "chars": 13477,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 154,
+   "end": 168,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     154,
+     160
+    ],
+    [
+     161,
+     168
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 184,
+   "end": 194,
+   "text": "1983-04-17",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.1",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     184,
+     188
+    ],
+    [
+     189,
+     191
+    ],
+    [
+     192,
+     194
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 203,
+   "end": 215,
+   "text": "LNG-MRN-4101",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     203,
+     206
+    ],
+    [
+     207,
+     210
+    ],
+    [
+     211,
+     215
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 224,
+   "end": 234,
+   "text": "93401-7101",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     224,
+     229
+    ],
+    [
+     230,
+     234
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 249,
+   "end": 294,
+   "text": "17 Lantern Orchard, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.home-address.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     249,
+     251
+    ],
+    [
+     252,
+     259
+    ],
+    [
+     260,
+     267
+    ],
+    [
+     269,
+     274
+    ],
+    [
+     275,
+     282
+    ],
+    [
+     287,
+     290
+    ],
+    [
+     291,
+     294
+    ]
+   ],
+   "regionParts": [
+    [
+     284,
+     286
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 310,
+   "end": 324,
+   "text": "(780) 555-0121",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     311,
+     314
+    ],
+    [
+     316,
+     319
+    ],
+    [
+     320,
+     324
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 343,
+   "end": 373,
+   "text": "long01.patient@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     343,
+     349
+    ],
+    [
+     350,
+     357
+    ],
+    [
+     358,
+     361
+    ],
+    [
+     362,
+     369
+    ],
+    [
+     370,
+     373
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 395,
+   "end": 405,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     395,
+     398
+    ],
+    [
+     399,
+     405
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 424,
+   "end": 438,
+   "text": "(780) 555-0122",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending-phone.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     425,
+     428
+    ],
+    [
+     430,
+     433
+    ],
+    [
+     434,
+     438
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 456,
+   "end": 482,
+   "text": "ivo.linden@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending-email.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     456,
+     459
+    ],
+    [
+     460,
+     466
+    ],
+    [
+     467,
+     470
+    ],
+    [
+     471,
+     478
+    ],
+    [
+     479,
+     482
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 493,
+   "end": 521,
+   "text": "Northglass Longitudinal Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.1",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     493,
+     503
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     493,
+     503
+    ],
+    [
+     504,
+     516
+    ],
+    [
+     517,
+     521
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 543,
+   "end": 553,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     543,
+     547
+    ],
+    [
+     548,
+     553
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 570,
+   "end": 584,
+   "text": "(780) 555-0123",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant-phone.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     571,
+     574
+    ],
+    [
+     576,
+     579
+    ],
+    [
+     580,
+     584
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 604,
+   "end": 630,
+   "text": "sera.crohn@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant-email.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     604,
+     608
+    ],
+    [
+     609,
+     614
+    ],
+    [
+     615,
+     618
+    ],
+    [
+     619,
+     626
+    ],
+    [
+     627,
+     630
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 651,
+   "end": 680,
+   "text": "Brightmere Community Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.1",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     651,
+     661
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     651,
+     661
+    ],
+    [
+     662,
+     671
+    ],
+    [
+     672,
+     680
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 697,
+   "end": 706,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     697,
+     701
+    ],
+    [
+     702,
+     706
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 710,
+   "end": 724,
+   "text": "(780) 555-0124",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     711,
+     714
+    ],
+    [
+     716,
+     719
+    ],
+    [
+     720,
+     724
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 728,
+   "end": 753,
+   "text": "juno.rook@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     728,
+     732
+    ],
+    [
+     733,
+     737
+    ],
+    [
+     738,
+     741
+    ],
+    [
+     742,
+     749
+    ],
+    [
+     750,
+     753
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 767,
+   "end": 781,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     767,
+     773
+    ],
+    [
+     774,
+     781
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 1125,
+   "end": 1153,
+   "text": "Northglass Longitudinal Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.2",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1125,
+     1135
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1125,
+     1135
+    ],
+    [
+     1136,
+     1148
+    ],
+    [
+     1149,
+     1153
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 2801,
+   "end": 2811,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.2",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2801,
+     2805
+    ],
+    [
+     2806,
+     2811
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 2841,
+   "end": 2851,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.2",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2841,
+     2844
+    ],
+    [
+     2845,
+     2851
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 3046,
+   "end": 3060,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3046,
+     3052
+    ],
+    [
+     3053,
+     3060
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 3082,
+   "end": 3092,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.3",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3082,
+     3085
+    ],
+    [
+     3086,
+     3092
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 3131,
+   "end": 3141,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.3",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3131,
+     3135
+    ],
+    [
+     3136,
+     3141
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 3143,
+   "end": 3152,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3143,
+     3147
+    ],
+    [
+     3148,
+     3152
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 3227,
+   "end": 3236,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3227,
+     3231
+    ],
+    [
+     3232,
+     3236
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 3509,
+   "end": 3523,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3509,
+     3515
+    ],
+    [
+     3516,
+     3523
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 3539,
+   "end": 3549,
+   "text": "1983-04-17",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.2",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     3539,
+     3543
+    ],
+    [
+     3544,
+     3546
+    ],
+    [
+     3547,
+     3549
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 3573,
+   "end": 3585,
+   "text": "LNG-MRN-4101",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3573,
+     3576
+    ],
+    [
+     3577,
+     3580
+    ],
+    [
+     3581,
+     3585
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 3616,
+   "end": 3626,
+   "text": "93401-7101",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3616,
+     3621
+    ],
+    [
+     3622,
+     3626
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 3643,
+   "end": 3688,
+   "text": "17 Lantern Orchard, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.home-address.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3643,
+     3645
+    ],
+    [
+     3646,
+     3653
+    ],
+    [
+     3654,
+     3661
+    ],
+    [
+     3663,
+     3668
+    ],
+    [
+     3669,
+     3676
+    ],
+    [
+     3681,
+     3684
+    ],
+    [
+     3685,
+     3688
+    ]
+   ],
+   "regionParts": [
+    [
+     3678,
+     3680
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 4218,
+   "end": 4232,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4218,
+     4224
+    ],
+    [
+     4225,
+     4232
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 6636,
+   "end": 6665,
+   "text": "Brightmere Community Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.2",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     6636,
+     6646
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     6636,
+     6646
+    ],
+    [
+     6647,
+     6656
+    ],
+    [
+     6657,
+     6665
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 7033,
+   "end": 7043,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.4",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7033,
+     7036
+    ],
+    [
+     7037,
+     7043
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 7080,
+   "end": 7090,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.4",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7080,
+     7084
+    ],
+    [
+     7085,
+     7090
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 7197,
+   "end": 7207,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.5",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7197,
+     7201
+    ],
+    [
+     7202,
+     7207
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 7217,
+   "end": 7227,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.5",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7217,
+     7220
+    ],
+    [
+     7221,
+     7227
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 7391,
+   "end": 7405,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7391,
+     7397
+    ],
+    [
+     7398,
+     7405
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 7420,
+   "end": 7432,
+   "text": "LNG-MRN-4101",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7420,
+     7423
+    ],
+    [
+     7424,
+     7427
+    ],
+    [
+     7428,
+     7432
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 7441,
+   "end": 7451,
+   "text": "93401-7101",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7441,
+     7446
+    ],
+    [
+     7447,
+     7451
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 8541,
+   "end": 8555,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.7",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     8541,
+     8547
+    ],
+    [
+     8548,
+     8555
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 8557,
+   "end": 8567,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.6",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     8557,
+     8560
+    ],
+    [
+     8561,
+     8567
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 8569,
+   "end": 8579,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.6",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     8569,
+     8573
+    ],
+    [
+     8574,
+     8579
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 8585,
+   "end": 8594,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     8585,
+     8589
+    ],
+    [
+     8590,
+     8594
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 8795,
+   "end": 8805,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.7",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     8795,
+     8798
+    ],
+    [
+     8799,
+     8805
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 8810,
+   "end": 8820,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.7",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     8810,
+     8814
+    ],
+    [
+     8815,
+     8820
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 8837,
+   "end": 8851,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.8",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     8837,
+     8843
+    ],
+    [
+     8844,
+     8851
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 8872,
+   "end": 8881,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     8872,
+     8876
+    ],
+    [
+     8877,
+     8881
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 9906,
+   "end": 9920,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.9",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9906,
+     9912
+    ],
+    [
+     9913,
+     9920
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 10215,
+   "end": 10225,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.8",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     10215,
+     10218
+    ],
+    [
+     10219,
+     10225
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 10272,
+   "end": 10286,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.10",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     10272,
+     10278
+    ],
+    [
+     10279,
+     10286
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 10288,
+   "end": 10300,
+   "text": "LNG-MRN-4101",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     10288,
+     10291
+    ],
+    [
+     10292,
+     10295
+    ],
+    [
+     10296,
+     10300
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 10302,
+   "end": 10312,
+   "text": "93401-7101",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     10302,
+     10307
+    ],
+    [
+     10308,
+     10312
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 10314,
+   "end": 10324,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.8",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     10314,
+     10318
+    ],
+    [
+     10319,
+     10324
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 10330,
+   "end": 10358,
+   "text": "Northglass Longitudinal Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.3",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     10330,
+     10340
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     10330,
+     10340
+    ],
+    [
+     10341,
+     10353
+    ],
+    [
+     10354,
+     10358
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 10811,
+   "end": 10840,
+   "text": "Brightmere Community Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.3",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     10811,
+     10821
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     10811,
+     10821
+    ],
+    [
+     10822,
+     10831
+    ],
+    [
+     10832,
+     10840
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 11159,
+   "end": 11168,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11159,
+     11163
+    ],
+    [
+     11164,
+     11168
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 11652,
+   "end": 11662,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.9",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     11652,
+     11656
+    ],
+    [
+     11657,
+     11662
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 11730,
+   "end": 11744,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.11",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11730,
+     11736
+    ],
+    [
+     11737,
+     11744
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 11746,
+   "end": 11756,
+   "text": "1983-04-17",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.3",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     11746,
+     11750
+    ],
+    [
+     11751,
+     11753
+    ],
+    [
+     11754,
+     11756
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 11762,
+   "end": 11774,
+   "text": "LNG-MRN-4101",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11762,
+     11765
+    ],
+    [
+     11766,
+     11769
+    ],
+    [
+     11770,
+     11774
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 11780,
+   "end": 11790,
+   "text": "93401-7101",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11780,
+     11785
+    ],
+    [
+     11786,
+     11790
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 11817,
+   "end": 11827,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.9",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     11817,
+     11820
+    ],
+    [
+     11821,
+     11827
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 11872,
+   "end": 11886,
+   "text": "(780) 555-0123",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant-phone.2",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     11873,
+     11876
+    ],
+    [
+     11878,
+     11881
+    ],
+    [
+     11882,
+     11886
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 12298,
+   "end": 12312,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.12",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12298,
+     12304
+    ],
+    [
+     12305,
+     12312
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 12322,
+   "end": 12331,
+   "text": "Juno Rook",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.7",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12322,
+     12326
+    ],
+    [
+     12327,
+     12331
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 12406,
+   "end": 12436,
+   "text": "long01.patient@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.email.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12406,
+     12412
+    ],
+    [
+     12413,
+     12420
+    ],
+    [
+     12421,
+     12424
+    ],
+    [
+     12425,
+     12432
+    ],
+    [
+     12433,
+     12436
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 12446,
+   "end": 12472,
+   "text": "sera.crohn@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant-email.2",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     12446,
+     12450
+    ],
+    [
+     12451,
+     12456
+    ],
+    [
+     12457,
+     12460
+    ],
+    [
+     12461,
+     12468
+    ],
+    [
+     12469,
+     12472
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 12527,
+   "end": 12552,
+   "text": "juno.rook@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.email.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12527,
+     12531
+    ],
+    [
+     12532,
+     12536
+    ],
+    [
+     12537,
+     12540
+    ],
+    [
+     12541,
+     12548
+    ],
+    [
+     12549,
+     12552
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 12708,
+   "end": 12718,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.10",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     12708,
+     12711
+    ],
+    [
+     12712,
+     12718
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 12919,
+   "end": 12947,
+   "text": "Northglass Longitudinal Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.4",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     12919,
+     12929
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     12919,
+     12929
+    ],
+    [
+     12930,
+     12942
+    ],
+    [
+     12943,
+     12947
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 13174,
+   "end": 13188,
+   "text": "Rahmah Addison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.13",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     13174,
+     13180
+    ],
+    [
+     13181,
+     13188
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 13204,
+   "end": 13214,
+   "text": "1983-04-17",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.4",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     13204,
+     13208
+    ],
+    [
+     13209,
+     13211
+    ],
+    [
+     13212,
+     13214
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 13220,
+   "end": 13232,
+   "text": "LNG-MRN-4101",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     13220,
+     13223
+    ],
+    [
+     13224,
+     13227
+    ],
+    [
+     13228,
+     13232
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 13238,
+   "end": 13248,
+   "text": "93401-7101",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     13238,
+     13243
+    ],
+    [
+     13244,
+     13248
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 13266,
+   "end": 13276,
+   "text": "Sera Crohn",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.10",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     13266,
+     13270
+    ],
+    [
+     13271,
+     13276
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 13299,
+   "end": 13309,
+   "text": "Ivo Linden",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.11",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     13299,
+     13302
+    ],
+    [
+     13303,
+     13309
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 13343,
+   "end": 13371,
+   "text": "Northglass Longitudinal Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.5",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     13343,
+     13353
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     13343,
+     13353
+    ],
+    [
+     13354,
+     13366
+    ],
+    [
+     13367,
+     13371
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    101,
+    111
+   ],
+   [
+    184,
+    194
+   ],
+   [
+    3539,
+    3549
+   ],
+   [
+    11420,
+    11425
+   ],
+   [
+    11426,
+    11431
+   ],
+   [
+    11746,
+    11756
+   ],
+   [
+    13204,
+    13214
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     407,
+     409
+    ],
+    "text": "MD",
+    "target": [
+     395,
+     405
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

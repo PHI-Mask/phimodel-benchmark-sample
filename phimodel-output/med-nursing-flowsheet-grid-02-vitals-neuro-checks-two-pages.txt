@@ -1,0 +1,40 @@
+VITALS AND NEURO CHECKS
+Facility: [Facility]
+Address: [Address]
+Patient: [Patient]
+DOB: [Age 75–84]
+MRN: [MRN]
+Encounter: [Health ID]
+Health card: [PHN]
+Admitted: [2026-09]
+Age: [Age 75–84]
+
+Chart date: [2026-09]
+
+Measure  07:00          11:00          15:00          19:00          23:00          01:00
+Temp     36.8 deg C     37.0 deg C     37.4 deg C     37.2 deg C     36.9 deg C     36.7 deg C
+Pulse    74 bpm         78 bpm         81 bpm         76 bpm         70 bpm         72 bpm
+Resp     16/min         18/min         18/min         16/min         16/min         16/min
+BP       142/84 mmHg    138/80 mmHg    130/78 mmHg    134/82 mmHg    128/74 mmHg    124/74 mmHg
+SpO2     95%            96%            96%            97%            97%            97%
+GCS      15 (E4 V5 M6)  15 (E4 V5 M6)  15 (E4 V5 M6)  15 (E4 V5 M6)  14 (E4 V4 M6)  15 (E4 V5 M6)
+By       [Nurse]             [Nurse]             [Nurse]             [Nurse]             [Nurse]             [Nurse]
+
+[Patient] asked for the window to be opened at 15:00 and was comfortable with that. At 23:00 the patient was drowsy and slower to answer, and the on-call prescriber was notified and asked for a repeat check. The GCS was back to 15 at 01:00 and was checked again at 03:00.
+Day columns initialed [Nurse]: [Nurse], RN.
+
+PAGE 2 OF 2
+Patient: [Patient]
+DOB: [Age 75–84]
+MRN: [MRN]
+Health card: [PHN]
+
+Measure  03:00          07:00
+Temp     36.6 deg C     36.8 deg C
+Pulse    68 bpm         75 bpm
+BP       126/76 mmHg    130/78 mmHg
+GCS      15 (E4 V5 M6)  15 (E4 V5 M6)
+RASS     0              0
+By       [Nurse]             [Nurse]
+
+The night columns carry the initials [Nurse], which belong to [Nurse], RN. No new focal deficit was found on the morning check.

@@ -1,0 +1,36 @@
+From: [Person] (proxy for [Patient]) <[Email]>
+To: [Facility] Nurse Line
+Sent: [2026-08] 6:05 AM
+Subject: [Patient] - fever and ear pain
+
+Hello,
+
+I'm [Patient]'s mom, [Person]. [Patient] is 6 and has had a fever since Thursday night. The highest was a fever of 102.4 last night around 11. This morning he woke up crying and holding his left ear. He had a cold all last week. He is drinking but not eating much. No rash, no stiff neck, and he is peeing normally.
+
+I gave him children's ibuprofen at 2 AM, 7.5 mL, and it brought the fever down to 100.1 for a few hours. Is that the right amount for him? He weighed 21 kg at his checkup on [Date]. Can I alternate it with children's acetaminophen?
+
+He had otitis media in the spring and got amoxicillin. Does he need to be seen today, or can we wait until Monday? We have a family wedding on [Date] and I would like him better by then.
+
+You can call me at [Phone].
+[Person]
+
+Proxy access: [Person] for [Patient] (DOB [Age 0–17], MRN [MRN])
+
+From: [Nurse], RN
+To: [Person] (proxy for [Patient])
+Sent: [2026-08] 7:31 AM
+Subject: RE: [Patient] - fever and ear pain
+
+Good morning Ms. [Person],
+
+Thank you for the details. At 21 kg, [Patient]'s dose of children's ibuprofen (100 mg per 5 mL) is 10 mL every 6 to 8 hours as needed, so 7.5 mL was a little low but safe. You can also give children's acetaminophen (160 mg per 5 mL), 10 mL every 4 to 6 hours, no more than 5 doses in 24 hours. Alternating is fine as long as you write down the times so doses do not overlap.
+
+With a fever since Thursday and ear pain this morning, Dr. [Clinician] would like to see him today, [Date]. I have put him in the 10:40 AM sick visit at our [Facility]. Please reply or call [Phone] if that time does not work. If it is an ear infection she may start amoxicillin at the visit.
+
+Bring his insurance card and the ibuprofen bottle. If he gets a stiff neck, a rash that does not fade when pressed, trouble breathing, or he will not drink, go to the ER.
+
+[Nurse], RN
+[Facility] Nurse Line
+[Phone] | Fax [Fax]
+
+[Facility], [Address]. Portal messages are answered within one business day through Lanternway Portal. For anything urgent after hours, call [Phone] and press 1 for the on-call nurse.

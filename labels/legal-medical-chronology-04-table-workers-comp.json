@@ -1,0 +1,2717 @@
+{
+ "entry": "legal-medical-chronology-04-table-workers-comp",
+ "pack": "legal-medical-chronology-v1",
+ "file": "files/legal-medical-chronology-04-table-workers-comp.txt",
+ "sha256": "f31b177f775f2bdbab7b56d0f398249f00be5c3a9bbbcd5a67b222e03a488d13",
+ "chars": 3423,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 20,
+   "end": 43,
+   "text": "Kittredge & Solano PLLC",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "careSite": false,
+   "row": "keep",
+   "scored": [
+    [
+     20,
+     29
+    ],
+    [
+     32,
+     38
+    ],
+    [
+     39,
+     43
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 50,
+   "end": 62,
+   "text": "504-555-0167",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     50,
+     53
+    ],
+    [
+     54,
+     57
+    ],
+    [
+     58,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 64,
+   "end": 87,
+   "text": "Kittredge & Solano PLLC",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "careSite": false,
+   "row": "keep",
+   "scored": [
+    [
+     64,
+     73
+    ],
+    [
+     76,
+     82
+    ],
+    [
+     83,
+     87
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 134,
+   "end": 153,
+   "text": "Bartholomew Ekwueme",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     134,
+     145
+    ],
+    [
+     146,
+     153
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 161,
+   "end": 171,
+   "text": "02/26/1979",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     161,
+     163
+    ],
+    [
+     164,
+     166
+    ],
+    [
+     167,
+     171
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 188,
+   "end": 192,
+   "text": "6627",
+   "cls": "us-ssn",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.gov-ids",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     188,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 203,
+   "end": 231,
+   "text": "Redfern Steel Erectors, Inc.",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "careSite": false,
+   "row": "ind",
+   "scored": [
+    [
+     203,
+     210
+    ],
+    [
+     211,
+     216
+    ],
+    [
+     217,
+     225
+    ],
+    [
+     227,
+     230
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 246,
+   "end": 270,
+   "text": "Tolliver Mutual Casualty",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "careSite": false,
+   "row": "keep",
+   "scored": [
+    [
+     246,
+     254
+    ],
+    [
+     255,
+     261
+    ],
+    [
+     262,
+     270
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 284,
+   "end": 296,
+   "text": "WC-25-300817",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     284,
+     286
+    ],
+    [
+     287,
+     289
+    ],
+    [
+     290,
+     296
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 313,
+   "end": 323,
+   "text": "05/09/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     313,
+     315
+    ],
+    [
+     316,
+     318
+    ],
+    [
+     319,
+     323
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 546,
+   "end": 561,
+   "text": "Lyle Marchbanks",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     546,
+     550
+    ],
+    [
+     551,
+     561
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 648,
+   "end": 655,
+   "text": "Ekwueme",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     648,
+     655
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 852,
+   "end": 868,
+   "text": "Evander Holloway",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     852,
+     859
+    ],
+    [
+     860,
+     868
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 874,
+   "end": 898,
+   "text": "Copperline Trauma Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     874,
+     884
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     874,
+     884
+    ],
+    [
+     885,
+     891
+    ],
+    [
+     892,
+     898
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 904,
+   "end": 912,
+   "text": "74120385",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     904,
+     912
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 913,
+   "end": 928,
+   "text": "Fennimore, Gail",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     913,
+     922
+    ],
+    [
+     924,
+     928
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 939,
+   "end": 959,
+   "text": "Ironworks Occ Health",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     939,
+     948
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     939,
+     948
+    ],
+    [
+     949,
+     952
+    ],
+    [
+     953,
+     959
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 969,
+   "end": 977,
+   "text": "H6630174",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     969,
+     977
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 978,
+   "end": 990,
+   "text": "S. Delacroix",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     978,
+     979
+    ],
+    [
+     981,
+     990
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1004,
+   "end": 1030,
+   "text": "Basin Orthopedic Institute",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1004,
+     1009
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1004,
+     1009
+    ],
+    [
+     1010,
+     1020
+    ],
+    [
+     1021,
+     1030
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1034,
+   "end": 1042,
+   "text": "29481537",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1034,
+     1042
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1043,
+   "end": 1053,
+   "text": "Thibodeaux",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1043,
+     1053
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1069,
+   "end": 1095,
+   "text": "Basin Orthopedic Institute",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1069,
+     1074
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1069,
+     1074
+    ],
+    [
+     1075,
+     1085
+    ],
+    [
+     1086,
+     1095
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1099,
+   "end": 1107,
+   "text": "29481537",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1099,
+     1107
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1112,
+   "end": 1125,
+   "text": "Kwabena Owusu",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1112,
+     1119
+    ],
+    [
+     1120,
+     1125
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1134,
+   "end": 1153,
+   "text": "Ridgeline Neurology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1134,
+     1143
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1134,
+     1143
+    ],
+    [
+     1144,
+     1153
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1164,
+   "end": 1172,
+   "text": "5-617-30",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1164,
+     1165
+    ],
+    [
+     1166,
+     1169
+    ],
+    [
+     1170,
+     1172
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1177,
+   "end": 1193,
+   "text": "Margit Pelletier",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1177,
+     1183
+    ],
+    [
+     1184,
+     1193
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1199,
+   "end": 1217,
+   "text": "Forge Street Rehab",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1199,
+     1204
+    ],
+    [
+     1205,
+     1211
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1199,
+     1204
+    ],
+    [
+     1205,
+     1211
+    ],
+    [
+     1212,
+     1217
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1229,
+   "end": 1237,
+   "text": "81539462",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1229,
+     1237
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 1383,
+   "end": 1393,
+   "text": "05/09/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1383,
+     1385
+    ],
+    [
+     1386,
+     1388
+    ],
+    [
+     1389,
+     1393
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 1399,
+   "end": 1415,
+   "text": "Evander Holloway",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1399,
+     1406
+    ],
+    [
+     1407,
+     1415
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 1419,
+   "end": 1443,
+   "text": "Copperline Trauma Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1419,
+     1429
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1419,
+     1429
+    ],
+    [
+     1430,
+     1436
+    ],
+    [
+     1437,
+     1443
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 1461,
+   "end": 1468,
+   "text": "Ekwueme",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1461,
+     1468
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 1537,
+   "end": 1547,
+   "text": "05/09/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1537,
+     1539
+    ],
+    [
+     1540,
+     1542
+    ],
+    [
+     1543,
+     1547
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1553,
+   "end": 1569,
+   "text": "Evander Holloway",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1553,
+     1560
+    ],
+    [
+     1561,
+     1569
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 1573,
+   "end": 1597,
+   "text": "Copperline Trauma Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1573,
+     1583
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1573,
+     1583
+    ],
+    [
+     1584,
+     1590
+    ],
+    [
+     1591,
+     1597
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 1619,
+   "end": 1642,
+   "text": "L1 compression fracture",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1619,
+     1621
+    ],
+    [
+     1622,
+     1633
+    ],
+    [
+     1634,
+     1642
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 1691,
+   "end": 1701,
+   "text": "05/12/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1691,
+     1693
+    ],
+    [
+     1694,
+     1696
+    ],
+    [
+     1697,
+     1701
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 1703,
+   "end": 1715,
+   "text": "S. Delacroix",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1703,
+     1704
+    ],
+    [
+     1706,
+     1715
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 1727,
+   "end": 1751,
+   "text": "Copperline Trauma Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1727,
+     1737
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1727,
+     1737
+    ],
+    [
+     1738,
+     1744
+    ],
+    [
+     1745,
+     1751
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 1769,
+   "end": 1773,
+   "text": "ORIF",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1769,
+     1773
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 1799,
+   "end": 1809,
+   "text": "TLSO brace",
+   "cls": "medical-device",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1799,
+     1803
+    ],
+    [
+     1804,
+     1809
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 1845,
+   "end": 1855,
+   "text": "05/16/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1845,
+     1847
+    ],
+    [
+     1848,
+     1850
+    ],
+    [
+     1851,
+     1855
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 1857,
+   "end": 1869,
+   "text": "S. Delacroix",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1857,
+     1858
+    ],
+    [
+     1860,
+     1869
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 1881,
+   "end": 1905,
+   "text": "Copperline Trauma Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     1881,
+     1891
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     1881,
+     1891
+    ],
+    [
+     1892,
+     1898
+    ],
+    [
+     1899,
+     1905
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 1967,
+   "end": 1977,
+   "text": "TLSO brace",
+   "cls": "medical-device",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1967,
+     1971
+    ],
+    [
+     1972,
+     1977
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 1999,
+   "end": 2009,
+   "text": "05/28/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     1999,
+     2001
+    ],
+    [
+     2002,
+     2004
+    ],
+    [
+     2005,
+     2009
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 2011,
+   "end": 2026,
+   "text": "Fennimore, Gail",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2011,
+     2020
+    ],
+    [
+     2022,
+     2026
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 2035,
+   "end": 2055,
+   "text": "Ironworks Occ Health",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2035,
+     2044
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2035,
+     2044
+    ],
+    [
+     2045,
+     2048
+    ],
+    [
+     2049,
+     2055
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 2077,
+   "end": 2084,
+   "text": "Ekwueme",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2077,
+     2084
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 2100,
+   "end": 2109,
+   "text": "Fennimore",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2100,
+     2109
+    ]
+   ]
+  },
+  {
+   "id": "target-000086",
+   "start": 2174,
+   "end": 2197,
+   "text": "Kittredge & Solano PLLC",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "careSite": false,
+   "row": "keep",
+   "scored": [
+    [
+     2174,
+     2183
+    ],
+    [
+     2186,
+     2192
+    ],
+    [
+     2193,
+     2197
+    ]
+   ]
+  },
+  {
+   "id": "target-000087",
+   "start": 2204,
+   "end": 2216,
+   "text": "504-555-0167",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2204,
+     2207
+    ],
+    [
+     2208,
+     2211
+    ],
+    [
+     2212,
+     2216
+    ]
+   ]
+  },
+  {
+   "id": "target-000094",
+   "start": 2362,
+   "end": 2372,
+   "text": "06/10/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     2362,
+     2364
+    ],
+    [
+     2365,
+     2367
+    ],
+    [
+     2368,
+     2372
+    ]
+   ]
+  },
+  {
+   "id": "target-000095",
+   "start": 2374,
+   "end": 2384,
+   "text": "Thibodeaux",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2374,
+     2384
+    ]
+   ]
+  },
+  {
+   "id": "target-000096",
+   "start": 2398,
+   "end": 2424,
+   "text": "Basin Orthopedic Institute",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2398,
+     2403
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2398,
+     2403
+    ],
+    [
+     2404,
+     2414
+    ],
+    [
+     2415,
+     2424
+    ]
+   ]
+  },
+  {
+   "id": "target-000097",
+   "start": 2458,
+   "end": 2465,
+   "text": "Ekwueme",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2458,
+     2465
+    ]
+   ]
+  },
+  {
+   "id": "target-000100",
+   "start": 2516,
+   "end": 2526,
+   "text": "06/24/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     2516,
+     2518
+    ],
+    [
+     2519,
+     2521
+    ],
+    [
+     2522,
+     2526
+    ]
+   ]
+  },
+  {
+   "id": "target-000101",
+   "start": 2532,
+   "end": 2545,
+   "text": "Kwabena Owusu",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2532,
+     2539
+    ],
+    [
+     2540,
+     2545
+    ]
+   ]
+  },
+  {
+   "id": "target-000102",
+   "start": 2552,
+   "end": 2571,
+   "text": "Ridgeline Neurology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2552,
+     2561
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2552,
+     2561
+    ],
+    [
+     2562,
+     2571
+    ]
+   ]
+  },
+  {
+   "id": "target-000103",
+   "start": 2594,
+   "end": 2618,
+   "text": "Post-concussion syndrome",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2594,
+     2598
+    ],
+    [
+     2599,
+     2609
+    ],
+    [
+     2610,
+     2618
+    ]
+   ]
+  },
+  {
+   "id": "target-000106",
+   "start": 2670,
+   "end": 2680,
+   "text": "07/08/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     2670,
+     2672
+    ],
+    [
+     2673,
+     2675
+    ],
+    [
+     2676,
+     2680
+    ]
+   ]
+  },
+  {
+   "id": "target-000107",
+   "start": 2686,
+   "end": 2702,
+   "text": "Margit Pelletier",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2686,
+     2692
+    ],
+    [
+     2693,
+     2702
+    ]
+   ]
+  },
+  {
+   "id": "target-000108",
+   "start": 2706,
+   "end": 2724,
+   "text": "Forge Street Rehab",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2706,
+     2711
+    ],
+    [
+     2712,
+     2718
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2706,
+     2711
+    ],
+    [
+     2712,
+     2718
+    ],
+    [
+     2719,
+     2724
+    ]
+   ]
+  },
+  {
+   "id": "target-000110",
+   "start": 2786,
+   "end": 2800,
+   "text": "rolling walker",
+   "cls": "medical-device",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2786,
+     2793
+    ],
+    [
+     2794,
+     2800
+    ]
+   ]
+  },
+  {
+   "id": "target-000112",
+   "start": 2824,
+   "end": 2834,
+   "text": "08/19/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     2824,
+     2826
+    ],
+    [
+     2827,
+     2829
+    ],
+    [
+     2830,
+     2834
+    ]
+   ]
+  },
+  {
+   "id": "target-000113",
+   "start": 2836,
+   "end": 2848,
+   "text": "S. Delacroix",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2836,
+     2837
+    ],
+    [
+     2839,
+     2848
+    ]
+   ]
+  },
+  {
+   "id": "target-000114",
+   "start": 2860,
+   "end": 2886,
+   "text": "Basin Orthopedic Institute",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2860,
+     2865
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2860,
+     2865
+    ],
+    [
+     2866,
+     2876
+    ],
+    [
+     2877,
+     2886
+    ]
+   ]
+  },
+  {
+   "id": "target-000116",
+   "start": 2978,
+   "end": 2988,
+   "text": "09/30/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": [
+    [
+     2978,
+     2980
+    ],
+    [
+     2981,
+     2983
+    ],
+    [
+     2984,
+     2988
+    ]
+   ]
+  },
+  {
+   "id": "target-000117",
+   "start": 2990,
+   "end": 3005,
+   "text": "Fennimore, Gail",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2990,
+     2999
+    ],
+    [
+     3001,
+     3005
+    ]
+   ]
+  },
+  {
+   "id": "target-000118",
+   "start": 3014,
+   "end": 3034,
+   "text": "Ironworks Occ Health",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     3014,
+     3023
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     3014,
+     3023
+    ],
+    [
+     3024,
+     3027
+    ],
+    [
+     3028,
+     3034
+    ]
+   ]
+  },
+  {
+   "id": "target-000120",
+   "start": 3191,
+   "end": 3201,
+   "text": "Marchbanks",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3191,
+     3201
+    ]
+   ]
+  },
+  {
+   "id": "target-000121",
+   "start": 3328,
+   "end": 3333,
+   "text": "Owusu",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3328,
+     3333
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 11,
+   "text": "Page 1 of 2",
+   "reason": "page-count",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 88,
+   "end": 116,
+   "text": "THIRD-PARTY CLAIM CHRONOLOGY",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 118,
+   "end": 132,
+   "text": "Injured worker",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 156,
+   "end": 159,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 174,
+   "end": 186,
+   "text": "SSN (last 4)",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 193,
+   "end": 201,
+   "text": "Employer",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 232,
+   "end": 244,
+   "text": "Comp carrier",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 273,
+   "end": 282,
+   "text": "Claim No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 297,
+   "end": 311,
+   "text": "Date of injury",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 463,
+   "end": 479,
+   "text": "La. R.S. 23:1101",
+   "reason": "public-statute-reference",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 726,
+   "end": 735,
+   "text": "Plaintiff",
+   "reason": "legal-role-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 749,
+   "end": 757,
+   "text": "S32.010A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000025",
+   "start": 759,
+   "end": 767,
+   "text": "S92.001A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000026",
+   "start": 769,
+   "end": 775,
+   "text": "F07.81",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000027",
+   "start": 777,
+   "end": 785,
+   "text": "W12.XXXA",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000028",
+   "start": 788,
+   "end": 796,
+   "text": "Provider",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 814,
+   "end": 822,
+   "text": "Facility",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 844,
+   "end": 847,
+   "text": "MRN",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1239,
+   "end": 1243,
+   "text": "Date",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 1251,
+   "end": 1259,
+   "text": "Provider",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 1275,
+   "end": 1283,
+   "text": "Facility",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 1303,
+   "end": 1308,
+   "text": "Visit",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000053",
+   "start": 1317,
+   "end": 1324,
+   "text": "Summary",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000054",
+   "start": 1377,
+   "end": 1382,
+   "text": "Bates",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 1521,
+   "end": 1536,
+   "text": "KS-WC 0001-0026",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 1644,
+   "end": 1652,
+   "text": "S32.010A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000065",
+   "start": 1675,
+   "end": 1690,
+   "text": "KS-WC 0027-0031",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000070",
+   "start": 1791,
+   "end": 1796,
+   "text": "28415",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000072",
+   "start": 1829,
+   "end": 1844,
+   "text": "KS-WC 0032-0047",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000077",
+   "start": 1983,
+   "end": 1998,
+   "text": "KS-WC 0048-0055",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000082",
+   "start": 2086,
+   "end": 2088,
+   "text": "pt",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000084",
+   "start": 2137,
+   "end": 2152,
+   "text": "KS-WC 0056-0060",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000085",
+   "start": 2154,
+   "end": 2165,
+   "text": "Page 2 of 2",
+   "reason": "page-count",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000088",
+   "start": 2218,
+   "end": 2222,
+   "text": "Date",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000089",
+   "start": 2230,
+   "end": 2238,
+   "text": "Provider",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000090",
+   "start": 2254,
+   "end": 2262,
+   "text": "Facility",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000091",
+   "start": 2282,
+   "end": 2287,
+   "text": "Visit",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000092",
+   "start": 2296,
+   "end": 2303,
+   "text": "Summary",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000093",
+   "start": 2356,
+   "end": 2361,
+   "text": "Bates",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000098",
+   "start": 2466,
+   "end": 2469,
+   "text": "c/o",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000099",
+   "start": 2500,
+   "end": 2515,
+   "text": "KS-WC 0061-0064",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000104",
+   "start": 2619,
+   "end": 2625,
+   "text": "F07.81",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000105",
+   "start": 2654,
+   "end": 2669,
+   "text": "KS-WC 0065-0072",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000109",
+   "start": 2757,
+   "end": 2762,
+   "text": "97162",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000111",
+   "start": 2808,
+   "end": 2823,
+   "text": "KS-WC 0073-0079",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000115",
+   "start": 2962,
+   "end": 2977,
+   "text": "KS-WC 0080-0084",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000119",
+   "start": 3116,
+   "end": 3131,
+   "text": "KS-WC 0085-0089",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    161,
+    171
+   ],
+   [
+    313,
+    323
+   ],
+   [
+    472,
+    477
+   ],
+   [
+    1383,
+    1393
+   ],
+   [
+    1537,
+    1547
+   ],
+   [
+    1691,
+    1701
+   ],
+   [
+    1845,
+    1855
+   ],
+   [
+    1999,
+    2009
+   ],
+   [
+    2362,
+    2372
+   ],
+   [
+    2516,
+    2526
+   ],
+   [
+    2670,
+    2680
+   ],
+   [
+    2824,
+    2834
+   ],
+   [
+    2978,
+    2988
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     644,
+     646
+    ],
+    "text": "Mr",
+    "target": [
+     648,
+     655
+    ]
+   },
+   {
+    "word": [
+     848,
+     850
+    ],
+    "text": "Dr",
+    "target": [
+     852,
+     868
+    ]
+   },
+   {
+    "word": [
+     929,
+     931
+    ],
+    "text": "MD",
+    "target": [
+     913,
+     928
+    ]
+   },
+   {
+    "word": [
+     992,
+     994
+    ],
+    "text": "DO",
+    "target": [
+     978,
+     990
+    ]
+   },
+   {
+    "word": [
+     1054,
+     1058
+    ],
+    "text": "PA-C",
+    "target": [
+     1043,
+     1053
+    ]
+   },
+   {
+    "word": [
+     1108,
+     1110
+    ],
+    "text": "Dr",
+    "target": [
+     1112,
+     1125
+    ]
+   },
+   {
+    "word": [
+     1173,
+     1175
+    ],
+    "text": "Dr",
+    "target": [
+     1177,
+     1193
+    ]
+   },
+   {
+    "word": [
+     1395,
+     1397
+    ],
+    "text": "Dr",
+    "target": [
+     1399,
+     1415
+    ]
+   },
+   {
+    "word": [
+     1549,
+     1551
+    ],
+    "text": "Dr",
+    "target": [
+     1553,
+     1569
+    ]
+   },
+   {
+    "word": [
+     1717,
+     1719
+    ],
+    "text": "DO",
+    "target": [
+     1703,
+     1715
+    ]
+   },
+   {
+    "word": [
+     1871,
+     1873
+    ],
+    "text": "DO",
+    "target": [
+     1857,
+     1869
+    ]
+   },
+   {
+    "word": [
+     2027,
+     2029
+    ],
+    "text": "MD",
+    "target": [
+     2011,
+     2026
+    ]
+   },
+   {
+    "word": [
+     2097,
+     2099
+    ],
+    "text": "Dr",
+    "target": [
+     2100,
+     2109
+    ]
+   },
+   {
+    "word": [
+     2385,
+     2389
+    ],
+    "text": "PA-C",
+    "target": [
+     2374,
+     2384
+    ]
+   },
+   {
+    "word": [
+     2454,
+     2456
+    ],
+    "text": "Mr",
+    "target": [
+     2458,
+     2465
+    ]
+   },
+   {
+    "word": [
+     2528,
+     2530
+    ],
+    "text": "Dr",
+    "target": [
+     2532,
+     2545
+    ]
+   },
+   {
+    "word": [
+     2682,
+     2684
+    ],
+    "text": "Dr",
+    "target": [
+     2686,
+     2702
+    ]
+   },
+   {
+    "word": [
+     2850,
+     2852
+    ],
+    "text": "DO",
+    "target": [
+     2836,
+     2848
+    ]
+   },
+   {
+    "word": [
+     3006,
+     3008
+    ],
+    "text": "MD",
+    "target": [
+     2990,
+     3005
+    ]
+   },
+   {
+    "word": [
+     3187,
+     3189
+    ],
+    "text": "Mr",
+    "target": [
+     3191,
+     3201
+    ]
+   },
+   {
+    "word": [
+     3324,
+     3326
+    ],
+    "text": "Dr",
+    "target": [
+     3328,
+     3333
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

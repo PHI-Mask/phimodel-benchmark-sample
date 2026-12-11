@@ -1,0 +1,2447 @@
+{
+ "entry": "clinical-soap-challenge-long-02",
+ "pack": "clinical-long-notes-v1",
+ "file": "files/clinical-soap-challenge-long-02.txt",
+ "sha256": "ff1a8d04f51ba1f8ee8eb89c498d3bc5ad7e56ecaf94c10da2dff4ac7219f13b",
+ "chars": 13262,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 163,
+   "end": 175,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     163,
+     169
+    ],
+    [
+     170,
+     175
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 188,
+   "end": 198,
+   "text": "1975-09-28",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.1",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     188,
+     192
+    ],
+    [
+     193,
+     195
+    ],
+    [
+     196,
+     198
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 217,
+   "end": 229,
+   "text": "LNG-MRN-4102",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     217,
+     220
+    ],
+    [
+     221,
+     224
+    ],
+    [
+     225,
+     229
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 247,
+   "end": 257,
+   "text": "93402-7102",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     247,
+     252
+    ],
+    [
+     253,
+     257
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 269,
+   "end": 315,
+   "text": "42 Paperbark Avenue, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.home-address.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     269,
+     271
+    ],
+    [
+     272,
+     281
+    ],
+    [
+     282,
+     288
+    ],
+    [
+     290,
+     295
+    ],
+    [
+     296,
+     303
+    ],
+    [
+     308,
+     311
+    ],
+    [
+     312,
+     315
+    ]
+   ],
+   "regionParts": [
+    [
+     305,
+     307
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 327,
+   "end": 341,
+   "text": "(780) 555-0131",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     328,
+     331
+    ],
+    [
+     333,
+     336
+    ],
+    [
+     337,
+     341
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 358,
+   "end": 388,
+   "text": "long02.patient@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     358,
+     364
+    ],
+    [
+     365,
+     372
+    ],
+    [
+     373,
+     376
+    ],
+    [
+     377,
+     384
+    ],
+    [
+     385,
+     388
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 417,
+   "end": 429,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     417,
+     421
+    ],
+    [
+     422,
+     429
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 452,
+   "end": 466,
+   "text": "(780) 555-0132",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending-phone.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     453,
+     456
+    ],
+    [
+     458,
+     461
+    ],
+    [
+     462,
+     466
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 483,
+   "end": 511,
+   "text": "milo.faraday@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending-email.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     483,
+     487
+    ],
+    [
+     488,
+     495
+    ],
+    [
+     496,
+     499
+    ],
+    [
+     500,
+     507
+    ],
+    [
+     508,
+     511
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 521,
+   "end": 550,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.1",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     521,
+     530
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     521,
+     530
+    ],
+    [
+     531,
+     541
+    ],
+    [
+     542,
+     550
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 573,
+   "end": 585,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     573,
+     577
+    ],
+    [
+     578,
+     585
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 601,
+   "end": 615,
+   "text": "(780) 555-0133",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant-phone.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     602,
+     605
+    ],
+    [
+     607,
+     610
+    ],
+    [
+     611,
+     615
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 633,
+   "end": 661,
+   "text": "nera.addison@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant-email.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     633,
+     637
+    ],
+    [
+     638,
+     645
+    ],
+    [
+     646,
+     649
+    ],
+    [
+     650,
+     657
+    ],
+    [
+     658,
+     661
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 682,
+   "end": 710,
+   "text": "Copperleaf Infusion Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.1",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     682,
+     692
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     682,
+     692
+    ],
+    [
+     693,
+     701
+    ],
+    [
+     702,
+     710
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 730,
+   "end": 739,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     730,
+     734
+    ],
+    [
+     735,
+     739
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 742,
+   "end": 756,
+   "text": "(780) 555-0134",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     743,
+     746
+    ],
+    [
+     748,
+     751
+    ],
+    [
+     752,
+     756
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 759,
+   "end": 784,
+   "text": "oren.vale@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     759,
+     763
+    ],
+    [
+     764,
+     768
+    ],
+    [
+     769,
+     772
+    ],
+    [
+     773,
+     780
+    ],
+    [
+     781,
+     784
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 798,
+   "end": 810,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     798,
+     804
+    ],
+    [
+     805,
+     810
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 1319,
+   "end": 1331,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1319,
+     1325
+    ],
+    [
+     1326,
+     1331
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 1579,
+   "end": 1588,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1579,
+     1583
+    ],
+    [
+     1584,
+     1588
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 2207,
+   "end": 2236,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.2",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     2207,
+     2216
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     2207,
+     2216
+    ],
+    [
+     2217,
+     2227
+    ],
+    [
+     2228,
+     2236
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 2240,
+   "end": 2252,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.2",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2240,
+     2244
+    ],
+    [
+     2245,
+     2252
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 2425,
+   "end": 2437,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.3",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2425,
+     2429
+    ],
+    [
+     2430,
+     2437
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 2455,
+   "end": 2467,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2455,
+     2461
+    ],
+    [
+     2462,
+     2467
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 2688,
+   "end": 2700,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.4",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2688,
+     2692
+    ],
+    [
+     2693,
+     2700
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 2734,
+   "end": 2746,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2734,
+     2740
+    ],
+    [
+     2741,
+     2746
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 3242,
+   "end": 3254,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3242,
+     3248
+    ],
+    [
+     3249,
+     3254
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 3259,
+   "end": 3268,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3259,
+     3263
+    ],
+    [
+     3264,
+     3268
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 3478,
+   "end": 3487,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3478,
+     3482
+    ],
+    [
+     3483,
+     3487
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 3594,
+   "end": 3606,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.7",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3594,
+     3600
+    ],
+    [
+     3601,
+     3606
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 3717,
+   "end": 3729,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.8",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3717,
+     3723
+    ],
+    [
+     3724,
+     3729
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 3742,
+   "end": 3752,
+   "text": "1975-09-28",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.2",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     3742,
+     3746
+    ],
+    [
+     3747,
+     3749
+    ],
+    [
+     3750,
+     3752
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 3769,
+   "end": 3781,
+   "text": "LNG-MRN-4102",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3769,
+     3772
+    ],
+    [
+     3773,
+     3776
+    ],
+    [
+     3777,
+     3781
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 3801,
+   "end": 3811,
+   "text": "93402-7102",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3801,
+     3806
+    ],
+    [
+     3807,
+     3811
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 3827,
+   "end": 3873,
+   "text": "42 Paperbark Avenue, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.home-address.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3827,
+     3829
+    ],
+    [
+     3830,
+     3839
+    ],
+    [
+     3840,
+     3846
+    ],
+    [
+     3848,
+     3853
+    ],
+    [
+     3854,
+     3861
+    ],
+    [
+     3866,
+     3869
+    ],
+    [
+     3870,
+     3873
+    ]
+   ],
+   "regionParts": [
+    [
+     3863,
+     3865
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 4308,
+   "end": 4320,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.9",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4308,
+     4314
+    ],
+    [
+     4315,
+     4320
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 6054,
+   "end": 6082,
+   "text": "Copperleaf Infusion Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.2",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     6054,
+     6064
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     6054,
+     6064
+    ],
+    [
+     6065,
+     6073
+    ],
+    [
+     6074,
+     6082
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 6271,
+   "end": 6283,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.10",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6271,
+     6277
+    ],
+    [
+     6278,
+     6283
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 7029,
+   "end": 7041,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.5",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7029,
+     7033
+    ],
+    [
+     7034,
+     7041
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 7075,
+   "end": 7087,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.11",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7075,
+     7081
+    ],
+    [
+     7082,
+     7087
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 7184,
+   "end": 7196,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.6",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7184,
+     7188
+    ],
+    [
+     7189,
+     7196
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 7208,
+   "end": 7220,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.2",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     7208,
+     7212
+    ],
+    [
+     7213,
+     7220
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 7236,
+   "end": 7265,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.3",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     7236,
+     7245
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     7236,
+     7245
+    ],
+    [
+     7246,
+     7256
+    ],
+    [
+     7257,
+     7265
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 7284,
+   "end": 7296,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.12",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7284,
+     7290
+    ],
+    [
+     7291,
+     7296
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 7316,
+   "end": 7328,
+   "text": "LNG-MRN-4102",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7316,
+     7319
+    ],
+    [
+     7320,
+     7323
+    ],
+    [
+     7324,
+     7328
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 7446,
+   "end": 7455,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     7446,
+     7450
+    ],
+    [
+     7451,
+     7455
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 8211,
+   "end": 8223,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.13",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     8211,
+     8217
+    ],
+    [
+     8218,
+     8223
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 8387,
+   "end": 8399,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.14",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     8387,
+     8393
+    ],
+    [
+     8394,
+     8399
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 9009,
+   "end": 9018,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9009,
+     9013
+    ],
+    [
+     9014,
+     9018
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 9068,
+   "end": 9080,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.3",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     9068,
+     9072
+    ],
+    [
+     9073,
+     9080
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 9104,
+   "end": 9133,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.4",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     9104,
+     9113
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     9104,
+     9113
+    ],
+    [
+     9114,
+     9124
+    ],
+    [
+     9125,
+     9133
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 9139,
+   "end": 9151,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.7",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     9139,
+     9143
+    ],
+    [
+     9144,
+     9151
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 9782,
+   "end": 9794,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.15",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9782,
+     9788
+    ],
+    [
+     9789,
+     9794
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 9905,
+   "end": 9917,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.16",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9905,
+     9911
+    ],
+    [
+     9912,
+     9917
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 9919,
+   "end": 9931,
+   "text": "LNG-MRN-4102",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9919,
+     9922
+    ],
+    [
+     9923,
+     9926
+    ],
+    [
+     9927,
+     9931
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 9937,
+   "end": 9947,
+   "text": "93402-7102",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9937,
+     9942
+    ],
+    [
+     9943,
+     9947
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 9960,
+   "end": 9972,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.4",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     9960,
+     9964
+    ],
+    [
+     9965,
+     9972
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 9990,
+   "end": 10002,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.8",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     9990,
+     9994
+    ],
+    [
+     9995,
+     10002
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 10030,
+   "end": 10059,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.5",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     10030,
+     10039
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     10030,
+     10039
+    ],
+    [
+     10040,
+     10050
+    ],
+    [
+     10051,
+     10059
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 10064,
+   "end": 10092,
+   "text": "Copperleaf Infusion Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.3",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     10064,
+     10074
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     10064,
+     10074
+    ],
+    [
+     10075,
+     10083
+    ],
+    [
+     10084,
+     10092
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 10106,
+   "end": 10115,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.7",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     10106,
+     10110
+    ],
+    [
+     10111,
+     10115
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 10884,
+   "end": 10896,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.5",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     10884,
+     10888
+    ],
+    [
+     10889,
+     10896
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 11264,
+   "end": 11276,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.17",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11264,
+     11270
+    ],
+    [
+     11271,
+     11276
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 11343,
+   "end": 11372,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.6",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     11343,
+     11352
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     11343,
+     11352
+    ],
+    [
+     11353,
+     11363
+    ],
+    [
+     11364,
+     11372
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 11406,
+   "end": 11418,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.9",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     11406,
+     11410
+    ],
+    [
+     11411,
+     11418
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 11457,
+   "end": 11469,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.18",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11457,
+     11463
+    ],
+    [
+     11464,
+     11469
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 11482,
+   "end": 11492,
+   "text": "1975-09-28",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.3",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     11482,
+     11486
+    ],
+    [
+     11487,
+     11489
+    ],
+    [
+     11490,
+     11492
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 11498,
+   "end": 11510,
+   "text": "LNG-MRN-4102",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11498,
+     11501
+    ],
+    [
+     11502,
+     11505
+    ],
+    [
+     11506,
+     11510
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 11516,
+   "end": 11526,
+   "text": "93402-7102",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.4",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11516,
+     11521
+    ],
+    [
+     11522,
+     11526
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 11721,
+   "end": 11730,
+   "text": "Oren Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.person.8",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11721,
+     11725
+    ],
+    [
+     11726,
+     11730
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 11795,
+   "end": 11807,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.19",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11795,
+     11801
+    ],
+    [
+     11802,
+     11807
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 11853,
+   "end": 11867,
+   "text": "(780) 555-0134",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.phone.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11854,
+     11857
+    ],
+    [
+     11859,
+     11862
+    ],
+    [
+     11863,
+     11867
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 11893,
+   "end": 11918,
+   "text": "oren.vale@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.support.email.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11893,
+     11897
+    ],
+    [
+     11898,
+     11902
+    ],
+    [
+     11903,
+     11906
+    ],
+    [
+     11907,
+     11914
+    ],
+    [
+     11915,
+     11918
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 11938,
+   "end": 11968,
+   "text": "long02.patient@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.email.2",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     11938,
+     11944
+    ],
+    [
+     11945,
+     11952
+    ],
+    [
+     11953,
+     11956
+    ],
+    [
+     11957,
+     11964
+    ],
+    [
+     11965,
+     11968
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 12546,
+   "end": 12558,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.6",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     12546,
+     12550
+    ],
+    [
+     12551,
+     12558
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 12581,
+   "end": 12593,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.10",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     12581,
+     12585
+    ],
+    [
+     12586,
+     12593
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 12639,
+   "end": 12667,
+   "text": "Copperleaf Infusion Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.pharmacy.4",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     12639,
+     12649
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     12639,
+     12649
+    ],
+    [
+     12650,
+     12658
+    ],
+    [
+     12659,
+     12667
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 12727,
+   "end": 12756,
+   "text": "Emberline Integrated Oncology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.facility.7",
+   "professional": true,
+   "tier": "indirect",
+   "distinctive": [
+    [
+     12727,
+     12736
+    ]
+   ],
+   "careSite": true,
+   "row": "fac",
+   "scored": [
+    [
+     12727,
+     12736
+    ],
+    [
+     12737,
+     12747
+    ],
+    [
+     12748,
+     12756
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 12958,
+   "end": 12970,
+   "text": "Jordyn Crohn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.name.20",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12958,
+     12964
+    ],
+    [
+     12965,
+     12970
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 12972,
+   "end": 12982,
+   "text": "1975-09-28",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.date-of-birth.4",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     12972,
+     12976
+    ],
+    [
+     12977,
+     12979
+    ],
+    [
+     12980,
+     12982
+    ]
+   ]
+  },
+  {
+   "id": "target-000082",
+   "start": 12984,
+   "end": 12996,
+   "text": "LNG-MRN-4102",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.medical-record-number.6",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12984,
+     12987
+    ],
+    [
+     12988,
+     12991
+    ],
+    [
+     12992,
+     12996
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 12998,
+   "end": 13008,
+   "text": "93402-7102",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.provincial-health-number.5",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12998,
+     13003
+    ],
+    [
+     13004,
+     13008
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 13014,
+   "end": 13060,
+   "text": "42 Paperbark Avenue, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.patient.identity.home-address.3",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     13014,
+     13016
+    ],
+    [
+     13017,
+     13026
+    ],
+    [
+     13027,
+     13033
+    ],
+    [
+     13035,
+     13040
+    ],
+    [
+     13041,
+     13048
+    ],
+    [
+     13053,
+     13056
+    ],
+    [
+     13057,
+     13060
+    ]
+   ],
+   "regionParts": [
+    [
+     13050,
+     13052
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 13110,
+   "end": 13122,
+   "text": "Milo Faraday",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.care.team.attending.7",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     13110,
+     13114
+    ],
+    [
+     13115,
+     13122
+    ]
+   ]
+  },
+  {
+   "id": "target-000086",
+   "start": 13127,
+   "end": 13139,
+   "text": "Nera Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.referral.consultant.11",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     13127,
+     13131
+    ],
+    [
+     13132,
+     13139
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    97,
+    107
+   ],
+   [
+    188,
+    198
+   ],
+   [
+    3742,
+    3752
+   ],
+   [
+    11482,
+    11492
+   ],
+   [
+    12972,
+    12982
+   ]
+  ],
+  "codes": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     431,
+     433
+    ],
+    "text": "MD",
+    "target": [
+     417,
+     429
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

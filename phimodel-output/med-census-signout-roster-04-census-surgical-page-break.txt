@@ -1,0 +1,21 @@
+[Facility], [Place], Ontario
+Surgical census for unit 3 South, as of [2026-09]. Printed 05:55. Unit phone [Phone].
+Charge RN [Nurse], RN.
+
+| Bed | Patient | MRN | DOB | Age | Admitted | Attending | Procedure or problem | Code | Severity | Ontario health card |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3S-301A | [Patient] | [MRN] | [Age 75–84] | 84 | [2026-08] | Dr. [Clinician] | Post-operative day 2 after right hemicolectomy | Full code | Stable | [PHN] |
+| 3S-301B | [Patient] | [MRN] | [Age 46–64] | 61 | [2026-08] | Dr. [Clinician] | Post-operative day 1 after laparoscopic cholecystectomy | Full code | Stable | [PHN] |
+| 3S-303A | [Patient] | [MRN] | [Age 46–64] | 47 | [2026-08] | Dr. [Clinician] | Cellulitis, right foot | Full code | Watcher | [PHN] |
+| 3S-303B | [Patient] | [MRN] | [Age 75–84] | 83 | [2026-08] | Dr. [Clinician] | Post-operative day 4 after right hip hemiarthroplasty | DNR | Stable | [PHN] |
+| 3S-305A | [Patient] | [MRN] | [Age 18–45] | 37 | [2026-08] | Dr. [Clinician] | Post-operative day 1 after laparoscopic appendectomy | Full code | Stable | [PHN] |
+
+--- continued on page 2 of 2 ---
+| Bed | Patient | MRN | DOB | Age | Admitted | Attending | Procedure or problem | Code | Severity | Ontario health card |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3S-305B | [Patient] | [MRN] | [Age 75–84] | 79 | [2026-08] | Dr. [Clinician] | Small bowel obstruction, resolving | Full code | Watcher | [PHN] |
+| 3S-307A | [Patient] | [MRN] | [Age 85+] | 89 | [2026-08] | Dr. [Clinician] | Anemia, post-operative blood loss | Full code | Stable | [PHN] |
+| 3S-307B | [Patient] | [MRN] | [Age 65–74] | 70 | [2026-08] | Dr. [Clinician] | Atrial fibrillation, on apixaban | Full code | Stable | [PHN] |
+| 3S-309A | [Patient] | [MRN] | [Age 75–84] | 75 | [2026-08] | Dr. [Clinician] | Acute pancreatitis, resolving | Full code | Stable | [PHN] |
+
+Notes: NPO after midnight for 3S-309A. Bed 3S-303B has a DNR order on the chart. Recheck CBC for 3S-307A at 06:00.
