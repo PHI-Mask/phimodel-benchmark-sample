@@ -46,7 +46,7 @@ identifier, or any record ID, readable, in whole or in part (IPC guideline 2.1).
    - no more than two files come from the same document type, so the sample covers several formats.
 3. **Stop at 10.**
 
-PHI Model's output played no part in the choice. As it happens, PHI Model fully de-identified all 1,009 files, so it
+PHI Model's output played no part in the choice. PHI Model fully de-identified all 1,009 files, so it
 passes every file whichever 10 are chosen.
 
 | File | Document | All 5 open tools failed | Identifiers the 5 left readable |
