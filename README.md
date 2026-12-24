@@ -1,34 +1,54 @@
 # PHI Model benchmark sample: the 10 hardest files
 
-[PHI Model](https://phimodel.com) is scored on a private benchmark of 1,009 synthetic clinical files, read against the
-Ontario IPC De-Identification Guidelines. This repository publishes 10 of those files so you can see what the benchmark
-asks for and check the score yourself: each file, its gold labels, PHI Model's output, and a small scorer that rescores
-the 10 from scratch.
+[PHI Model](https://phimodel.com) is under 5 MB and runs anywhere. It is scored on a private benchmark of 1,008 synthetic
+clinical files, read against the Ontario IPC De-Identification Guidelines. This repository publishes 10 of those files so
+you can see what the benchmark asks for and check the score yourself: each file, its gold labels, PHI Model's output, and
+a small scorer that rescores the 10 from scratch.
 
 These are not a random or representative sample. They are the 10 hardest files by the rule below, picked on purpose
-because the open de-identification tools we measured all failed them. Expect PHI Model's score here to look different
-from a typical document.
+because the open de-identification tools we measured all failed them.
 
 Every name, number, address and organisation in these files is invented. No file comes from, or copies the layout of,
 a real record.
 
+## Results on the full benchmark
+
+A file is clean when no labelled patient, clinician or record identifier is left in it. A mistake is an identifier missed
+or a clinical term masked.
+
+| Model | Files clean, of 1,008 | Mistakes |
+|---|---:|---:|
+| **PHI Model** | **1,008** | **184** |
+| GPT-6.3 Astra Low | 1,004 | 343 |
+| Claude Fable 5.2 | 948 | 7,785 |
+| Claude Opus 5.5 | 947 | 8,082 |
+| Claude Sonnet 5.5 | 865 | 10,690 |
+| Claude Haiku 5.5 | 861 | 9,212 |
+| OpenAI privacy filter | 262 | 10,229 |
+| Microsoft Presidio | 45 | 20,068 |
+| ai4privacy anonymiser | 28 | 12,759 |
+
+Mistakes are counted over 38,289 identifiers and event dates and 28,077 clinical terms. GPT-6.3 Astra is scored by
+the labels of 11 December 2026; by the same labels PHI Model leaves 1,008 files clean and makes 153 mistakes. [How we
+measured](https://phimodel.com/#how-we-measured)
+
 ## PHI Model on these 10 files
 
-| | These 10 files | Full benchmark (1,009 files) |
-|---|---|---|
-| Files fully de-identified (IPC 2.1) | 10 of 10 | 1,009 of 1,009 |
-| Identifiers removed | 100.0% (478 of 478) | 99.9% (33,596 of 33,637) |
-| Mistakes (words hidden that are not identifiers) | 8 | 3,763 |
+| | These 10 files |
+|---|---|
+| Files clean | 10 of 10 |
+| Identifiers missed | 0 of 478 |
+| Clinical terms and other look-alikes masked | 2 of 267 |
+| Words masked that are not identifiers | 8 |
 
 The 478 identifiers break down as 233 patients' direct identifiers, 163 clinicians' identifiers, 46 care facilities
-and 36 other indirect identifiers. None of these 10 files holds an unlabelled record ID, so that row is empty here.
-PHI Model also hid 2 of the 267 known look-alikes (words that resemble an identifier but are not one) and left all 49
-kept values readable. The output is from the same PHI Model run that phimodel.com reports on: benchmark v1.13, Ontario
-IPC rule set, text input, CPU only, run once with no tuning on these files.
+and 36 other indirect identifiers.
+PHI Model left all 49 kept values readable. The output in this repository is from its run of 11 December 2026 with the IPC
+Ontario setting, on a CPU.
 
 ## How the 10 were picked
 
-We ran five open tools over all 1,009 files: Microsoft Presidio, the OpenAI privacy filter, the ai4privacy English
+We ran five open tools over the full benchmark: Microsoft Presidio, the OpenAI privacy filter, the ai4privacy English
 anonymiser, the Stanford de-identifier and UCSF Philter. A tool fails a file when it leaves any patient or clinician
 identifier, or any record ID, readable, in whole or in part (IPC guideline 2.1).
 
@@ -46,8 +66,7 @@ identifier, or any record ID, readable, in whole or in part (IPC guideline 2.1).
    - no more than two files come from the same document type, so the sample covers several formats.
 3. **Stop at 10.**
 
-PHI Model's output played no part in the choice. PHI Model fully de-identified all 1,009 files, so it
-passes every file whichever 10 are chosen.
+PHI Model's output played no part in the choice. It leaves all 1,008 files clean, so it passes whichever 10 are chosen.
 
 | File | Document | All 5 open tools failed | Identifiers the 5 left readable |
 |---|---|---|---|
@@ -111,8 +130,9 @@ The labels read the Ontario Information and Privacy Commissioner's De-Identifica
 - Visit dates, times of day and sex are not scored: the agreed rules keep them.
 
 A value counts as missed if any of its letters or digits is readable. A file is fully de-identified when no patient or
-clinician identifier and no record ID in it is readable, in whole or in part. A mistake is a word (a run of letters and
-digits) that the tool hid although it is not part of any identifier and is not something the rules let a tool hide.
+clinician identifier and no record ID in it is readable, in whole or in part. The scorer's own "Mistakes" line counts the
+words (runs of letters and digits) that the tool hid although they are not part of any identifier and are not something
+the rules let a tool hide.
 
 ## Run the scorer
 
