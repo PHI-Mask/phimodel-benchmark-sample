@@ -1,0 +1,229 @@
+FAX PACKET - 15 PAGES
+
+=== Document 1 of 15 ===
+
+Section 5: Dependents
+Enclosures
+Item | Document | Pages
+1 | VA Form 21-0966 (revised MAY 2026) | 2
+2 | Copy of your discharge papers | 3
+3 | Medical evidence summary | 4
+Last four of SSN: ****5623
+Sent from Vantry Falls Claims Office | Phone: 260-555-0151
+Sent on September 22, 2026
+
+=== Document 2 of 15 ===
+
+HARROWGATE COMMUNITY PATHOLOGY GROUP
+Hemoglobin, Creatinine, eGFR and Potassium Trend
+Patient:
+  Jun Park
+Date of birth:
+  1985-11-27
+Health card:
+  SYN-4082 611 357 HB
+Medical record number:
+  SYN-MRN-3390265
+Accession:
+  SYN-LB26-009362
+Ordering provider:
+  Dr. Anneliese Becker, MD
+Ordering clinic:
+  Greystone Family Health Centre
+
+Analyte                2026-01-08  2026-03-12  2026-05-19  2026-07-21  Reference
+Hemoglobin (g/L)       128         124         119 L       117 L       120-170
+Creatinine (umol/L)    84          91          103         118 H       60-110
+eGFR (mL/min/1.73 m2)  88          82          71          58 L        >=60
+Potassium (mmol/L)     4.2         4.4         4.9         5.3 H       3.5-5.1
+
+Trend generated: 2026-07-27 14:05
+
+Comments: Hemoglobin and eGFR fell across the four collections while creatinine rose. Potassium crossed the upper limit at the last collection only.
+HARROWGATE COMMUNITY PATHOLOGY GROUP 88 Elmcrest Avenue, Toronto, ON M4W 2K9
+Telephone (416) 555-0181, fax (416) 555-0182
+
+=== Document 3 of 15 ===
+
+HOSPICE ELECTION STATEMENT
+Hospice: Cumberland Ridge Hospice Care
+Agency telephone: (629) 555-0141
+Patient: Dorothy Tran
+DOB: 07/20/1936
+Age: 90
+MRN: SYN-HSL-1700632
+Home address: 3108 Caroline Ridge Drive, Franklin, TN 37064
+Election effective: 10/05/2026 at 11:30
+Representative: Gwen Bagwell, daughter, (629) 555-0173
+Email: gwen.bagwell@example.invalid
+The representative elects hospice care on the patient's behalf and agrees to a plan of care that focuses on comfort at home. The patient's own attending physician stays involved in the patient's care.
+Diagnosis: metastatic pancreatic cancer (C25.9), with pain managed by oral morphine 15 mg given every four hours when pain breaks through.
+Statement reviewed with the representative by Oscar Benitez, RN, on 10/03/2026.
+Attending physician: Dr. Lenny Ostrowski, MD, who follows the patient in clinic.
+Signed by representative: 10/04/2026
+
+=== Document 4 of 15 ===
+
+CEDARBROOK DIAGNOSTIC IMAGING CENTER
+1880 Harbor Pines Dr, Tulsa OK 74136
+Ph: 918-555-0167   Fax: 918-555-0168
+
+MR CERVICAL SPINE WITHOUT CONTRAST
+
+PATIENT:  GREAVES, DANIEL R
+DOB: 1968-11-02   Sex:M   Age: 55
+MRN: 40827153
+Accession: CDI-MR-2024-03381
+Exam date: 03/14/2024
+Referring: Priya Vaswani, MD
+cc: Renata Holt, PA-C
+Ordering clinic: Harbor Pines Spine & Neurology
+
+CLINICAL HISTORY: 55 y/o M with neck pain radiating to left arm, numbness in left 4th and 5th digits. Wife reports intermittent hand clumsiness.
+
+TECHNIQUE: Sagittal T1, T2 and STIR, axial T2 GRE. No contrast.
+
+COMPARISON: None available.
+
+FINDINGS:
+C2-C3: Unremarkable.
+C4-C5: Mild broad-based disc bulge, no significant canal or foraminal narrowing.
+C5-C6: Disc desiccation with 2.5 mm central/left paracentral protrusion. Mild left neural foraminal narrowing. Cord signal normal.
+C6-C7: Degenerative endplate change. Canal patent.
+No marrow edema. Cord caliber normal.
+
+IMPRESSION:
+1. C5-C6 disc protrusion with mild left C6 foraminal narrowing.
+2. Mild multilevel degenerative change, no high-grade canal stenosis.
+
+Electronically signed by Owen Marchetti, MD on 03/15/2024 08:42
+Dictated by: O. Marchetti   Transcribed by: JLR
+Report status: FINAL
+cc: Priya Vaswani, MD; Renata Holt, PA-C
+Page 1 of 1
+
+=== Document 5 of 15 ===
+
+Recall register extract
+Clinic: Brightwater Hill Oncology Block
+PATIENT  Room  Date of birth
+NAME
+MEDINA,  Rm 771-D  DOB 08/22/1971
+OMAR
+Page 3 of 4
+
+=== Document 6 of 15 ===
+
+Millbrook Lakeside Marine Supply Ltd.   211 Willow Drive, Boston, MA 02113
+Tel. (617) 555-0100   Re: Account for Mateo Singh
+Reply to Sales desk sales@millbrook-lakeside-marine-supply-ltd.example.invalid   Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+=== Document 7 of 15 ===
+
+Clinic note: Hollis Penwarden, 66, mrn 3305178.
+Management follows NICE NG136 (2019, updated 2023) and the ESC/ESH 2018 guidance.
+BP 148/92. Started amlodipine 5 mg daily; recheck in 4 weeks.
+Lives in Whitby with his daughter.
+
+=== Document 8 of 15 ===
+
+# Clinic visit summary
+__Patient name__: Ilona Zhukov
+__MRN__: 55-012-904
+__Date of birth__: 1979-03-14
+__Phone__: (503) 555-0142
+__Email__: mailbox4417@example.invalid
+Reason for visit: right knee pain after a fall on the stairs, about three weeks ago.
+Exam: mild swelling, full range of motion, no locking.
+Next steps: ice, rest, and a return visit if the swelling gets worse.
+
+=== Document 9 of 15 ===
+
+JOB 0738
+To: Elena Sharma
+Fax: (479) 555-0150
+From: Ridgecrest Physical Therapy
+Fax: (479) 555-0110
+Email: intake@ridgecrestphysicaltherapy.example.invalid
+Status: sent, 4 pages
+Re: Immunization record for Elena Sharma, MRN SYN-FXC-21403869
+The dose history below was current on 10/12/2026. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+=== Document 10 of 15 ===
+
+Re: Madison Canady, referral for physiotherapy
+Thank you for seeing this patient. The knee assessment was stable, and the next session is at the regional clinic.
+Madison Canady is the sibling named for the patient on the form.
+
+=== Document 11 of 15 ===
+
+EMPLOYER-REQUESTED STATUS NOTE
+Clinic:
+  Marsh Creek Occupational Medicine
+Address:
+  68 Simcoe Street South, Oshawa, ON L1H 4G8
+Telephone:
+  (365) 555-0101
+Requested by:
+  Croftwood Steel Fabrication Inc.
+Attention:
+  Leanne Kelley, disability manager
+Worker:
+  Jolene Hartwell
+Date of birth:
+  February 25, 1977
+OHIP number:
+  SYN-3307 480 216 DL
+Chart number:
+  SYN-OHC-615208
+Employee number:
+  SYN-EMP-443908
+WSIB claim no.:
+  SYN-WSIB-4417720
+Date of this note:
+  2026-10-05
+
+This status note gives functional limits only, for the crane operator role at the plant. The Functional Abilities Form was completed on 2026-09-29 by Dr. Kurt Samson, MD. Limits:
+1. No work at heights above 2 m.
+2. Lift limit 15 kg.
+3. No overhead reaching with the left arm.
+4. No working alone.
+5. 12-hour nights not to be scheduled, and no rotating shifts.
+Left grip strength measured at 26 kg and right at 29 kg during a functional capacity evaluation on 2026-09-22.
+Limits stay in effect until the next review on 2026-12-07. Copy to the claim file for Jolene Hartwell.
+
+=== Document 12 of 15 ===
+
+Clinic note, 2 December 2026.
+Takumi Yoshida, born on 9 April 1972, attended for a diabetic foot review. Takumi Yoshida, medical record number 4417-0932, has type 2 diabetes managed with metformin. Neuropathy is mild. Takumi reports no new ulcers and will return in three months.
+
+=== Document 13 of 15 ===
+
+Subject: fever not coming down
+
+My name is Jorrin Esselby and I am writing about my daughter Tavia (6). Her temperature has been 39.2 C since Tuesday and ibuprofen is not touching it. Could a nurse call me on (641) 555-0177? We are at home in Ottumwa.
+
+=== Document 14 of 15 ===
+
+name,email
+Corinne Hadlow,chadlow@example.com
+Rafael Osterby,rafael.osterby@example.com
+Thandiwe Marsk,thandiwe_m@example.com
+Elspeth Quarrington,equarrington@example.com
+
+=== Document 15 of 15 ===
+
+RADIOLOGY REPORT
+Patient: Matthew Ellis | DOB: 1984-07-22 | MRN: SYN-RAD-054281 | Accession: SYN-IMG26-05703
+Ordering clinician: Dr. Brian Young, MD
+Examination: Chest radiographs, PA and lateral
+Exam date: 2026-09-05
+Exam time: 09:10
+Comparison: 2026-08-08
+
+FINDINGS
+The previously described opacity in the left lower lobe has nearly resolved. A residual linear density extends approximately 18 mm on the frontal projection. There is no new consolidation, pleural effusion or pneumothorax. Cardiomediastinal contours are unchanged. The pulmonary vasculature is not congested. No acute displaced rib fracture is identified.
+
+IMPRESSION
+Near-complete clearing of the prior left basilar opacity. No new acute pulmonary abnormality.

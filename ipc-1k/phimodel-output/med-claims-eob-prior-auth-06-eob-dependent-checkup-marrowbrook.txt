@@ -1,0 +1,13 @@
+EXPLANATION OF BENEFITS FOR A DEPENDENT
+Plan: Marrowbrook Health Plan | Payer ID: SYN-PYR-51826 | Member: [Member] | Member ID: [Member ID] | Claim number: [Policy] | Statement date: [2026-08]
+
+Subscriber: [Person] (parent)
+Member address: [Address], [City], MI [ZIP]
+
+Date of service | Provider | Code | Billed | Allowed | Plan paid | You owe
+[2026-08] | [Facility] | 99393 | $165.00 | $98.00 | $98.00 | $0.00
+[2026-08] | [Facility] | 90471 | $38.00 | $31.00 | $31.00 | $0.00
+[2026-08] | [Facility] | 90656 | $48.00 | $40.00 | $40.00 | $0.00
+
+Totals: $251.00 billed, $169.00 allowed, $169.00 paid, $0.00 you owe.
+Preventive services are covered at no cost to the member under this plan, and the immunization administration is part of the same preventive benefit. Keep this statement for your records.

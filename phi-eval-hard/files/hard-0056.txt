@@ -1,0 +1,137 @@
+Scanned packet, 13 pages, text layer
+
+----- Page 1 of 13 -----
+
+Tallow Ridge Community Health Center, Clinic list
+Patient no.   Patient name   Birth date
+SYN-PLR-36808535   LIU, Hong (Lisa)   Mar 5, 1960
+Appointment: Lab appointment
+
+----- Page 2 of 13 -----
+
+CORRESPONDENCE COVER
+Date: 06/18/2025
+Hollis Point Veterans Service Office
+Phone: (303) 555-0158
+Veteran: Ahmad Newland
+Social Security Number: 950 28 5326
+Mail to: 410 Kingsway Court, Denver, CO 80230-1392
+Station 430. Program: reopened claim
+
+----- Page 3 of 13 -----
+
+EXPENSE REPORT
+Practice: Cedar Glen Family Medicine, LLC, 1880 Larkfield Road, Suite 210, Newark, OH 43055
+Submit receipts to billing.expenses@example.invalid
+Employee: Walter Shaw
+Period 2026-09-01 to 2026-09-30
+Mileage lines
+2026-09-04 Home visit for patient Elif Ruiz, 42.6 miles at $0.725 = $30.89
+2026-09-09 Travel to county hospital conference, 61.2 miles at $0.725 = $44.37
+Meals and entertainment, clinic lunch meeting 2026-09-16, receipt 4471-B = $64.20
+Total claimed $139.46
+Approved by Connor Walsh on 2026-10-02.
+
+----- Page 4 of 13 -----
+
+Millstream Urgent Care
+Problem list reviewed February 9, 2026 (SNOMED CT, Granite loft)
+Medical record no. 7426140
+Patient: Kelton Mullins
+1. SNOMED CT concept 49727002 Cough
+2. SNOMED CT concept 25064002 Headache
+3. SNOMED CT concept 271737000 Anemia
+Copy shared with the referring clinic on request. Filed from the Granite loft.
+Discussed with Kelton Mullins before the referral was sent from the Granite loft.
+
+----- Page 5 of 13 -----
+
+Front-desk intake (scanned form, transcribed)
+
+| Field | Value |
+|---|---|
+| First Name | Not given |
+| Last Name | Valdivieso |
+| Date of Birth | 02/11/1975 |
+| Age | 51 |
+| Gender | Male |
+| Email | valdivieso.fam@example.org |
+| Phone | 555-0142 |
+| Medical Record Number | MR-0925771 |
+
+Note: the patient declined to give a first name; to be confirmed at the visit.
+
+----- Page 6 of 13 -----
+
+Millbrook Lakeside Marine Supply Ltd.   211 Willow Drive, Boston, MA 02113
+Tel. (617) 555-0100   Re: Account for Priya Chen
+Reply to Personal mailbox priya.chen@letterbox-mail.example.invalid   Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+----- Page 7 of 13 -----
+
+Visit note
+
+Gwendolyn Ashcombe attended for her residence permit medical. Her biometric ID is BIO-4471-0928, and the clinic scanned it at the desk.
+The biometric ID check passed on the first try. Chest film was clear.
+
+----- Page 8 of 13 -----
+
+Narrative: Kevin Gilmore was admitted for two nights on the ward. Physiotherapy was arranged in Madison, Wisconsin before discharge.
+Countersigned by Lionel Rhoades, clinic nurse.
+
+----- Page 9 of 13 -----
+
+TREATMENT PLAN WITH GOALS
+Clinic: Stonegate Counselling Centre
+Client: Tomas Ferreira
+Date of birth: 1987-05-07
+Chart number: SYN-CH-260417
+Clinician: Julia Costa, RP
+Registration number: SYN-RP-623041
+Plan date: 2026-10-05
+
+Diagnostic summary
+Panic disorder with agoraphobic features, moderate severity. PHQ-9 total of 9 and C-SSRS screen negative at this review.
+
+Goals
+1. Reduce panic episodes to one per week.
+2. Return to running three mornings a week.
+3. Restart the weekly budget review with the partner, starting in the first week.
+
+TREATMENT PLAN WITH GOALS, PAGE 2
+Client: Tomas Ferreira
+Chart number: SYN-CH-260417
+Partner: Elena Ferreira will join session 8 of 12 by phone, with the client's agreement. Clinic telephone for questions: (416) 555-0131.
+Next review: 2026-11-02.
+
+----- Page 10 of 13 -----
+
+CLAIMANT PROFILE
+Corrowdale Youth Services Division
+My cousin Tracie, who stayed with the applicant during the interview, signed the paper.
+Full name: Tierra Cassidy
+The program desk can answer questions about this record on weekdays.
+
+----- Page 11 of 13 -----
+
+RE: TOBIAS WENTHISTLE JR | 03/07/2024 | Visit 05/30/2024
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.
+
+----- Page 12 of 13 -----
+
+Please draft a referral letter from this intake and keep the sections as labelled.
+**Goals:** Start physical therapy for lower back pain, twice weekly.
+**Medications:** ibuprofen as needed, no other prescriptions.
+**Allergies:** none known.
+**Follow-up:** Send the letter to the spine clinic this week.
+Patient: Sakura Dijkstra, DOB 1990-02-14, cell (206) 555-0177
+Address: 905 Juniper Ridge Lane, Spokane, WA
+
+----- Page 13 of 13 -----
+
+Claim investigation memo to file
+Vesper Litigation Group can answer general questions about this matter.
+Questions about the interview notes go to Irvine Luther, borrower (Teléfono 239-555-0154; Correo irvine.luther@mailbox.example.invalid), who can confirm the next step in writing.

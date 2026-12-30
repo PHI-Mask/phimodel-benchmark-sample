@@ -1,0 +1,447 @@
+{
+ "entry": "med-behavioral-health-note-10-substance-use-counselling-us",
+ "pack": "med-behavioral-health-note-v1",
+ "file": "files/med-behavioral-health-note-10-substance-use-counselling-us.txt",
+ "sha256": "d88f930a0b9003a4853df21d1b74320ba52895cf570776c1ace03a2a65ad765b",
+ "chars": 938,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 38,
+   "end": 69,
+   "text": "Prairieview Counseling Partners",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     38,
+     49
+    ],
+    [
+     50,
+     60
+    ],
+    [
+     61,
+     69
+    ]
+   ],
+   "distinctive": [
+    [
+     38,
+     49
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 84,
+   "end": 98,
+   "text": "(312) 555-0138",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     85,
+     88
+    ],
+    [
+     90,
+     93
+    ],
+    [
+     94,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 108,
+   "end": 119,
+   "text": "Dion Mendez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     108,
+     112
+    ],
+    [
+     113,
+     119
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 125,
+   "end": 135,
+   "text": "09/16/1978",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     125,
+     127
+    ],
+    [
+     128,
+     130
+    ],
+    [
+     131,
+     135
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 148,
+   "end": 161,
+   "text": "SYN-PV-884062",
+   "cls": "facility-patient-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     148,
+     151
+    ],
+    [
+     152,
+     154
+    ],
+    [
+     155,
+     161
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 173,
+   "end": 185,
+   "text": "Isaac Carter",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     173,
+     178
+    ],
+    [
+     179,
+     185
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 216,
+   "end": 226,
+   "text": "09/30/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000018",
+   "start": 727,
+   "end": 738,
+   "text": "Dion Mendez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     727,
+     731
+    ],
+    [
+     732,
+     738
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 744,
+   "end": 754,
+   "text": "09/16/1978",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     744,
+     746
+    ],
+    [
+     747,
+     749
+    ],
+    [
+     750,
+     754
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 764,
+   "end": 777,
+   "text": "Hannah Murphy",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     764,
+     770
+    ],
+    [
+     771,
+     777
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 785,
+   "end": 799,
+   "text": "(312) 555-0151",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     786,
+     789
+    ],
+    [
+     791,
+     794
+    ],
+    [
+     795,
+     799
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 926,
+   "end": 936,
+   "text": "10/07/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000007",
+   "start": 187,
+   "end": 191,
+   "text": "LCPC",
+   "reason": "professional-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 199,
+   "end": 214,
+   "text": "session 9 of 12",
+   "reason": "session-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 252,
+   "end": 258,
+   "text": "opioid",
+   "reason": "part2-substance-use-context",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 308,
+   "end": 316,
+   "text": "fentanyl",
+   "reason": "part2-substance-use-context",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 362,
+   "end": 399,
+   "text": "buprenorphine-naloxone 8 mg/2 mg film",
+   "reason": "part2-substance-use-context",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 467,
+   "end": 490,
+   "text": "Lakeshore day treatment",
+   "reason": "part2-substance-use-context",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 508,
+   "end": 515,
+   "text": "relapse",
+   "reason": "part2-substance-use-context",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 578,
+   "end": 597,
+   "text": "peer recovery coach",
+   "reason": "part2-substance-use-context",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 634,
+   "end": 639,
+   "text": "H0004",
+   "reason": "service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000017",
+   "start": 641,
+   "end": 674,
+   "text": "individual counseling, 30 minutes",
+   "reason": "session-type",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 851,
+   "end": 912,
+   "text": "attend three counseling visits per month without missed doses",
+   "reason": "medical-treatment-goal",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    125,
+    135
+   ],
+   [
+    216,
+    226
+   ],
+   [
+    744,
+    754
+   ],
+   [
+    926,
+    936
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    216,
+    226
+   ],
+   [
+    926,
+    936
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

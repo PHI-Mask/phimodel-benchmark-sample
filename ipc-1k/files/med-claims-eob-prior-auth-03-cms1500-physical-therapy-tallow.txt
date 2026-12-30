@@ -1,0 +1,34 @@
+CMS-1500 PROFESSIONAL CLAIM EXTRACT
+1a. Insured's ID number:
+  SYN-MEM-6027715
+2. Patient's name:
+  SALEH, NADIA R
+3. Patient's birth date:
+  07 22 1986
+4. Insured's name:
+  SALEH, NADIA R
+11. Insured's policy group or group number:
+  SYN-GRP-318440
+11c. Insurance plan name:
+  Tallow Hill Medical Plan
+
+5. Patient's address:
+  2290 Winterberry Lane
+  Frisco, TX 75034
+5. Patient's telephone: (972) 555-0129
+6. Patient relationship to insured: Self. 7. Insured's address: SAME
+12. Patient's signature: SIGNATURE ON FILE. 13. Insured's signature: SIGNATURE ON FILE
+17. Referring provider: DN Paul Weber. 17b. NPI SYN-NPI-5520931
+21. Diagnosis codes: A. M54.50 B. M25.561
+23. Prior authorization number: SYN-PA-26019344
+26. Patient's account number: SYN-ACCT-4417203
+27. Accept assignment: YES. 31. Rendering provider: Nora Smith, NPI SYN-NPI-6148027
+32. Service facility: Tennyson Road Physical Therapy, 2280 Tennyson Road, Plano, TX 75024
+33. Billing provider: Ridgeview Spine and Joint Associates, 1930 Cedar Springs Road, Dallas, TX 75201, phone (972) 555-0149, NPI SYN-NPI-8803346
+Payer ID: SYN-PYR-40384
+
+24A DATES   24B POS   24D CPT   24F CHARGES   24G UNITS   24J NPI
+09/14/2026 09/14/2026   11   97161 GP   $184.00   1   SYN-NPI-6148027
+09/14/2026 09/14/2026   11   97110 GP   $172.50   2   SYN-NPI-6148027
+
+28. Total charge: $356.50   29. Amount paid: $0.00

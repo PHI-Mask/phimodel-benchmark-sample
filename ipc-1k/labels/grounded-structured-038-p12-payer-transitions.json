@@ -1,0 +1,1071 @@
+{
+ "entry": "grounded-structured-038-p12-payer-transitions",
+ "pack": "grounded-structured-v1",
+ "file": "files/grounded-structured-038-p12-payer-transitions.txt",
+ "sha256": "ffa6a5fc1c39e89e84c47c7526e3f04d21f1f54dac6c6cb86b695c86aa88fd3e",
+ "chars": 1662,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 85,
+   "end": 121,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000001",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     85,
+     93
+    ],
+    [
+     94,
+     98
+    ],
+    [
+     99,
+     103
+    ],
+    [
+     104,
+     108
+    ],
+    [
+     109,
+     121
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 122,
+   "end": 133,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000002",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     122,
+     133
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 219,
+   "end": 243,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000003",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     219,
+     226
+    ],
+    [
+     227,
+     235
+    ],
+    [
+     236,
+     243
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 244,
+   "end": 280,
+   "text": "b4f9ed86-052c-4738-b7b4-e928bef9dd50",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000004",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     244,
+     252
+    ],
+    [
+     253,
+     257
+    ],
+    [
+     258,
+     262
+    ],
+    [
+     263,
+     267
+    ],
+    [
+     268,
+     280
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 281,
+   "end": 292,
+   "text": "XJ140444463",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000005",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     281,
+     292
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 378,
+   "end": 401,
+   "text": "Tyrell Washington-Banks",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000006",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     378,
+     384
+    ],
+    [
+     385,
+     395
+    ],
+    [
+     396,
+     401
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 402,
+   "end": 438,
+   "text": "6cf4f1ae-c46d-4630-ac5b-4abea55a9e29",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000007",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     402,
+     410
+    ],
+    [
+     411,
+     415
+    ],
+    [
+     416,
+     420
+    ],
+    [
+     421,
+     425
+    ],
+    [
+     426,
+     438
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 439,
+   "end": 449,
+   "text": "U678368324",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000008",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     439,
+     449
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 539,
+   "end": 550,
+   "text": "Hope Mwangi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000009",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     539,
+     543
+    ],
+    [
+     544,
+     550
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 551,
+   "end": 587,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000010",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     551,
+     559
+    ],
+    [
+     560,
+     564
+    ],
+    [
+     565,
+     569
+    ],
+    [
+     570,
+     574
+    ],
+    [
+     575,
+     587
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 588,
+   "end": 599,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000011",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     588,
+     599
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 689,
+   "end": 713,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000012",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     689,
+     696
+    ],
+    [
+     697,
+     705
+    ],
+    [
+     706,
+     713
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 714,
+   "end": 750,
+   "text": "b4f9ed86-052c-4738-b7b4-e928bef9dd50",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000013",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     714,
+     722
+    ],
+    [
+     723,
+     727
+    ],
+    [
+     728,
+     732
+    ],
+    [
+     733,
+     737
+    ],
+    [
+     738,
+     750
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 751,
+   "end": 762,
+   "text": "XJ140444463",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000014",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     751,
+     762
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 852,
+   "end": 875,
+   "text": "Tyrell Washington-Banks",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000015",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     852,
+     858
+    ],
+    [
+     859,
+     869
+    ],
+    [
+     870,
+     875
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 876,
+   "end": 912,
+   "text": "6cf4f1ae-c46d-4630-ac5b-4abea55a9e29",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000016",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     876,
+     884
+    ],
+    [
+     885,
+     889
+    ],
+    [
+     890,
+     894
+    ],
+    [
+     895,
+     899
+    ],
+    [
+     900,
+     912
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 913,
+   "end": 923,
+   "text": "U678368324",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000017",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     913,
+     923
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 1013,
+   "end": 1024,
+   "text": "Hope Mwangi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000018",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1013,
+     1017
+    ],
+    [
+     1018,
+     1024
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 1025,
+   "end": 1061,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000019",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1025,
+     1033
+    ],
+    [
+     1034,
+     1038
+    ],
+    [
+     1039,
+     1043
+    ],
+    [
+     1044,
+     1048
+    ],
+    [
+     1049,
+     1061
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 1062,
+   "end": 1073,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000020",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1062,
+     1073
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 1163,
+   "end": 1187,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000021",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1163,
+     1170
+    ],
+    [
+     1171,
+     1179
+    ],
+    [
+     1180,
+     1187
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 1188,
+   "end": 1224,
+   "text": "b4f9ed86-052c-4738-b7b4-e928bef9dd50",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000022",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1188,
+     1196
+    ],
+    [
+     1197,
+     1201
+    ],
+    [
+     1202,
+     1206
+    ],
+    [
+     1207,
+     1211
+    ],
+    [
+     1212,
+     1224
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 1225,
+   "end": 1236,
+   "text": "XJ140444463",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000023",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1225,
+     1236
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1326,
+   "end": 1349,
+   "text": "Tyrell Washington-Banks",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000024",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1326,
+     1332
+    ],
+    [
+     1333,
+     1343
+    ],
+    [
+     1344,
+     1349
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1350,
+   "end": 1386,
+   "text": "6cf4f1ae-c46d-4630-ac5b-4abea55a9e29",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000025",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1350,
+     1358
+    ],
+    [
+     1359,
+     1363
+    ],
+    [
+     1364,
+     1368
+    ],
+    [
+     1369,
+     1373
+    ],
+    [
+     1374,
+     1386
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1387,
+   "end": 1397,
+   "text": "U678368324",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000026",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1387,
+     1397
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1487,
+   "end": 1498,
+   "text": "Hope Mwangi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000027",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1487,
+     1491
+    ],
+    [
+     1492,
+     1498
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1499,
+   "end": 1535,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000028",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1499,
+     1507
+    ],
+    [
+     1508,
+     1512
+    ],
+    [
+     1513,
+     1517
+    ],
+    [
+     1518,
+     1522
+    ],
+    [
+     1523,
+     1535
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1536,
+   "end": 1547,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000029",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1536,
+     1547
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1637,
+   "end": 1661,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000030",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1637,
+     1644
+    ],
+    [
+     1645,
+     1653
+    ],
+    [
+     1654,
+     1661
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [
+  {
+   "start": 85,
+   "end": 121,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 176,
+   "end": 212,
+   "text": "df166300-5a78-3502-a46a-832842197811",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 244,
+   "end": 280,
+   "text": "b4f9ed86-052c-4738-b7b4-e928bef9dd50",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 335,
+   "end": 371,
+   "text": "df166300-5a78-3502-a46a-832842197811",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 402,
+   "end": 438,
+   "text": "6cf4f1ae-c46d-4630-ac5b-4abea55a9e29",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 492,
+   "end": 528,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 551,
+   "end": 587,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 642,
+   "end": 678,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 714,
+   "end": 750,
+   "text": "b4f9ed86-052c-4738-b7b4-e928bef9dd50",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 805,
+   "end": 841,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 876,
+   "end": 912,
+   "text": "6cf4f1ae-c46d-4630-ac5b-4abea55a9e29",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 966,
+   "end": 1002,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1025,
+   "end": 1061,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1116,
+   "end": 1152,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1188,
+   "end": 1224,
+   "text": "b4f9ed86-052c-4738-b7b4-e928bef9dd50",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1279,
+   "end": 1315,
+   "text": "8fa6c185-e44e-3e34-8bd8-39be8694f4ce",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1350,
+   "end": 1386,
+   "text": "6cf4f1ae-c46d-4630-ac5b-4abea55a9e29",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1440,
+   "end": 1476,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1499,
+   "end": 1535,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1590,
+   "end": 1626,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  }
+ ],
+ "mayHide": {
+  "dates": [
+   [
+    134,
+    154
+   ],
+   [
+    155,
+    175
+   ],
+   [
+    293,
+    313
+   ],
+   [
+    314,
+    334
+   ],
+   [
+    450,
+    470
+   ],
+   [
+    471,
+    491
+   ],
+   [
+    600,
+    620
+   ],
+   [
+    621,
+    641
+   ],
+   [
+    763,
+    783
+   ],
+   [
+    784,
+    804
+   ],
+   [
+    924,
+    944
+   ],
+   [
+    945,
+    965
+   ],
+   [
+    1074,
+    1094
+   ],
+   [
+    1095,
+    1115
+   ],
+   [
+    1237,
+    1257
+   ],
+   [
+    1258,
+    1278
+   ],
+   [
+    1398,
+    1418
+   ],
+   [
+    1419,
+    1439
+   ],
+   [
+    1548,
+    1568
+   ],
+   [
+    1569,
+    1589
+   ]
+  ],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

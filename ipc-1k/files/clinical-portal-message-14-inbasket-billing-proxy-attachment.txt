@@ -1,0 +1,48 @@
+Patient: Florence Adeyemo-Kask    DOB: 01/25/1949    MRN: 041177203
+Pool:	GFP BILLING POOL	Priority:	Routine	Status:	Unread
+Patient Message (proxy)
+From: Tiberius Kask (proxy for Florence Adeyemo-Kask) <tiberius.kask@mx1.example.com>
+Received: 05/06/2026 07:55 PM
+Subject: Mom's statement - Adeyemo-Kask
+Attachments: FlorenceAdeyemoKask_EOB_scan.pdf; florence-adeyemo-kask-eob.pdf; teaglen_card_front.jpg
+
+Hello,
+
+I'm Florence Adeyemo-Kask's son, Tiberius Kask, and I have proxy access to my mother's account. She asked me to sort out the statement that came on 05/02/2026.
+
+The statement number at the top says ST2605-11872 and her account is G51120983. It lists her physical on 04/02/2026 and charges the full amount to her, but she has coverage with Teaglen Mutual through my father's retiree plan. He is the subscriber, Bartolo Kask. Her member number is TGM661204587 and the group number is G-77104. I attached the EOB that Teaglen Mutual sent, scanned and downloaded, which shows they denied the bone density scan as too soon after the last one.
+
+From the statement:
+04/02/2026  99397  Preventive visit, age 65 and over    $312.00
+04/02/2026  82306  Vitamin D, 25-hydroxy                 $58.00
+04/02/2026  77080  DXA bone density scan                $146.00
+Diagnosis: Z00.00, M8580
+Total due                                               $516.00
+
+Her last scan was about two years ago, so I think it went out with the wrong date or code. Mom's mailing address for statements is 1184 Sorrel Court, Hood River, OR 97031 and her phone is 541-555-0106. Can you rebill Teaglen Mutual with the right information, and hold the statement until then? I don't want her getting collection letters; she worries about them.
+
+Thank you,
+Tiberius Kask
+971-555-0142
+
+Patient Message
+From: Florence Adeyemo-Kask
+Received: 05/07/2026 10:12 AM
+Subject: RE: Mom's statement - Adeyemo-Kask
+
+Hello, this is Florence. My son set this up for me. The last bone scan was at Mirefield Imaging, in the spring two years ago, not at your office, and the letter they sent me says it was normal for my age. I have osteopenia, not the bad kind.
+
+Please telephone me rather than write. I only read the portal on Sundays, when Tiberius visits.
+
+Kind regards,
+Florence
+
+Staff Message	Gerdina Mirov, Billing Representative	05/08/2026 11:30 AM
+Spoke with patient and proxy. Verified DOB. Teaglen Mutual coverage active; subscriber Bartolo Kask; member TGM661204587, group G-77104. 77080 denied for frequency; prior DXA more than 24 months ago at Mirefield Imaging per patient, records requested from them at 208-555-0193. Rebilled 99397 and 82306 to Teaglen Mutual; appeal for the DXA to follow with the prior scan date. Portal case PC-8820417. Statement ST2605-11872 on hold 60 days.
+Patient prefers phone; callback 541-555-0106 confirmed.
+- Gerdina Mirov | GFP BILLING POOL
+Gildersleeve Billing Office | 208-555-0187 | Fax 208-555-0188
+
+Message to Proxy	05/08/2026 11:42 AM	Gerdina Mirov
+Hi Tiberius, thank you for the documents. I have rebilled the visit to Teaglen Mutual with your father as subscriber, and your mother's statement is on hold for 60 days, so no reminder letters will go out. The bone density scan needs an appeal with the date of her last scan, and I have asked Mirefield Imaging for that report. I also telephoned your mother this morning, as she asked. You do not need to do anything else for now; we will write here when the plan decides.
+Status: Resolved

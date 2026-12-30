@@ -1,0 +1,24 @@
+CMS-1500 PROFESSIONAL CLAIM EXTRACT
+1a. Insured's ID number: SYN-MEM-8130549
+2. Patient's name: MEHTA, ARJUN
+3. Patient's birth date: 11 02 1994
+4. Insured's name: MEHTA, ARJUN
+5. Patient's address: 6612 North Hayden Road
+5. City, state and ZIP: Gilbert, AZ 85234
+5. Patient's telephone: (480) 555-0132
+11. Insured's policy group or group number: SYN-GRP-772901
+11c. Insurance plan name: Coppergate Health Plan
+31. Signature of physician or supplier: Adam Turner, MD
+
+21. Diagnosis codes: A. J06.9  B. Z23
+26. Patient's account number: SYN-ACCT-5513908
+28. Total charge: $248.00   29. Amount paid: $0.00
+
+24A DATES   24B POS   24D CPT   24F CHARGES   24G UNITS   24J NPI
+09/08/2026 09/08/2026   11   99214 25   $172.00   1   SYN-NPI-9247130
+09/08/2026 09/08/2026   11   90471   $28.00   1   SYN-NPI-9247130
+09/08/2026 09/08/2026   11   90656   $48.00   1   SYN-NPI-9247130
+
+32. Service facility: Desert Willow Family Medicine, 3100 East Shea Boulevard, Phoenix, AZ 85028
+33. Billing provider phone: (602) 555-0159, NPI SYN-NPI-7360152
+12. Patient's signature: SIGNATURE ON FILE. 13. Insured's signature: SIGNATURE ON FILE. 27. Accept assignment: YES

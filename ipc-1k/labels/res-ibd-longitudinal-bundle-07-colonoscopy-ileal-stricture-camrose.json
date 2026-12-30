@@ -1,0 +1,1017 @@
+{
+ "entry": "res-ibd-longitudinal-bundle-07-colonoscopy-ileal-stricture-camrose",
+ "pack": "res-ibd-longitudinal-bundle-v1",
+ "file": "files/res-ibd-longitudinal-bundle-07-colonoscopy-ileal-stricture-camrose.txt",
+ "sha256": "8765f385ba1b64fa88a51a06fa27c723b11415246249e83951398dda43437820",
+ "chars": 2009,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 79,
+   "end": 89,
+   "text": "2019-03-04",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000002",
+   "start": 104,
+   "end": 131,
+   "text": "Redbrook Community Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     104,
+     112
+    ],
+    [
+     113,
+     122
+    ],
+    [
+     123,
+     131
+    ]
+   ],
+   "distinctive": [
+    [
+     104,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 149,
+   "end": 164,
+   "text": "Aaron Nicholson",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     149,
+     154
+    ],
+    [
+     155,
+     164
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 178,
+   "end": 196,
+   "text": "Darnell Washington",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     178,
+     185
+    ],
+    [
+     186,
+     196
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 212,
+   "end": 222,
+   "text": "1968-08-15",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     212,
+     216
+    ],
+    [
+     217,
+     219
+    ],
+    [
+     220,
+     222
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 228,
+   "end": 242,
+   "text": "SYN-IBD-480219",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     228,
+     231
+    ],
+    [
+     232,
+     235
+    ],
+    [
+     236,
+     242
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 262,
+   "end": 276,
+   "text": "SYN-70336 1142",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     262,
+     265
+    ],
+    [
+     266,
+     271
+    ],
+    [
+     272,
+     276
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 286,
+   "end": 293,
+   "text": "Camrose",
+   "cls": "place",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     286,
+     293
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 307,
+   "end": 310,
+   "text": "T4V",
+   "cls": "postal-code",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     307,
+     310
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 318,
+   "end": 330,
+   "text": "780-555-0126",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     318,
+     321
+    ],
+    [
+     322,
+     325
+    ],
+    [
+     326,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 338,
+   "end": 372,
+   "text": "darnell.washington@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     338,
+     345
+    ],
+    [
+     346,
+     356
+    ],
+    [
+     357,
+     360
+    ],
+    [
+     361,
+     368
+    ],
+    [
+     369,
+     372
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 383,
+   "end": 403,
+   "text": "Redrock Printing Co.",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     383,
+     390
+    ],
+    [
+     391,
+     399
+    ],
+    [
+     400,
+     402
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 663,
+   "end": 673,
+   "text": "2022-06-21",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 688,
+   "end": 713,
+   "text": "Bellwether Imaging Centre",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     688,
+     698
+    ],
+    [
+     699,
+     706
+    ],
+    [
+     707,
+     713
+    ]
+   ],
+   "distinctive": [
+    [
+     688,
+     698
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 726,
+   "end": 742,
+   "text": "Bogdan Zielinski",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     726,
+     732
+    ],
+    [
+     733,
+     742
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 756,
+   "end": 774,
+   "text": "Darnell Washington",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     756,
+     763
+    ],
+    [
+     764,
+     774
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 790,
+   "end": 800,
+   "text": "1968-08-15",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     790,
+     794
+    ],
+    [
+     795,
+     797
+    ],
+    [
+     798,
+     800
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 806,
+   "end": 820,
+   "text": "SYN-IBD-480219",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     806,
+     809
+    ],
+    [
+     810,
+     813
+    ],
+    [
+     814,
+     820
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 840,
+   "end": 854,
+   "text": "SYN-70336 1142",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     840,
+     843
+    ],
+    [
+     844,
+     849
+    ],
+    [
+     850,
+     854
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1074,
+   "end": 1084,
+   "text": "2025-10-09",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000034",
+   "start": 1099,
+   "end": 1126,
+   "text": "Redbrook Community Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1099,
+     1107
+    ],
+    [
+     1108,
+     1117
+    ],
+    [
+     1118,
+     1126
+    ]
+   ],
+   "distinctive": [
+    [
+     1099,
+     1107
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1144,
+   "end": 1159,
+   "text": "Aaron Nicholson",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1144,
+     1149
+    ],
+    [
+     1150,
+     1159
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1173,
+   "end": 1191,
+   "text": "Darnell Washington",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1173,
+     1180
+    ],
+    [
+     1181,
+     1191
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1207,
+   "end": 1217,
+   "text": "1968-08-15",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1207,
+     1211
+    ],
+    [
+     1212,
+     1214
+    ],
+    [
+     1215,
+     1217
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1223,
+   "end": 1237,
+   "text": "SYN-IBD-480219",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1223,
+     1226
+    ],
+    [
+     1227,
+     1230
+    ],
+    [
+     1231,
+     1237
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1257,
+   "end": 1271,
+   "text": "SYN-70336 1142",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1257,
+     1260
+    ],
+    [
+     1261,
+     1266
+    ],
+    [
+     1267,
+     1271
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1477,
+   "end": 1489,
+   "text": "780-555-0173",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1477,
+     1480
+    ],
+    [
+     1481,
+     1484
+    ],
+    [
+     1485,
+     1489
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1504,
+   "end": 1529,
+   "text": "Bellwether Imaging Centre",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1504,
+     1514
+    ],
+    [
+     1515,
+     1522
+    ],
+    [
+     1523,
+     1529
+    ]
+   ],
+   "distinctive": [
+    [
+     1504,
+     1514
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000013",
+   "start": 432,
+   "end": 443,
+   "text": "Colonoscopy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 451,
+   "end": 465,
+   "text": "terminal ileum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 471,
+   "end": 486,
+   "text": "ileocecal valve",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 490,
+   "end": 498,
+   "text": "narrowed",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 566,
+   "end": 572,
+   "text": "ulcers",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 580,
+   "end": 585,
+   "text": "cecum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 590,
+   "end": 608,
+   "text": "cobblestone mucosa",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 616,
+   "end": 631,
+   "text": "ascending colon",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 855,
+   "end": 870,
+   "text": "MR enterography",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 879,
+   "end": 888,
+   "text": "stricture",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 896,
+   "end": 908,
+   "text": "distal ileum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 954,
+   "end": 975,
+   "text": "bowel wall thickening",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 993,
+   "end": 1004,
+   "text": "Montreal B2",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1283,
+   "end": 1299,
+   "text": "balloon dilation",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1307,
+   "end": 1322,
+   "text": "ileal stricture",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 1343,
+   "end": 1358,
+   "text": "ileocecal valve",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1377,
+   "end": 1418,
+   "text": "Simple Endoscopic Score for Crohn disease",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    79,
+    89
+   ],
+   [
+    212,
+    222
+   ],
+   [
+    663,
+    673
+   ],
+   [
+    790,
+    800
+   ],
+   [
+    1074,
+    1084
+   ],
+   [
+    1207,
+    1217
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    79,
+    89
+   ],
+   [
+    663,
+    673
+   ],
+   [
+    1074,
+    1084
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     145,
+     147
+    ],
+    "text": "Dr",
+    "target": [
+     149,
+     164
+    ]
+   },
+   {
+    "word": [
+     166,
+     168
+    ],
+    "text": "MD",
+    "target": [
+     149,
+     164
+    ]
+   },
+   {
+    "word": [
+     722,
+     724
+    ],
+    "text": "Dr",
+    "target": [
+     726,
+     742
+    ]
+   },
+   {
+    "word": [
+     744,
+     746
+    ],
+    "text": "MD",
+    "target": [
+     726,
+     742
+    ]
+   },
+   {
+    "word": [
+     1140,
+     1142
+    ],
+    "text": "Dr",
+    "target": [
+     1144,
+     1159
+    ]
+   },
+   {
+    "word": [
+     1161,
+     1163
+    ],
+    "text": "MD",
+    "target": [
+     1144,
+     1159
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

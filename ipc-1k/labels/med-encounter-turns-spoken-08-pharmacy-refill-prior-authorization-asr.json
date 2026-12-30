@@ -1,0 +1,662 @@
+{
+ "entry": "med-encounter-turns-spoken-08-pharmacy-refill-prior-authorization-asr",
+ "pack": "new-med-encounter-turns-spoken-v2",
+ "file": "files/med-encounter-turns-spoken-08-pharmacy-refill-prior-authorization-asr.txt",
+ "sha256": "1ea8c09223260a2e795d8677ef63b95e428376b97efa1bb2e3d2ea09bc5562e2",
+ "chars": 1113,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 73,
+   "end": 83,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000002",
+   "start": 94,
+   "end": 116,
+   "text": "Cobalt Street Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     94,
+     100
+    ],
+    [
+     101,
+     107
+    ],
+    [
+     108,
+     116
+    ]
+   ],
+   "distinctive": [
+    [
+     94,
+     100
+    ],
+    [
+     101,
+     107
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 125,
+   "end": 137,
+   "text": "Samir Hassan",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     125,
+     130
+    ],
+    [
+     131,
+     137
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 157,
+   "end": 180,
+   "text": "Brightwater Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     157,
+     168
+    ],
+    [
+     169,
+     175
+    ],
+    [
+     176,
+     180
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 213,
+   "end": 235,
+   "text": "Cobalt Street Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     213,
+     219
+    ],
+    [
+     220,
+     226
+    ],
+    [
+     227,
+     235
+    ]
+   ],
+   "distinctive": [
+    [
+     213,
+     219
+    ],
+    [
+     220,
+     226
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 244,
+   "end": 254,
+   "text": "Greg Novak",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     244,
+     248
+    ],
+    [
+     249,
+     254
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 289,
+   "end": 301,
+   "text": "Samir Hassan",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     289,
+     294
+    ],
+    [
+     295,
+     301
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 355,
+   "end": 360,
+   "text": "Samir",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     355,
+     360
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 523,
+   "end": 546,
+   "text": "Brightwater Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     523,
+     534
+    ],
+    [
+     535,
+     541
+    ],
+    [
+     542,
+     546
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 636,
+   "end": 673,
+   "text": "S Y N M nine three zero two six eight",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     636,
+     637
+    ],
+    [
+     638,
+     639
+    ],
+    [
+     640,
+     641
+    ],
+    [
+     642,
+     643
+    ],
+    [
+     644,
+     648
+    ],
+    [
+     649,
+     654
+    ],
+    [
+     655,
+     659
+    ],
+    [
+     660,
+     663
+    ],
+    [
+     664,
+     667
+    ],
+    [
+     668,
+     673
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 724,
+   "end": 760,
+   "text": "S Y N R X nine zero two one four six",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     724,
+     725
+    ],
+    [
+     726,
+     727
+    ],
+    [
+     728,
+     729
+    ],
+    [
+     730,
+     731
+    ],
+    [
+     732,
+     733
+    ],
+    [
+     734,
+     738
+    ],
+    [
+     739,
+     743
+    ],
+    [
+     744,
+     747
+    ],
+    [
+     748,
+     751
+    ],
+    [
+     752,
+     756
+    ],
+    [
+     757,
+     760
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 829,
+   "end": 869,
+   "text": "January thirtieth, nineteen eighty-three",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     829,
+     836
+    ],
+    [
+     837,
+     846
+    ],
+    [
+     848,
+     856
+    ],
+    [
+     857,
+     863
+    ],
+    [
+     864,
+     869
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 889,
+   "end": 937,
+   "text": "six one four, five five five, zero one three six",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     889,
+     892
+    ],
+    [
+     893,
+     896
+    ],
+    [
+     897,
+     901
+    ],
+    [
+     903,
+     907
+    ],
+    [
+     908,
+     912
+    ],
+    [
+     913,
+     917
+    ],
+    [
+     919,
+     923
+    ],
+    [
+     924,
+     927
+    ],
+    [
+     928,
+     933
+    ],
+    [
+     934,
+     937
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 983,
+   "end": 1004,
+   "text": "September seventeenth",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000030",
+   "start": 1054,
+   "end": 1058,
+   "text": "Greg",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1054,
+     1058
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000005",
+   "start": 182,
+   "end": 192,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 270,
+   "end": 276,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 319,
+   "end": 330,
+   "text": "sumatriptan",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 338,
+   "end": 348,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 365,
+   "end": 376,
+   "text": "sumatriptan",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 430,
+   "end": 442,
+   "text": "pantoprazole",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 447,
+   "end": 453,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 511,
+   "end": 521,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 612,
+   "end": 618,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 674,
+   "end": 684,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 761,
+   "end": 771,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 821,
+   "end": 827,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 870,
+   "end": 876,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 938,
+   "end": 948,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1039,
+   "end": 1045,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1059,
+   "end": 1069,
+   "text": "PHARMACIST",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    73,
+    83
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    73,
+    83
+   ],
+   [
+    983,
+    1004
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

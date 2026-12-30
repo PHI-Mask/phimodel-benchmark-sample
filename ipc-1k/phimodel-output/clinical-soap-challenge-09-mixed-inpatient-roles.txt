@@ -1,0 +1,43 @@
+INPATIENT PAIN FOLLOW-UP
+Service: Inpatient medicine
+Encounter date: [2027-01]
+
+IDENTIFICATION
+Patient: [Patient]
+Date of birth: [Age 75–84]
+MRN: [MRN]
+PHN: [PHN]
+Home address: [Address], [City], AB [ZIP]
+Patient phone: [Phone]
+Patient email: [Email]
+Clinician: [Clinician], MD
+Office phone: [Phone]
+Office email: [Email]
+Facility: [Facility]
+Attending: [Clinician]
+Consultant: [Clinician]
+Bedside nurse: [Nurse], RN
+Unit: North Unit
+Room: 4B · Bed: 12
+
+
+SUBJECTIVE
+The patient reports that pain is improving and denies new shortness of breath, weakness, or confusion.
+Symptoms began gradually and have been stable since the last visit. The patient denies new pain, fever, confusion, or change in function. Appetite and sleep are unchanged unless noted above.
+The patient understands the discussion and asks appropriate questions. No additional history was provided by the patient or support person. The patient remains able to manage usual daily activities and has a clear plan for the next visit.
+
+OBJECTIVE
+The patient is alert and engaged. Findings reviewed today include the unit, room, and bed information, stable vital signs, and a normal focused examination.
+Speech is clear, breathing is unlabored, and gait is steady. Vital signs are reviewed in the chart.
+No focal deficit, acute distress, or clinically important change from baseline is observed.
+
+ASSESSMENT
+The patient presents for an inpatient follow-up for improving pain. The patient is clinically stable for continued observation on the unit.
+The history is coherent and the findings support continued outpatient management. No urgent clinical concern is identified today.
+The working impression, treatment choices, and follow-up needs were reviewed with the patient.
+
+PLAN
+Continue with continuing observation, completing the team handoff, and reassessing on the next ward round.
+Use treatment as directed and report adverse effects or a change in symptoms.
+Return for worsening symptoms, chest pain, severe shortness of breath, new confusion, or inability to manage basic needs.
+Follow up with the named service at the arranged interval. The patient agrees with the plan.

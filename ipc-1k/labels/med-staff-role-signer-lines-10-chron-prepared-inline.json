@@ -1,0 +1,325 @@
+{
+ "entry": "med-staff-role-signer-lines-10-chron-prepared-inline",
+ "pack": "med-staff-role-signer-lines-v1",
+ "file": "files/med-staff-role-signer-lines-10-chron-prepared-inline.txt",
+ "sha256": "0281a2cc00c3297df85257b21cbdbd058719c535770b10968a8b2b7cfacabdb4",
+ "chars": 800,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 49,
+   "end": 62,
+   "text": "Marcus Harris",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     49,
+     55
+    ],
+    [
+     56,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 75,
+   "end": 90,
+   "text": "Dolores Pollard",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     75,
+     82
+    ],
+    [
+     83,
+     90
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 95,
+   "end": 118,
+   "text": "Cardinal Row Injury Law",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     95,
+     103
+    ],
+    [
+     104,
+     107
+    ],
+    [
+     108,
+     114
+    ],
+    [
+     115,
+     118
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 120,
+   "end": 130,
+   "text": "03/14/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 132,
+   "end": 144,
+   "text": "Lorna Harris",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     132,
+     137
+    ],
+    [
+     138,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 288,
+   "end": 298,
+   "text": "04/02/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000008",
+   "start": 300,
+   "end": 309,
+   "text": "Ivan Tran",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     300,
+     304
+    ],
+    [
+     305,
+     309
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 380,
+   "end": 390,
+   "text": "06/23/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 532,
+   "end": 536,
+   "text": "July",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 559,
+   "end": 572,
+   "text": "Renata Haddad",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     559,
+     565
+    ],
+    [
+     566,
+     572
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 632,
+   "end": 644,
+   "text": "Kiara Harris",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     632,
+     637
+    ],
+    [
+     638,
+     644
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000006",
+   "start": 146,
+   "end": 150,
+   "text": "PA-C",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 311,
+   "end": 313,
+   "text": "MD",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    120,
+    130
+   ],
+   [
+    288,
+    298
+   ],
+   [
+    380,
+    390
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    120,
+    130
+   ],
+   [
+    288,
+    298
+   ],
+   [
+    380,
+    390
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     146,
+     150
+    ],
+    "text": "PA-C",
+    "target": [
+     132,
+     144
+    ]
+   },
+   {
+    "word": [
+     311,
+     313
+    ],
+    "text": "MD",
+    "target": [
+     300,
+     309
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

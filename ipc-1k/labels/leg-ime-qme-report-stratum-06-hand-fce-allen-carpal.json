@@ -1,0 +1,908 @@
+{
+ "entry": "leg-ime-qme-report-stratum-06-hand-fce-allen-carpal",
+ "pack": "leg-ime-qme-report-stratum-v1",
+ "file": "files/leg-ime-qme-report-stratum-06-hand-fce-allen-carpal.txt",
+ "sha256": "daaaf12d54a00ed02a0a8a9d03fde1c937fae9159953b29754daedada444fa77",
+ "chars": 2137,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 48,
+   "end": 62,
+   "text": "Lorraine Allen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     48,
+     56
+    ],
+    [
+     57,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 80,
+   "end": 96,
+   "text": "November 9, 1962",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     80,
+     88
+    ],
+    [
+     89,
+     90
+    ],
+    [
+     92,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 106,
+   "end": 123,
+   "text": "SYN-DIS-26-731084",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     106,
+     109
+    ],
+    [
+     110,
+     113
+    ],
+    [
+     114,
+     116
+    ],
+    [
+     117,
+     123
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 132,
+   "end": 148,
+   "text": "SYN-POL-27905-03",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     132,
+     135
+    ],
+    [
+     136,
+     139
+    ],
+    [
+     140,
+     145
+    ],
+    [
+     146,
+     148
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 160,
+   "end": 202,
+   "text": "812 Juniper Hollow Road, Garland, TX 75040",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     160,
+     163
+    ],
+    [
+     164,
+     171
+    ],
+    [
+     172,
+     178
+    ],
+    [
+     179,
+     183
+    ],
+    [
+     185,
+     192
+    ],
+    [
+     197,
+     202
+    ]
+   ],
+   "regionParts": [
+    [
+     194,
+     196
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 216,
+   "end": 228,
+   "text": "972-555-0129",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     216,
+     219
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     224,
+     228
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 240,
+   "end": 253,
+   "text": "Tamara Pruitt",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     240,
+     246
+    ],
+    [
+     247,
+     253
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 269,
+   "end": 288,
+   "text": "SYN-LIC-TX-PT-22470",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     269,
+     272
+    ],
+    [
+     273,
+     276
+    ],
+    [
+     277,
+     279
+    ],
+    [
+     280,
+     282
+    ],
+    [
+     283,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 297,
+   "end": 325,
+   "text": "Bayview Work Capacity Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     297,
+     304
+    ],
+    [
+     305,
+     309
+    ],
+    [
+     310,
+     318
+    ],
+    [
+     319,
+     325
+    ]
+   ],
+   "distinctive": [
+    [
+     297,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 328,
+   "end": 370,
+   "text": "4120 Meridian Park Drive, Dallas, TX 75205",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     328,
+     332
+    ],
+    [
+     333,
+     341
+    ],
+    [
+     342,
+     346
+    ],
+    [
+     347,
+     352
+    ],
+    [
+     354,
+     360
+    ],
+    [
+     365,
+     370
+    ]
+   ],
+   "regionParts": [
+    [
+     362,
+     364
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 373,
+   "end": 385,
+   "text": "214-555-0147",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     373,
+     376
+    ],
+    [
+     377,
+     380
+    ],
+    [
+     381,
+     385
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 400,
+   "end": 439,
+   "text": "Crestwater Disability Insurance Company",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     400,
+     410
+    ],
+    [
+     411,
+     421
+    ],
+    [
+     422,
+     431
+    ],
+    [
+     432,
+     439
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 452,
+   "end": 478,
+   "text": "Oakhurst Packaging Company",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     452,
+     460
+    ],
+    [
+     461,
+     470
+    ],
+    [
+     471,
+     478
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 496,
+   "end": 514,
+   "text": "September 15, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000027",
+   "start": 530,
+   "end": 548,
+   "text": "September 28, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000028",
+   "start": 598,
+   "end": 624,
+   "text": "Oakhurst Packaging Company",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     598,
+     606
+    ],
+    [
+     607,
+     616
+    ],
+    [
+     617,
+     624
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 2119,
+   "end": 2132,
+   "text": "Tamara Pruitt",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2119,
+     2125
+    ],
+    [
+     2126,
+     2132
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 38,
+   "end": 46,
+   "text": "Claimant",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 65,
+   "end": 78,
+   "text": "Date of birth",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 99,
+   "end": 104,
+   "text": "Claim",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 124,
+   "end": 130,
+   "text": "Policy",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 151,
+   "end": 158,
+   "text": "Address",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 205,
+   "end": 214,
+   "text": "Telephone",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 229,
+   "end": 238,
+   "text": "Evaluator",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 289,
+   "end": 295,
+   "text": "Clinic",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 386,
+   "end": 398,
+   "text": "Requested by",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 442,
+   "end": 450,
+   "text": "Employer",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 479,
+   "end": 494,
+   "text": "Evaluation date",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 517,
+   "end": 528,
+   "text": "Report date",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 969,
+   "end": 979,
+   "text": "Allen test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 1035,
+   "end": 1046,
+   "text": "Phalen test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1055,
+   "end": 1065,
+   "text": "Tinel sign",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1156,
+   "end": 1161,
+   "text": "42 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 1163,
+   "end": 1168,
+   "text": "50 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1170,
+   "end": 1175,
+   "text": "53 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 1177,
+   "end": 1182,
+   "text": "48 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1187,
+   "end": 1192,
+   "text": "39 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1211,
+   "end": 1216,
+   "text": "58 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1218,
+   "end": 1223,
+   "text": "66 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1225,
+   "end": 1230,
+   "text": "71 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1232,
+   "end": 1237,
+   "text": "63 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1242,
+   "end": 1247,
+   "text": "49 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 1357,
+   "end": 1362,
+   "text": "14 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1380,
+   "end": 1385,
+   "text": "16 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 1417,
+   "end": 1421,
+   "text": "6 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 1440,
+   "end": 1458,
+   "text": "nine hole peg test",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 1464,
+   "end": 1474,
+   "text": "24 seconds",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 1496,
+   "end": 1506,
+   "text": "19 seconds",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 1556,
+   "end": 1561,
+   "text": "18 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1645,
+   "end": 1650,
+   "text": "12 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 1692,
+   "end": 1720,
+   "text": "light work, 20 lb occasional",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 1726,
+   "end": 1740,
+   "text": "10 lb frequent",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 1767,
+   "end": 1771,
+   "text": "52.3",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000053",
+   "start": 1824,
+   "end": 1830,
+   "text": "G56.01",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000054",
+   "start": 1860,
+   "end": 1867,
+   "text": "M79.641",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000055",
+   "start": 1884,
+   "end": 1900,
+   "text": "duloxetine 30 mg",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000056",
+   "start": 1933,
+   "end": 1938,
+   "text": "97750",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    80,
+    96
+   ],
+   [
+    496,
+    514
+   ],
+   [
+    530,
+    548
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    496,
+    514
+   ],
+   [
+    530,
+    548
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

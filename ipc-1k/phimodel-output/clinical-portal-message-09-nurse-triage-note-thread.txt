@@ -1,0 +1,39 @@
+Patient: [Patient]    DOB: [Age 18–45]    MRN: [MRN]
+Pool:	LFH RN TRIAGE POOL	Priority:	High priority	Status:	Awaiting callback
+Patient Message
+From: [Patient] <[Email]>
+Received: [2026-09] 6:47 AM
+Subject: blood when I go to the bathroom - [Patient]
+
+Hi,
+
+For the last three days, since [2026-09], I have seen blood in my stool, bright red, on the paper and in the water. No pain except some burning. I have been constipated since I started the iron pills on [2026], and I have been straining a lot. I feel a little lightheaded when I stand up fast, but that has been going on since the summer. I am [Age 18–45] and my dad had colon polyps in his [AGE], which is partly why I am worried. I have not had any belly pain, fever or vomiting, and I can eat normally.
+
+Is this an emergency? I can't really leave work today unless I have to. Call me at [Phone], I have my phone on me all day.
+
+Thanks,
+[Patient]
+
+Telephone Encounter - Nurse Triage Note
+[Nurse], RN	[2026-09] 8:05 AM
+Reason for call: rectal bleeding for 3 days.
+S: Pt reports bright red blood with bowel movements since [2026-09], small amount, no clots. Constipation since starting ferrous sulfate 325 mg on [2026]. Mild lightheadedness on standing. Denies black stools, abdominal pain, fever or vomiting. No anticoagulants. Last CBC [2026-08]: hemoglobin 10.9.
+O: Speaking in full sentences. Heart rate on his watch 96.
+A: Rectal bleeding with lightheadedness and known iron deficiency anemia. Protocol: Rectal Bleeding (adult); disposition: see today.
+P: Pt advised to go to the [Facility] emergency department today rather than wait for a clinic slot. Pt agrees; his wife will drive. ED charge nurse notified on the transfer line [Phone].
+Dx: K62.5 hemorrhage of anus and rectum; D50.9 anemia, iron deficiency
+Status: Routed
+
+Pool reassignment	[2026-09] 8:21 AM	[Nurse], RN
+From LFH RN TRIAGE POOL to Dr. [Clinician]'s LFH PCP FOLLOW-UP POOL
+Note to Dr. [Clinician]: pt sent to [Facility] for bright red rectal bleeding on iron. Please review for f/u after the ED visit and consider a colonoscopy referral.
+
+Reply sent to patient	[2026-09] 8:24 AM
+Hi [Patient], as we discussed on the phone, please go to the [Facility] emergency department today. Bring your iron pills and a list of your other medicines. After the visit, Dr. [Clinician] would like to see you within a week, and we will call you to book it. If the bleeding gets heavier or you faint, call 911. If you cannot get a ride today, call us back and we will help you find one.
+We have your cell as [Phone] for the follow-up call.
+[Nurse] RN
+[Facility] | LFH RN TRIAGE POOL | [Phone]
+
+Provider Note	Dr. [Clinician]	[2026-09] 5:10 PM
+Reviewed the [Facility] ED note: internal hemorrhoids on exam, hemoglobin stable at 10.7, discharged home. Change iron to every other day and add docusate 100 mg twice daily. Colonoscopy referral placed given anemia and age. Follow-up visit [2026-09].
+Status: Resolved

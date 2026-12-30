@@ -1,0 +1,155 @@
+Merged chart export, 12 documents
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Customer             Ship to
+Bram Okonkwo-Lisle   Oakhollow Family Clinic
+3350 Hollis Terrace  54 Linden Court
+Marlowe, MN 55401    Kerrigan, ON  P3E 4S2
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+[page 2]
+
+PSYCHIATRIC EXAM BANNER
+Page 72 of 75, Bates 406527
+Benefits line: (404) 555-0137
+Ironwood Hollow Veterans Service Office
+Phone: (404) 555-0135
+Fax: (404) 555-0170
+Station 501. Review type: survivor benefits
+
+[page 3]
+
+HARROWGATE COMMUNITY PATHOLOGY GROUP
+Urine Culture and Susceptibility, Final Report
+Patient: Priya Kowalski
+Date of birth: 1988-06-04
+Health card: SYN-6139 774 052 QA
+Medical record number: SYN-MRN-8024671
+Accession: SYN-MB26-220948
+Ordering provider: Dr. Gregory Vance, MD
+Pathologist: Dr. Beatrice Wong, MD
+Collected: 2026-06-15 12:10
+Received: 2026-06-15 14:25
+Preliminary report: 2026-06-16 09:00
+Final report: 2026-06-17 16:05
+
+Specimen: midstream urine, clean catch
+Organism: Enterococcus faecalis, colony count 4 x10^8 CFU/L
+
+Susceptibility
+Antibiotic      Interpretation
+Ampicillin      S
+Penicillin      S
+Nitrofurantoin  S
+Vancomycin      S
+Linezolid       S
+Tetracycline    R
+
+PAGE 2 OF 2
+Patient: Priya Kowalski
+Date of birth: 1988-06-04
+Medical record number: SYN-MRN-8024671
+Accession: SYN-MB26-220948
+
+Comments: Cephalosporins and trimethoprim-sulfamethoxazole are not reported for this organism.
+Approved by: Dr. Beatrice Wong, MD
+HARROWGATE COMMUNITY PATHOLOGY GROUP
+Telephone (416) 555-0181, fax (416) 555-0182
+
+[page 4]
+
+PAYSLIP | Verdun Plastiques Ltée | 4410, rue Ontario Est, Montréal (Québec) H1V 1K4
+Pay date 2026-02-06 | Period 2026-01-18 to 2026-01-31
+Employee Teodor Brennan | Employee No. SYN-EMP-16039
+Payroll contact Kwame Haddad | Pay frequency biweekly | Province of employment Quebec
+Earnings | Current | YTD
+REG Regular salary | $2,310.00 | $6,930.00
+QPP | $139.22 | $417.66
+QPIP | $11.41 | $34.23
+EI premiums | $30.26 | $90.78
+Federal income tax | $355.74 | $1,067.22
+Quebec income tax | $207.90 | $623.70
+Total deductions | $744.53 | $2,233.59
+Net pay | $1,565.47 | $4,696.41
+Payroll note: QPP and QPIP apply to employees who live in the province, and the two income tax lines are printed separately.
+
+[page 5]
+
+Larkspur Ridge Regional Hospital - Inpatient Discharge Abstract
+Patient: Oliver Yamamoto
+MRN: SYN-EDT-67514
+Health card: SYN-4222 278 274 GE
+DOB: 15-Jul-1983
+Admitted: 2026-04-23 12:42
+Discharged: 2026-04-25  |  Length of stay: 2 days
+Attending: Dr. Julia Medina, MD  |  Age at admission: 42 years
+Principal diagnosis: right inguinal hernia
+Procedure: open inguinal hernia repair
+Prior admission: 2020
+
+[page 6]
+
+Health professional’s progress report (Form 26)
+Worker's name: Merrin Galtmere
+Claim number:
+Date of birth: 1976-11-08
+Chart number: GT-713509
+Work restrictions: Repetitive gripping
+
+[page 7]
+
+HOME VISIT NOTE
+Seen at home on a cold morning.
+
+The tenant with poor balance aged 93 answered the door.
+Her neighbour, who has a stubborn cough, aged 91, came across to help.
+The warden reports that a lodger with shingles, aged, 96, sleeps downstairs.
+Diagnosed with gout aged 97 and started on tablets.
+The dressing was changed; the wound aged 3 days looks clean.
+
+[page 8]
+
+For refunds, write to refunds@harbourline-tools.example.invalid and say which order it is.
+Claims go to claims@harbourline-tools.example.invalid instead.
+
+[page 9]
+
+Stonebridge Care Center, Aspen Unit census board
+Age	Name
+29	Kiel Short
+46	Ransher Anthony
+63	Abeeha Horn
+Empty beds are left off this sheet.
+
+[page 10]
+
+CONSULTATION AND DISCHARGE NOTE
+
+PATIENT NAME: Delroy Cumberpatch
+MEDICAL RECORD NUMBER: 1183064
+REFERRING PHYSICIAN: DR. ADAEZE NWOKORIE
+
+IMPRESSION: Unstable angina, treated with one stent. Discharged on ticagrelor and aspirin.
+
+[page 11]
+
+Client: Aurelie Marchetti
+Mailing address: Unit 85, 11592 Portage Avenue
+Brandon, MB
+Second-degree AV block noted on the tracing.
+
+[page 12]
+
+Alder Vale Orthopedic Associates, Patient list
+| Record No. | Patient | DOB |
+| SYN-PLR-54435790 | David WANG, Wei (interpreter needed) | 04/08/1951 |
+Visit type: Annual review

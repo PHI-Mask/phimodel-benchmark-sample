@@ -1,0 +1,118 @@
+Merged chart export, 12 documents
+
+PAGE 1 / 12
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to
+--- | ---
+[Facility] | [Employee]
+[Address]
+[City], AB [ZIP]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+PAGE 2 / 12
+
+[Facility]   [Address], [City], MA [ZIP]
+Tel. [Phone]  Fax [Fax]   Clinic fax: [Fax]
+Re: Referral letter for [Person]   Please keep the attached results in the chart and send a copy to the referring office.
+
+PAGE 3 / 12
+
+Provider statement for leave (form LC-7)
+Employee: [Clinician]
+Employee ID: [Employee ID]
+Employer: [Organization]
+Section 1, health care provider: [Clinician], MD
+Practice: [Facility], [Address], [City], CA [ZIP]
+Office phone: [Phone]
+Condition: lumbar disc herniation, ICD-10-CM M51.16.
+Condition began on [2026]. The employee cannot perform the essential functions of the job. The leave is continuous, with a probable duration of about 12 weeks from the first day of absence. Physical therapy is scheduled twice weekly for the same period, and the employee has a lifting restriction of 10 pounds. The request follows 29 CFR 825.306 and is completed on [2026] in the office of the provider.
+
+PAGE 4 / 12
+
+Deposition subpoena production notice
+Yarnwell Claims Service asks that calls go through the front desk first.
+The plaintiff, [Person], can be reached at Telefon [Phone] during business hours.
+
+PAGE 5 / 12
+
+INTAKE FORM
+[Facility]
+Visit type: Follow-up
+Joint visit
+Partner A: [Person]
+Partner B: [Person]
+Return to clinic if symptoms continue beyond one week.
+
+PAGE 6 / 12
+
+Discharge note
+Patient: [Employee]
+DOB: [Age 46–64]
+
+[Employee] did well after the thyroidectomy. Voice normal, calcium stable. Started on levothyroxine. Drain removed on [March].
+Dr [Clinician] will see her in clinic in six weeks.
+
+PAGE 7 / 12
+
+Narrative: [Person] was admitted for two nights on the ward. Physiotherapy was arranged in [Place], Wisconsin before discharge.
+Countersigned by [Person], clinic nurse.
+
+PAGE 8 / 12
+
+PERSONNEL FILE NOTICE
+Coldwater Freight Services
+Phone: [Phone]
+Re: [Employee]
+SSN (last 4): [Gov ID]
+This notice confirms the employment dates on file and the current pay schedule for the employee named above.
+Employment status: hourly, full time
+
+PAGE 9 / 12
+
+MRI summary
+Patient: [Employee]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [N2L]
+Findings at L3 to L4: small central protrusion.
+Findings at C6 to C7: uncovertebral hypertrophy.
+Exam note: L4 to L5 facet arthropathy.
+
+PAGE 10 / 12
+
+JOB 0986
+To: [Employee]
+Fax: [Fax]
+From: [Facility]
+Fax: [Fax]
+Email: [Email]
+Status: sent, 4 pages
+Re: Immunization record for [Employee], MRN [MRN]
+The dose history below was current on [2026-08]. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+PAGE 11 / 12
+
+Progress note, [2024-06]
+Patient: [Employee]
+The patient returned to [Address] after the transfer.
+Followup in clinic in two weeks; he is at home in bed most days.
+
+PAGE 12 / 12
+
+From: Dr [Clinician]
+To: Dr [Clinician]
+Re: [Employee], 71M, MRN [MRN]
+
+Thanks for seeing him on short notice. Dr [Clinician] can be reached at [Phone] and her office email is [Email]. [Employee]'s mobile is [Phone] if the ward needs to move his appointment. His AF history and the latest echo are attached.
+
+Regards,
+Dr [Clinician]

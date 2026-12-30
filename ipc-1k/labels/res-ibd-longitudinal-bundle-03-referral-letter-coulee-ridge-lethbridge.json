@@ -1,0 +1,1090 @@
+{
+ "entry": "res-ibd-longitudinal-bundle-03-referral-letter-coulee-ridge-lethbridge",
+ "pack": "res-ibd-longitudinal-bundle-v1",
+ "file": "files/res-ibd-longitudinal-bundle-03-referral-letter-coulee-ridge-lethbridge.txt",
+ "sha256": "5656b401c8a1ba2e99898721efc599044f548a68aeb051f68c009323729e9697",
+ "chars": 1811,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 82,
+   "end": 92,
+   "text": "2023-05-16",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000002",
+   "start": 99,
+   "end": 127,
+   "text": "Coulee Ridge Family Practice",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     99,
+     105
+    ],
+    [
+     106,
+     111
+    ],
+    [
+     112,
+     118
+    ],
+    [
+     119,
+     127
+    ]
+   ],
+   "distinctive": [
+    [
+     99,
+     105
+    ],
+    [
+     106,
+     111
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 139,
+   "end": 151,
+   "text": "403-555-0178",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     139,
+     142
+    ],
+    [
+     143,
+     146
+    ],
+    [
+     147,
+     151
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 160,
+   "end": 176,
+   "text": "Patricia Stewart",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     160,
+     168
+    ],
+    [
+     169,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 182,
+   "end": 206,
+   "text": "Bluffview Digestive Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     182,
+     191
+    ],
+    [
+     192,
+     201
+    ],
+    [
+     202,
+     206
+    ]
+   ],
+   "distinctive": [
+    [
+     182,
+     191
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 218,
+   "end": 230,
+   "text": "403-555-0121",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     218,
+     221
+    ],
+    [
+     222,
+     225
+    ],
+    [
+     226,
+     230
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 305,
+   "end": 312,
+   "text": "Stewart",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     305,
+     312
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 437,
+   "end": 447,
+   "text": "Lethbridge",
+   "cls": "place",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     437,
+     447
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 471,
+   "end": 474,
+   "text": "T1J",
+   "cls": "postal-code",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     471,
+     474
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 505,
+   "end": 521,
+   "text": "Brandon Sandoval",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     505,
+     512
+    ],
+    [
+     513,
+     521
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 537,
+   "end": 547,
+   "text": "1994-11-30",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     537,
+     541
+    ],
+    [
+     542,
+     544
+    ],
+    [
+     545,
+     547
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 553,
+   "end": 567,
+   "text": "SYN-IBD-730418",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     553,
+     556
+    ],
+    [
+     557,
+     560
+    ],
+    [
+     561,
+     567
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 587,
+   "end": 601,
+   "text": "SYN-61274 3095",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     587,
+     590
+    ],
+    [
+     591,
+     596
+    ],
+    [
+     597,
+     601
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 657,
+   "end": 669,
+   "text": "403-555-0172",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     657,
+     660
+    ],
+    [
+     661,
+     664
+    ],
+    [
+     665,
+     669
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 677,
+   "end": 709,
+   "text": "brandon.sandoval@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     677,
+     684
+    ],
+    [
+     685,
+     693
+    ],
+    [
+     694,
+     697
+    ],
+    [
+     698,
+     705
+    ],
+    [
+     706,
+     709
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 874,
+   "end": 884,
+   "text": "2014-08-19",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 922,
+   "end": 932,
+   "text": "2024-10-02",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 953,
+   "end": 969,
+   "text": "Monique Bouchard",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     953,
+     960
+    ],
+    [
+     961,
+     969
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 976,
+   "end": 1000,
+   "text": "Bluffview Digestive Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     976,
+     985
+    ],
+    [
+     986,
+     995
+    ],
+    [
+     996,
+     1000
+    ]
+   ],
+   "distinctive": [
+    [
+     976,
+     985
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1010,
+   "end": 1026,
+   "text": "Brandon Sandoval",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1010,
+     1017
+    ],
+    [
+     1018,
+     1026
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1042,
+   "end": 1052,
+   "text": "1994-11-30",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1042,
+     1046
+    ],
+    [
+     1047,
+     1049
+    ],
+    [
+     1050,
+     1052
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1058,
+   "end": 1072,
+   "text": "SYN-IBD-730418",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1058,
+     1061
+    ],
+    [
+     1062,
+     1065
+    ],
+    [
+     1066,
+     1072
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1092,
+   "end": 1106,
+   "text": "SYN-61274 3095",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1092,
+     1095
+    ],
+    [
+     1096,
+     1101
+    ],
+    [
+     1102,
+     1106
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1352,
+   "end": 1362,
+   "text": "2026-03-27",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 1369,
+   "end": 1393,
+   "text": "Bluffview Digestive Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1369,
+     1378
+    ],
+    [
+     1379,
+     1388
+    ],
+    [
+     1389,
+     1393
+    ]
+   ],
+   "distinctive": [
+    [
+     1369,
+     1378
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1403,
+   "end": 1431,
+   "text": "Coulee Ridge Family Practice",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1403,
+     1409
+    ],
+    [
+     1410,
+     1415
+    ],
+    [
+     1416,
+     1422
+    ],
+    [
+     1423,
+     1431
+    ]
+   ],
+   "distinctive": [
+    [
+     1403,
+     1409
+    ],
+    [
+     1410,
+     1415
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1441,
+   "end": 1457,
+   "text": "Brandon Sandoval",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1441,
+     1448
+    ],
+    [
+     1449,
+     1457
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1473,
+   "end": 1483,
+   "text": "1994-11-30",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1473,
+     1477
+    ],
+    [
+     1478,
+     1480
+    ],
+    [
+     1481,
+     1483
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1489,
+   "end": 1503,
+   "text": "SYN-IBD-730418",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1489,
+     1492
+    ],
+    [
+     1493,
+     1496
+    ],
+    [
+     1497,
+     1503
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1523,
+   "end": 1537,
+   "text": "SYN-61274 3095",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1523,
+     1526
+    ],
+    [
+     1527,
+     1532
+    ],
+    [
+     1533,
+     1537
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1763,
+   "end": 1779,
+   "text": "Patricia Stewart",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1763,
+     1771
+    ],
+    [
+     1772,
+     1779
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1785,
+   "end": 1809,
+   "text": "Bluffview Digestive Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1785,
+     1794
+    ],
+    [
+     1795,
+     1804
+    ],
+    [
+     1805,
+     1809
+    ]
+   ],
+   "distinctive": [
+    [
+     1785,
+     1794
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000008",
+   "start": 375,
+   "end": 388,
+   "text": "Crohn disease",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 730,
+   "end": 740,
+   "text": "budesonide",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 741,
+   "end": 783,
+   "text": "9 mg by mouth each morning for eight weeks",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 812,
+   "end": 829,
+   "text": "Montreal A2 L1 B2",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 1199,
+   "end": 1217,
+   "text": "Fecal calprotectin",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1231,
+   "end": 1235,
+   "text": "ug/g",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 1240,
+   "end": 1250,
+   "text": "adalimumab",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1268,
+   "end": 1321,
+   "text": "160 mg subcutaneously on week 0, then 80 mg on week 2",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1553,
+   "end": 1563,
+   "text": "adalimumab",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1564,
+   "end": 1600,
+   "text": "40 mg subcutaneously every two weeks",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1630,
+   "end": 1648,
+   "text": "C-reactive protein",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    82,
+    92
+   ],
+   [
+    537,
+    547
+   ],
+   [
+    874,
+    884
+   ],
+   [
+    922,
+    932
+   ],
+   [
+    1042,
+    1052
+   ],
+   [
+    1352,
+    1362
+   ],
+   [
+    1473,
+    1483
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    82,
+    92
+   ],
+   [
+    874,
+    884
+   ],
+   [
+    922,
+    932
+   ],
+   [
+    1352,
+    1362
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     156,
+     158
+    ],
+    "text": "Dr",
+    "target": [
+     160,
+     176
+    ]
+   },
+   {
+    "word": [
+     178,
+     180
+    ],
+    "text": "MD",
+    "target": [
+     160,
+     176
+    ]
+   },
+   {
+    "word": [
+     301,
+     303
+    ],
+    "text": "Dr",
+    "target": [
+     305,
+     312
+    ]
+   },
+   {
+    "word": [
+     971,
+     974
+    ],
+    "text": "MSW",
+    "target": [
+     953,
+     969
+    ]
+   },
+   {
+    "word": [
+     1759,
+     1761
+    ],
+    "text": "Dr",
+    "target": [
+     1763,
+     1779
+    ]
+   },
+   {
+    "word": [
+     1781,
+     1783
+    ],
+    "text": "MD",
+    "target": [
+     1763,
+     1779
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

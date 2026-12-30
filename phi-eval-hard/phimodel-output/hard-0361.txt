@@ -1,0 +1,149 @@
+Scanned packet, 13 pages, text layer
+
+PAGE 1 / 13
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to
+--- | ---
+Quillfeather Supply Inc. | [Employee]
+[Address]
+[City], BC [ZIP] | [Address]
+ | [Email]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 13
+
+[Facility]
+OCCUPATIONAL HEALTH SOAP NOTE
+Clinic address: [Address], [City], AB [ZIP]
+Clinic phone: [Phone]
+Patient: [Employee]
+DOB: [Age 18–45]
+Alberta health no.: [PHN]
+Chart: [MRN]
+Employee no.: [Employee ID]
+Employer: [Organization]
+Visit: [2026-06] 08:40
+Seen by: [Nurse], RN
+
+S: c/o low back pain since lifting a 25 kg drum at work on [2026-05]. Pain right greater than left, 6/10 at worst, worse with bending and with sitting over 30 minutes. Denies numbness, tingling, bowel or bladder change. Taking ibuprofen PRN with partial relief.
+O: NAD, walks without an aid.
+MSK: Lumbar ROM: flexion 50 deg with pain at end range, extension 15 deg. SLR negative both sides. Paraspinal tenderness at L4-L5 on the right. Strength 5/5 in both lower limbs, reflexes symmetric.
+A: lumbar strain, acute and mechanical, work-related. No red flags on screening.
+P: Reviewed with Dr. [Clinician]. Physiotherapy six visits. Continue ibuprofen TID with food for 7 days. Restriction for the millwright role: no lifting over 10 kg and no repetitive bending. Recheck on [2026-06].
+Chart copy: [Employee], [MRN].
+
+PAGE 3 / 13
+
+CONSENT TO REMOTE MONITORING
+
+I, [Person], agree to the home monitoring plan.
+
+Your biometric identifier, [ID], unlocks the home unit. The clinic also holds a biometric identifier of [ID] from an earlier visit. The biometric identifier for this patient is [ID].
+
+Readings are sent from the device with identifier [ID]. The device identifier [ID] belongs to the spare unit I keep at home.
+
+The biometric identifier format follows ISO-24745. The device identifier is printed on the back of the unit.
+
+Signed on [2032-09].
+
+PAGE 4 / 13
+
+Progress note, [2025-05]
+Patient: [Employee]
+The patient moved out to [Place] last spring.
+West Nile virus serology negative.
+
+PAGE 5 / 13
+
+[Facility] - Inpatient Discharge Abstract
+Patient: [Employee]
+MRN: [MRN]
+DOB: [Age 46–64]  |  Admitted: [2026-04] 09:45
+Discharged: [2026-04]  |  Length of stay: 5 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 59 years
+Principal diagnosis: right renal mass
+Procedure: partial nephrectomy
+Prior admission: 2020
+
+PAGE 6 / 13
+
+Intake form, section B
+Field 1. Participant: [Person]
+Field 2. Visit date: [2024-04]
+Field 3. City: [Place]
+Field 4. Postal code: [M5V]
+Field 5. Guardian: [Person]
+
+PAGE 7 / 13
+
+Examiner certification, part three
+Veteran: [Employee]
+Patient ID: [Health ID]   ICD-10-CM M25.561 pain in right knee
+Examiner: [Clinician], LCSW
+Examination date: [2026-05]
+Facility: [Facility]
+
+PAGE 8 / 13
+
+[Facility], Patient roster
+MRN   Full name   Birth date
+[MRN]   [Person]   [2008-03]
+Reason: Wound assessment
+
+PAGE 9 / 13
+
+NOTICE OF RECEIPT
+Date: [2025-08]
+RE: [Person], SSN [SSN]
+Page 84 of 88, Bates 410858
+Larkmoor Commons Veterans Service Office
+Phone: [Phone]
+Station 714. Program: increase request
+
+PAGE 10 / 13
+
+Portal message from [Person] ([Email]), DOB [DOB].
+Account #: [Account]
+Assessment: Blood sugar is improving since the last visit.
+Notes: Patient asked about diet changes, dietitian referral placed.
+Follow-up: HbA1c
+Repeat in three months, fasting if possible.
+
+PAGE 11 / 13
+
+DISCHARGE SUMMARY
+Patient: [Employee]   MRN [MRN]
+DOB [Age 46–64]
+Discharge medications:
+  Ramipril 5 mg once daily
+  Atorvastatin 40 mg at night
+  Apixaban 5 mg twice daily
+Review in 6 weeks. Seen in clinic 3 days ago.
+
+PAGE 12 / 13
+
+Waitlist extract
+Unit: Quarry Bend Respiratory Hall
+| Date of birth | Bed | Record no. | Name |
+| --- | --- | --- | --- |
+| [Age 46–64] | Rm 373-B | [MRN] | [Employee]   |
+|            |          |                 | [Employee] |
+Page 3 of 7
+
+PAGE 13 / 13
+
+LETTER OF EMPLOYMENT CONFIRMATION
+Harrow Vale Logistics Group
+Phone: [Phone]
+Re: [Person]
+SSN: [Gov ID]
+We confirm that the employee named above works the schedule listed on the payroll register.
+Employment status: seasonal, part time

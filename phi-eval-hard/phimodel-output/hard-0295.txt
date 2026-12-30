@@ -1,0 +1,131 @@
+Scanned packet, 11 pages, text layer
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+[Patient]                 Quillfeather Supply Inc.
+[Address]           [Address]
+[City], ON [ZIP]            [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Cedar Valley Fax Relay TRANSMISSION REPORT
+Sent [2026-08] at 13:28
+To [Phone]  Pages 2  Result OK
+Re: Lab report for [Patient], MRN [MRN]
+Please confirm the fax reached [Patient]. The sending office is [Facility].
+Phone: [Phone]
+
+[page 3]
+
+HOME HEALTH START OF CARE ASSESSMENT
+Agency: [Facility]
+Agency address: [Address], [City], FL [ZIP]
+Agency telephone: [Phone]
+Patient: [Patient]
+DOB: [Age 85+]
+Age: [Age 85+]
+MRN: [MRN]
+Home address: [Address], [City], FL [ZIP]
+Home phone: [Phone]
+Start of care date: [2026]
+Visit time: 09:40
+Living situation: lives alone in a two-bedroom condominium with one step at the front door and a stair railing on one side only. The unit is upstairs, so the walker stays in the entry closet between visits.
+Emergency contact: [Relative] (daughter), [Phone]. The daughter calls each evening and is not present for daytime visits.
+Homebound status: leaves home only for medical visits and needs a walker plus another person's help on steps. Heart failure, unspecified (I50.9) is the primary diagnosis.
+Medications: furosemide 40 mg by mouth each morning.
+Physician: Dr. [Clinician], [Facility]
+Office telephone: [Phone]
+Assessed by: [Nurse], RN. Initials on the log: [Nurse].
+Access: the side gate is latched; the agency keeps the entry instructions on file.
+Signed: [2026]
+
+[page 4]
+
+Stonebridge Parkview Trust Company
+[Address], [City] MB [ZIP]
+Trust office contact: Tel. [Phone]
+Re: Distribution to beneficiary [Patient]
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.
+Page 1 of 1 | Stonebridge Parkview Trust Company
+
+[page 5]
+
+Services agreement notice of change
+Kestrin Litigation Group
+[Person]
+Plaintiff
+Teléfono [Phone]
+Correo [Email]
+Send replies to this office and quote the matter name.
+
+[page 6]
+
+STUDENT RECORD FORM
+Student: [Patient] | ID: [ID]
+Return this page to the registrar before classes begin; questions go to the school office.
+
+[page 7]
+
+CLAIM RECEIPT HEADER
+Elkhorn Bend Claims Processing Center
+Phone: [Phone]
+Name: [Patient]
+Date of birth: [Age 65–74]   SSN: [SSN]
+Page 69 of 70, Bates 403965
+Station 265. Claim type: compensation
+
+[page 8]
+
+Text backup export. Thread with [Person] (Brightwater Dunn LLP)
+Backed up [2026-09] at 18:05 for [Person]
+Date | Time | Direction | Contact | Message
+[2026-09] | 07:58:02 | IN | [Person] | [Person], the other side sent the records request. Call the office before noon.
+[2026-09] | 08:03:40 | OUT | me | [replying to: [Person], the other side sent the records request.] Will call from my car. Is the deposition still on for [2026-10]?
+[2026-09] | 08:10:12 | IN | [Person] | Yes, [2026-10] at 10:00 AM in our conference room. Bring the lease and the text log you showed me.
+[2026-09] | 08:12:55 | OUT | me | Okay. My number is [Phone] if the office needs me.
+[2026-09] | 08:20:09 | IN | Brightwater Dunn LLP | Please use the firm line, [Phone], for scheduling. Office hours are 8:30 to 5:00.
+[2026-09] | 16:41:33 | OUT | me | Found the old lease. Sending the photo tonight. My email is [Email].
+[2026-09] | 16:45:06 | IN | [Person] | Good. Do not send anything to the other side without asking me first. :warning:
+[2026-09] | 09:12:18 | IN | [Person] | Put the email in the file, not in a text. We keep texts to scheduling.
+[2026-09] | 09:20:44 | OUT | me | Okay. Thanks, [Person].
+[2026-09] | 09:25:03 | IN | Brightwater Dunn LLP | Reminder: the other side's answer to the records request is due [2026-09].
+[2026-09] | 09:31:50 | OUT | me | Received. Who handles the lease questions at the firm?
+[2026-09] | 09:36:20 | IN | [Person] | The managing attorney handles the lease questions, and that is me. Send them to the firm line.
+Messages are stored on this device only.
+
+[page 9]
+
+[Facility] - Inpatient Discharge Abstract
+MRN: [MRN]
+DOB: [Age 75–84]  |  Admitted: [2026-08] 17:41
+Discharged: [2026-08]  |  Length of stay: 7 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 82 years
+Principal diagnosis: right renal mass
+Procedure: partial nephrectomy
+Prior admission: 2019
+
+[page 10]
+
+Referral acknowledgement
+We have received the request for [Person]. The knee assessment is booked for the second week.
+Notes from [Person], the spouse of the patient, are attached.
+
+[page 11]
+
+Dental referral header
+Patient name:   [Patient]
+                [Patient]
+Visit date:     [2026-09]
+Date of birth:  [DOB]
+Unit:           Rm 831-D
+Page 1 of 9

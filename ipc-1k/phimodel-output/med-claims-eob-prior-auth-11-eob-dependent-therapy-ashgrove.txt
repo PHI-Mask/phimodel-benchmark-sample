@@ -1,0 +1,27 @@
+EXPLANATION OF BENEFITS
+Plan:
+  Ashgrove Commercial Health
+Plan phone:
+  [Phone]
+Member:
+  [Member]
+Member ID:
+  [Health ID]
+Claim number:
+  [ID]
+Statement date:
+  [2026-09]
+
+Subscriber: [Person] (parent)
+Subscriber address: [Address], [City], TN [ZIP]
+Subscriber phone: [Phone]
+Member address: same as subscriber
+Provider: [Facility], phone [Phone]
+Rendering clinician: [Clinician], NPI [NPI]
+Date of service: [2026-09]
+
+Service 97530 therapeutic activities: billed $136.00, allowed $88.40, plan paid $70.72, coinsurance $17.68
+Service 97110 therapeutic exercise: billed $124.00, allowed $80.60, plan paid $64.48, coinsurance $16.12
+
+Totals: billed $260.00, allowed $169.00, plan paid $135.20, coinsurance $33.80.
+Coinsurance is 20 percent of the allowed amount. The annual deductible of $1,500.00 was met earlier this year, so no deductible is applied to these lines. Questions about this statement go to the provider's billing office.

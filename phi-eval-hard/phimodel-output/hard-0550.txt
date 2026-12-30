@@ -1,0 +1,164 @@
+Merged chart export, 13 documents
+
+----- Page 1 of 13 -----
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                      Ship to
+Saltmarsh Logistics Company  [Patient]
+[Address]             [Address]
+[City], OH [ZIP]           [Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+----- Page 2 of 13 -----
+
+Orthopedic Referral Unit
+[Facility]
+[Address], [City], AR [ZIP]
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026-07]
+[Patient]
+[Age 65–74]
+[Address]
+[City], AR [ZIP]
+Reason for referral: numbness in two fingers of the right hand at night
+Page 3 of 12
+
+----- Page 3 of 13 -----
+
+Clinic note, [2026-12].
+[Patient], born on [Age 46–64], attended for a diabetic foot review. [Patient], medical record number [MRN], has type 2 diabetes managed with metformin. Neuropathy is mild. [Patient] reports no new ulcers and will return in three months.
+
+----- Page 4 of 13 -----
+
+Physiotherapy intake note
+Patient name is [Patient], seen today for a left shoulder review.
+DOB: [Age 65–74]
+Reviewed with Dr. [Clinician]. Physiotherapy six visits.
+
+----- Page 5 of 13 -----
+
+EXAM INTAKE BANNER
+Veteran: [Patient] (SSN [SSN])
+Benefits line: [Phone]
+Dalton Vale Veterans Service Office
+Phone: [Phone]
+Fax: [Fax]
+Station 146. Program: pension
+
+----- Page 6 of 13 -----
+
+ELOPEMENT AND MISSING RESIDENT REPORT
+Facility: [Facility]
+Facility telephone: [Phone]
+Resident: [Person]
+DOB: [Age 75–84]
+Age: [Age 75–84]
+MRN: [MRN]
+Home address before admission: [Address], [City], MO [ZIP]
+Date of incident: [2026-09]
+Left the unit at 02:40 through the side exit. Located at 02:55 in the parking lot, unharmed. The unit's exit keypad is reset by maintenance after each event.
+Witness: [Person], CNA, saw the exit door open from the hallway.
+Charge nurse: [Nurse], RN. Initials: [Nurse].
+Family notified: [Person], daughter, [Phone], at 03:10.
+The resident has moderate dementia and wanders at night. The care plan now adds a door alarm check every hour. Report signed [2026-09].
+
+----- Page 7 of 13 -----
+
+Examination
+Patient: [Patient]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [M4C]
+Positive Murphy sign. Negative McMurray test.
+Babinski sign downgoing bilaterally. Hoffmann sign absent.
+Glasgow Coma Scale 15.
+
+----- Page 8 of 13 -----
+
+Resident summary for [Facility], Summit Wing
+Patient: [Patient]
+Age: [Age 85+]
+[Age 85+] y/o, arrived from home for a short rehabilitation stay after pneumonia.
+Empty beds are left off this sheet.
+
+----- Page 9 of 13 -----
+
+[Facility] handover sheet
+Narrative: the patient slipped while reaching for a cupboard and could not get up, and lay on the kitchen floor for about forty minutes before a
+  neighbour called 911. Left hip pain, 5/10 on movement, no head strike reported.
+Date [2026-10]. Dispatched 22:08 for a fall. Left scene 22:31. Arrived ED 22:47. Handover 22:55.
+Ambulance Unit 4417 crewed by [Person] (primary) and [Person] (attendant).
+Patient: [Patient], date of birth [Age 75–84], age [Age 75–84]. Health card [PHN].
+Adult child [Relative] reached at [Phone] and is coming to the emergency department.
+Vitals: BP 146/84 mmHg, HR 88 irregular, RR 22, temperature 36.1 C. Blood glucose not measured on scene.
+
+----- Page 10 of 13 -----
+
+MEDICATION ADMINISTRATION RECORD
+Facility: [Facility]
+Address: [Address], [City], CO [ZIP]
+Patient: [Patient]
+DOB: [Age 46–64]
+MRN: [MRN]
+Encounter: [Health ID]
+Admitted: [2026-09]
+Age: [Age 46–64]
+Prescriber: Dr. [Clinician], MD
+
+Record date: [2026-09]
+
+Medication       Dose    Route  Freq   09:00  14:00  21:00
+Lisinopril       10 mg   PO     daily  [Nurse]     -      -
+Gabapentin       300 mg  PO     TID    [Nurse]     [Nurse]     [Nurse]
+Docusate sodium  100 mg  PO     BID    [Nurse]     -      [Nurse]
+
+Each dose was given on schedule.
+
+PAGE 2 OF 2
+Patient: [Patient]
+DOB: [Age 46–64]
+MRN: [MRN]
+Encounter: [Health ID]
+
+PRN log
+Time   Medication           Reason        Reassessed    By
+16:05  ondansetron 4 mg IV  nausea, 3/10  16:40 (0/10)  [Nurse]
+
+No other PRN was given on this shift. The evening walk was offered at 18:30, and [Patient] asked to skip it and rested with the head raised.
+Given and initialed by [Nurse], RN.
+
+----- Page 11 of 13 -----
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+DOB: [Age 46–64]  |  Collected: [2026-01] 09:33
+Received: [2026-01] 10:33  |  Reported: [2026-01]
+Hemoglobin: 14.1 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 9.3 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+----- Page 12 of 13 -----
+
+Message from patient [Patient]:
+Hi, my daughter [Relative] was with me at the last visit. Amber urine noted on dipstick. Is the Bell palsy result back?
+Reply (clinic): Hi [Patient], results reviewed by Dr. [Clinician].
+
+----- Page 13 of 13 -----
+
+[Facility] FAX
+To: [Person], Corwin Ostrander LLP
+Fax: [Fax]
+Pages: 5, job 0958
+Re: Medical file for [Person], Claim No. [ID]
+Date of birth [Age 65–74]. [Person] asked that the file go to counsel only.
+Phone: [Phone]
+The enclosed notes were written on [2026-10].
+Do not copy or forward these pages.

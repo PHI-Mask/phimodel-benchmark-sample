@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Rescore a tool's output on the 10 sample files against the Ontario IPC reading of the labels.
+"""Rescore a tool's output on the sample files against the Ontario IPC reading of the labels.
 
 Usage:
-    python3 scorer/score.py [SPANS_JSONL]
+    python3 scorer/score.py                          both sets, PHI Model's output
+    python3 scorer/score.py ipc-1k [SPANS_JSONL]
+    python3 scorer/score.py phi-eval-hard [SPANS_JSONL]
 
 SPANS_JSONL holds one line per file: {"file": "files/<entry>.txt", "spans": [[start, end, "label"], ...]}.
-A span means "these characters are hidden". Offsets count Unicode code points. With no argument the script
-scores PHI Model's output in phimodel-output/spans.jsonl. Python 3.9 or later, standard library only.
+A span means "these characters are hidden". Offsets count Unicode code points. With no SPANS_JSONL the script
+scores PHI Model's output, <set>/phimodel-output/spans.jsonl. Python 3.9 or later, standard library only.
 
 The IPC reading (which label is a direct identifier, a clinician's identifier, a care facility and so on) is
-already written into each labels/<entry>.json file, so this script only applies it. See README.md.
+already written into each <set>/labels/<entry>.json file, so this script only applies it. See README.md.
 """
 import json
 import sys
@@ -17,6 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = json.loads((ROOT / "scorer" / "label_kinds.json").read_text(encoding="utf-8"))
+SETS = ["ipc-1k", "phi-eval-hard"]
 UNTYPED = set(KINDS["untyped"])
 ID_LABELS = set(KINDS["id"])
 ROWS = [
@@ -118,6 +121,15 @@ def score_file(lab, src, spans):
             rec_shown = True
             misses.append(("record ID readable", r))
 
+    # The day of a visit, a clock time and an appointment slot: hiding one is neither a hit nor a mistake.
+    for i in chars(lab["mayHide"]["visits"]):
+        quiet[i] = 1
+    # A file name that holds an identifier may be hidden whole.
+    for a, b in lab["mayHide"]["attachments"]:
+        if all(cover[i] for i in range(a, b) if src[i].isalnum()):
+            for i in range(a, b):
+                quiet[i] = 1
+
     dates, codes = set(chars(lab["mayHide"]["dates"])), set(chars(lab["mayHide"]["codes"]))
     for s in spans:
         kind = label_kind(s[2] if len(s) > 2 else None)
@@ -160,47 +172,51 @@ def score_file(lab, src, spans):
     return c, misses
 
 
-def main(argv):
-    path = Path(argv[0]) if argv else ROOT / "phimodel-output" / "spans.jsonl"
+def score_set(name, path):
+    home = ROOT / name
     preds = {}
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.strip():
             j = json.loads(line)
             preds[Path(j["file"]).stem] = j["spans"]
     total, per = {}, []
-    for lp in sorted((ROOT / "labels").glob("*.json")):
+    for lp in sorted((home / "labels").glob("*.json")):
         lab = json.loads(lp.read_text(encoding="utf-8"))
-        src = (ROOT / lab["file"]).read_text(encoding="utf-8")
+        # newline="" keeps the file's own line ends, which the offsets count
+        with open(home / lab["file"], encoding="utf-8", newline="") as f:
+            src = f.read()
         if lab["entry"] not in preds:
             print(f"missing output for {lab['entry']}: scored as nothing hidden", file=sys.stderr)
         c, misses = score_file(lab, src, preds.get(lab["entry"], []))
         for k, v in c.items():
             total[k] = total.get(k, 0) + v
-        found = sum(c.get(k + "_n", 0) - c.get(k + "_missed", 0) for k, _ in ROWS)
-        of = sum(c.get(k + "_n", 0) for k, _ in ROWS)
-        per.append((lab["entry"], c["clear"], found, of, c.get("extra_words", 0), misses))
+        per.append((lab["entry"], c, misses))
 
     g = lambda k: total.get(k, 0)
-    files = len(per)
-    print(f"Scored {path.relative_to(ROOT) if path.is_relative_to(ROOT) else path} on {files} files\n")
-    print(f"{'File':<66} {'De-identified':<14} {'Identifiers removed':<20} Extra words")
-    for entry, clear, found, of, extra, _ in per:
-        print(f"{entry:<66} {'yes' if clear else 'NO':<14} {f'{found} of {of}':<20} {extra}")
-    print()
-    found = sum(g(k + "_n") - g(k + "_missed") for k, _ in ROWS)
     of = sum(g(k + "_n") for k, _ in ROWS)
-    print(f"Files fully de-identified (IPC 2.1): {g('clear')} of {files}")
+    found = of - sum(g(k + "_missed") for k, _ in ROWS)
+    print(f"{name}: {path.relative_to(ROOT) if path.is_relative_to(ROOT) else path}, {len(per)} files\n")
+    print(f"Files clean (IPC 2.1): {g('clear')} of {len(per)}")
     print(f"Identifiers removed: {100 * found / max(1, of):.1f}% ({found} of {of})")
-    for k, name in ROWS:
-        print(f"  {name}: {g(k + '_n') - g(k + '_missed')} of {g(k + '_n')}")
-    print(f"Mistakes (words hidden that are not identifiers): {g('extra_words')}")
-    print(f"Non-identifiers left readable: {g('neg_n') - g('neg_hidden')} of {g('neg_n')}")
+    for k, label in ROWS:
+        print(f"  {label}: {g(k + '_n') - g(k + '_missed')} of {g(k + '_n')}")
+    print(f"Words hidden that are not identifiers: {g('extra_words')}")
+    print(f"Clinical terms and other look-alikes left readable: {g('neg_n') - g('neg_hidden')} of {g('neg_n')}")
     print(f"Kept values left readable: {g('keep_n') - g('keep_hidden')} of {g('keep_n')}")
-    shown = [(e, m) for e, *_, ms in per for m in ms]
+    shown = [(e, m) for e, _, ms in per for m in ms]
     if shown:
-        print("\nEach miss:")
-        for e, (what, t) in shown:
-            print(f"  {e}: {what}: {t.get('text', '')!r} ({t.get('cls') or t.get('reason') or 'record ID'})")
+        print("\nMisses:")
+        for entry, (what, t) in shown:
+            print(f"  {entry} [{t['start']}, {t['end']}) {t.get('cls') or t.get('reason') or 'record ID'}: {what}")
+    print()
+
+
+def main(argv):
+    names = [argv[0]] if argv else SETS
+    if names[0] not in SETS:
+        sys.exit(f"the first argument is a set: {' or '.join(SETS)}")
+    for name in names:
+        score_set(name, Path(argv[1]) if len(argv) > 1 else ROOT / name / "phimodel-output" / "spans.jsonl")
 
 
 if __name__ == "__main__":

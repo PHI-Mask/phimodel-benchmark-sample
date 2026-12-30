@@ -1,0 +1,416 @@
+{
+ "entry": "res-clinical-trial-site-records-07-crf-demographics-nc",
+ "pack": "res-clinical-trial-site-records-v1",
+ "file": "files/res-clinical-trial-site-records-07-crf-demographics-nc.txt",
+ "sha256": "8869019443cab58cd3e280db9b109893a5b524339261fdfedd480a9653f5254d",
+ "chars": 686,
+ "targets": [
+  {
+   "id": "target-000004",
+   "start": 75,
+   "end": 108,
+   "text": "Piedmont Crossing Research Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     75,
+     83
+    ],
+    [
+     84,
+     92
+    ],
+    [
+     93,
+     101
+    ],
+    [
+     102,
+     108
+    ]
+   ],
+   "distinctive": [
+    [
+     75,
+     83
+    ],
+    [
+     84,
+     92
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 110,
+   "end": 150,
+   "text": "3310 Hillsborough Road, Durham, NC 27705",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     110,
+     114
+    ],
+    [
+     115,
+     127
+    ],
+    [
+     128,
+     132
+    ],
+    [
+     134,
+     140
+    ],
+    [
+     145,
+     150
+    ]
+   ],
+   "regionParts": [
+    [
+     142,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 159,
+   "end": 171,
+   "text": "984-555-0117",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     159,
+     162
+    ],
+    [
+     163,
+     166
+    ],
+    [
+     167,
+     171
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 185,
+   "end": 201,
+   "text": "SYN-KTL-731-1177",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     185,
+     188
+    ],
+    [
+     189,
+     192
+    ],
+    [
+     193,
+     196
+    ],
+    [
+     197,
+     201
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 217,
+   "end": 227,
+   "text": "1968-10-05",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     217,
+     221
+    ],
+    [
+     222,
+     224
+    ],
+    [
+     225,
+     227
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 269,
+   "end": 279,
+   "text": "2026-03-02",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 295,
+   "end": 305,
+   "text": "2026-03-09",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 335,
+   "end": 344,
+   "text": "Ivy Patel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     335,
+     338
+    ],
+    [
+     339,
+     344
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 389,
+   "end": 400,
+   "text": "Dorian Chen",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     389,
+     395
+    ],
+    [
+     396,
+     400
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 674,
+   "end": 684,
+   "text": "2026-04-20",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 29,
+   "text": "CASE REPORT FORM, PAGE 2 OF 6",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000002",
+   "start": 40,
+   "end": 50,
+   "text": "KTL-208-03",
+   "reason": "protocol-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 64,
+   "end": 67,
+   "text": "731",
+   "reason": "site-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 245,
+   "end": 253,
+   "text": "57 years",
+   "reason": "age-under-ninety",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000014",
+   "start": 402,
+   "end": 424,
+   "text": "Principal Investigator",
+   "reason": "staff-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 450,
+   "end": 478,
+   "text": "Metformin 500 mg twice daily",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 503,
+   "end": 530,
+   "text": "Lisinopril 10 mg once daily",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 531,
+   "end": 580,
+   "text": "Acetaminophen 500 mg taken when a headache starts",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 599,
+   "end": 607,
+   "text": "Headache",
+   "reason": "meddra-term",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 621,
+   "end": 632,
+   "text": "Study Day 9",
+   "reason": "study-day",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 663,
+   "end": 670,
+   "text": "Visit 3",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    217,
+    227
+   ],
+   [
+    269,
+    279
+   ],
+   [
+    295,
+    305
+   ],
+   [
+    674,
+    684
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    269,
+    279
+   ],
+   [
+    295,
+    305
+   ],
+   [
+    674,
+    684
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

@@ -1,0 +1,48 @@
+Patient: [Patient]    DOB: [Age 75–84]    MRN: [MRN]
+Pool:	GFP BILLING POOL	Priority:	Routine	Status:	Unread
+Patient Message (proxy)
+From: [Relative] (proxy for [Patient]) <[Email]>
+Received: [2026] 07:55 PM
+Subject: Mom's statement - [Patient]
+Attachments: [Patient]_EOB_scan.pdf; [Patient]-[Patient]-eob.pdf; teaglen_card_front.jpg
+
+Hello,
+
+I'm [Patient]'s son, [Relative], and I have proxy access to my mother's account. She asked me to sort out the statement that came on [2026].
+
+The statement number at the top says [ID] and her account is [Account]. It lists her physical on [2026] and charges the full amount to her, but she has coverage with Teaglen Mutual through my father's retiree plan. He is the subscriber, [Person]. Her member number is [Member ID] and the group number is [ID]. I attached the EOB that Teaglen Mutual sent, scanned and downloaded, which shows they denied the bone density scan as too soon after the last one.
+
+From the statement:
+[2026]  99397  Preventive visit, age 65 and over    $312.00
+[2026]  82306  Vitamin D, 25-hydroxy                 $58.00
+[2026]  77080  DXA bone density scan                $146.00
+Diagnosis: Z00.00, M8580
+Total due                                               $516.00
+
+Her last scan was about two years ago, so I think it went out with the wrong date or code. Mom's mailing address for statements is [Address], [City], OR [ZIP] and her phone is [Phone]. Can you rebill Teaglen Mutual with the right information, and hold the statement until then? I don't want her getting collection letters; she worries about them.
+
+Thank you,
+[Relative]
+[Phone]
+
+Patient Message
+From: [Patient]
+Received: [2026] 10:12 AM
+Subject: RE: Mom's statement - [Patient]
+
+Hello, this is [Patient]. My son set this up for me. The last bone scan was at [Facility], in the spring two years ago, not at your office, and the letter they sent me says it was normal for my age. I have osteopenia, not the bad kind.
+
+Please telephone me rather than write. I only read the portal on Sundays, when [Relative] visits.
+
+Kind regards,
+[Patient]
+
+Staff Message	[Patient], Billing Representative	[2026] 11:30 AM
+Spoke with patient and proxy. Verified DOB. Teaglen Mutual coverage active; subscriber [Person]; member [Member ID], group [ID]. 77080 denied for frequency; prior DXA more than 24 months ago at [Facility] per patient, records requested from them at [Phone]. Rebilled 99397 and 82306 to Teaglen Mutual; appeal for the DXA to follow with the prior scan date. Portal case [ID]. Statement [ID] on hold 60 days.
+Patient prefers phone; callback [Phone] confirmed.
+- [Patient] | GFP BILLING POOL
+Gildersleeve Billing Office | [Phone] | Fax [Fax]
+
+Message to Proxy	[2026] 11:42 AM	[Patient]
+Hi [Relative], thank you for the documents. I have rebilled the visit to Teaglen Mutual with your father as subscriber, and your mother's statement is on hold for 60 days, so no reminder letters will go out. The bone density scan needs an appeal with the date of her last scan, and I have asked [Facility] for that report. I also telephoned your mother this morning, as she asked. You do not need to do anything else for now; we will write here when the plan decides.
+Status: Resolved

@@ -1,0 +1,39 @@
+Corvid & Mesa Trial Lawyers
+Medical Records Chronology
+
+Client: [Client]
+DOB: [Age 65–74]
+Incident date: [2025-01]
+Liability carrier: Copperleaf Property & Casualty
+Claim No.: [Policy]   Policy No.: [ID]
+Prepared for [Person]
+
+Ms. [Client] fell inside a grocery in the strip center that [Person] owns and manages. The store manager's incident report says the floor mat at the entrance had been taken out for cleaning that morning and no warning cone was set out. Mr. [Person] has not answered the preservation letter about the camera footage. The table below is tab-separated so it pastes straight into the case spreadsheet; Plaintiff is right-hand dominant.
+
+Codes on the claim forms: S52.531A, S70.02XA, M85.851, W01.0XXA
+
+Provider key
+
+Provider	Facility	MRN
+Dr. [Clinician]	[Facility]	[MRN]
+[Clinician] MD	[Facility]	[MRN]
+[Clinician] PA-C	[Facility]	[MRN]
+Dr. [Clinician]	[Facility]	[MRN]
+[Clinician], DO	[Facility]	[MRN]
+Dr. [Clinician]	[Facility]	[MRN]
+
+Visits
+
+Date	Provider	Facility	Visit	Summary	Bates
+[2025-01]	Dr. [Clinician]	[Facility]	ED	[Client] slipped on wet tile inside the store entrance; c/o right wrist and left hip pain. X-ray: Colles fracture of the right radius, S52.531A.	CMTL-0001
+[2025-01]	Dr. [Clinician]	[Facility]	ED	Closed reduction (25605) under hematoma block, sugar-tong splint. Hip films negative; contusion of left hip (S70.02XA).	CMTL-0002-0011
+[2025-01]	[Clinician] MD	[Facility]	Ortho consult	[Client]; pt seen by Dr [Clinician]. Reduction lost on repeat films; ORIF recommended. h/o osteopenia noted.	CMTL-0012-0019
+[2025]	[Clinician] MD	[Facility]	Surgery	ORIF of the right distal radius with a volar locking plate (25607).	CMTL-0020-0034
+[2025-02]	[Clinician] PA-C	[Facility]	Post-op	POD#11. Incision healed and sutures out. Referred to hand therapy.	CMTL-0035-0038
+[2025-02]	Dr. [Clinician]	[Facility]	OT eval	Occupational therapy evaluation (97165). Grip 9 kg on the right against 24 kg on the left.	CMTL-0039-0047
+[2025]	[Clinician], DO	[Facility]	PCP	Ms. [Client] reports poor sleep and a fear of falling since the incident. Sertraline 25 mg started.	CMTL-0048-0052
+[2025]	Dr. [Clinician]	[Facility]	DEXA	Bone density scan (77080): T-score of -2.6 at the femoral neck.	CMTL-0053-0055
+[2025]	[Clinician] MD	[Facility]	Follow-up	Fracture united. Wrist extension still short by 20 degrees; [Client] told the plate may need to come out later.	CMTL-0056-0061
+[2025-06]	Dr. [Clinician]	[Facility]	OT discharge	Twenty-two visits. Grip 17 kg on the right. Discharged to a home program; QuickDASH score 34.	CMTL-0062-0090
+
+The bone density result matters for causation: expect the defense to argue the fracture came from weak bone rather than the fall. Dr. [Clinician] should be asked whether a healthy wrist would have broken in the same fall, and whether the loss of extension is permanent.

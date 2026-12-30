@@ -1,0 +1,506 @@
+{
+ "entry": "ent-hr-leave-disability-benefit-forms-16-income-verification-county-agency",
+ "pack": "ent-hr-leave-disability-benefit-forms-v1",
+ "file": "files/ent-hr-leave-disability-benefit-forms-16-income-verification-county-agency.txt",
+ "sha256": "44de875ef319be86a288fa64fe91a2b940a63777183008ff9da8fff9822ddcfd",
+ "chars": 723,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 32,
+   "text": "Southland County Benefits Office",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     26,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 85,
+   "end": 127,
+   "text": "2001 Halsted St, Chicago Heights, IL 60411",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     85,
+     89
+    ],
+    [
+     90,
+     97
+    ],
+    [
+     98,
+     100
+    ],
+    [
+     102,
+     109
+    ],
+    [
+     110,
+     117
+    ],
+    [
+     122,
+     127
+    ]
+   ],
+   "regionParts": [
+    [
+     119,
+     121
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 141,
+   "end": 157,
+   "text": "Connie Whitfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     141,
+     147
+    ],
+    [
+     148,
+     157
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 170,
+   "end": 185,
+   "text": "SYN-WRK-7410283",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     170,
+     173
+    ],
+    [
+     174,
+     177
+    ],
+    [
+     178,
+     185
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 191,
+   "end": 202,
+   "text": "XXX-XX-8842",
+   "cls": "us-ssn",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.gov-ids",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     191,
+     194
+    ],
+    [
+     195,
+     197
+    ],
+    [
+     198,
+     202
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 213,
+   "end": 236,
+   "text": "Lakefront Textile Mills",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     213,
+     222
+    ],
+    [
+     223,
+     230
+    ],
+    [
+     231,
+     236
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 248,
+   "end": 258,
+   "text": "11/03/2022",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 273,
+   "end": 279,
+   "text": "$16.10",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     274,
+     276
+    ],
+    [
+     277,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 435,
+   "end": 445,
+   "text": "09/26/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 447,
+   "end": 456,
+   "text": "$4,186.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     448,
+     449
+    ],
+    [
+     450,
+     453
+    ],
+    [
+     454,
+     456
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 514,
+   "end": 530,
+   "text": "Connie Whitfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     514,
+     520
+    ],
+    [
+     521,
+     530
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 545,
+   "end": 560,
+   "text": "SYN-WRK-7410283",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     545,
+     548
+    ],
+    [
+     549,
+     552
+    ],
+    [
+     553,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 573,
+   "end": 585,
+   "text": "Dennis Quinn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     573,
+     579
+    ],
+    [
+     580,
+     585
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 623,
+   "end": 635,
+   "text": "708-555-0111",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     623,
+     626
+    ],
+    [
+     627,
+     630
+    ],
+    [
+     631,
+     635
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 643,
+   "end": 691,
+   "text": "payroll.office@lakefront-textile.mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     643,
+     650
+    ],
+    [
+     651,
+     657
+    ],
+    [
+     658,
+     667
+    ],
+    [
+     668,
+     675
+    ],
+    [
+     676,
+     679
+    ],
+    [
+     680,
+     687
+    ],
+    [
+     688,
+     691
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 711,
+   "end": 721,
+   "text": "09/29/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 33,
+   "end": 77,
+   "text": "Income verification for benefits eligibility",
+   "reason": "form-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 79,
+   "end": 83,
+   "text": "IV-9",
+   "reason": "form-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 587,
+   "end": 608,
+   "text": "payroll administrator",
+   "reason": "job-title",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    248,
+    258
+   ],
+   [
+    435,
+    445
+   ],
+   [
+    711,
+    721
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    248,
+    258
+   ],
+   [
+    435,
+    445
+   ],
+   [
+    711,
+    721
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

@@ -1,0 +1,1043 @@
+{
+ "entry": "leg-ime-qme-report-stratum-01-shoulder-ime-hawkins",
+ "pack": "leg-ime-qme-report-stratum-v1",
+ "file": "files/leg-ime-qme-report-stratum-01-shoulder-ime-hawkins.txt",
+ "sha256": "eb8a75a0e3086555d47963f0d073cea28c4a585d3ef6e385d6fcc37cd2888eeb",
+ "chars": 2699,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 39,
+   "end": 76,
+   "text": "Ridgeview Orthopedic Evaluation Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     39,
+     48
+    ],
+    [
+     49,
+     59
+    ],
+    [
+     60,
+     70
+    ],
+    [
+     71,
+     76
+    ]
+   ],
+   "distinctive": [
+    [
+     39,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 86,
+   "end": 138,
+   "text": "2210 Larkspur Parkway, Suite 410, Columbus, OH 43215",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     86,
+     90
+    ],
+    [
+     91,
+     99
+    ],
+    [
+     100,
+     107
+    ],
+    [
+     109,
+     114
+    ],
+    [
+     115,
+     118
+    ],
+    [
+     120,
+     128
+    ],
+    [
+     133,
+     138
+    ]
+   ],
+   "regionParts": [
+    [
+     130,
+     132
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 150,
+   "end": 162,
+   "text": "614-555-0148",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     150,
+     153
+    ],
+    [
+     154,
+     157
+    ],
+    [
+     158,
+     162
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 177,
+   "end": 208,
+   "text": "Marlow Ridge Disability Company",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     177,
+     183
+    ],
+    [
+     184,
+     189
+    ],
+    [
+     190,
+     200
+    ],
+    [
+     201,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 219,
+   "end": 234,
+   "text": "Dolores Hawkins",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     219,
+     226
+    ],
+    [
+     227,
+     234
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 250,
+   "end": 264,
+   "text": "March 14, 1971",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     250,
+     255
+    ],
+    [
+     256,
+     258
+    ],
+    [
+     260,
+     264
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 286,
+   "end": 326,
+   "text": "418 Ridgeway Avenue, Lancaster, OH 43130",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     286,
+     289
+    ],
+    [
+     290,
+     298
+    ],
+    [
+     299,
+     305
+    ],
+    [
+     307,
+     316
+    ],
+    [
+     321,
+     326
+    ]
+   ],
+   "regionParts": [
+    [
+     318,
+     320
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 350,
+   "end": 362,
+   "text": "740-555-0119",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     350,
+     353
+    ],
+    [
+     354,
+     357
+    ],
+    [
+     358,
+     362
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 377,
+   "end": 394,
+   "text": "SYN-CLM-26-318407",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     377,
+     380
+    ],
+    [
+     381,
+     384
+    ],
+    [
+     385,
+     387
+    ],
+    [
+     388,
+     394
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 410,
+   "end": 426,
+   "text": "SYN-POL-70419-02",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     410,
+     413
+    ],
+    [
+     414,
+     417
+    ],
+    [
+     418,
+     423
+    ],
+    [
+     424,
+     426
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 437,
+   "end": 450,
+   "text": "Yvette Coombs",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     437,
+     443
+    ],
+    [
+     444,
+     450
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 480,
+   "end": 494,
+   "text": "Stephen Moreno",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     480,
+     487
+    ],
+    [
+     488,
+     494
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 528,
+   "end": 544,
+   "text": "SYN-LIC-OH-48213",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     528,
+     531
+    ],
+    [
+     532,
+     535
+    ],
+    [
+     536,
+     538
+    ],
+    [
+     539,
+     544
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 566,
+   "end": 578,
+   "text": "June 9, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000029",
+   "start": 595,
+   "end": 608,
+   "text": "June 23, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000030",
+   "start": 618,
+   "end": 625,
+   "text": "Hawkins",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     618,
+     625
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 662,
+   "end": 678,
+   "text": "January 27, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 864,
+   "end": 871,
+   "text": "Hawkins",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     864,
+     871
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1020,
+   "end": 1034,
+   "text": "March 18, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000034",
+   "start": 1090,
+   "end": 1104,
+   "text": "Maxine Hawkins",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1090,
+     1096
+    ],
+    [
+     1097,
+     1104
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 2088,
+   "end": 2095,
+   "text": "January",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000060",
+   "start": 2480,
+   "end": 2497,
+   "text": "February 11, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000062",
+   "start": 2680,
+   "end": 2694,
+   "text": "Stephen Moreno",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2680,
+     2687
+    ],
+    [
+     2688,
+     2694
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 77,
+   "end": 84,
+   "text": "Address",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 139,
+   "end": 148,
+   "text": "Telephone",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 163,
+   "end": 175,
+   "text": "Requested by",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 209,
+   "end": 217,
+   "text": "Claimant",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 235,
+   "end": 248,
+   "text": "Date of birth",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 265,
+   "end": 284,
+   "text": "Address of claimant",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 327,
+   "end": 348,
+   "text": "Telephone of claimant",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 363,
+   "end": 375,
+   "text": "Claim number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 395,
+   "end": 408,
+   "text": "Policy number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 427,
+   "end": 435,
+   "text": "Adjuster",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 470,
+   "end": 478,
+   "text": "Examiner",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 519,
+   "end": 526,
+   "text": "License",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 545,
+   "end": 564,
+   "text": "Date of examination",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 579,
+   "end": 593,
+   "text": "Date of report",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 1169,
+   "end": 1188,
+   "text": "Current medications",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1190,
+   "end": 1206,
+   "text": "ibuprofen 600 mg",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1296,
+   "end": 1307,
+   "text": "128 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1322,
+   "end": 1333,
+   "text": "112 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1369,
+   "end": 1379,
+   "text": "38 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1408,
+   "end": 1426,
+   "text": "80 and 120 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1483,
+   "end": 1503,
+   "text": "Hawkins-Kennedy test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 1538,
+   "end": 1547,
+   "text": "Jobe test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1613,
+   "end": 1630,
+   "text": "Jamar dynamometer",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 1679,
+   "end": 1684,
+   "text": "92 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 1686,
+   "end": 1692,
+   "text": "104 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 1694,
+   "end": 1700,
+   "text": "109 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 1702,
+   "end": 1707,
+   "text": "98 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 1712,
+   "end": 1717,
+   "text": "81 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1807,
+   "end": 1813,
+   "text": "101 lb",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 1819,
+   "end": 1829,
+   "text": "Quick DASH",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 1840,
+   "end": 1851,
+   "text": "47.5 of 100",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 1923,
+   "end": 1932,
+   "text": "Diagnosis",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000053",
+   "start": 1934,
+   "end": 1959,
+   "text": "rotator cuff tendinopathy",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000054",
+   "start": 1987,
+   "end": 2010,
+   "text": "subacromial impingement",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 2022,
+   "end": 2028,
+   "text": "M75.41",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000056",
+   "start": 2248,
+   "end": 2261,
+   "text": "Work capacity",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000057",
+   "start": 2300,
+   "end": 2329,
+   "text": "medium work, 50 lb occasional",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000058",
+   "start": 2376,
+   "end": 2404,
+   "text": "light work, 20 lb occasional",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 2457,
+   "end": 2460,
+   "text": "MRI",
+   "reason": "clinical-abbreviation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000061",
+   "start": 2594,
+   "end": 2599,
+   "text": "99456",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    250,
+    264
+   ],
+   [
+    566,
+    578
+   ],
+   [
+    595,
+    608
+   ],
+   [
+    662,
+    678
+   ],
+   [
+    1020,
+    1034
+   ],
+   [
+    2480,
+    2497
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    566,
+    578
+   ],
+   [
+    595,
+    608
+   ],
+   [
+    662,
+    678
+   ],
+   [
+    1020,
+    1034
+   ],
+   [
+    2480,
+    2497
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     496,
+     498
+    ],
+    "text": "MD",
+    "target": [
+     480,
+     494
+    ]
+   },
+   {
+    "word": [
+     2696,
+     2698
+    ],
+    "text": "MD",
+    "target": [
+     2680,
+     2694
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

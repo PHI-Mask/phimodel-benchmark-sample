@@ -1,0 +1,2906 @@
+{
+ "entry": "hard-0199",
+ "pages": 12,
+ "file": "files/hard-0199.txt",
+ "sha256": "6d5f86b75b8fc701efe8817e6d5b60f1c84d2fbdb45ff26ae2b3e689b9c8376e",
+ "chars": 6847,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 41,
+   "end": 67,
+   "text": "Larkspur Parts Corporation",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000001",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     41,
+     49
+    ],
+    [
+     50,
+     55
+    ],
+    [
+     56,
+     67
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 68,
+   "end": 84,
+   "text": "29 Quarry Street",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000002",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     68,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 85,
+   "end": 106,
+   "text": "Dartmouth, NS B2Y 4T6",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000003",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     85,
+     94
+    ],
+    [
+     99,
+     102
+    ],
+    [
+     103,
+     106
+    ]
+   ],
+   "regionParts": [
+    [
+     96,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 130,
+   "end": 140,
+   "text": "8172640935",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000004",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     130,
+     140
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 178,
+   "end": 200,
+   "text": "Cobalt Freight Company",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000005",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     178,
+     184
+    ],
+    [
+     185,
+     192
+    ],
+    [
+     193,
+     200
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 203,
+   "end": 216,
+   "text": "Rhea Testwell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000006",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     203,
+     207
+    ],
+    [
+     208,
+     216
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 219,
+   "end": 233,
+   "text": "(514) 555-0187",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000007",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     220,
+     223
+    ],
+    [
+     225,
+     228
+    ],
+    [
+     229,
+     233
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 240,
+   "end": 253,
+   "text": "Mara Kellison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000008",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     240,
+     244
+    ],
+    [
+     245,
+     253
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 256,
+   "end": 275,
+   "text": "61 Juniper Crescent",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000009",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     256,
+     258
+    ],
+    [
+     259,
+     266
+    ],
+    [
+     267,
+     275
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 278,
+   "end": 300,
+   "text": "owen.b@example.invalid",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000010",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     278,
+     282
+    ],
+    [
+     283,
+     284
+    ],
+    [
+     285,
+     292
+    ],
+    [
+     293,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 301,
+   "end": 320,
+   "text": "1200 Commerce Drive",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000011",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     301,
+     305
+    ],
+    [
+     306,
+     314
+    ],
+    [
+     315,
+     320
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 323,
+   "end": 341,
+   "text": "Halden, ON K7L 3N6",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000012",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     323,
+     329
+    ],
+    [
+     334,
+     337
+    ],
+    [
+     338,
+     341
+    ]
+   ],
+   "regionParts": [
+    [
+     331,
+     333
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 352,
+   "end": 357,
+   "text": "70005",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000013",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     352,
+     357
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 358,
+   "end": 375,
+   "text": "Dunmore, PA 18512",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000014",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     358,
+     365
+    ],
+    [
+     370,
+     375
+    ]
+   ],
+   "regionParts": [
+    [
+     367,
+     369
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 466,
+   "end": 488,
+   "text": "Sorrell Records Office",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000015",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     466,
+     473
+    ],
+    [
+     474,
+     481
+    ],
+    [
+     482,
+     488
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 500,
+   "end": 516,
+   "text": "Lillian Champion",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000016",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     500,
+     507
+    ],
+    [
+     508,
+     516
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 539,
+   "end": 551,
+   "text": "224-555-0167",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000017",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     539,
+     542
+    ],
+    [
+     543,
+     546
+    ],
+    [
+     547,
+     551
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 560,
+   "end": 600,
+   "text": "lillian.champion@mailbox.example.invalid",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000018",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     560,
+     567
+    ],
+    [
+     568,
+     576
+    ],
+    [
+     577,
+     584
+    ],
+    [
+     585,
+     592
+    ],
+    [
+     593,
+     600
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 669,
+   "end": 684,
+   "text": "Philippa Mwangi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000019",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     669,
+     677
+    ],
+    [
+     678,
+     684
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 715,
+   "end": 740,
+   "text": "Ormeside Fertility Clinic",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000020",
+   "professional": false,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     715,
+     723
+    ],
+    [
+     724,
+     733
+    ],
+    [
+     734,
+     740
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 744,
+   "end": 750,
+   "text": "20 May",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000021",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 774,
+   "end": 793,
+   "text": "pmwangi@example.org",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000022",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     774,
+     781
+    ],
+    [
+     782,
+     789
+    ],
+    [
+     790,
+     793
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 850,
+   "end": 870,
+   "text": "Etienne Larochambeau",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000023",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     850,
+     857
+    ],
+    [
+     858,
+     870
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 899,
+   "end": 913,
+   "text": "Yasmin Karimeh",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000024",
+   "professional": true,
+   "tier": "direct",
+   "row": "clin",
+   "scored": [
+    [
+     899,
+     905
+    ],
+    [
+     906,
+     913
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 917,
+   "end": 926,
+   "text": "August 28",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000025",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000026",
+   "start": 978,
+   "end": 1010,
+   "text": "etienne.larochambeau@example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000026",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     978,
+     985
+    ],
+    [
+     986,
+     998
+    ],
+    [
+     999,
+     1006
+    ],
+    [
+     1007,
+     1010
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1011,
+   "end": 1022,
+   "text": "Amoxicillin",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000027",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1011,
+     1022
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1082,
+   "end": 1100,
+   "text": "Dariusz Fenwhistle",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000028",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1082,
+     1089
+    ],
+    [
+     1090,
+     1100
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1114,
+   "end": 1129,
+   "text": "7720-418-053-JP",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000029",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1114,
+     1118
+    ],
+    [
+     1119,
+     1122
+    ],
+    [
+     1123,
+     1126
+    ],
+    [
+     1127,
+     1129
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1135,
+   "end": 1142,
+   "text": "0052409",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000030",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1135,
+     1142
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1161,
+   "end": 1168,
+   "text": "L9T 6E1",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000031",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1161,
+     1164
+    ],
+    [
+     1165,
+     1168
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1342,
+   "end": 1381,
+   "text": "Juniper Hollow Claims Processing Center",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000032",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1342,
+     1349
+    ],
+    [
+     1350,
+     1356
+    ],
+    [
+     1357,
+     1363
+    ],
+    [
+     1364,
+     1374
+    ],
+    [
+     1375,
+     1381
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1399,
+   "end": 1409,
+   "text": "08/03/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000033",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000034",
+   "start": 1425,
+   "end": 1439,
+   "text": "(615) 555-0107",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000034",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1426,
+     1429
+    ],
+    [
+     1431,
+     1434
+    ],
+    [
+     1435,
+     1439
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1447,
+   "end": 1461,
+   "text": "(615) 555-0105",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000035",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1448,
+     1451
+    ],
+    [
+     1453,
+     1456
+    ],
+    [
+     1457,
+     1461
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1512,
+   "end": 1536,
+   "text": "Fairlane Skilled Nursing",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000036",
+   "professional": false,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1512,
+     1520
+    ],
+    [
+     1521,
+     1528
+    ],
+    [
+     1529,
+     1536
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1581,
+   "end": 1597,
+   "text": "Rafay Buenrostro",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000037",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1581,
+     1586
+    ],
+    [
+     1587,
+     1597
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1604,
+   "end": 1616,
+   "text": "Aanya Krauss",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000038",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1604,
+     1609
+    ],
+    [
+     1610,
+     1616
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1623,
+   "end": 1634,
+   "text": "Darius Gass",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000039",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1623,
+     1629
+    ],
+    [
+     1630,
+     1634
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1923,
+   "end": 1929,
+   "text": "Odessa",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000040",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1923,
+     1929
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1945,
+   "end": 1952,
+   "text": "Pruvett",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000041",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1945,
+     1952
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 2809,
+   "end": 2839,
+   "text": "Harlow Creek Regional Hospital",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000042",
+   "professional": false,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2809,
+     2815
+    ],
+    [
+     2816,
+     2821
+    ],
+    [
+     2822,
+     2830
+    ],
+    [
+     2831,
+     2839
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 2849,
+   "end": 2864,
+   "text": "Brianna Coleman",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000043",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2849,
+     2856
+    ],
+    [
+     2857,
+     2864
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 2870,
+   "end": 2884,
+   "text": "SYN-MAT-630582",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000044",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2870,
+     2873
+    ],
+    [
+     2874,
+     2877
+    ],
+    [
+     2878,
+     2884
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 2890,
+   "end": 2900,
+   "text": "03/09/1997",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000045",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2890,
+     2892
+    ],
+    [
+     2893,
+     2895
+    ],
+    [
+     2896,
+     2900
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 2910,
+   "end": 2920,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000046",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000047",
+   "start": 2924,
+   "end": 2934,
+   "text": "10:40 p.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000047",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000048",
+   "start": 2959,
+   "end": 2969,
+   "text": "09/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000048",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000049",
+   "start": 3095,
+   "end": 3105,
+   "text": "11:55 p.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000049",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000050",
+   "start": 3128,
+   "end": 3137,
+   "text": "1:15 a.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000050",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000051",
+   "start": 3216,
+   "end": 3223,
+   "text": "140 bpm",
+   "cls": "measurement",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000051",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     3216,
+     3219
+    ],
+    [
+     3220,
+     3223
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 3310,
+   "end": 3319,
+   "text": "2:50 a.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000052",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000053",
+   "start": 3353,
+   "end": 3362,
+   "text": "4:30 a.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000053",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000054",
+   "start": 3386,
+   "end": 3401,
+   "text": "Brianna Coleman",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000054",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3386,
+     3393
+    ],
+    [
+     3394,
+     3401
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 3407,
+   "end": 3421,
+   "text": "SYN-MAT-630582",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000055",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3407,
+     3410
+    ],
+    [
+     3411,
+     3414
+    ],
+    [
+     3415,
+     3421
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 3427,
+   "end": 3437,
+   "text": "03/09/1997",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000056",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     3427,
+     3429
+    ],
+    [
+     3430,
+     3432
+    ],
+    [
+     3433,
+     3437
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 3446,
+   "end": 3458,
+   "text": "Jordan Hayes",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000057",
+   "professional": true,
+   "tier": "direct",
+   "row": "clin",
+   "scored": [
+    [
+     3446,
+     3452
+    ],
+    [
+     3453,
+     3458
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 3475,
+   "end": 3486,
+   "text": "Priya Singh",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000058",
+   "professional": true,
+   "tier": "direct",
+   "row": "clin",
+   "scored": [
+    [
+     3475,
+     3480
+    ],
+    [
+     3481,
+     3486
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 3516,
+   "end": 3529,
+   "text": "Imani Coleman",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "text.labelled.000059",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3516,
+     3521
+    ],
+    [
+     3522,
+     3529
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 3543,
+   "end": 3557,
+   "text": "Denise Coleman",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "text.labelled.000060",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3543,
+     3549
+    ],
+    [
+     3550,
+     3557
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 3602,
+   "end": 3611,
+   "text": "6:00 a.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000061",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000062",
+   "start": 3822,
+   "end": 3852,
+   "text": "CEDAR RIDGE PATHOLOGY SERVICES",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000062",
+   "professional": false,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     3822,
+     3827
+    ],
+    [
+     3828,
+     3833
+    ],
+    [
+     3834,
+     3843
+    ],
+    [
+     3844,
+     3852
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 3879,
+   "end": 3933,
+   "text": "Suite 310, 1185 Juniper Crescent, Red Deer, AB T4N 6C2",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000063",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3879,
+     3884
+    ],
+    [
+     3885,
+     3888
+    ],
+    [
+     3890,
+     3894
+    ],
+    [
+     3895,
+     3902
+    ],
+    [
+     3903,
+     3911
+    ],
+    [
+     3913,
+     3916
+    ],
+    [
+     3917,
+     3921
+    ],
+    [
+     3926,
+     3929
+    ],
+    [
+     3930,
+     3933
+    ]
+   ],
+   "regionParts": [
+    [
+     3923,
+     3925
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 3939,
+   "end": 3953,
+   "text": "(403) 555-0167",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000064",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3940,
+     3943
+    ],
+    [
+     3945,
+     3948
+    ],
+    [
+     3949,
+     3953
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 3961,
+   "end": 3975,
+   "text": "(403) 555-0168",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000065",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3962,
+     3965
+    ],
+    [
+     3967,
+     3970
+    ],
+    [
+     3971,
+     3975
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 4019,
+   "end": 4020,
+   "text": "F",
+   "cls": "gender",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000066",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000067",
+   "start": 4135,
+   "end": 4150,
+   "text": "Marisol Tennant",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000067",
+   "professional": true,
+   "tier": "direct",
+   "row": "clin",
+   "scored": [
+    [
+     4135,
+     4142
+    ],
+    [
+     4143,
+     4150
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 4199,
+   "end": 4209,
+   "text": "2024-03-11",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000068",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000069",
+   "start": 4228,
+   "end": 4238,
+   "text": "2024-03-11",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000069",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000070",
+   "start": 4254,
+   "end": 4264,
+   "text": "2024-03-14",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000070",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000071",
+   "start": 5710,
+   "end": 5723,
+   "text": "Paul Engquist",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000071",
+   "professional": true,
+   "tier": "direct",
+   "row": "clin",
+   "scored": [
+    [
+     5710,
+     5714
+    ],
+    [
+     5715,
+     5723
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 5741,
+   "end": 5751,
+   "text": "2024-03-14",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000072",
+   "professional": true,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000073",
+   "start": 5752,
+   "end": 5757,
+   "text": "16:42",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000073",
+   "professional": true,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000074",
+   "start": 5809,
+   "end": 5826,
+   "text": "Christopher Cheng",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000074",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     5809,
+     5820
+    ],
+    [
+     5821,
+     5826
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 5832,
+   "end": 5842,
+   "text": "1981-06-17",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000075",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     5832,
+     5836
+    ],
+    [
+     5837,
+     5839
+    ],
+    [
+     5840,
+     5842
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 5848,
+   "end": 5862,
+   "text": "SYN-RAD-034281",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000076",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     5848,
+     5851
+    ],
+    [
+     5852,
+     5855
+    ],
+    [
+     5856,
+     5862
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 5877,
+   "end": 5892,
+   "text": "SYN-IMG26-03703",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000077",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     5877,
+     5880
+    ],
+    [
+     5881,
+     5886
+    ],
+    [
+     5887,
+     5892
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 5917,
+   "end": 5931,
+   "text": "William Turner",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000078",
+   "professional": true,
+   "tier": "direct",
+   "row": "clin",
+   "scored": [
+    [
+     5917,
+     5924
+    ],
+    [
+     5925,
+     5931
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 5994,
+   "end": 6004,
+   "text": "2026-09-03",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000079",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000080",
+   "start": 6016,
+   "end": 6021,
+   "text": "10:25",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000080",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000081",
+   "start": 6601,
+   "end": 6635,
+   "text": "Thornhill Cedarbrook Hardware Ltd.",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000081",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     6601,
+     6610
+    ],
+    [
+     6611,
+     6621
+    ],
+    [
+     6622,
+     6630
+    ],
+    [
+     6631,
+     6634
+    ]
+   ]
+  },
+  {
+   "id": "target-000082",
+   "start": 6636,
+   "end": 6672,
+   "text": "634 Ross Avenue, Winnipeg MB R3C 6G2",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000082",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6636,
+     6639
+    ],
+    [
+     6640,
+     6644
+    ],
+    [
+     6645,
+     6651
+    ],
+    [
+     6653,
+     6661
+    ],
+    [
+     6665,
+     6668
+    ],
+    [
+     6669,
+     6672
+    ]
+   ],
+   "regionParts": [
+    [
+     6662,
+     6664
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 6678,
+   "end": 6690,
+   "text": "204-555-0107",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000083",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6678,
+     6681
+    ],
+    [
+     6682,
+     6685
+    ],
+    [
+     6686,
+     6690
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 6704,
+   "end": 6716,
+   "text": "204-555-0108",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "text.labelled.000084",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6704,
+     6707
+    ],
+    [
+     6708,
+     6711
+    ],
+    [
+     6712,
+     6716
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 6753,
+   "end": 6765,
+   "text": "Lucia Haddad",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "text.labelled.000085",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6753,
+     6758
+    ],
+    [
+     6759,
+     6765
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000086",
+   "start": 447,
+   "end": 465,
+   "text": "Intake review memo",
+   "reason": "document-title",
+   "row": "neg"
+  },
+  {
+   "id": "target-000087",
+   "start": 518,
+   "end": 527,
+   "text": "plaintiff",
+   "reason": "party-role-word",
+   "row": "neg"
+  },
+  {
+   "id": "target-000088",
+   "start": 530,
+   "end": 538,
+   "text": "Teléfono",
+   "reason": "contact-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000089",
+   "start": 553,
+   "end": 559,
+   "text": "Correo",
+   "reason": "contact-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000090",
+   "start": 752,
+   "end": 755,
+   "text": "AMH",
+   "reason": "clinical-term",
+   "row": "neg"
+  },
+  {
+   "id": "target-000091",
+   "start": 877,
+   "end": 878,
+   "text": "5",
+   "reason": "room-bed-number",
+   "row": "skip"
+  },
+  {
+   "id": "target-000092",
+   "start": 1182,
+   "end": 1207,
+   "text": "Persistent Depressed Mood",
+   "reason": "dsm-criterion",
+   "row": "neg"
+  },
+  {
+   "id": "target-000093",
+   "start": 1221,
+   "end": 1249,
+   "text": "Markedly Diminished Interest",
+   "reason": "dsm-criterion",
+   "row": "neg"
+  },
+  {
+   "id": "target-000094",
+   "start": 1269,
+   "end": 1294,
+   "text": "Major Depressive Disorder",
+   "reason": "dsm-criterion",
+   "row": "neg"
+  },
+  {
+   "id": "target-000095",
+   "start": 1470,
+   "end": 1473,
+   "text": "620",
+   "reason": "station-number",
+   "row": "skip"
+  },
+  {
+   "id": "target-000096",
+   "start": 1475,
+   "end": 1482,
+   "text": "Program",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000097",
+   "start": 1575,
+   "end": 1577,
+   "text": "45",
+   "reason": "age-under-ninety",
+   "row": "skip"
+  },
+  {
+   "id": "target-000098",
+   "start": 1598,
+   "end": 1600,
+   "text": "62",
+   "reason": "age-under-ninety",
+   "row": "skip"
+  },
+  {
+   "id": "target-000099",
+   "start": 1617,
+   "end": 1619,
+   "text": "79",
+   "reason": "age-under-ninety",
+   "row": "skip"
+  },
+  {
+   "id": "target-000100",
+   "start": 2184,
+   "end": 2194,
+   "text": "Heart Rate",
+   "reason": "medical-measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000101",
+   "start": 2416,
+   "end": 2432,
+   "text": "Respiratory Rate",
+   "reason": "medical-measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000102",
+   "start": 2655,
+   "end": 2666,
+   "text": "Body Weight",
+   "reason": "medical-measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000103",
+   "start": 3000,
+   "end": 3015,
+   "text": "39 weeks 3 days",
+   "reason": "obstetric-history",
+   "row": "neg"
+  },
+  {
+   "id": "target-000104",
+   "start": 3035,
+   "end": 3042,
+   "text": "G1P0000",
+   "reason": "obstetric-history",
+   "row": "neg"
+  },
+  {
+   "id": "target-000105",
+   "start": 3048,
+   "end": 3056,
+   "text": "29 years",
+   "reason": "age-under-ninety",
+   "row": "skip"
+  },
+  {
+   "id": "target-000106",
+   "start": 3153,
+   "end": 3197,
+   "text": "6 cm dilated, 80 percent effaced, station -1",
+   "reason": "medical-measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000107",
+   "start": 3277,
+   "end": 3295,
+   "text": "Epidural analgesia",
+   "reason": "medical-procedure",
+   "row": "neg"
+  },
+  {
+   "id": "target-000108",
+   "start": 3341,
+   "end": 3349,
+   "text": "oxytocin",
+   "reason": "medical-medication",
+   "row": "neg"
+  },
+  {
+   "id": "target-000109",
+   "start": 3853,
+   "end": 3878,
+   "text": "Surgical Pathology Report",
+   "reason": "document-title",
+   "row": "neg"
+  },
+  {
+   "id": "target-000110",
+   "start": 3977,
+   "end": 3990,
+   "text": "Patient Name:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000111",
+   "start": 4014,
+   "end": 4018,
+   "text": "Sex:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000112",
+   "start": 4024,
+   "end": 4028,
+   "text": "Age:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000113",
+   "start": 4030,
+   "end": 4034,
+   "text": "MRN:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000114",
+   "start": 4049,
+   "end": 4065,
+   "text": "Health Care No.:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000115",
+   "start": 4087,
+   "end": 4091,
+   "text": "DOB:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000116",
+   "start": 4112,
+   "end": 4130,
+   "text": "Ordering Provider:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000117",
+   "start": 4151,
+   "end": 4165,
+   "text": "Accession No.:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000118",
+   "start": 4183,
+   "end": 4198,
+   "text": "Date Collected:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000119",
+   "start": 4213,
+   "end": 4227,
+   "text": "Date Received:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000120",
+   "start": 4239,
+   "end": 4253,
+   "text": "Date Reported:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000121",
+   "start": 4266,
+   "end": 4275,
+   "text": "SPECIMEN:",
+   "reason": "section-heading",
+   "row": "neg"
+  },
+  {
+   "id": "target-000122",
+   "start": 4276,
+   "end": 4307,
+   "text": "Skin, left upper back, excision",
+   "reason": "specimen-description",
+   "row": "neg"
+  },
+  {
+   "id": "target-000123",
+   "start": 4309,
+   "end": 4326,
+   "text": "CLINICAL HISTORY:",
+   "reason": "section-heading",
+   "row": "neg"
+  },
+  {
+   "id": "target-000124",
+   "start": 4354,
+   "end": 4366,
+   "text": "approx. 9 mm",
+   "reason": "measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000125",
+   "start": 4390,
+   "end": 4398,
+   "text": "8 months",
+   "reason": "duration",
+   "row": "neg"
+  },
+  {
+   "id": "target-000126",
+   "start": 4418,
+   "end": 4426,
+   "text": "melanoma",
+   "reason": "medical-condition",
+   "row": "neg"
+  },
+  {
+   "id": "target-000127",
+   "start": 4452,
+   "end": 4470,
+   "text": "GROSS DESCRIPTION:",
+   "reason": "section-heading",
+   "row": "neg"
+  },
+  {
+   "id": "target-000128",
+   "start": 4570,
+   "end": 4588,
+   "text": "2.2 x 1.1 x 0.6 cm",
+   "reason": "measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000129",
+   "start": 4602,
+   "end": 4608,
+   "text": "0.9 cm",
+   "reason": "measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000130",
+   "start": 4710,
+   "end": 4715,
+   "text": "A1-A4",
+   "reason": "specimen-cassette-code",
+   "row": "neg"
+  },
+  {
+   "id": "target-000131",
+   "start": 4718,
+   "end": 4742,
+   "text": "MICROSCOPIC DESCRIPTION:",
+   "reason": "section-heading",
+   "row": "neg"
+  },
+  {
+   "id": "target-000132",
+   "start": 4967,
+   "end": 5008,
+   "text": "Mitoses are rare (<1/mm2), none atypical.",
+   "reason": "medical-finding",
+   "row": "neg"
+  },
+  {
+   "id": "target-000133",
+   "start": 5104,
+   "end": 5121,
+   "text": "Breslow thickness",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000134",
+   "start": 5123,
+   "end": 5129,
+   "text": "0.4 mm",
+   "reason": "measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000135",
+   "start": 5130,
+   "end": 5141,
+   "text": "Clark level",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000136",
+   "start": 5146,
+   "end": 5158,
+   "text": "Mitotic rate",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000137",
+   "start": 5166,
+   "end": 5176,
+   "text": "Ulceration",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000138",
+   "start": 5186,
+   "end": 5196,
+   "text": "DIAGNOSIS:",
+   "reason": "section-heading",
+   "row": "neg"
+  },
+  {
+   "id": "target-000139",
+   "start": 5291,
+   "end": 5307,
+   "text": "dysplastic nevus",
+   "reason": "medical-finding",
+   "row": "neg"
+  },
+  {
+   "id": "target-000140",
+   "start": 5420,
+   "end": 5424,
+   "text": "1 mm",
+   "reason": "measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000141",
+   "start": 5452,
+   "end": 5460,
+   "text": "COMMENT:",
+   "reason": "section-heading",
+   "row": "neg"
+  },
+  {
+   "id": "target-000142",
+   "start": 5510,
+   "end": 5518,
+   "text": "Melanoma",
+   "reason": "medical-condition",
+   "row": "neg"
+  },
+  {
+   "id": "target-000143",
+   "start": 5585,
+   "end": 5589,
+   "text": "2 mm",
+   "reason": "measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000144",
+   "start": 5680,
+   "end": 5705,
+   "text": "Electronically signed by:",
+   "reason": "field-label",
+   "row": "neg"
+  },
+  {
+   "id": "target-000145",
+   "start": 5759,
+   "end": 5770,
+   "text": "Page 1 of 2",
+   "reason": "page-number",
+   "row": "neg"
+  },
+  {
+   "id": "target-000146",
+   "start": 6104,
+   "end": 6117,
+   "text": "Schmorl nodes",
+   "reason": "medical-eponym",
+   "row": "neg"
+  },
+  {
+   "id": "target-000147",
+   "start": 6255,
+   "end": 6259,
+   "text": "9 mm",
+   "reason": "medical-measurement",
+   "row": "neg"
+  },
+  {
+   "id": "target-000148",
+   "start": 6312,
+   "end": 6328,
+   "text": "conus medullaris",
+   "reason": "medical-anatomy",
+   "row": "neg"
+  },
+  {
+   "id": "target-000149",
+   "start": 6673,
+   "end": 6677,
+   "text": "Main",
+   "reason": "field-label",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    403,
+    415
+   ],
+   [
+    744,
+    751
+   ],
+   [
+    917,
+    926
+   ],
+   [
+    1399,
+    1409
+   ],
+   [
+    2125,
+    2133
+   ],
+   [
+    2357,
+    2365
+   ],
+   [
+    2596,
+    2604
+   ],
+   [
+    2890,
+    2900
+   ],
+   [
+    2910,
+    2920
+   ],
+   [
+    2924,
+    2934
+   ],
+   [
+    2959,
+    2969
+   ],
+   [
+    3095,
+    3105
+   ],
+   [
+    3128,
+    3137
+   ],
+   [
+    3310,
+    3319
+   ],
+   [
+    3353,
+    3362
+   ],
+   [
+    3427,
+    3437
+   ],
+   [
+    3602,
+    3611
+   ],
+   [
+    4199,
+    4209
+   ],
+   [
+    4228,
+    4238
+   ],
+   [
+    4254,
+    4264
+   ],
+   [
+    5741,
+    5757
+   ],
+   [
+    5832,
+    5842
+   ],
+   [
+    5994,
+    6004
+   ],
+   [
+    6016,
+    6021
+   ]
+  ],
+  "codes": [
+   [
+    2104,
+    2111
+   ],
+   [
+    2336,
+    2343
+   ],
+   [
+    2574,
+    2582
+   ]
+  ],
+  "visits": [
+   [
+    1839,
+    1847
+   ],
+   [
+    744,
+    750
+   ],
+   [
+    917,
+    926
+   ],
+   [
+    1399,
+    1409
+   ],
+   [
+    2910,
+    2920
+   ],
+   [
+    2959,
+    2969
+   ],
+   [
+    4199,
+    4209
+   ],
+   [
+    4228,
+    4238
+   ],
+   [
+    4254,
+    4264
+   ],
+   [
+    5741,
+    5751
+   ],
+   [
+    5994,
+    6004
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     665,
+     667
+    ],
+    "text": "Dr",
+    "target": [
+     669,
+     684
+    ]
+   },
+   {
+    "word": [
+     895,
+     897
+    ],
+    "text": "Dr",
+    "target": [
+     899,
+     913
+    ]
+   },
+   {
+    "word": [
+     3460,
+     3462
+    ],
+    "text": "RN",
+    "target": [
+     3446,
+     3458
+    ]
+   },
+   {
+    "word": [
+     3488,
+     3490
+    ],
+    "text": "MD",
+    "target": [
+     3475,
+     3486
+    ]
+   },
+   {
+    "word": [
+     4131,
+     4133
+    ],
+    "text": "Dr",
+    "target": [
+     4135,
+     4150
+    ]
+   },
+   {
+    "word": [
+     5706,
+     5708
+    ],
+    "text": "Dr",
+    "target": [
+     5710,
+     5723
+    ]
+   },
+   {
+    "word": [
+     5725,
+     5727
+    ],
+    "text": "MD",
+    "target": [
+     5710,
+     5723
+    ]
+   },
+   {
+    "word": [
+     5729,
+     5734
+    ],
+    "text": "FRCPC",
+    "target": [
+     5710,
+     5723
+    ]
+   },
+   {
+    "word": [
+     5913,
+     5915
+    ],
+    "text": "Dr",
+    "target": [
+     5917,
+     5931
+    ]
+   },
+   {
+    "word": [
+     5933,
+     5935
+    ],
+    "text": "MD",
+    "target": [
+     5917,
+     5931
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     2921,
+     2923
+    ],
+    "text": "at",
+    "left": 2920,
+    "right": 2924,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

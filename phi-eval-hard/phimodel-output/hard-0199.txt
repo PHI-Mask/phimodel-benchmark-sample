@@ -1,0 +1,192 @@
+FAX PACKET - 12 PAGES
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to | 
+--- | --- | ---
+Cobalt Freight Company | [Patient] | [Phone]
+Attn: [Patient] | [Address] | [Email]
+[Address] | Account [ID]
+[Address] |  | 
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Intake review memo
+Sorrell Records Office
+Questions: [Patient] (plaintiff), Teléfono [Phone]; Correo [Email]
+Please keep the file number with any call.
+
+[page 3]
+
+Colleague Dr. [Clinician], 38F, GP partner, was seen at [Facility] on [May]. AMH low. Her email is [Email]. Counsel on egg freezing?
+
+[page 4]
+
+Discharge note for [Patient], room 5
+
+Follow up with Dr. [Clinician] on [August] for a chest X-ray. Pt asks to have results sent to [Email]
+Amoxicillin until finished.
+
+[page 5]
+
+Psychiatric assessment
+Patient: [Patient]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [L9T]
+Criterion A: Persistent Depressed Mood
+Criterion B: Markedly Diminished Interest
+Meets criteria for Major Depressive Disorder, recurrent, moderate.
+
+[page 6]
+
+ROUTING SHEET
+Juniper Hollow Claims Processing Center
+Date of service: [2026]
+Benefits line: [Phone]
+Phone: [Phone]
+Station 620. Program: increase request
+
+[page 7]
+
+[Facility], Summit Wing bed board
+Age   Resident
+45    [Patient]
+62    [Patient]
+79    [Patient]
+Empty beds are left off this sheet.
+
+[page 8]
+
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <title>Vital Signs Summary</title>
+  <effectiveTime value="[Date]"/>
+  <recordTarget>
+    <patientRole>
+      <patient>
+        <name><given>[Patient]</given><family>[Patient]</family></name>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <component>
+    <observation classCode="OBS" moodCode="EVN">
+      <code code="Q8867-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Heart Rate"/>
+      <value xsi:type="PQ" value="72" unit="/min"/>
+    </observation>
+    <observation classCode="OBS" moodCode="EVN">
+      <code code="Q9279-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Respiratory Rate"/>
+      <value xsi:type="PQ" value="16" unit="/min"/>
+    </observation>
+    <observation classCode="OBS" moodCode="EVN">
+      <code code="Q29463-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Body Weight"/>
+      <value xsi:type="PQ" value="68.2" unit="kg"/>
+    </observation>
+  </component>
+</ClinicalDocument>
+
+[page 9]
+
+LABOR PROGRESS NOTE - [Facility]
+Patient: [Patient]
+MRN: [MRN]
+DOB: [Age 18–45]
+Admitted [2026-09] at 10:40 p.m. with estimated due date [2026-09].
+Gestational age on admission 39 weeks 3 days. Gravida and para: G1P0000. Age [Age 18–45] years.
+
+Membranes ruptured spontaneously at 11:55 p.m., with clear fluid.
+At 1:15 a.m. the cervix was 6 cm dilated, 80 percent effaced, station -1.
+Fetal heart rate 140 bpm with moderate variability and accelerations present.
+Epidural analgesia was placed at 2:50 a.m.
+Slow progress led to oxytocin at 4:30 a.m.
+
+Page 1 of 2
+
+Patient: [Patient]
+MRN: [MRN]
+DOB: [Age 18–45]
+
+Nurse: [Nurse], RN. Attending: [Clinician], MD.
+Support at the bedside: [Person], sister, and [Person], their mother.
+Plan: reassess the cervix at 6:00 a.m. and review the tracing with the attending.
+Page 2 of 2
+
+[page 10]
+
+Here is my pathology report with the personal info removed. Can someone explain what the diagnosis line means and whether the margins matter?
+
+[Facility]
+Surgical Pathology Report
+[Address], [City], AB [ZIP]
+Tel: [Phone]   Fax: [Fax]
+
+Patient Name:                        Sex: F    Age: 
+MRN:              
+Health Care No.:                     
+DOB:                    
+Ordering Provider: Dr. [Clinician]
+Accession No.:                 
+Date Collected: [2024-03]    Date Received: [2024-03]
+Date Reported: [2024-03]
+
+SPECIMEN: Skin, left upper back, excision
+
+CLINICAL HISTORY: Changing pigmented lesion, approx. 9 mm, noted by patient over 8 months. Family history of melanoma (details not provided).
+
+GROSS DESCRIPTION: Received in formalin labelled with patient name and "L upper back" is an ellipse of skin measuring 2.2 x 1.1 x 0.6 cm. Overlying a 0.9 cm tan-brown to dark brown macule with irregular borders. Sectioned and entirely submitted in cassettes A1-A4.
+
+MICROSCOPIC DESCRIPTION: Sections show a junctional and compound melanocytic proliferation with nests of atypical melanocytes extending along the dermoepidermal junction. Mild cytologic atypia with enlarged nuclei and prominent nucleoli is present. Mitoses are rare (<1/mm2), none atypical. Dermal component shows maturation toward the base. No ulceration. Background solar elastosis.
+
+Breslow thickness: 0.4 mm
+Clark level: II
+Mitotic rate: 1/mm2
+Ulceration: Absent
+
+DIAGNOSIS:
+Skin, left upper back, excision:
+- Melanocytic nevus with architectural and cytologic atypia (dysplastic nevus), moderate.
+- Margins: Peripheral and deep margins involved by atypical melanocytic nevus cells, focally within 1 mm of the peripheral margin.
+
+COMMENT: Features are in keeping with a dysplastic nevus. Melanoma is not identified. Given the margin involvement, re-excision with 2 mm margins is recommended to clear the lesion. Correlation with clinical follow-up advised.
+
+Electronically signed by: Dr. [Clinician], MD, FRCPC
+Date: [2024-03] 16:42
+
+Page 1 of 2
+
+[page 11]
+
+RADIOLOGY REPORT
+Patient: [Patient]
+DOB: [Age 18–45]
+MRN: [MRN]
+Accession: 
+  [Accession]
+Ordering clinician: Dr. [Clinician], MD
+Examination: MRI lumbar spine without contrast
+Exam date: [2026-09]
+Exam time: 10:25
+
+FINDINGS
+Sagittal and axial sequences show maintained vertebral alignment. Small Schmorl nodes are present at adjacent endplates. At L4-L5 a broad disc bulge indents the ventral thecal sac, with residual anteroposterior diameter of 9 mm. Mild bilateral foraminal narrowing is present. The conus medullaris terminates at a normal level. There is no acute compression deformity or paraspinal collection.
+The remaining lumbar levels show no high-grade canal narrowing.
+
+IMPRESSION
+Mild lower lumbar degenerative change, greatest at L4-L5. No acute osseous abnormality.
+
+[page 12]
+
+Thornhill Cedarbrook Hardware Ltd.
+[Address], [City] MB [ZIP]
+Main [Phone]
+Shop mobile: [Phone]
+Re: Supplier credit application for [Person]
+Please text the owner first, and send the signed form to the main address above.

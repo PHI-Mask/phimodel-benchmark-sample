@@ -1,0 +1,155 @@
+FAX PACKET - 12 PAGES
+
+=== Document 1 of 12 ===
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to | Ship to
+--- | ---
+Saltmarsh Logistics Company | Corin Ashgrove
+Attn: Thessaly Vandermeer | 47 Tamarack Lane
+8800 Wharf Drive | Brantley, MB R3T 2H5
+Brackett, OH 44115 | 
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+=== Document 2 of 12 ===
+
+Secure messaging log export, Westmark Regional Hospital unit 4 North
+Log date 2026-10-07. Retrieved 2026-10-08 07:15
+Time | Sender | Recipient | Message
+06:52 | Teresa Ortiz, charge nurse | Samir Lewis, MD | Gloria Harris in room 12A: glucose 142 this morning, recheck at noon.
+07:04 | Samir Lewis | Teresa Ortiz | Ok. Hold the metformin until the recheck. Page me if it is above 180.
+09:30 | Teresa Ortiz | Samir Lewis | Gloria asked about a hallway walk. The patient's son Ahmed Khan will be on the unit this afternoon.
+09:44 | Teresa Ortiz | Samir Lewis | Yes, with assist. Unit desk is (936) 555-0184.
+12:10 | Samir Lewis | Teresa Ortiz | Recheck 118. Discharge planning can start.
+14:25 | Teresa Ortiz | Team | Discharge planned for 2026-10-09 at 11:00 AM.
+
+=== Document 3 of 12 ===
+
+Intake sheet
+Household member: August Kessler
+Household size: three.
+Payment schedule: August.
+August Kessler, the guardian of the client, was told the result by phone.
+
+=== Document 4 of 12 ===
+
+Kestrel Valley Physiotherapy
+2230 Danforth Avenue, Suite 4, Toronto, ON M4C 1K6
+Telephone: 416-555-0100
+Email: privacy@kestrelvalley-physio.example.invalid
+
+[DATE OF MAILING]
+
+<<PATIENT FULL NAME>>
+{{mailing_address}}
+Member number: {{member_number}}
+
+Dear <<PATIENT FULL NAME>>:
+
+We are writing to tell you that on
+  [EVENT DATE] an unauthorized person
+  signed in to a shared drive account at our clinic and copied intake forms.
+The forms may have included your name, telephone number and mailing address.
+
+We are required to tell you about this under the Personal Health Information Protection Act, 2004. We have also reported the incident to the Information and Privacy Commissioner of Ontario.
+
+What we are doing: we rotated every password on shared accounts, turned on multi-factor sign-in for all staff, and retrained staff on sign-in alerts.
+You may ask for a record of who accessed your file, and we will answer within the time the law sets.
+
+Yours truly,
+
+Shannon Doyle
+Clinic Director
+Kestrel Valley Physiotherapy
+Questions: call 416-555-0100.
+
+=== Document 5 of 12 ===
+
+Fiche d'accueil
+Nom : Gaëtan Ouellette
+Permis de conduire : O4152-180365-07
+Téléphone : 418 555-0161
+Motif : douleur lombaire depuis deux semaines.
+
+=== Document 6 of 12 ===
+
+JOB 0752
+FROM: (706) 555-0100  TO: (706) 555-0140  PAGES: 2
+RESULT OK
+Re: Referral letter for Irene Kang dated 2026-08-10
+Contact: Aisha Ellis
+Phone: (706) 555-0101
+This is the referral letter and the imaging request that Aisha Ellis signed on 2026-08-10. The imaging is due within thirty days.
+This fax is confidential and meant only for the addressee.
+
+=== Document 7 of 12 ===
+
+Infectious diseases consult
+Mrs. Saoirse Deverell, 58, lives in Hartsmere, returned from pilgrimage 9 days ago with cough and low-grade fever.
+Middle East respiratory syndrome was ruled out by PCR on a lower respiratory sample. Influenza and RSV negative;
+chest X-ray clear. She remains under observation, with home monitoring if discharged. Her daughter Ailbhe Deverell was
+advised to self-monitor for symptoms.
+Consultant: Dr. Ravensworth.
+
+=== Document 8 of 12 ===
+
+Pediatric Referral Intake
+Waverly Park Medical Group
+262 Cedar Hollow Road, Suite 218, Hot Springs, AR 71913-7105
+Referring clinician: Dr. Virasat Barnum, MD
+Referral date: 08/08/2026
+Leta Hawks
+11/15/1976
+650 Birchwood Drive
+Conway, AR 72032
+Reason for referral: back pain that runs into the left leg when walking
+Page 1 of 8
+
+=== Document 9 of 12 ===
+
+Section 3: Decision reasons
+Date of letter: 04/22/2026
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+E-mail address: vetclaims111@mailbox-east.example.invalid
+Office: Elmsworth Records Office
+Phone: (302) 555-0146
+Signed: Watson Johnston, Claims Analyst
+Template revised MAR 2024
+
+=== Document 10 of 12 ===
+
+DISCHARGE SUMMARY
+Patient: Thandeka Mabuzana   MRN: 6605318
+Admitted: 2/3/2026   Discharged: 2/7/2026
+
+Diagnosis: acute appendicitis
+Procedure: laparoscopic appendectomy
+Tolerating diet, ambulating, pain controlled with ibuprofen.
+Surgeon: Dr. Benedikt Holmquister
+
+=== Document 11 of 12 ===
+
+Juniper Glen Care Center, Harbor Unit sign-out sheet
+Resident          Bed   Age   Room
+Kayson Hartwell   123   101   122
+Phillipe Jessup   115    91    115
+Zaynab Trombley   122   96    123
+Keep this sheet with the unit census file.
+
+=== Document 12 of 12 ===
+
+Bonjour,
+Les données de cette visite comprennent les renseignements suivants.
+  Code postal : J2W 4E7
+  RTA : J2W
+  Site : Clinique pédiatrique de Québec
+  Adresse du site : 4392 rue Marie-Claire, Québec (Québec) G1R 1R2
+Veuillez communiquer avec le site pour toute correction.

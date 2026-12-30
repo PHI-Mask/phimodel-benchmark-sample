@@ -1,0 +1,128 @@
+Merged chart export, 11 documents
+
+----- Page 1 of 11 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Sold to | Bill to | Ship to
+--- | --- | ---
+Cobalt Freight Company | [Patient] | [Facility]
+[Address] | [Address] | [Address]
+ | [Address] | [Address]
+ | [Address] | 
+ | [Phone] | 
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 11 -----
+
+[Facility]
+Result report, North grove
+Subject ID [ID]
+Medical record no. [MRN]
+Collected [2025-06]
+718-7 Hemoglobin  Result 138 g/L  Reference 120 to 160 g/L
+Panel 6690-2 Leukocytes, blood
+Ordering clinic: [Facility]
+No corrected report. The result was verified against the instrument log. Filed from the North grove.
+
+----- Page 3 of 11 -----
+
+Section 3: Signature block
+Date of letter: [2026]
+Dear Veteran:
+Our review followed the M21-1 manual on how to weigh lay statements, and the decision reflects that guidance.
+Date of birth: [Age 65–74]
+Office: Corvane Claims Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+----- Page 4 of 11 -----
+
+[Facility]
+[Address], [City], ON [ZIP] | Tel [Phone]
+INJURY ASSESSMENT
+Worker: [Patient]
+DOB: [Age 18–45]
+OHIP: [PHN] [CardVersion]
+Chart: [MRN]
+Employer: [Organization]
+Employee no.: [Employee ID]
+WSIB claim no.: [ID]
+Home phone: [Phone]
+Visit: [2026-02] 11:30
+
+Injury date [2026-02]. The worker was on a step ladder reaching for a carton when the ladder shifted, and the worker fell from about 2 m onto the concrete floor. [Person], who was holding the ladder, called the first-aid attendant.
+MSK: left wrist swollen and deformed at the distal radius. Sensation intact in the median nerve distribution. NAD apart from the wrist. ROM not assessed until the splint is removed.
+Left wrist X-ray: displaced distal radius fracture. Closed reduction, then sugar-tong splint applied.
+Restrictions for the warehouse lead role: no ladders, no lifting over 5 kg with the left hand, until [2026-04].
+Health professional's report on file as Form 8 dated [2026-02]. Pain relief: acetaminophen 1 g PRN.
+RN: [Clinician]. Physician: Dr. [Clinician].
+
+CONTINUED, PAGE 2
+Worker: [Patient]
+Chart: [MRN]
+Follow-up on [2026-02]: cast in place, fingers warm and moving, sensation intact.
+Claim file: WSIB claim no.: [ID].
+Re: [Patient], chart [MRN].
+
+----- Page 5 of 11 -----
+
+[Facility] - Problem List and Medical History
+MRN: [MRN]
+| DOB | [DOB] |
+| Visit date | [Date] |
+Hypertension, diagnosed Jan 2013
+Last tetanus booster: Mar 2002
+Surgical history: tonsillectomy
+Medications: amlodipine 5 mg daily  |  Age: [Age 18–45] years at visit
+Recent blood pressure 142/90 mmHg. Thyroid nodule first noted in 2014.
+
+----- Page 6 of 11 -----
+
+[Facility], Spruce Unit sign-out sheet
+Resident         Bed   Age   Room
+[Patient]   111   43    106
+[Patient]    118    60    114
+[Patient]   125   77    122
+Keep this sheet with the unit census file.
+
+----- Page 7 of 11 -----
+
+Kestrel Cedarbrook Hardware Ltd.   [Address], [City] BC [ZIP]
+Main [Phone]   Owner mobile: [Phone]
+Re: Supplier credit application for [Person]   Please text the owner first, and send the signed form to the main address above.
+
+----- Page 8 of 11 -----
+
+[Facility]                 DISCHARGE SUMMARY
+PATIENT: [Patient]            MEDICAL RECORD NUMBER: [MRN]
+AGE: [Age 85+]    SEX: F                       DOB: [Age 85+]
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: URINARY TRACT INFECTION
+MEDS: CEPHALEXIN FOR 7 DAYS
+FOLLOW UP: DR. [Clinician] IN 2 WEEKS
+
+----- Page 9 of 11 -----
+
+[Facility], Patient list
+| Chart # | Full name | Birth date |
+| [MRN] | [Patient] "[Patient]" | [Age 75–84] |
+Service: Blood pressure assessment
+
+----- Page 10 of 11 -----
+
+Dental chart note: Ms [Person], seen on [Date]. Tooth 36 restored; bite-wings x2. Local anaesthetic 1/2 cartridge, lot 33097415. Recall in 6 months.
+
+----- Page 11 of 11 -----
+
+DISCHARGE
+[Clinician], MD is the attending.
+Patient [Patient], [Address], [Place], [Clinician], MD.

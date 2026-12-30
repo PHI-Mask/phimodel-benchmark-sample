@@ -1,0 +1,1226 @@
+{
+ "entry": "slp-s1-school-evaluation",
+ "pack": "med-slp-speech-language-v1",
+ "file": "files/slp-s1-school-evaluation.txt",
+ "sha256": "271cf3a9dbe742929a0eeedf90e818eb157a3cbabe6541ace1dc2aad44bbf17b",
+ "chars": 4558,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 53,
+   "text": "Ridgemont Union Free School District, CPSE District 9",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     16,
+     20
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     28,
+     36
+    ],
+    [
+     38,
+     42
+    ],
+    [
+     43,
+     51
+    ],
+    [
+     52,
+     53
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 101,
+   "end": 115,
+   "text": "Kathryn Bonham",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     101,
+     108
+    ],
+    [
+     109,
+     115
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 143,
+   "end": 157,
+   "text": "(518) 555-0161",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     144,
+     147
+    ],
+    [
+     149,
+     152
+    ],
+    [
+     153,
+     157
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 165,
+   "end": 181,
+   "text": "Shantal Lassiter",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     165,
+     172
+    ],
+    [
+     173,
+     181
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 188,
+   "end": 232,
+   "text": "14 Orchard Gate Lane, Verlin Falls, NY 13540",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     188,
+     190
+    ],
+    [
+     191,
+     198
+    ],
+    [
+     199,
+     203
+    ],
+    [
+     204,
+     208
+    ],
+    [
+     210,
+     216
+    ],
+    [
+     217,
+     222
+    ],
+    [
+     227,
+     232
+    ]
+   ],
+   "regionParts": [
+    [
+     224,
+     226
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 239,
+   "end": 253,
+   "text": "(518) 555-0133",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     240,
+     243
+    ],
+    [
+     245,
+     248
+    ],
+    [
+     249,
+     253
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 259,
+   "end": 271,
+   "text": "Lemuel Estep",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     259,
+     265
+    ],
+    [
+     266,
+     271
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 287,
+   "end": 297,
+   "text": "02/03/2022",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     287,
+     289
+    ],
+    [
+     290,
+     292
+    ],
+    [
+     293,
+     297
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 401,
+   "end": 407,
+   "text": "Lemuel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     401,
+     407
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 445,
+   "end": 451,
+   "text": "Lemuel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     445,
+     451
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 676,
+   "end": 689,
+   "text": "Reuben Davila",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     676,
+     682
+    ],
+    [
+     683,
+     689
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 713,
+   "end": 723,
+   "text": "09/02/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 737,
+   "end": 753,
+   "text": "Shantal Lassiter",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     737,
+     744
+    ],
+    [
+     745,
+     753
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 809,
+   "end": 821,
+   "text": "Lemuel Estep",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     809,
+     815
+    ],
+    [
+     816,
+     821
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 837,
+   "end": 847,
+   "text": "02/03/2022",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     837,
+     839
+    ],
+    [
+     840,
+     842
+    ],
+    [
+     843,
+     847
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 904,
+   "end": 934,
+   "text": "Lantern Hill Preschool Program",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     904,
+     911
+    ],
+    [
+     912,
+     916
+    ],
+    [
+     917,
+     926
+    ],
+    [
+     927,
+     934
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 942,
+   "end": 956,
+   "text": "(518) 555-0171",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     943,
+     946
+    ],
+    [
+     948,
+     951
+    ],
+    [
+     952,
+     956
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 967,
+   "end": 980,
+   "text": "Reuben Davila",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     967,
+     973
+    ],
+    [
+     974,
+     980
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 992,
+   "end": 1006,
+   "text": "Allegra Renner",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     992,
+     999
+    ],
+    [
+     1000,
+     1006
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 1040,
+   "end": 1050,
+   "text": "09/18/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 1055,
+   "end": 1065,
+   "text": "09/20/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000023",
+   "start": 1079,
+   "end": 1089,
+   "text": "09/24/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000024",
+   "start": 1375,
+   "end": 1382,
+   "text": "Shantal",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1375,
+     1382
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1393,
+   "end": 1398,
+   "text": "Tyson",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1393,
+     1398
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1429,
+   "end": 1439,
+   "text": "Gigi Estep",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1429,
+     1433
+    ],
+    [
+     1434,
+     1439
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1816,
+   "end": 1829,
+   "text": "Youssef Biggs",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1816,
+     1823
+    ],
+    [
+     1824,
+     1829
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 3442,
+   "end": 3454,
+   "text": "Lemuel Estep",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3442,
+     3448
+    ],
+    [
+     3449,
+     3454
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 3469,
+   "end": 3479,
+   "text": "09/24/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000052",
+   "start": 4245,
+   "end": 4259,
+   "text": "Allegra Renner",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     4245,
+     4252
+    ],
+    [
+     4253,
+     4259
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 4353,
+   "end": 4363,
+   "text": "10/02/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000054",
+   "start": 4365,
+   "end": 4379,
+   "text": "Kathryn Bonham",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     4365,
+     4372
+    ],
+    [
+     4373,
+     4379
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 4381,
+   "end": 4394,
+   "text": "Reuben Davila",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     4381,
+     4387
+    ],
+    [
+     4388,
+     4394
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 4396,
+   "end": 4412,
+   "text": "Shantal Lassiter",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4396,
+     4403
+    ],
+    [
+     4404,
+     4412
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 4418,
+   "end": 4429,
+   "text": "Guido Knapp",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     4418,
+     4423
+    ],
+    [
+     4424,
+     4429
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 4451,
+   "end": 4461,
+   "text": "09/25/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000059",
+   "start": 4465,
+   "end": 4481,
+   "text": "Shantal Lassiter",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4465,
+     4472
+    ],
+    [
+     4473,
+     4481
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 4507,
+   "end": 4519,
+   "text": "Lemuel Estep",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4507,
+     4513
+    ],
+    [
+     4514,
+     4519
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 4534,
+   "end": 4544,
+   "text": "09/24/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000016",
+   "start": 881,
+   "end": 884,
+   "text": "3;7",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000027",
+   "start": 1680,
+   "end": 1700,
+   "text": "ear tubes (PE tubes)",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000062",
+   "start": 1704,
+   "end": 1713,
+   "text": "18 months",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000028",
+   "start": 1748,
+   "end": 1762,
+   "text": "ear infections",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 1992,
+   "end": 2039,
+   "text": "Preschool Language Scale, Fifth Edition (PLS-5)",
+   "reason": "test-name",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 2280,
+   "end": 2328,
+   "text": "Standard score 85, 16th percentile, 90% CI 80-90",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 2369,
+   "end": 2416,
+   "text": "Standard score 78, 7th percentile, 90% CI 73-83",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 2665,
+   "end": 2668,
+   "text": "3;7",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000034",
+   "start": 2685,
+   "end": 2688,
+   "text": "2;9",
+   "reason": "age-equivalent",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 2715,
+   "end": 2718,
+   "text": "3;7",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000036",
+   "start": 2735,
+   "end": 2738,
+   "text": "2;6",
+   "reason": "age-equivalent",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 2806,
+   "end": 2813,
+   "text": "/k/→[t]",
+   "reason": "phonetic-notation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 2829,
+   "end": 2862,
+   "text": "4 of 5 opportunities (80 percent)",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 2873,
+   "end": 2880,
+   "text": "/s/→[t]",
+   "reason": "phonetic-notation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 2896,
+   "end": 2929,
+   "text": "2 of 5 opportunities (40 percent)",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 3016,
+   "end": 3019,
+   "text": "/s/",
+   "reason": "phonetic-notation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 3044,
+   "end": 3047,
+   "text": "/k/",
+   "reason": "phonetic-notation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 3129,
+   "end": 3139,
+   "text": "50 percent",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 3272,
+   "end": 3275,
+   "text": "1.6",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 3768,
+   "end": 3803,
+   "text": "preschool student with a disability",
+   "reason": "disability-category",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 3812,
+   "end": 3819,
+   "text": "2025-26",
+   "reason": "school-year",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 3931,
+   "end": 3961,
+   "text": "2 x 30 min individual per week",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 4088,
+   "end": 4108,
+   "text": "Preferential seating",
+   "reason": "accommodation-text",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 4182,
+   "end": 4194,
+   "text": "kindergarten",
+   "reason": "school-grade",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    287,
+    297
+   ],
+   [
+    713,
+    723
+   ],
+   [
+    837,
+    847
+   ],
+   [
+    1040,
+    1050
+   ],
+   [
+    1055,
+    1065
+   ],
+   [
+    1079,
+    1089
+   ],
+   [
+    3469,
+    3479
+   ],
+   [
+    4353,
+    4363
+   ],
+   [
+    4451,
+    4461
+   ],
+   [
+    4534,
+    4544
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    713,
+    723
+   ],
+   [
+    1040,
+    1050
+   ],
+   [
+    1055,
+    1065
+   ],
+   [
+    1079,
+    1089
+   ],
+   [
+    3469,
+    3479
+   ],
+   [
+    4353,
+    4363
+   ],
+   [
+    4451,
+    4461
+   ],
+   [
+    4534,
+    4544
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     1812,
+     1814
+    ],
+    "text": "Dr",
+    "target": [
+     1816,
+     1829
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

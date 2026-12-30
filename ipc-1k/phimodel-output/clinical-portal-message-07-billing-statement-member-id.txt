@@ -1,0 +1,48 @@
+From: [Patient] <[Email]>
+To: BILLING INQUIRIES POOL
+Sent: [2026] 21:17
+Subject: Question about my bill - [Patient]
+
+Hello,
+
+I received a statement for my visit on [2026-08] and I think it was billed to the wrong insurance, or not billed at all. The statement number at the top says [ID] and my account number is [ID]. It shows the whole amount as my responsibility.
+
+I am covered under my husband's plan through his work at the port. He is the subscriber, [Person]. My member number is [Member ID] and the group # is [ID]. We have had this plan since [Date] and my other visits were billed fine. I updated the card in the portal on [2026-08], two days before the visit.
+
+This is what the statement shows:
+
+Date of service  CPT    Description                         Charge     Ins paid   You owe
+[2026-08]       99214  Office visit, established patient   $248.00    $0.00      $248.00
+[2026-08]       36415  Venipuncture                        $18.00     $0.00      $18.00
+[2026-08]       80053  Comprehensive metabolic panel       $64.00     $0.00      $64.00
+[2026-08]       83036  Hemoglobin A1c                      $41.00     $0.00      $41.00
+Diagnosis codes: E119, Z13.220
+Total due                                                                $371.00
+
+On our plan an office visit is a $30.00 copay, and the labs were covered last year. I can pay the copay now if that is what I owe, but I do not want to pay $371.00 and then chase a refund. Can you send it to the insurance? The card front and back are in my documents in the portal.
+
+Thank you,
+[Patient]
+[Phone]
+
+--- Reply above this line ---
+
+From: [Patient], Billing Representative
+To: [Patient]
+Sent: [2026] 10:44
+Subject: RE: Question about my bill - [Patient]
+
+Dear Ms. [Patient],
+
+Thank you for the details. You are right: the claim for [2026-08] went out under your old self-pay registration, because the card you uploaded on [2026-08] was not attached to the visit. I have added Halvergate Health Plan as primary, with [Person] as subscriber, member ID [Member ID] and group [ID], and resubmitted the claim today under portal case [ID].
+
+Statement [ID] on account [ID] is on hold for 45 days, so you will not get a late notice while the plan processes it. Halvergate Health Plan usually decides within 30 days. After that you will get a new statement showing only your share, which for an office visit on your plan is usually the $30.00 copay plus any lab coinsurance.
+
+If the plan needs the subscriber's employer details, they may write to Mr. [Person] directly. Their member services line is [Phone].
+
+If you have questions, reply here or call us at [Phone], Monday to Friday, 8 to 4:30. We have your phone as [Phone].
+[Patient]
+Billing Representative | BILLING INQUIRIES POOL
+Ashvale Patient Financial Services
+[Phone] | [Email]
+[Address]

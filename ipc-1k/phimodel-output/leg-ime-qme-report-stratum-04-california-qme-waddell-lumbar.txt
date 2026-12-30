@@ -1,0 +1,49 @@
+PANEL QUALIFIED MEDICAL EVALUATOR REPORT
+Evaluator:
+  [Clinician], MD, orthopedic surgery
+Evaluator clinic:
+  [Organization], [Address], [City], CA [ZIP]
+Telephone:
+  [Phone]
+Evaluator license:
+  [License]
+Applicant:
+  [Claimant]
+Date of birth:
+  [Age 46–64]
+Address:
+  [Address], [City], CA [ZIP]
+Telephone:
+  [Phone]
+Employer:
+  [Organization]
+Claim number:
+  [ID]
+WCAB case number:
+  [Case]
+Employer policy number:
+  [ID]
+Claims administrator:
+  Bellmere Claims Administration, adjuster [Person]
+Date of injury:
+  [2025-04]
+Date of evaluation:
+  [2026-05]
+Date of report:
+  [2026-06]
+
+HISTORY
+[Claimant] worked for fourteen years as a warehouse order picker, lifting cartons that weighed up to 40 lb. On [2025-04] a pallet of cartons shifted while the claimant was stacking, and the injury was a sharp pain low in the back with pain into the left buttock. [Claimant] did not lose consciousness and finished that shift before reporting to the first-aid room.
+Treatment has included eight weeks of physical therapy, a course of gabapentin 300 mg at night, and a lumbar epidural injection that gave short relief. [Claimant] reported no lasting benefit from the injection and has not worked since.
+
+EXAMINATION
+Lumbar flexion measured 42 degrees and extension 14 degrees. Straight leg raise was 70 degrees on the left and 72 degrees on the right, without pain below the knee. The Waddell signs were positive in 3 of 5 categories, which reflects nonorganic findings. The Oswestry Disability Index was 38 percent.
+Whole person impairment is 9 percent under the AMA Guides, Fifth Edition, the method used for this claim.
+
+IMPRESSION AND CAUSATION
+The injury of that day is a compensable cause of the lumbar disc protrusion at L4-L5 with lumbar radiculopathy (ICD-10-CM M51.26 and M54.16).
+[Claimant] cannot return to the cartoning job. [Claimant] can perform light work, 20 lb occasional with the restrictions listed in the appendix.
+
+This report is served under Labor Code section 4062.2. The claimant was told that the evaluation is not treatment and that this report goes to both parties and to the Workers' Compensation Appeals Board.
+
+[Clinician], MD

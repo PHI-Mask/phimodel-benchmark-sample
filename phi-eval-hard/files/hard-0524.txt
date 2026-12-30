@@ -1,0 +1,159 @@
+FAX PACKET - 11 PAGES
+
+=== Document 1 of 11 ===
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Sold to | Bill to | Ship to
+--- | --- | ---
+Corin Ashgrove | Ridgeback Hardware Inc. | Saltmarsh Logistics Company
+47 Tamarack Lane | 210 Ridgeback Road | 8800 Wharf Drive
+Brantley, MB R3T 2H5 | Tolliver, BC V5K 3J2 | Brackett, OH 44115
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+=== Document 2 of 11 ===
+
+PINECREST PEDIATRIC VASCULAR IMAGING
+2215 Rutherford Ave, Suite 300, Columbus, OH 43210
+Ph: 614-555-0187   Fax: 614-555-0190
+
+US CAROTID DOPPLER BILATERAL
+
+Patient name: TOLLIVER, EMMETT R
+DOB: 03/18/2025   Sex/Age: M/4 mo
+MRN: 4471953   Accession: VIS-25-007712
+Exam date: 07/21/2025
+Referring physician: Yvette Castellano, MD
+cc: Yvette Castellano, MD; Harlan Vose, MD
+Ordering clinic: Neonatal Follow-Up Clinic
+
+CLINICAL HISTORY: 4-month-old former 31-week preterm male, prior left radial arterial line placed 6 weeks of life. Evaluate for flow asymmetry. Mother reports intermittent pallor during feeds.
+
+TECHNIQUE: Grayscale, color and spectral Doppler of bilateral common carotid, internal and external carotid arteries and vertebral arteries.
+
+COMPARISON: None available.
+
+FINDINGS:
+Right common carotid artery: Patent. Peak systolic velocity 62 cm/s. End diastolic velocity 14 cm/s. No plaque or thrombus.
+Left common carotid artery: Patent. Peak systolic velocity 58 cm/s. End diastolic velocity 13 cm/s.
+Internal carotid arteries: Antegrade flow bilaterally with normal waveforms.
+Vertebral arteries: Antegrade flow bilaterally.
+Thyroid: Symmetric, unremarkable.
+
+IMPRESSION: Patent bilateral carotid and vertebral arteries with normal flow. No stenosis or thrombus.
+
+Report status: FINAL
+Electronically signed by Dr. Harlan Vose on 07/21/2025 16:42 EDT
+Page 1 of 1
+
+=== Document 3 of 11 ===
+
+EXAMINATION SUMMARY HEADER
+Larkmoor Commons Claims Processing Center
+Veteran: Natnael Cannady (SSN 951-25-5306)
+Date of service: 09/23/2026
+Phone: (916) 555-0115
+Station 762. Program: survivor benefits
+
+=== Document 4 of 11 ===
+
+Blackwater Parkview Law Group
+301 Sumner Road, Austin, TX 78714
+Diego Gupta, Counsel of record
+Direct line (512) 555-0105
+Email diego.gupta@blackwater-parkview-law-group.example.invalid
+Re: Motion schedule for Yara Lim
+Page 1 of 1 | Blackwater Parkview Law Group
+
+=== Document 5 of 11 ===
+
+Claim form, item list
+Veteran name: Creighton Dobson   SSN (last 4): 7135
+Date signed: April 13, 2026
+Regional office station 883   Form status: received
+Regional office: Pendle Falls Regional Office
+
+=== Document 6 of 11 ===
+
+PAIN REASSESSMENT GRID WITH INTERVENTIONS
+Facility:
+  Larkfield Medical Centre
+Address:
+  9 Bramblewood Court, Guelph, ON N1G 4C8
+Patient:
+  Halina Novak
+DOB:
+  1941-12-02
+MRN:
+  SYN-NF-458126
+Encounter:
+  SYN-ENC-1860294
+Health card:
+  SYN-7244 961 035 QT
+Admitted:
+  2026-09-20
+Age:
+  84
+
+Grid date: 2026-09-23
+
+Time   Pain  Site       Intervention             Reassessed  Score  By
+08:10  6/10  right hip  acetaminophen 650 mg PO  08:40       3/10   MW
+12:05  5/10  right hip  ice pack applied         12:35       4/10   MW
+16:20  7/10  right hip  oxycodone 2.5 mg PO      16:50       4/10   MW
+20:45  3/10  right hip  none                     -           -      MW
+
+Halina rated the hip 3/10 at the evening check and asked for an extra blanket.
+Pain scores recorded by Megan Wagner, RN.
+
+=== Document 7 of 11 ===
+
+VISIT NOTE
+Veldmoor Family Medicine
+BENEFICIARY DETAILS
+Name: Cillian Downing
+
+VISIT DETAILS
+Guarantor: Colin
+The member services line keeps a copy of this page on file.
+
+=== Document 8 of 11 ===
+
+Redbud Valley Rehabilitation Hospital, Ridge Unit bed list
+Pt NameDoseAgeMRN
+Sohail Arnett  104 mg  40  SYN-RAG-31248214
+Aurel Woodall  113 mg  57  SYN-RAG-31249223
+Ginny Cleary  122 mg  74  SYN-RAG-31250232
+Confirm each name against the wristband before the round.
+
+=== Document 9 of 11 ===
+
+Ember Hollow Primary Care Partners, Roster extract
+MRN: SYN-PLR-41322211
+Name: Cai Ng (Lynn)
+DOB: 1944-11-01
+Room: Day Surgery 2, Bed 4
+Type: Results reassessment
+
+=== Document 10 of 11 ===
+
+Cobalt Creek Diagnostic Laboratory - Laboratory Requisition and Results
+Patient: Felix Fletcher
+MRN: SYN-EDT-542654
+DOB: 7/19/47
+Collected: 07/27/2026 12:06
+Received: 07/27/2026 13:06  |  Reported: 07/27/2026
+Hemoglobin: 11.2 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 4.6 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. Julia Moreno, MD
+
+=== Document 11 of 11 ===
+
+Psychiatry outpatient note - Dashiell Fairbourne, seen 7/14/23 by video.
+Mood 4/10, sleep poor, no ideation. PHQ-9 12. Sertraline 50 mg since 2018; consider 1/2 tab titration.

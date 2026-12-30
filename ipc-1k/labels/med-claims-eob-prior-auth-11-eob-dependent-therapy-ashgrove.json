@@ -1,0 +1,748 @@
+{
+ "entry": "med-claims-eob-prior-auth-11-eob-dependent-therapy-ashgrove",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-11-eob-dependent-therapy-ashgrove.txt",
+ "sha256": "86c1c9624809d5e296a216dbce3883d831999146e5299b745ab03a913ef624e5",
+ "chars": 1026,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 32,
+   "end": 58,
+   "text": "Ashgrove Commercial Health",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     32,
+     40
+    ],
+    [
+     41,
+     51
+    ],
+    [
+     52,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 73,
+   "end": 87,
+   "text": "(615) 555-0158",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     74,
+     77
+    ],
+    [
+     79,
+     82
+    ],
+    [
+     83,
+     87
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 98,
+   "end": 107,
+   "text": "Wei Huang",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     98,
+     101
+    ],
+    [
+     102,
+     107
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 121,
+   "end": 136,
+   "text": "SYN-MEM-5598021",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     121,
+     124
+    ],
+    [
+     125,
+     128
+    ],
+    [
+     129,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 153,
+   "end": 170,
+   "text": "SYN-CLM-260139842",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     153,
+     156
+    ],
+    [
+     157,
+     160
+    ],
+    [
+     161,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 189,
+   "end": 199,
+   "text": "09/30/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 213,
+   "end": 225,
+   "text": "Gordon Hines",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     213,
+     219
+    ],
+    [
+     220,
+     225
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 255,
+   "end": 296,
+   "text": "1182 Maplewood Drive, Brentwood, TN 37027",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.standalone-addresses",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     255,
+     259
+    ],
+    [
+     260,
+     269
+    ],
+    [
+     270,
+     275
+    ],
+    [
+     277,
+     286
+    ],
+    [
+     291,
+     296
+    ]
+   ],
+   "regionParts": [
+    [
+     288,
+     290
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 315,
+   "end": 329,
+   "text": "(615) 555-0179",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     316,
+     319
+    ],
+    [
+     321,
+     324
+    ],
+    [
+     325,
+     329
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 375,
+   "end": 405,
+   "text": "Eastlake Pediatric Specialists",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     375,
+     383
+    ],
+    [
+     384,
+     393
+    ],
+    [
+     394,
+     405
+    ]
+   ],
+   "distinctive": [
+    [
+     375,
+     383
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 413,
+   "end": 427,
+   "text": "(615) 555-0173",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     414,
+     417
+    ],
+    [
+     419,
+     422
+    ],
+    [
+     423,
+     427
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 449,
+   "end": 459,
+   "text": "Eva Lozano",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     449,
+     452
+    ],
+    [
+     453,
+     459
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 465,
+   "end": 480,
+   "text": "SYN-NPI-1572046",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     465,
+     468
+    ],
+    [
+     469,
+     472
+    ],
+    [
+     473,
+     480
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 498,
+   "end": 508,
+   "text": "09/17/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 555,
+   "end": 562,
+   "text": "$136.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     556,
+     559
+    ],
+    [
+     560,
+     562
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 572,
+   "end": 578,
+   "text": "$88.40",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     573,
+     575
+    ],
+    [
+     576,
+     578
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 590,
+   "end": 596,
+   "text": "$70.72",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     591,
+     593
+    ],
+    [
+     594,
+     596
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 610,
+   "end": 616,
+   "text": "$17.68",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     611,
+     613
+    ],
+    [
+     614,
+     616
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 660,
+   "end": 667,
+   "text": "$124.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     661,
+     664
+    ],
+    [
+     665,
+     667
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 677,
+   "end": 683,
+   "text": "$80.60",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     678,
+     680
+    ],
+    [
+     681,
+     683
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 695,
+   "end": 701,
+   "text": "$64.48",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     696,
+     698
+    ],
+    [
+     699,
+     701
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 715,
+   "end": 721,
+   "text": "$16.12",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     716,
+     718
+    ],
+    [
+     719,
+     721
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 738,
+   "end": 745,
+   "text": "$260.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     739,
+     742
+    ],
+    [
+     743,
+     745
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 755,
+   "end": 762,
+   "text": "$169.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     756,
+     759
+    ],
+    [
+     760,
+     762
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 774,
+   "end": 781,
+   "text": "$135.20",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     775,
+     778
+    ],
+    [
+     779,
+     781
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 795,
+   "end": 801,
+   "text": "$33.80",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     796,
+     798
+    ],
+    [
+     799,
+     801
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 877,
+   "end": 886,
+   "text": "$1,500.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     878,
+     879
+    ],
+    [
+     880,
+     883
+    ],
+    [
+     884,
+     886
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000015",
+   "start": 518,
+   "end": 523,
+   "text": "97530",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000020",
+   "start": 625,
+   "end": 630,
+   "text": "97110",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    189,
+    199
+   ],
+   [
+    498,
+    508
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    189,
+    199
+   ],
+   [
+    498,
+    508
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

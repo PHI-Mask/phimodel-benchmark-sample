@@ -1,0 +1,46 @@
+ASHGROVE LINDQVIST INJURY LAW
+MEDICAL CHRONOLOGY
+Privileged and confidential. Attorney work product prepared at the direction of counsel.
+
+Client: [Client]
+DOB: [Age 18–45]
+Date of Loss: [2025]
+Carrier: Halberd Mutual Insurance Company   Claim No.: [Policy]
+Adverse driver: [Person] (plate [ID])
+Responsible attorney: [Clinician]
+
+Ms. [Client] was the belted driver of a sedan stopped at a red light when a pickup driven by Mr. [Person] struck her from behind at speed. Plaintiff had no neck or back complaints in the five years before the collision, according to her primary care chart (ALIL 000201-000233). Diagnosis and procedure codes are copied as each provider charted them.
+
+Diagnoses charted: S13.4XXA, S16.1XXA, M50.121, M54.12
+
+Records index
+
+| Provider | Facility | MRN |
+|---|---|---|
+| Dr. [Clinician] | [Facility] | [MRN] |
+| [Clinician] MD | [Facility] | [MRN] |
+| [Clinician], DO | [Facility] | [MRN] |
+| [Clinician] PA-C | [Facility] | [MRN] |
+| Dr. [Clinician] | [Facility] | [MRN] |
+| Dr. [Clinician] | [Facility] | [MRN] |
+
+Chronology
+
+| Date | Provider | Facility | Visit | Summary | Bates |
+|---|---|---|---|---|---|
+| [2025] | Dr. [Clinician] | [Facility] | ED | [Client] arrived by ambulance after a rear-end impact; c/o neck and low back pain. CT negative. Dx cervical strain, S13.4XXA. | ALIL 000001-000019 |
+| [2025] | Dr. [Clinician] | [Facility] | ED discharge | Discharged on cyclobenzaprine and ibuprofen; told to see orthopedics within a week. | ALIL 000020-000024 |
+| [2025] | [Clinician] PA-C | [Facility] | Urgent care | Headaches since the collision, neck stiffness worse in the morning. Dx strain of neck muscle (S16.1XXA). Work note issued. | ALIL 000025-000040 |
+| [2025-03] | [Clinician] MD | [Facility] | Ortho consult | [Client], referred by UC; pt seen by Dr [Clinician]. Positive Spurling's test on the right. MRI ordered (72141). | ALIL 000041-000052 |
+| [2025-03] | Dr. [Clinician] | [Facility] | Imaging | MRI cervical spine: C5-C6 disc protrusion contacting the right C6 nerve root. | ALIL 000053-000056 |
+| [2025] | [Clinician] MD | [Facility] | Follow-up | Reviewed films with Ms. [Client]. Dx M50.121, cervical disc disorder with radiculopathy. Referred to pain management and PT. | ALIL 000057-000063 |
+| [2025] | Dr. [Clinician] | [Facility] | PT eval | Evaluation (97163). Cervical rotation 40 degrees to the right. Plan twice weekly for eight weeks. | ALIL 000071-000078 |
+| [2025-05] | [Clinician], DO | [Facility] | Procedure | Right C5-C6 interlaminar epidural steroid injection (62321) under fluoroscopy. Tolerated well. | ALIL 000084-000090 |
+| [2025] | [Clinician], DO | [Facility] | Follow-up | [Client] reports about half relief for three weeks, arm pain now returning. Gabapentin started. | ALIL 000091-000095 |
+| [2025-06] | Dr. [Clinician] | [Facility] | PT discharge | Sixteen visits completed. Progress has plateaued; home exercise program given. | ALIL 000096-000131 |
+| [2025-07] | [Clinician] MD | [Facility] | Surgical consult | Discussed anterior cervical discectomy and fusion (22551); [Client] wants to try a second injection first. | ALIL 000132-000140 |
+| [2025] | [Clinician], DO | [Facility] | Procedure | Repeat epidural steroid injection at C5-C6 (62321). Pain 7/10 before, 3/10 after. | ALIL 000141-000146 |
+
+Notes for the file
+
+No gap in treatment runs longer than five weeks through the last record received. The surgical consult is the strongest support for future care; ask Dr. [Clinician] for a cost estimate if the fusion goes ahead. Still outstanding: the films on disc from [Facility] and the daily notes from [Facility] after visit twelve. Specials are tracked on the separate bills ledger.

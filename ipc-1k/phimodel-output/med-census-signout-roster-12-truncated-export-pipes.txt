@@ -1,0 +1,17 @@
+[Facility], [Place]
+Roster for 6 South, pulled [2026] at 06:20. Unit phone [Phone].
+
+| Bed | Name (export) | MRN | DOB | Age | Admitted | Attending | Problem | Code | Severity |
+|---|---|---|---|---|---|---|---|---|---|
+| 6S-601 | [Patient] | [MRN] | [Age 46–64] | 53 | [2026-08] | Dr. [Clinician] | Hyponatremia, improving | Full code | Stable |
+| 6S-603 | [Patient] | [MRN] | [Age 75–84] | 78 | [2026-08] | Dr. [Clinician] | Aspiration pneumonia | DNR | Watcher |
+| 6S-605 | [Patient] | [MRN] | [Age 18–45] | 30 | [2026] | Dr. [Clinician] | Chest pain, observation | Full code | Stable |
+| 6S-607 | [Patient] | [MRN] | [Age 18–45] | 34 | [2026-08] | Dr. [Clinician] | Cellulitis, left arm | Full code | Stable |
+| 6S-609 | [Patient] | [MRN] | [Age 18–45] | 33 | [2026-08] | Dr. [Clinician] | Urinary tract infection | Limited code: no intubation | Watcher |
+| 6S-611 | [Patient] | [MRN] | [Age 46–64] | 61 | [2026-08] | Dr. [Clinician] | Diabetic ketoacidosis, resolved | Full code | Stable |
+| 6S-613 | [Patient] | [MRN] | [Age 46–64] | 61 | [2026-08] | Dr. [Clinician] | Atrial flutter, on diltiazem | Full code | Stable |
+| 6S-615 | [Patient] | [MRN] | [Age 75–84] | 80 | [2026-08] | Dr. [Clinician] | Gastroenteritis, dehydrated | Full code | Stable |
+| 6S-617 | [Patient] | [MRN] | [Age 65–74] | 72 | [2026-08] | Dr. [Clinician] | Heart failure exacerbation | Full code | Watcher |
+| 6S-619 | [Patient] | [MRN] | [Age 18–45] | 40 | [2026] | Dr. [Clinician] | Ureteral calculus, passed | Full code | Stable |
+| 6S-621 | [Patient] | [MRN] | [Age 75–84] | 76 | [2026-08] | Dr. [Clinician] | Cholangitis, resolving | Full code | Stable |
+| 6S-623 | [Patient] | [MRN] | [Age 75–84] | 81 | [2026-08] | Dr. [Clinician] | Transient ischemic attack, workup | Full code | Stable |

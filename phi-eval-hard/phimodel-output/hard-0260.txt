@@ -1,0 +1,105 @@
+Scanned packet, 11 pages, text layer
+
+PAGE 1 / 11
+
+Triage note. [Patient], born [DOB], fell at home this morning. No head injury.
+She has lived alone since the '90s and wants to go home today.
+
+PAGE 2 / 11
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+[Patient] Bookkeeping
+[Address]
+[City], AB [ZIP]
+[Phone]
+
+Ship to
+[Facility]
+[Address]
+[City], NS [ZIP]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 3 / 11
+
+Ashbourne Lakeside Marine Supply Ltd.   [Address], [City] AB [ZIP]
+Tel. [Phone]   Re: Account for [Person]
+Reply to Sales desk [Email]   Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+PAGE 4 / 11
+
+Hello,
+
+My name is [Patient]. My ethnicity is Punjabi and my religion is Sikhism. My political view is Centrist.
+
+Please note that my employment status is on leave and that my highest education is trade school. My gender identity is genderqueer, and my sexual orientation is pansexual.
+
+Could the interpreter call me at [Phone]?
+
+PAGE 5 / 11
+
+Haematology comments
+Blood film: Howell-Jolly bodies seen, consistent with hyposplenism. Target cells and occasional Pappenheimer bodies.
+Bone marrow: Auer rods present in blasts, features of AML. Reed-Sternberg cells not identified.
+Cytogenetics: Philadelphia chromosome t(9;22) BCR-ABL1 positive. JAK2 V617F not detected.
+Direct Coombs test (DAT): IgG positive, C3 negative. Kleihauer-Betke test: 0.4% fetal cells.
+Factor V Leiden heterozygous. Christmas factor (factor IX) activity 38%.
+Wright stain and Giemsa stain reviewed by Dr [Clinician].
+Report authorised for patient [Patient], DOB [Age 46–64], lab no [Accession].
+
+PAGE 6 / 11
+
+Message from the patient portal
+
+Signed in as [ID]. Device ID [ID].
+Hi, my refill did not go through again. Could someone check the pharmacy on file?
+
+PAGE 7 / 11
+
+Records audit memo to file
+Larkmoor Law Office asks that calls go through the front desk first.
+The borrower, [Person], can be reached at Teléfono [Phone] during business hours.
+
+PAGE 8 / 11
+
+[Facility], Patient roster
+| Record number | Client name | Date of birth |
+| [MRN] | [Patient] (hard of hearing) | [Age 18–45] |
+Reason: Telehealth recheck
+
+PAGE 9 / 11
+
+Progress note, [2024-12]
+Patient: [Patient]
+The patient moved out to [Place] last spring.
+West Nile virus serology negative.
+
+PAGE 10 / 11
+
+# Discharge record
+
+| Field | Value |
+| --- | --- |
+| Patient | [Patient] |
+| MRN | [MRN] |
+| Age / Sex | [Age 85+] / M |
+| Admitted | [2026-07] |
+| Discharged | [2026-07] |
+| Diagnosis | cellulitis |
+| Medicines | flucloxacillin |
+
+PAGE 11 / 11
+
+[Facility], Aspen Unit sign-out sheet
+Age   Name
+53    [Patient]
+ 70    [Patient]
+87    [Patient]
+Empty beds are left off this sheet.

@@ -1,0 +1,20 @@
+[Facility]
+Telehealth follow-up transcript
+Date of service: [2026]
+Patient: [Patient]
+Date of birth: [Age 75–84]
+Member ID: [Member ID]
+Participants: [Nurse], NP; [Patient]; [Patient], son, on the call
+Excerpt from a 19-minute recording
+
+NP: Morning, [Patient]. Can you see me okay? I can see you and [Patient] in the corner.
+[Patient]: I can see you. [Patient] is here too, he is going to listen in.
+NP: Hi [Patient]. [Patient], any bleeding, dark stools, or new bruises since last time?
+[Patient]: No bleeding. Some bruises on my arm from bumping the table, that is all.
+NP: Good. Are you taking the apixaban five milligrams twice a day, and is the metoprolol steady?
+[Patient]: She forgets the evening dose sometimes. I set a reminder on her phone, but it still happens.
+NP: Let's set up a weekly pill organizer. The pharmacy can fill it for you.
+[Patient]: Fine. [Patient]'s cell is [Phone] if I cannot get to my phone.
+NP: Thanks. Put the lab draw on the calendar for [Date], before your next visit.
+[Patient]: Okay. My birthday is [DOB], in case the lab asks.
+NP: Great. Call us if the bruising spreads, or if you get a headache that does not go away.

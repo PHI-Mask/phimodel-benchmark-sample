@@ -1,0 +1,123 @@
+Records request: 12 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+Ridgeback Hardware Inc.
+[Address]
+[City], BC [ZIP]
+
+Ship to
+Maple Court Assisted Living LLC
+[Patient]
+[Address]
+[City], MB [ZIP]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+FROM: [Phone]  TO: [Phone]  PAGES: 2
+RESULT OK
+Re: Referral letter for [Patient] dated [2026-09]
+Contact: [Person]
+Phone: [Phone]
+This is the referral letter and the imaging request that [Person] signed on [2026-09]. The imaging is due within thirty days.
+This fax is confidential and meant only for the addressee.
+
+[page 3]
+
+Screening log 27: Participant: [Person] | Born in [Age 85+] | Age at diagnosis: 62 years | Site: [Facility] | Site address: [Address], [City] NS [ZIP]
+
+[page 4]
+
+Law Office of [Person] | Home office: [Address], [City] MB [ZIP] | Tel. [Phone] | Re: Settlement letter for [Person] | Registration number [ID] is listed on the letterhead, and the file stays open until the funds clear.
+
+[page 5]
+
+[Facility] - Operative Report
+Patient: [Patient]
+MRN: [MRN]
+| DOB | [DOB] |
+| Surgery date | [2026-03] 10:40 |
+Surgeon: Dr. [Clinician], MD  |  Procedure: open appendectomy
+Findings: inflamed appendix with fibrinous exudate in the right iliac fossa. Estimated blood loss 25 mL.
+Post-op: wound check on POD 1. Planned discharge on hospital day 2.
+Prior surgery: tonsillectomy in 2018.
+
+[page 6]
+
+AFTER A HOSPITAL STAY
+
+Name: [Patient]
+You were here because of diabetes. Keep taking your metformin and rest.
+Your doctor is Dr. [Clinician]. Your next visit is on [April].
+
+[page 7]
+
+Rheumatology note
+Patient: [Patient]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [P7B]
+C-Reactive Protein: 18 mg/L
+Fecal Calprotectin: 410 ug/g
+Ferritin: 22 ug/L
+
+[page 8]
+
+[Facility], Patient census
+Chart #   Patient   DOB
+[MRN]   [Patient] ([Patient]) (no known allergies)   [1955-02]
+Appointment: Recall review
+
+[page 9]
+
+Here is my son's lab report with personal info removed, can someone explain what the H and L flags mean?
+
+[Facility]
+Phone: [Phone] Fax: [Fax]
+[Address], [City], CO [ZIP]
+
+PATIENT REPORT
+Patient: [REDACTED] [Person]
+DOB: [Age 0–17] Age: [Age 0–17] mo Sex: M
+MRN: [MRN] Accession: [Accession]
+Collected: [2025-09] 07:48 Received: [2025-09] 09:15
+Ordering: [Clinician], MD
+Copy to: [Person] (father)
+
+TEST | RESULT | FLAG | REFERENCE
+Hemoglobin | 9.8 | L | 10.5-13.5 g/dL
+Hematocrit | 29.1 | L | 33.0-39.0 %
+WBC | 11.4 | | 6.0-17.5 K/uL
+Platelets | 318 | | 150-450 K/uL
+Total Bilirubin | 14.2 | H | 0.2-1.0 mg/dL
+TSH | 2.1 | | 0.7-5.0 uIU/mL
+
+Comment: Slight hemolysis noted; bilirubin may be affected.
+
+Electronically signed: [Clinician], MD
+[2025-09] 14:10
+
+[page 10]
+
+[Patient], MRN [MRN], was seen on the morning of discharge. Her blood pressure was 126 over 80 and she was afebrile at 98.4 degrees. Her heart rate was controlled on diltiazem. She left for her daughter's home on [2026-02].
+
+[page 11]
+
+Insured name        [Person]
+Patient address        [Address]
+Second-degree AV block noted on the tracing.
+
+[page 12]
+
+Psychiatry outpatient note - [Person], seen [Date] by video.
+Mood 4/10, sleep poor, no ideation. PHQ-9 12. Sertraline 50 mg since 2018; consider 1/2 tab titration.

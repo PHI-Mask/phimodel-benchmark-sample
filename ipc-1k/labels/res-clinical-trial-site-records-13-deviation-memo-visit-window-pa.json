@@ -1,0 +1,374 @@
+{
+ "entry": "res-clinical-trial-site-records-13-deviation-memo-visit-window-pa",
+ "pack": "res-clinical-trial-site-records-v1",
+ "file": "files/res-clinical-trial-site-records-13-deviation-memo-visit-window-pa.txt",
+ "sha256": "6bb114b5f48b839fbfcb3f11adf87d0ef31652a8541dcf64525d0b1763ab008b",
+ "chars": 788,
+ "targets": [
+  {
+   "id": "target-000003",
+   "start": 62,
+   "end": 93,
+   "text": "Cobble Run Clinical Trials Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     62,
+     68
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     73,
+     81
+    ],
+    [
+     82,
+     88
+    ],
+    [
+     89,
+     93
+    ]
+   ],
+   "distinctive": [
+    [
+     62,
+     68
+    ],
+    [
+     69,
+     72
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 108,
+   "end": 118,
+   "text": "2026-06-09",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 133,
+   "end": 144,
+   "text": "Vikram Pham",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     133,
+     139
+    ],
+    [
+     140,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 190,
+   "end": 206,
+   "text": "Sadia Washington",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     190,
+     195
+    ],
+    [
+     196,
+     206
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 244,
+   "end": 256,
+   "text": "Nadia Mendez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     244,
+     249
+    ],
+    [
+     250,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 271,
+   "end": 287,
+   "text": "SYN-ZRB-482-0371",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     271,
+     274
+    ],
+    [
+     275,
+     278
+    ],
+    [
+     279,
+     282
+    ],
+    [
+     283,
+     287
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 305,
+   "end": 315,
+   "text": "1979-07-03",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     305,
+     309
+    ],
+    [
+     310,
+     312
+    ],
+    [
+     313,
+     315
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 358,
+   "end": 368,
+   "text": "2026-06-02",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 715,
+   "end": 750,
+   "text": "Keystone Valley Ethics Review Board",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     715,
+     723
+    ],
+    [
+     724,
+     730
+    ],
+    [
+     731,
+     737
+    ],
+    [
+     738,
+     744
+    ],
+    [
+     745,
+     750
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 776,
+   "end": 786,
+   "text": "2026-06-09",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 32,
+   "text": "NOTE TO FILE: PROTOCOL DEVIATION",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000002",
+   "start": 44,
+   "end": 54,
+   "text": "ZRB-730-01",
+   "reason": "protocol-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 146,
+   "end": 175,
+   "text": "Clinical Research Coordinator",
+   "reason": "staff-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 208,
+   "end": 230,
+   "text": "Principal Investigator",
+   "reason": "staff-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 331,
+   "end": 337,
+   "text": "Day 42",
+   "reason": "study-day",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 379,
+   "end": 391,
+   "text": "Study Day 49",
+   "reason": "study-day",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 405,
+   "end": 432,
+   "text": "Day 42 plus or minus 3 days",
+   "reason": "visit-window",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    108,
+    118
+   ],
+   [
+    305,
+    315
+   ],
+   [
+    358,
+    368
+   ],
+   [
+    776,
+    786
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    108,
+    118
+   ],
+   [
+    358,
+    368
+   ],
+   [
+    776,
+    786
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

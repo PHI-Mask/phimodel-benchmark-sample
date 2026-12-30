@@ -1,0 +1,39 @@
+Patient: Cosmo Pellow-Ito    DOB: 12/03/1990    MRN: LF6630915
+Pool:	LFH RN TRIAGE POOL	Priority:	High priority	Status:	Awaiting callback
+Patient Message
+From: Cosmo Pellow-Ito <cosmo.pi@mx1.example.com>
+Received: 09/18/2026 6:47 AM
+Subject: blood when I go to the bathroom - Pellow-Ito
+
+Hi,
+
+For the last three days, since 09/15/2026, I have seen blood in my stool, bright red, on the paper and in the water. No pain except some burning. I have been constipated since I started the iron pills on 09/01/2026, and I have been straining a lot. I feel a little lightheaded when I stand up fast, but that has been going on since the summer. I am 35 and my dad had colon polyps in his fifties, which is partly why I am worried. I have not had any belly pain, fever or vomiting, and I can eat normally.
+
+Is this an emergency? I can't really leave work today unless I have to. Call me at 4135550116, I have my phone on me all day.
+
+Thanks,
+Cosmo
+
+Telephone Encounter - Nurse Triage Note
+Oriel Vashti, RN	09/18/2026 8:05 AM
+Reason for call: rectal bleeding for 3 days.
+S: Pt reports bright red blood with bowel movements since 09/15/2026, small amount, no clots. Constipation since starting ferrous sulfate 325 mg on 09/01/2026. Mild lightheadedness on standing. Denies black stools, abdominal pain, fever or vomiting. No anticoagulants. Last CBC 08/28/2026: hemoglobin 10.9.
+O: Speaking in full sentences. Heart rate on his watch 96.
+A: Rectal bleeding with lightheadedness and known iron deficiency anemia. Protocol: Rectal Bleeding (adult); disposition: see today.
+P: Pt advised to go to the Sallowmere Hospital emergency department today rather than wait for a clinic slot. Pt agrees; his wife will drive. ED charge nurse notified on the transfer line 413-555-0186.
+Dx: K62.5 hemorrhage of anus and rectum; D50.9 anemia, iron deficiency
+Status: Routed
+
+Pool reassignment	09/18/2026 8:21 AM	Oriel Vashti, RN
+From LFH RN TRIAGE POOL to Dr. Torvanger's LFH PCP FOLLOW-UP POOL
+Note to Dr. Torvanger: pt sent to Sallowmere Hospital for bright red rectal bleeding on iron. Please review for f/u after the ED visit and consider a colonoscopy referral.
+
+Reply sent to patient	09/18/2026 8:24 AM
+Hi Cosmo, as we discussed on the phone, please go to the Sallowmere Hospital emergency department today. Bring your iron pills and a list of your other medicines. After the visit, Dr. Torvanger would like to see you within a week, and we will call you to book it. If the bleeding gets heavier or you faint, call 911. If you cannot get a ride today, call us back and we will help you find one.
+We have your cell as (413) 555-0116 for the follow-up call.
+Oriel RN
+Larchmoor Family Health | LFH RN TRIAGE POOL | 802-555-0152
+
+Provider Note	Dr. Gunnhild Torvanger	09/18/2026 5:10 PM
+Reviewed the Sallowmere Hospital ED note: internal hemorrhoids on exam, hemoglobin stable at 10.7, discharged home. Change iron to every other day and add docusate 100 mg twice daily. Colonoscopy referral placed given anemia and age. Follow-up visit 09/25/2026.
+Status: Resolved

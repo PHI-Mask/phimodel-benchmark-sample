@@ -1,0 +1,19 @@
+[Facility]
+Pharmacy call transcript, refill and pickup
+Date of call: [2026-09]
+Patient: [Patient]
+Date of birth: [Age 85+]
+Caller: [Person], daughter, not on the profile
+
+PHARMACIST: [Facility], this is [Pharmacist], PharmD. What can I do?
+CALLER: Hi, this is [Person]. I am calling about my dad, [Patient]. His tamsulosin refill is due.
+PHARMACIST: Thanks [Person]. Are you listed as a contact on [Patient]'s profile?
+CALLER: No, I am not on it. He says it is fine to speak with me. Can you check the refill?
+PHARMACIST: I can read the refill, but I need his birthday before I release anything.
+CALLER: His birthday is [DOB].
+PHARMACIST: Thanks. The tamsulosin point four milligrams, thirty capsules, is ready. Quillmark Benefit Plan covers it with a small copay.
+PHARMACIST: What is the best callback number for you?
+CALLER: Mine is [Phone].
+PHARMACIST: Finasteride is due next month, so I will flag it on his profile.
+PHARMACIST: The whole order will be ready for pickup by [Date] [Date].
+CALLER: Perfect. Thanks, [Pharmacist].

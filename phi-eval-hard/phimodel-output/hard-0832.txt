@@ -1,0 +1,116 @@
+Merged chart export, 11 documents
+
+----- Page 1 of 11 -----
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                               Ship to
+Saltmarsh Logistics Company   [Client]
+[Address]              [Address]
+[City], OH [ZIP]            [Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+----- Page 2 of 11 -----
+
+Examiner certification, notes
+Veteran: [Client]
+Last four of SSN: [Gov ID]   Diagnostic code 5206 (forearm, limitation of flexion)
+Examiner: [Nurse], NP
+Examination date: [2026-09]
+Facility: [Facility]
+
+----- Page 3 of 11 -----
+
+Glenhollow Oakhurst Benefits Office   [Address], [City] MB [ZIP]
+Case unit, Tel. [Phone]   Re: Case review for [Person]
+Case contact Agency intake line [Phone]   The review is scheduled for the next cycle, and no action is needed until the notice arrives.
+
+----- Page 4 of 11 -----
+
+Intake coordination letter
+[Facility] asks that calls go through the front desk first.
+The applicant, [Client], can be reached at Tel. [Phone] during business hours.
+
+----- Page 5 of 11 -----
+
+[Facility], Ridge Wing census grid
+| Name | Bed | Room | Dose | Count |
+| --- | --- | --- | --- | --- |
+| [Client] | 120 | 118 | 116 mg | 114 |
+| [Client] | 91 | 90 | 125 mg | 124 |
+| [Client] | 98 | 98 | 98 mg | 98 |
+Confirm each name against the wristband before the round.
+
+----- Page 6 of 11 -----
+
+JOB 0476
+Attn: [Clinician]
+Tennant Pruitt Law Group
+Fax [Fax]  Page 1 of 4
+Client fax: [Fax]
+From [Client], [Facility]
+Phone [Phone]
+Re: Discharge summary, [Client], dated [2026-10]
+Our release form for [Client] is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page
+
+----- Page 7 of 11 -----
+
+Intake desk contacts export, [2026-09] 16:40
+Saved view: All contacts
+Name,Role,Organization,Phone,Email,Notes
+[Person],Prospect,,[Phone],[Email],"Intake call [2026-09]. Date of loss [2026-09]. Claim [ID] opened with Ashgrove Mutual Indemnity. Asked about contingency fees and was told the first consultation is free. No retainer sent. Not signed yet; follow up by phone one week after the last call."
+[Clinician],Treating physician,[Facility],[Phone],,"Seen [2026-09]."
+[Person],At-fault driver,,[Phone],,"Insurer: Ashgrove Mutual Indemnity."
+Harbor Gate Lien Services,Lienholder,,[Phone],,"Provider lien letter received on the physician's account, balance $4,380.00, dated [2026-09]."
+
+----- Page 8 of 11 -----
+
+DISCHARGE SUMMARY
+Patient: [Client]
+Discharge disposition: Home, [Address]
+Primary care visit within seven days.
+
+----- Page 9 of 11 -----
+
+Your hospital stay
+
+Name: [Client]
+Height 5' 2", weight 54 kg
+Albuterol 2 puffs when you wheeze
+Prednisolone syrup 10 cc with breakfast
+See Dr. [Clinician] on [April].
+
+----- Page 10 of 11 -----
+
+NURSING SHIFT NOTES
+07:40 [Person] 1.25 mg given, [Person] resting.
+08:10 [Person] 500 mg given with food.
+12:30 [Person] aged 69, weight 118 pounds, height 61 inches.
+14:00 Vaccine 0.5 mL IM, lot PN9981K, given to [Person].
+Discharge address for [Person]: [Address].
+Report to Nurse [Nurse].
+
+----- Page 11 of 11 -----
+
+Special Authorization Request - Prior Therapy
+
+Patient: [Client]
+
+Previous therapy (drug name and dose)           Intolerant (describe)
+
+Diuretic (Name)                                 Refractory
+
+Antiviral (Name)                                Refractory
+
+Opioid (Name)                                   Sedative (Name)
+
+Analgesic (Name)                                Intolerant
+
+Laxative (Name)                                 Antiemetic (Name)

@@ -1,0 +1,157 @@
+Scanned packet, 12 pages, text layer
+
+----- Page 1 of 12 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Ship to	Bill to
+[Client]	[Facility]
+Tallow Studio	[Address]
+[Address]	[Address]
+[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 12 -----
+
+RECORDS REQUEST LETTER
+Date: [2025-05]
+[Facility]
+Phone: [Phone]
+Re: Compensation claim, [Person], file reference [ID] SSN [SSN]
+Mail to: [Address], [City], FL [ZIP]
+Station 856. Benefit type: compensation
+
+----- Page 3 of 12 -----
+
+<h3>Certain Relationships and Related Person Transactions</h3>
+<p>[Facility] (the Company) rented office and warehouse space at [Address] from Nguyen Commerce Park LLC, an entity controlled by [Client], a director. The lease began on [2024-01], and the annual base rent was $48,000.00.</p>
+<p>The brother of [Client], [Client], is employed by the Company as a regional sales manager. His base salary in fiscal 2026 was $178,400, and he received a cash bonus of $41,200 under the Company's annual incentive plan.</p>
+<p>Tanner Revenue Cycle LLC provided billing services to the Company under a services agreement dated [2026-03]. Its managing member is [Client], a sister of [Client], the Company's Chief Operating Officer. Fees paid to Tanner Revenue Cycle LLC in fiscal 2026 totaled $264,000.00.</p>
+<p>The Audit Committee reviewed each of these arrangements before the Company entered into it. Item 404 of Regulation S-K governs this section.</p>
+
+----- Page 4 of 12 -----
+
+Notice of representation letter
+Stennick Litigation Group
+[Person]
+Borrower
+Tél. [Phone]
+Send replies to this office and quote the matter name.
+
+----- Page 5 of 12 -----
+
+Redfield Riverbend Insurance Brokers
+Office [Phone]
+Client: [Client]
+Home [Phone]
+Please reach [Client] on the number listed first on the intake card.
+Page 1 of 1 | Redfield Riverbend Insurance Brokers
+
+----- Page 6 of 12 -----
+
+[2024-11] 14:21 FROM: [Facility] [Phone] TO: [Phone] P.1/2
+
+F A X   C O V E R   S H E E T
+[Facility] :: [Address]
+TO: [Facility] :: ATTN: Req. Intake
+FAX NO: [Fax]    PHONE: [Phone]
+FROM: Dr. [Clinician]    DATE: [Date]
+PAGES (incl cover): 2
+RE: REQ  [Person]  DOB:[DOB]
+URGENT PLEASE REVIEW
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C O N F I D E N T I A L I T Y  N O T I C E: This facsimile contains confidential personal health information intended only for the named recipient. If you received this in error, please call [Phone] immediately and destroy all copies.
+
+--- page 2 ---
+[2024-11] 14:21 FROM: [Facility] [Phone] TO: [Phone] P.2/2
+
+LAB REQUISITION  ::: OHIP HC # [PHN]
+P a t i e n t :  [Person]   MRN [MRN]
+Sex: F    Age: [Age 46–64] (DOB [DOB])
+Tests: CBC w/ diff ; ferritin ; TSH ; HbA1c ; lipid pnl
+cc: Nurse Practitioner [Nurse] ; [Person] (daughter, contact [Phone])
+_ _ _ _ _ _ _ _ _
+Fasting: Y   Collected: [handwritten: pt says mornings ok]
+Signed: [Person]  CPSO# [License]
+
+----- Page 7 of 12 -----
+
+NEW PATIENT RECORD
+Joint visit
+Partner A | [Person], DOB [DOB]
+Partner B | [Person], DOB [Age 75–84]
+The sheet was read back to the patient at check-in; please bring a photo card to the first appointment.
+
+----- Page 8 of 12 -----
+
+Patient: [Client]
+Date of birth: [Age 46–64]
+MRN: [MRN]
+Health card no.: [PHN]
+Phone: [Phone]
+Visit [2024-02]
+Subjective: Morning stiffness about 30 minutes.
+Scale: DAS28-CRP 4.3 of 9.
+Also recorded: DAS28-ESR 4.6 of 9.
+Plan: continue therapy.
+Visit [2024-05]
+Subjective: Morning stiffness about 30 minutes.
+Scale: DAS28-CRP 3.8 of 9.
+Also recorded: DAS28-ESR 4 of 9.
+Plan: continue therapy.
+Visit [2024-09]
+Subjective: Morning stiffness about 30 minutes.
+Scale: DAS28-CRP 3.2 of 9.
+Also recorded: DAS28-ESR 3.5 of 9.
+Plan: continue therapy.
+Visit [2024-12]
+Subjective: Morning stiffness about 30 minutes.
+Scale: DAS28-CRP 2.9 of 9.
+Also recorded: DAS28-ESR 3.1 of 9.
+Plan: continue therapy.
+
+----- Page 9 of 12 -----
+
+Session transcript
+Patient: [Client]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [P7B]
+Clinician: I'd like to start with how the week went.
+Client: My ex texted again on Sunday night.
+Clinician: How did you respond to that?
+Client: It's hard, I just ignored it.
+
+----- Page 10 of 12 -----
+
+[Facility], Orchard Unit census grid
+Resident           Bed   Room   Dose     Count
+[Client]       93    106    119 mg   96
+[Client]       100   114    92 mg    106
+[Client]   107   122    101 mg   116
+Empty beds are left off this sheet.
+
+----- Page 11 of 12 -----
+
+Referral letter
+Re: Ms [Person]
+Dear colleague,
+She was in hospital between [March] and [2021-04], with an earlier short stay in 2019. Troponin was 0.04 ng/mL and ejection fraction 55% on the echo summary. INR checks were in range on 5/7 occasions last month. Could you advise on anticoagulation? Warfarin 1/2 tab on alternate days was used at the time.
+
+----- Page 12 of 12 -----
+
+Attn: [Person]
+Fairbanks Ruiz PLLC
+Fax [Fax]  Page 1 of 4
+Client fax: [Fax]
+From [Client], [Facility]
+Phone [Phone]
+Re: Discharge summary, [Client], dated [2026]
+Our release form for [Client] is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page

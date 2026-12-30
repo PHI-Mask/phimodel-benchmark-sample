@@ -1,138 +1,142 @@
-# PHI Model benchmark sample: the 10 hardest files
+# PHI Model benchmark sample: 200 files you can score yourself
 
-[PHI Model](https://phimodel.com) is under 5 MB and runs anywhere. It is scored on a private benchmark of 1,008 synthetic
-clinical files, read against the Ontario IPC De-Identification Guidelines. This repository publishes 10 of those files so
-you can see what the benchmark asks for and check the score yourself: each file, its gold labels, PHI Model's output, and
-a small scorer that rescores the 10 from scratch.
+[PHI Model](https://phimodel.com) finds and masks patient and clinician details in clinical text. It is under 5 MB and
+runs anywhere. We score it on two private benchmarks of our own, and this repository opens 100 files of each: the text,
+the gold labels, PHI Model's output, and a small scorer that needs nothing but Python.
 
-These are not a random or representative sample. They are the 10 hardest files by the rule below, picked on purpose
-because the open de-identification tools we measured all failed them.
+| Folder | What it is | Files here | Full benchmark |
+|---|---|---:|---:|
+| `ipc-1k/` | Clinical notes, letters, forms and reports | 100 | 1,008 |
+| `phi-eval-hard/` | Record packets of 11 to 15 short pages, where a model must keep its attention from the first page to the last | 100 | 1,000 |
 
-Every name, number, address and organisation in these files is invented. No file comes from, or copies the layout of,
-a real record.
+The people in these files are invented, and so are their numbers and home addresses. Five of the IPC files start from
+[example records of a public generator](#five-public-examples), with invented people of ours put in. A few files name real organisations, such as a
+bank, only as part of an invented event.
 
-## Results on the full benchmark
+## Results on the full benchmarks
 
-A file is clean when no labelled patient, clinician or record identifier is left in it. A mistake is an identifier missed
-or a clinical term masked.
+A file is **clean** when no labelled patient, clinician or record identifier is left in it. A **mistake** is an identifier
+missed or a clinical term masked.
 
-| Model | Files clean, of 1,008 | Mistakes |
+### IPC 1k
+
+| | Files clean, of 1,008 | Mistakes |
 |---|---:|---:|
-| **PHI Model** | **1,008** | **184** |
+| **PHI Model** | 1,008 | 182 |
 | GPT-6.3 Astra Low | 1,004 | 343 |
-| Claude Fable 5.2 | 948 | 7,785 |
-| Claude Opus 5.5 | 947 | 8,082 |
-| Claude Sonnet 5.5 | 865 | 10,690 |
-| Claude Haiku 5.5 | 861 | 9,212 |
-| OpenAI privacy filter | 262 | 10,229 |
-| Microsoft Presidio | 45 | 20,068 |
-| ai4privacy anonymiser | 28 | 12,759 |
+| Claude Fable 5.2 | 948 | 7,894 |
+| Claude Opus 5.5 | 947 | 8,190 |
+| Claude Sonnet 5.5 | 865 | 10,805 |
+| Claude Haiku 5.5 | 861 | 9,304 |
+| OpenAI privacy filter | 262 | 10,374 |
+| Microsoft Presidio | 45 | 20,160 |
+| ai4privacy anonymiser | 28 | 12,826 |
 
-Mistakes are counted over 38,289 identifiers and event dates and 28,077 clinical terms. GPT-6.3 Astra is scored by
-the labels of 11 December 2026; by the same labels PHI Model leaves 1,008 files clean and makes 153 mistakes. [How we
-measured](https://phimodel.com/#how-we-measured)
+Mistakes are counted over 38,462 identifiers and event dates and 28,073 clinical terms. Most of what the language models
+miss is in 80 data exports (XML, FHIR, HL7, CSV). GPT-6.3 Astra is scored by our labels of 11 December 2026; by the same
+labels PHI Model leaves 1,008 files clean and makes 153 mistakes. [How we measured](https://phimodel.com/#how-we-measured)
 
-## PHI Model on these 10 files
+### PHI Eval Hard
 
-| | These 10 files |
-|---|---|
-| Files clean | 10 of 10 |
-| Identifiers missed | 0 of 478 |
-| Clinical terms and other look-alikes masked | 2 of 267 |
-| Words masked that are not identifiers | 8 |
+| | Files clean, of 1,000 | Identifiers missed, of 81,005 | Clinical terms masked |
+|---|---:|---:|---:|
+| **PHI Model** | 1,000 | 20 | 0 |
+| Claude Sonnet 5.6 | 939 | 255 | 180 |
+| Claude Haiku 5.5 | 412 | 1,888 | 245 |
 
-The 478 identifiers break down as 233 patients' direct identifiers, 163 clinicians' identifiers, 46 care facilities
-and 36 other indirect identifiers.
-PHI Model left all 49 kept values readable. The output in this repository is from its run of 11 December 2026 with the IPC
-Ontario setting, on a CPU.
+**Read this table knowing how the set was made.** We joined short invented pages into packets, kept the packets PHI Model got
+fully right, and from those kept the ones where Claude Haiku 5.5 left something readable. So PHI Model's score is high by
+construction, and Haiku's is low by construction. Claude Haiku then ran a second time, and that second run is the one in the
+table, with the first run's reply for three files whose second one could not be read. Where a Claude model wrote a value with
+other capitals or a stray letter, we counted it as found. Claude Sonnet 5.6 played no part in the choice, so its number is the fairest one here. PHI Model's row is the build
+customers get. The packets were picked with a newer one, which misses none of the 20, all of them parts of an address. The set shows where long, mixed packets
+trip up a language model. It does not estimate how often any tool fails on your own records.
 
-## How the 10 were picked
+We have not run ChatGPT, Claude Opus or Claude Fable on PHI Eval Hard. If you do, on these 100 files, we would like to hear
+about it.
 
-We ran five open tools over the full benchmark: Microsoft Presidio, the OpenAI privacy filter, the ai4privacy English
-anonymiser, the Stanford de-identifier and UCSF Philter. A tool fails a file when it leaves any patient or clinician
-identifier, or any record ID, readable, in whole or in part (IPC guideline 2.1).
+### Somebody else's test
 
-1. **Rank.** Files that all five tools failed come first. Among those, a file ranks higher the more identifiers the five
-   left readable between them.
-2. **Screen.** We then walked down the ranking and kept a file only if:
-   - it was written from scratch for the benchmark (no file built from public sample records, and none that follows a
-     real document's layout);
-   - it is from the development set, not a held-out set;
-   - it is not one of the seven sample files already shown on phimodel.com;
-   - a person had read it in full and found nothing that could be real: no real person's name, no plausible real home
-     address, no phone number outside the 555-01xx fiction range, no identifier in a real format that could not be
-     checked. Files we were unsure about were dropped;
-   - it is at most 20,000 characters long, so it can be read in full;
-   - no more than two files come from the same document type, so the sample covers several formats.
-3. **Stop at 10.**
+We wrote or assembled both benchmarks above, and we build PHI Model against them. For a set we did not write, see
+[NVIDIA's Nemotron-PII](https://huggingface.co/datasets/nvidia/Nemotron-PII) (CC BY 4.0), on its 7,058 health documents:
 
-PHI Model's output played no part in the choice. It leaves all 1,008 files clean, so it passes whichever 10 are chosen.
+| | Labels fully hidden | Precision |
+|---|---:|---:|
+| **PHI Model** | 97.9% | 96.8% |
+| Claude Sonnet 5.5 | 92.5% | 98.2% |
+| Claude Haiku 5.5 | 93.0% | 97.3% |
 
-| File | Document | All 5 open tools failed | Identifiers the 5 left readable |
-|---|---|---|---|
-| `clinical-soap-challenge-long-02` | Long oncology follow-up note | yes | 124 |
-| `med-census-signout-roster-04-census-surgical-page-break` | Surgical unit census, table across a page break | yes | 109 |
-| `legal-medical-chronology-04-table-workers-comp` | Law firm's workers' compensation chronology, faxed table | yes | 101 |
-| `med-census-signout-roster-13-truncated-export-tabs-page-break` | Census export, tab-separated, truncated names | yes | 99 |
-| `clinical-encounter-transcript-01-ambient-primary-care` | Ambient visit recording with a family member | yes | 98 |
-| `clinical-encounter-transcript-04-telehealth-pane-dermatology` | Telehealth video transcript with timestamps | yes | 93 |
-| `clinical-soap-challenge-long-01` | Long internal medicine review | yes | 91 |
-| `med-nursing-flowsheet-grid-02-vitals-neuro-checks-two-pages` | Vitals and neuro-check grid with staff initials | yes | 73 |
-| `med-nursing-flowsheet-grid-13-shift-checklist-initials` | Shift care checklist, initials and times | yes | 70 |
-| `clinical-portal-message-02-proxy-parent-minor` | Patient portal thread, a parent writing for a child | yes | 40 |
+Precision here is raw. PHI Model also writes general labels such as `[Facility]`, which NVIDIA's labels do not ask for; if those
+are no mistake, its precision is 97.6%.
 
-The benchmark is plain text, so all 10 files are `.txt`; the formats differ inside the text (prose, pipe and tab
-tables, fixed-width columns, transcripts, message threads).
+The set has a third measure, characters hidden, on which the three were close on 17 December 2026: PHI Model 96.1%, Claude
+Haiku 5.5 96.0%, Claude Sonnet 5.5 95.7%. Our reading of the labels behind it has changed since, so we do not put a new score of ours
+beside those.
 
-## What is in this repository
+Claude's prompt did not ask for visit dates, which Nemotron counts, so its first column is lower than it could be. NVIDIA
+does not endorse PHI Model. We have fixed mistakes that we found on this set, so it is not unseen either.
 
-| Path | What it is |
-|---|---|
-| `files/<entry>.txt` | The 10 benchmark files, byte for byte as in the benchmark. |
-| `labels/<entry>.json` | The gold labels for each file, with the IPC reading applied (below). |
-| `phimodel-output/<entry>.txt` | PHI Model's masked text for each file. |
-| `phimodel-output/spans.jsonl` | The same output as character spans, which the scorer reads. |
-| `scorer/score.py` | The scorer. Python 3.9 or later, standard library only. |
-| `scorer/label_kinds.json` | Which span labels the scorer reads as identifier types (used by the rules on dates and codes). |
+## Results on the 200 files here
 
-Each label file holds:
+`ipc-1k/`, 100 files:
 
-- `targets`: every labelled value, with its character range (`start`, `end`, Unicode code points), `text`, class
-  (`cls`), whose it is (`subject`, `professional`), and `row`, the IPC requirement it counts towards: `direct`, `clin`,
-  `fac`, `ind`, `keep` (must stay readable) or `skip` (not scored, such as visit dates). `scored` lists the characters
-  that count; a care facility's `distinctive` lists the words that must go for the facility to count as generalised.
-- `knownNegatives`: look-alikes that must stay readable (clinical terms, room numbers, field labels, codes).
-- `recordIds`, `mayHide`, `joinedWords`: the record IDs found by structure, and the values a tool may hide without it
-  counting as a mistake (dates, coded values hidden under an ID label, a title or credential hidden together with the
-  name beside it).
-- `sha256`: the file's SHA-256, so you can check `files/` is unchanged.
+| | Files clean, of 100 | Identifiers missed | Clinical terms and look-alikes masked |
+|---|---:|---:|---:|
+| **PHI Model** | 100 | 0 of 1,963 | 0 of 1,364 |
+| Claude Opus 5.5 | 92 | 65 of 1,963 | 66 of 1,365 |
+| Claude Fable 5.2 | 96 | 35 of 1,963 | 81 of 1,365 |
+| Claude Haiku 5.5 | 81 | 79 of 1,963 | 81 of 1,365 |
+| Claude Sonnet 5.5 | 77 | 86 of 1,963 | 60 of 1,363 |
+| OpenAI privacy filter | 28 | 624 of 1,963 | 85 of 1,354 |
+| Microsoft Presidio | 7 | 741 of 1,963 | 175 of 1,290 |
+| ai4privacy anonymiser | 2 | 1,038 of 1,963 | 89 of 1,249 |
 
-## The IPC guidance the labels follow
+`phi-eval-hard/`, 100 files:
 
-The labels read the Ontario Information and Privacy Commissioner's De-Identification Guidelines
-(October 2025) and PHIPA the same way for every tool:
+| | Files clean, of 100 | Identifiers missed | Clinical terms and look-alikes masked |
+|---|---:|---:|---:|
+| **PHI Model** | 100 | 0 of 6,665 | 0 of 3,699 |
+| Claude Sonnet 5.6 | 96 | 15 of 6,665 | 14 of 3,699 |
+| Claude Haiku 5.5 | 35 | 182 of 6,665 | 22 of 3,699 |
 
-- **Patients' direct identifiers must be removed**: names, health card and chart numbers, addresses, phone numbers,
-  emails and other IDs, and the same details of the patient's family and other contacts (guidelines 2.1 and 2.5,
-  Appendix I).
-- **A clinician's name and contact details must be removed.** Under PHIPA s.4(1)(b), who cared for a patient is part of
-  the patient's information.
-- **Care facilities must be removed or generalised** (Table 1): a hospital, clinic, practice, pharmacy, lab or similar.
-  Removing the whole name passes, and so does removing only its distinctive words while leaving the type readable
-  ("Lakeview Orthopedic Clinic" to "[...] Orthopedic Clinic").
-- **Other indirect identifiers must be handled** (Table 1): towns and cities, schools, a patient's employer, birth
-  dates and postal codes (a decade or an age band counts as handled), and the names of people who act for an
-  organisation, such as an adjuster or a lawyer.
-  Provinces, states and countries stay readable.
-- **Record IDs must be removed** (Table 1, unique numbers).
-- **Clinical content must stay readable**: diagnoses, medications, procedures, results, amounts, and the organisations
-  that identify no patient (insurers, courts, public bodies, national chains).
-- Visit dates, times of day and sex are not scored: the agreed rules keep them.
+**Do not read the first of these tables as a rate.** We picked its 100 files because PHI Model gets them right and Claude Opus 5.5
+does worse. In 10 of them Opus misses an identifier, and in 27 more it masks a clinical term. In the other 63 it makes
+neither mistake; it hides more harmless words than PHI Model does. 50 of the 65 identifiers Opus misses are in the five public
+examples. The fair comparison is the full benchmark above, where Opus leaves 947 of 1,008 files clean. GPT-6.3 Astra has no row
+here because only its totals were saved.
 
-A value counts as missed if any of its letters or digits is readable. A file is fully de-identified when no patient or
-clinician identifier and no record ID in it is readable, in whole or in part. The scorer's own "Mistakes" line counts the
-words (runs of letters and digits) that the tool hid although they are not part of any identifier and are not something
-the rules let a tool hide.
+The 100 packets of PHI Eval Hard were drawn without looking at any score, so their table is a fair sample of that set.
+
+## How the 200 were picked
+
+**IPC 1k, by result.** We kept the files where PHI Model misses no identifier and masks no clinical term, and where Claude Opus 5.5
+misses one, masks one or hides more harmless words. We ranked them in that order and took the first 100 that pass the
+checks below. The point is to show where a strong language model slips, on files you can open.
+
+**PHI Eval Hard, by lot.** We sorted the packets by a hash of the file name and went down the list. No score was used here, though
+the full set was itself chosen by result, as described above.
+
+A file of either set is here only if:
+
+- it holds no real medical record, and nothing copied from one. Many pages follow the layout of real forms, letters and
+  reports, because that is what a tool meets at work;
+- its phone numbers, web addresses and email domains are in ranges reserved for fiction, or plainly invented (one clinic
+  line is a 555 number outside the reserved block);
+- no provider number, health card, national ID, tax number or card number in it passes the checksum of its kind, in the 25 or
+  so national schemes we test, unless `SYN-` marks it as invented;
+- no patient's or client's home in it stands on a street in one of 86 large cities with a one-word name, by the
+  labels. Homes in other places, Kansas City among them, were only read by eye. All home addresses are
+  invented either way;
+- it was then read in full, and nothing in it could be mistaken for a real person or a real home. When in doubt, we dropped
+  it.
+
+At first we also passed over files modelled on one particular public form. That rule is gone, but we did not redraw PHI Eval Hard,
+so those pages are thinner here than in the full set.
+
+This repository opened on 11 December 2026 with ten files, picked as the hardest for five open tools. Four of them are still
+here. The other six are in the [first version](https://github.com/PHI-Mask/phimodel-benchmark-sample/tree/aff3f4b).
+
+In the full PHI Eval Hard a page can stand in up to 13 packets, and here in up to 4.
 
 ## Run the scorer
 
@@ -140,26 +144,66 @@ the rules let a tool hide.
 python3 scorer/score.py
 ```
 
-That rescores PHI Model's output in `phimodel-output/spans.jsonl` and prints a line per file, the totals above, and every
-miss. To score another tool, write one JSON line per file and pass the path:
+That scores PHI Model's output on both sets and prints every miss. To score another tool, write one JSON line per file:
 
 ```
-{"file": "files/clinical-soap-challenge-long-01.txt", "spans": [[154, 168, "person-name"], ...]}
-python3 scorer/score.py my-tool.spans.jsonl
+{"file": "files/hard-0005.txt", "spans": [[154, 168, "person-name"], [201, 211]]}
 ```
 
-A span means "these characters are hidden"; offsets count Unicode code points. The label is optional, but it lets the
-scorer apply the rules on dates and coded values. On these 10 files this script gives the same numbers as the
-benchmark's full scorer, row for row, for PHI Model and for each of the five open tools above.
+```
+python3 scorer/score.py phi-eval-hard my-tool.spans.jsonl
+python3 scorer/score.py ipc-1k my-tool.spans.jsonl
+```
 
-## About
+A span means "these characters are hidden". Offsets count Unicode code points. The label is optional; with it, the scorer can
+apply the rules on dates and coded values. A file with no line counts as nothing hidden. On these 200 files the script gives
+the same counts as our full scorer, for PHI Model and for every other tool above.
 
-© 2026 PHI Mask, Inc. All people, places and records in these files are synthetic.
+## What is in each folder
+
+| Path | What it is |
+|---|---|
+| `files/<entry>.txt` | The file, byte for byte as in the benchmark |
+| `labels/<entry>.json` | Its gold labels, with the IPC reading applied |
+| `phimodel-output/<entry>.txt` | PHI Model's masked text, IPC Ontario setting, build of 28 December 2026 |
+| `phimodel-output/spans.jsonl` | The same output as character spans, which the scorer reads |
+
+A label file holds:
+
+- `targets`: every labelled value with its place (`start`, `end`), its class (`cls`), whose it is (`subject`,
+  `professional`) and its `row`: `direct` (a patient's or relative's identifier), `clin` (a clinician's), `fac` (a care
+  facility), `ind` (another indirect identifier), `keep` (must stay readable) or `skip` (not scored). `scored` lists the
+  characters that count. For a facility, `distinctive` lists the words that must go for it to count as generalised.
+- `knownNegatives`: look-alikes that must stay readable, such as clinical terms, field labels and codes.
+- `recordIds`, `mayHide`, `joinedWords`: record IDs found by structure, and what a tool may hide without a mistake.
+- `sha256` of the file.
+
+## The guidance the labels follow
+
+The labels read the Ontario Information and Privacy Commissioner's De-Identification Guidelines (October 2025) and PHIPA the
+same way for every tool:
+
+- **Patients' and relatives' direct identifiers go**: names, health card and chart numbers, addresses, phones, emails, IDs.
+- **Clinicians' names and contact details go.** Under PHIPA s.4(1)(b), who cared for a patient is part of the patient's
+  information.
+- **Care facilities go, or are generalised** ("Lakeview Orthopedic Clinic" to "[...] Orthopedic Clinic").
+- **Other indirect identifiers are handled**: towns, schools, birth dates, postal codes, ages of 90 and over. Provinces,
+  states and countries stay.
+- **Clinical content stays readable**: diagnoses, medications, results, amounts, and organisations that identify no patient.
+- Visit dates, times of day and sex are not scored here.
+
+A value counts as missed if any of its scored letters or digits is readable.
+
+## Five public examples
+
+Five files of `ipc-1k/`, whose names end in `payer-transitions`, start from output of
+[Synthea](https://github.com/synthetichealth/synthea), the synthetic patient generator of The MITRE Corporation
+([Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). We put our own invented people and numbers into them. Their text stays
+under that licence; the labels beside it are ours. MITRE does not endorse PHI Model.
 
 ## Licence
 
-The files, labels and PHI Model output (`files/`, `labels/`, `phimodel-output/`) are licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use, share and adapt them with credit to PHI Mask, Inc.
-The scorer (`scorer/`) is licensed under the MIT licence. See [LICENSE](LICENSE).
+© 2026 PHI Mask, Inc. Apart from the text of the five public examples, the files, labels and PHI Model output are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the scorer under the MIT licence. See [LICENSE](LICENSE).
 
-Questions: see [phimodel.com](https://phimodel.com).
+Please do not train a model on these files and then report a score on them.

@@ -1,0 +1,163 @@
+Merged chart export, 12 documents
+
+----- Page 1 of 12 -----
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+| Bill to |  |
+|---|---|
+| Northgate Pharmacy Ltd. | Jonah Pettibone |
+| 410 Mercer Boulevard | 2190 Osgood Lane |
+| Kestrel, MB R3C 4T3 | Apt 3 |
+| Canada | Fairmont, WV 26554 |
+|  | United States |
+|  | (304) 555-0163 |
+|  | jonah.p@example.invalid |
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+----- Page 2 of 12 -----
+
+Yarrow Bend Family Health Clinic, Patient list
+RECORD NUMBER                 PATIENT FULL NAME                 DATE OF BIRTH
+SYN-PLR-53734820              NABIL BIN ZAKARIA "Lewis"         01/23/1962
+Service: Blood pressure recheck
+
+----- Page 3 of 12 -----
+
+ROUTING SHEET
+Fairmont Gate Benefits Counseling Office
+Sasha Stricker | 09/01/1970 | SSN 953-17-5352
+Page 49 of 51, Bates 404636
+Phone: (614) 555-0123
+Station 996. Benefit type: pension
+
+----- Page 4 of 12 -----
+
+Fairlane Medical Center, Aspen Unit bed board
+| Pt Name | Bed | Room | Dose | Count |
+| Jules Ness | 105 | 98 | 91 mg | 120 |
+| Neda Otoole | 112 | 106 | 100 mg | 94 |
+| Valorie Christenson | 119 | 114 | 109 mg | 104 |
+Empty beds are left off this sheet.
+
+----- Page 5 of 12 -----
+
+Narrative: Jan Washington described better sleep this month. Sleep log to be kept until Jan.
+Jan Washington is the guardian named for the patient on the form.
+
+----- Page 6 of 12 -----
+
+WELL-CHILD VISIT
+Patient: Jordan Ellis
+DOB: 10/05/2019
+MRN: SYN-PED-531864
+Date of service: September 22, 2026
+Time: 2:15 PM
+Practice: Ashford Ridge Pediatrics
+
+
+SUBJECTIVE
+The child came in with a parent, Angela Walsh, for a routine well-child check at 6 years 11 months. School performance is strong in reading and math. The teacher note from the Grade 1 classroom mentions reading fluency that is improving. Sleep is about ten hours, and screen time is limited on school nights.
+
+OBJECTIVE
+Weight 22.6 kg, BMI 15.9 kg/m2, 54th percentile. Vision and hearing screens were passed. Heart, lungs and abdomen are normal. Spine and hips are straight with symmetrical movement.
+
+IMMUNIZATIONS
+MMR and varicella dose 2 are due before the next school year. Influenza vaccine was declined for this season.
+
+PLAN
+Follow up at the next routine visit. No referral is needed at this time.
+
+Signed: Darnell Booker, MD
+
+PAGE 2 OF 2
+Patient: Jordan Ellis
+MRN: SYN-PED-531864
+Guardian phone: (213) 555-0148
+
+The parent asked for a copy of the vision screen result and the vaccine plan for the coming year. Copies were given at the front desk.
+
+----- Page 7 of 12 -----
+
+Varley Hollow Regional Hospital - Inpatient Discharge Abstract
+Patient: Diego Mercer
+MRN: SYN-EDT-138785
+DOB: Apr 18, 1967  |  Admitted: Apr 22, 2026 09:45
+Discharged: Apr 27, 2026  |  Length of stay: 5 days
+Attending: Dr. Peter Moreno, MD  |  Age at admission: 59 years
+Principal diagnosis: right renal mass
+Procedure: partial nephrectomy
+Prior admission: 2020
+
+----- Page 8 of 12 -----
+
+MATTER LETTER
+Tannery Row Law Group PLLC
+Client: Melania Sherrod
+Dear Melania and Micayla,
+The file clerk will answer written questions within a few days.
+
+----- Page 9 of 12 -----
+
+Assessment: Najwa el-Ghadamsi, 51F.
+Plan: Discussed with Dr. Wilson re: Wilson disease. Dr. Wilson to see Najwa on Monday.
+
+----- Page 10 of 12 -----
+
+Client Services Desk
+June 9, 2026
+Yanick Terrill
+273 Cedar Hollow Road
+Apt 1403B
+Norman, OK 73069
+We have updated the mailing address on file for your matter.
+Sincerely,
+Jin Zak
+Page 2 of 3
+
+----- Page 11 of 12 -----
+
+Stonebridge Parkview Trust Company
+412 Ross Avenue, Winnipeg MB R3C 8N6
+Private trustee contact: Tel. 204-555-0106
+Re: Distribution to beneficiary Eileen Jung
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.
+Page 1 of 1 | Stonebridge Parkview Trust Company
+
+----- Page 12 of 12 -----
+
+Here's my CBC and iron panel from last week with my personal info blacked out. Can someone explain what the low MCV and ferritin mean?
+
+HARBORLINE REFERENCE LABORATORY
+1190 Crescent Park Dr, Suite 300, Dayton, OH 45409
+
+Patient Name:  [REDACTED]
+DOB:   [REDACTED]     Sex: F
+MRN:[REDACTED]
+Address: [REDACTED]
+Phone:    [REDACTED]
+
+Ordering Provider:  Renata Oyelaran, MD      Collected: 03/11/2024 07:42
+Accession #: [REDACTED]
+Copy To:  Helen Voss-Almeida, DO
+
+TEST                  RESULT    FLAG   UNITS      REFERENCE
+WBC                   6.8              K/uL       4.0-11.0
+RBC                   4.02      L      M/uL       4.20-5.40
+Hemoglobin            11.4      L      g/dL       12.0-15.5
+Hematocrit            35.1      L      %          36.0-46.0
+MCV                   76        L      fL         80-100
+RDW                   15.8      H      %          11.5-14.5
+Platelets             245              K/uL       150-400
+Ferritin              9         L      ng/mL      15-150
+
+Comment: Microcytic indices consistent with reduced iron stores. Clinical correlation advised.
+
+Electronically signed: Tobias Keane, MD, Clinical Pathology
+03/12/2024 14:05

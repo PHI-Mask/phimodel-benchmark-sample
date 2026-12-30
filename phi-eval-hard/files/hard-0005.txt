@@ -1,0 +1,164 @@
+Merged chart export, 13 documents
+
+PAGE 1 / 13
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+| Bill to | Ship to |
+|---|---|
+| Saltmarsh Logistics Company | Idris Fenwhistle |
+| 8800 Wharf Drive | 903 Cormorant Way |
+| Brackett, OH 44115 | Harlow Bay, NS B3H 2M4 |
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+PAGE 2 / 13
+
+NOTICE OF SCHEDULE CHANGE
+Veteran: Emmett Bello
+Our ref: VBO-5944 SSN: 953 30 5343
+Benefits line: (918) 555-0117
+Millstone Ridge Medical Clinic
+Phone: (918) 555-0115
+Fax: (918) 555-0167
+Station 737. Review type: pension
+
+PAGE 3 / 13
+
+Rating code sheet, extract
+Veteran: Degan Linn   SSN (last 4): 8325
+Regional office station 153   Form status: received
+Effective date: September 15, 2026
+Regional office: Fairmont Flats Regional Office
+
+PAGE 4 / 13
+
+NOTICE OF DISCHARGE TO RESIDENT REPRESENTATIVE
+Facility:
+  Prairie Glen Health Center
+Facility address: 5301 Prairie Glen Drive, Kansas City, MO 64131
+Facility telephone: (816) 555-0113
+Resident: Ines Odom
+  DOB: 03/12/1955
+  Age: 71
+MRN: SYN-HSL-5180237
+Notice date: 09/10/2026. Discharge effective: 10/12/2026 at 10:00.
+Reason: the resident's health has improved and the care team finds the resident no longer needs the skilled nursing services this facility provides. The facility is giving thirty days' notice, and the plan is for the resident to return to a family member's house with visiting nurse support.
+Rights: the resident and representative may appeal this discharge within the time shown on the appeal form that came with this notice, and may contact the long-term care ombudsman at any time.
+Representative: Sadie Brennan, daughter, (816) 555-0137
+  Email: sadie.brennan@example.invalid
+  Address: 1906 Eastwood Court, Kansas City, MO 64132
+Discharge plan: medication teaching for the morning and evening doses, plus a referral to Crescent Bend Home Health for visits at home.
+Signed: Dennis Ibarra, RN, director of nursing, 09/10/2026.
+
+PAGE 5 / 13
+
+Title Services
+March 21, 2026
+Patrizia Abney
+857 Stillwater Trail
+North Little Rock, AR 72114
+501-555-0127
+patrizia.abney@webmail.example.invalid
+We have updated the mailing address on file for your matter.
+Sincerely,
+Danna Bosch
+Page 1 of 3
+
+PAGE 6 / 13
+
+Patient: Shubhangi Raghunathrao Pitale   DOB 14-06-1979   UHID: MH-2209-48817
+Mob: +91 98765 43210
+ICU Rm 4B  Bed 3
+Admitted for DKA, now day 2.
+
+Vitals 0600: BP 110/70  HR 96  RR 24 (Kussmaul)  T 36.9  SpO2 98% RA
+ABG: pH 7.28  pCO2 28  HCO3 12  AG 22   Glu 412 -> 238
+Na 133 K 3.4 (L) Cl 99 HCO3 14 BUN 22 Cr 1.1
+HbA1c 11.4%   Ketones 4.1 mmol/L
+I/O 2400/1800  Urine 0.8 ml/kg/hr
+Insulin infusion 0.1 U/kg/hr, K replacement 20 mEq/h
+LDL 4.1  TG 260  TSH 2.1
+ICD-10 E10.10
+Repeat BSL hourly. Pain 2/10.
+
+PAGE 7 / 13
+
+Galloway Reach Internal Medicine Group, Schedule for the day
+Appt time  Date  Location  Patient  DOB  Record No.
+11:30  Jan 16, 2026  Day Surgery 2, Bed 1  Hoang Ngoc Nam "Carol" (daughter attends)  Jun 18, 1949  SYN-PLR-37509505
+Type: Diabetes check
+
+PAGE 8 / 13
+
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <title>Laboratory Results</title>
+  <recordTarget>
+    <patientRole>
+      <patient><name><given>Teodric</given><family>Vallow</family></name></patient>
+    </patientRole>
+  </recordTarget>
+  <component>
+    <organizer classCode="BATTERY" moodCode="EVN">
+      <code code="Q24323-8" codeSystem="2.16.840.1.113883.6.1" displayName="Metabolic Panel"/>
+      <component>
+        <observation classCode="OBS" moodCode="EVN">
+          <code code="Q2345-7" codeSystem="2.16.840.1.113883.6.1" displayName="Glucose"/>
+          <value xsi:type="PQ" value="5.4" unit="mmol/L"/>
+          <interpretationCode code="N" codeSystem="2.16.840.1.113883.5.83" displayName="Normal"/>
+        </observation>
+      </component>
+    </organizer>
+  </component>
+</ClinicalDocument>
+
+PAGE 9 / 13
+
+Millbrook Lakeside Marine Supply Ltd.   211 Willow Drive, Boston, MA 02113
+Tel. (617) 555-0100   Re: Account for Priya Chen
+Reply to Personal mailbox priya.chen@letterbox-mail.example.invalid   Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+PAGE 10 / 13
+
+Cedar Gate Senior Living, Juniper Wing census grid
+| Resident | Age | MRN |
+| --- | --- | --- |
+| Gracelynn Slusher | 78 | SYN-RAG-31181620 |
+| Lexi Crumpton | 23 | SYN-RAG-31182629 |
+| Sade Lebeau | 40 | SYN-RAG-31183638 |
+Reviewed at handoff by the charge nurse.
+
+PAGE 11 / 13
+
+Result review | Specimen reconciliation
+Patient information
+Given name: Dorian
+Surname: Ashbourne
+Date of birth: 1968-11-02
+MRN: 8095136
+
+Specimen information
+MRN assigning authority: Sedge Rim Hospital
+Reagent lot: 4471290
+Rerun completed on a fresh aliquot.
+
+PAGE 12 / 13
+
+Demand for payment letter
+Brackwell Claims Service is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: Jian Hightower, plaintiff, Teléfono (224) 555-0175; Correo jian.hightower@mailbox.example.invalid
+
+PAGE 13 / 13
+
+Family history
+The patient, Alder Rudge, 47, lives in Thornbury and works as a surveyor. His grandfather, Cormac Rudge, survived
+Spanish influenza as a child and later developed bronchiectasis; his father Aubrey Rudge had no chronic lung disease.
+Presenting complaint: flu-like illness for 3 days with dry cough and myalgia. Temp 38.4 C, SpO2 97% on air. No immune deficit.
+Assessment: probable seasonal influenza. Oseltamivir considered but outside the 48-hour window; advised rest, fluids and review if
+breathless.

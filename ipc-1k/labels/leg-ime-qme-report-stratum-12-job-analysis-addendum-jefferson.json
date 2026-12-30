@@ -1,0 +1,764 @@
+{
+ "entry": "leg-ime-qme-report-stratum-12-job-analysis-addendum-jefferson",
+ "pack": "leg-ime-qme-report-stratum-v1",
+ "file": "files/leg-ime-qme-report-stratum-12-job-analysis-addendum-jefferson.txt",
+ "sha256": "af14cc144ed780569f9248606c1f42d25647815c7e6a308861971476bf29b953",
+ "chars": 2164,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 67,
+   "end": 94,
+   "text": "Tillbrook Assurance Company",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     67,
+     76
+    ],
+    [
+     77,
+     86
+    ],
+    [
+     87,
+     94
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 105,
+   "end": 121,
+   "text": "Gregory Tolliver",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     105,
+     112
+    ],
+    [
+     113,
+     121
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 134,
+   "end": 151,
+   "text": "Vincent Jefferson",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     134,
+     141
+    ],
+    [
+     142,
+     151
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 169,
+   "end": 181,
+   "text": "May 25, 1966",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     169,
+     172
+    ],
+    [
+     173,
+     175
+    ],
+    [
+     177,
+     181
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 198,
+   "end": 215,
+   "text": "SYN-CLM-26-770352",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     198,
+     201
+    ],
+    [
+     202,
+     205
+    ],
+    [
+     206,
+     208
+    ],
+    [
+     209,
+     215
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 233,
+   "end": 249,
+   "text": "SYN-POL-29471-20",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     233,
+     236
+    ],
+    [
+     237,
+     240
+    ],
+    [
+     241,
+     246
+    ],
+    [
+     247,
+     249
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 262,
+   "end": 274,
+   "text": "Gail Frankel",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     262,
+     266
+    ],
+    [
+     267,
+     274
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 309,
+   "end": 325,
+   "text": "SYN-LIC-GA-70316",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     309,
+     312
+    ],
+    [
+     313,
+     316
+    ],
+    [
+     317,
+     319
+    ],
+    [
+     320,
+     325
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 336,
+   "end": 365,
+   "text": "Harrow Creek Orthopedic Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     336,
+     342
+    ],
+    [
+     343,
+     348
+    ],
+    [
+     349,
+     359
+    ],
+    [
+     360,
+     365
+    ]
+   ],
+   "distinctive": [
+    [
+     336,
+     342
+    ],
+    [
+     343,
+     348
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 367,
+   "end": 412,
+   "text": "2650 Peachtree Valley Road, Atlanta, GA 30305",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     367,
+     371
+    ],
+    [
+     372,
+     381
+    ],
+    [
+     382,
+     388
+    ],
+    [
+     389,
+     393
+    ],
+    [
+     395,
+     402
+    ],
+    [
+     407,
+     412
+    ]
+   ],
+   "regionParts": [
+    [
+     404,
+     406
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 414,
+   "end": 426,
+   "text": "404-555-0127",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     414,
+     417
+    ],
+    [
+     418,
+     421
+    ],
+    [
+     422,
+     426
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 439,
+   "end": 469,
+   "text": "Dunmore Metal Stamping Company",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     439,
+     446
+    ],
+    [
+     447,
+     452
+    ],
+    [
+     453,
+     461
+    ],
+    [
+     462,
+     469
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 490,
+   "end": 503,
+   "text": "April 6, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000025",
+   "start": 528,
+   "end": 542,
+   "text": "April 16, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000027",
+   "start": 560,
+   "end": 575,
+   "text": "August 10, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000028",
+   "start": 679,
+   "end": 693,
+   "text": "April 16, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000042",
+   "start": 2147,
+   "end": 2159,
+   "text": "Gail Frankel",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2147,
+     2151
+    ],
+    [
+     2152,
+     2159
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 51,
+   "end": 63,
+   "text": "Requested by",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 122,
+   "end": 130,
+   "text": "Claimant",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 152,
+   "end": 165,
+   "text": "Date of birth",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 182,
+   "end": 194,
+   "text": "Claim number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 216,
+   "end": 229,
+   "text": "Policy number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 250,
+   "end": 258,
+   "text": "Examiner",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 298,
+   "end": 305,
+   "text": "License",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 326,
+   "end": 332,
+   "text": "Clinic",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 427,
+   "end": 435,
+   "text": "Employer",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 470,
+   "end": 486,
+   "text": "Examination date",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 504,
+   "end": 524,
+   "text": "Original report date",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 543,
+   "end": 556,
+   "text": "Addendum date",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1278,
+   "end": 1307,
+   "text": "medium work, 50 lb occasional",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 1350,
+   "end": 1378,
+   "text": "light work, 20 lb occasional",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1466,
+   "end": 1476,
+   "text": "38 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1486,
+   "end": 1498,
+   "text": "Schober test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 1518,
+   "end": 1524,
+   "text": "3.5 cm",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1578,
+   "end": 1587,
+   "text": "Kemp test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 1626,
+   "end": 1639,
+   "text": "Sorensen test",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1658,
+   "end": 1668,
+   "text": "40 seconds",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1678,
+   "end": 1683,
+   "text": "L3-L4",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1761,
+   "end": 1771,
+   "text": "30 percent",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1859,
+   "end": 1866,
+   "text": "M48.061",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000040",
+   "start": 2004,
+   "end": 2019,
+   "text": "naproxen 500 mg",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 2067,
+   "end": 2072,
+   "text": "99456",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    169,
+    181
+   ],
+   [
+    490,
+    503
+   ],
+   [
+    528,
+    542
+   ],
+   [
+    560,
+    575
+   ],
+   [
+    679,
+    693
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    490,
+    503
+   ],
+   [
+    528,
+    542
+   ],
+   [
+    560,
+    575
+   ],
+   [
+    679,
+    693
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     276,
+     278
+    ],
+    "text": "MD",
+    "target": [
+     262,
+     274
+    ]
+   },
+   {
+    "word": [
+     2161,
+     2163
+    ],
+    "text": "MD",
+    "target": [
+     2147,
+     2159
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

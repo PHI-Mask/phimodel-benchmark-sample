@@ -1,0 +1,41 @@
+UB-04 OUTPATIENT SURGERY CLAIM EXTRACT
+FL 1 Provider:
+  Coldharbor Community Hospital
+FL 1 Address:
+  540 Coldharbor Road, Dayton, OH 45402
+FL 1 Phone:
+  (937) 555-0123
+FL 3a Patient control number:
+  SYN-ACCT-3947268
+FL 3b Medical record number:
+  SYN-MRN-730512
+FL 4 Type of bill:
+  131
+FL 8 Patient name:
+  AZIZ, SAMIR
+FL 9 Patient address:
+  1625 Hadley Court, Toledo, OH 43604
+FL 10 Birthdate:
+  11/28/1982
+FL 50 Payer:
+  Thistlewood Health Plan
+FL 56 Billing NPI:
+  SYN-NPI-9830564
+FL 60 Insured's unique ID:
+  SYN-MEM-1839052
+FL 63 Treatment authorization code:
+  SYN-PA-26029512
+
+FL 6 Statement covers period: 08/05/2026 through 08/05/2026
+FL 12 Admission date: 08/05/2026
+FL 67 Principal diagnosis: K35.80 acute appendicitis, unspecified
+Operating physician: Dr. Nina Tran, NPI SYN-NPI-4726081
+
+FL 42 REV CD   FL 43 DESCRIPTION   FL 44 HCPCS   FL 46 UNITS   FL 45 SERV DATE   FL 47 TOTAL
+0360   OPERATING ROOM SERVICES   44970   1   08/05/2026   $2,180.00
+0370   ANESTHESIA   1   08/05/2026   $640.00
+0710   RECOVERY ROOM   1   08/05/2026   $380.00
+0250   PHARMACY   1   08/05/2026   $96.50
+0001   TOTAL CHARGES   $3,296.50
+
+The member was admitted to outpatient surgery for laparoscopic appendectomy and discharged home the same day. Discharge status 01. Pharmacy charges cover the post-operative medication dispensed in recovery.

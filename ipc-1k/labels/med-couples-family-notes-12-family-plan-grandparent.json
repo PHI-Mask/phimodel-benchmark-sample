@@ -1,0 +1,555 @@
+{
+ "entry": "med-couples-family-notes-12-family-plan-grandparent",
+ "pack": "new-med-couples-family-notes-v1",
+ "file": "files/med-couples-family-notes-12-family-plan-grandparent.txt",
+ "sha256": "30611667b202aa3a9bee90a8930b8335f95be6c05df696a82c24394fddf84f1a",
+ "chars": 1226,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 39,
+   "end": 66,
+   "text": "Alder Street Family Therapy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     39,
+     44
+    ],
+    [
+     45,
+     51
+    ],
+    [
+     52,
+     58
+    ],
+    [
+     59,
+     66
+    ]
+   ],
+   "distinctive": [
+    [
+     39,
+     44
+    ],
+    [
+     45,
+     51
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 74,
+   "end": 88,
+   "text": "(206) 555-0154",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     75,
+     78
+    ],
+    [
+     80,
+     83
+    ],
+    [
+     84,
+     88
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 103,
+   "end": 117,
+   "text": "SYN-FAM-290316",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     103,
+     106
+    ],
+    [
+     107,
+     110
+    ],
+    [
+     111,
+     117
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 126,
+   "end": 141,
+   "text": "Amara Dominguez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     126,
+     131
+    ],
+    [
+     132,
+     141
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 157,
+   "end": 170,
+   "text": "March 2, 1976",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     157,
+     162
+    ],
+    [
+     163,
+     164
+    ],
+    [
+     166,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 179,
+   "end": 195,
+   "text": "Julian Dominguez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     179,
+     185
+    ],
+    [
+     186,
+     195
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 211,
+   "end": 227,
+   "text": "February 8, 2010",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     211,
+     219
+    ],
+    [
+     220,
+     221
+    ],
+    [
+     223,
+     227
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 239,
+   "end": 253,
+   "text": "SYN-AMX-226418",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     239,
+     242
+    ],
+    [
+     243,
+     246
+    ],
+    [
+     247,
+     253
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 259,
+   "end": 277,
+   "text": "Redbud Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     259,
+     265
+    ],
+    [
+     266,
+     272
+    ],
+    [
+     273,
+     277
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 286,
+   "end": 302,
+   "text": "October 14, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 306,
+   "end": 314,
+   "text": "11:20 AM",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 326,
+   "end": 338,
+   "text": "Brianna Diaz",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     326,
+     333
+    ],
+    [
+     334,
+     338
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 354,
+   "end": 368,
+   "text": "SYN-LMHC-51806",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     354,
+     357
+    ],
+    [
+     358,
+     362
+    ],
+    [
+     363,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 471,
+   "end": 483,
+   "text": "Tiffany Cruz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     471,
+     478
+    ],
+    [
+     479,
+     483
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 575,
+   "end": 589,
+   "text": "(206) 555-0137",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     576,
+     579
+    ],
+    [
+     581,
+     584
+    ],
+    [
+     585,
+     589
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 592,
+   "end": 598,
+   "text": "Julian",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     592,
+     598
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 1196,
+   "end": 1212,
+   "text": "November 4, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 1216,
+   "end": 1224,
+   "text": "11:20 AM",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000017",
+   "start": 604,
+   "end": 620,
+   "text": "sixteen-year-old",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000018",
+   "start": 768,
+   "end": 796,
+   "text": "cognitive behavioral therapy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 887,
+   "end": 892,
+   "text": "PHQ-9",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 977,
+   "end": 1006,
+   "text": "recurrent depressive disorder",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    157,
+    170
+   ],
+   [
+    211,
+    227
+   ],
+   [
+    286,
+    302
+   ],
+   [
+    306,
+    314
+   ],
+   [
+    1196,
+    1212
+   ],
+   [
+    1216,
+    1225
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    286,
+    302
+   ],
+   [
+    1196,
+    1212
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": [
+   {
+    "word": [
+     303,
+     305
+    ],
+    "text": "at",
+    "left": 302,
+    "right": 306,
+    "rightIsTarget": true
+   },
+   {
+    "word": [
+     1213,
+     1215
+    ],
+    "text": "at",
+    "left": 1212,
+    "right": 1216,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

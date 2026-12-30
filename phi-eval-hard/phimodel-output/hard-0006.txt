@@ -1,0 +1,141 @@
+Records request: 12 documents attached
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+[Client]                 Quillfeather Supply Inc.
+[Address]           [Address]
+[City], ON [ZIP]            [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+[Facility], Summit Wing sign-out sheet
+| Resident | Age |
+| [Client] | [Age 85+] |
+| [Client] | [Age 85+] |
+| [Client] | [Age 85+] |
+Empty beds are left off this sheet.
+
+=== Document 3 of 12 ===
+
+Claim form, extract
+Veteran name: [Client]   SSN: [Gov ID]
+Date signed: [2026-04]
+VA Form 21-8940, application for increased compensation based on unemployability
+Regional office: Fairmont Crossing Regional Office
+
+=== Document 4 of 12 ===
+
+[Facility], Patient roster
+| Record number | Client name | Date of birth |
+| [MRN] | [Client] (hard of hearing) | [Age 18–45] |
+Reason: Telehealth recheck
+
+=== Document 5 of 12 ===
+
+JOB 0356
+Tallgrass Relay Fax SEND RESULT
+Sent [2026-08] at 14:18
+To Tennant Pruitt Law Group
+Fax [Fax]
+Pages 4, Result OK
+Document: Signed fee agreement copy for the file.
+Sent by [Facility].
+Phone: [Phone]
+
+=== Document 6 of 12 ===
+
+PLAN REPORT
+Greyhollow Community Support Program
+Full name: [Client]
+My niece [Person], who drove the applicant to the appointment, signed the form.
+The eligibility unit will confirm any change in writing.
+
+=== Document 7 of 12 ===
+
+Manager: [Person] (renewals)
+Notes: [Person] asked for the revised quote.
+[Person]'s account stays open until the renewal.
+
+=== Document 8 of 12 ===
+
+Visit summary
+[Person] asked about the sleep diary and the next blood draw.
+[Person], the guardian of the patient, was told the result by phone.
+
+=== Document 9 of 12 ===
+
+WELL-CHILD VISIT
+Patient: [Client]
+DOB: [Age 0–17]
+MRN: [MRN]
+Date of service: [2026-09]
+Time: 2:15 PM
+Practice: [Facility]
+
+
+SUBJECTIVE
+The child came in with a parent, [Relative], for a routine well-child check at 6 years 11 months. School performance is strong in reading and math. The teacher note from the Grade 1 classroom mentions reading fluency that is improving. Sleep is about ten hours, and screen time is limited on school nights.
+
+OBJECTIVE
+Weight 22.6 kg, BMI 15.9 kg/m2, 54th percentile. Vision and hearing screens were passed. Heart, lungs and abdomen are normal. Spine and hips are straight with symmetrical movement.
+
+IMMUNIZATIONS
+MMR and varicella dose 2 are due before the next school year. Influenza vaccine was declined for this season.
+
+PLAN
+Follow up at the next routine visit. No referral is needed at this time.
+
+Signed: [Clinician], MD
+
+PAGE 2 OF 2
+Patient: [Client]
+MRN: [MRN]
+Guardian phone: [Phone]
+
+The parent asked for a copy of the vision screen result and the vaccine plan for the coming year. Copies were given at the front desk.
+
+=== Document 10 of 12 ===
+
+Hi assistant, please help me draft a letter.
+Patient: [Client] **[Client]**
+Emergency contact: ***[Relative]*** [Relative]
+Please write a short thank-you note to **[Person], my sister, who drove me to the appointment.
+The letter should say the new visit is on Thursday and that I will bring my medicine list.
+Keep it under 120 words and friendly.
+
+=== Document 11 of 12 ===
+
+Dr. [Clinician]: Good morning. Come in and sit down.
+[Person]: Thanks. The walk in was slow with this knee.
+Dr. [Clinician]: How has the swelling been since the last visit?
+[Person]: A little better in the mornings, worse by supper.
+Dr. [Clinician]: Are you still icing it?
+[Person]: Twice a day, like you said.
+Dr. [Clinician]: Good. The front desk wants to update your file.
+[Person]: Sure, go ahead.
+Dr. [Clinician]: Where do you live?
+[Person]: [Address]
+Dr. [Clinician]: And your pharmacy address?
+[Person]: [Address]
+Dr. [Clinician]: Good. Both are in the file now.
+
+=== Document 12 of 12 ===
+
+Client billing statement
+Statement date: [2026-08]
+Account number: [ID]
+[Client]
+[Address]
+[City], AR [ZIP]
+Amount due: $4,712.72
+Page 3 of 8

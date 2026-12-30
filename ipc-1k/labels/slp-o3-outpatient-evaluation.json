@@ -1,0 +1,1805 @@
+{
+ "entry": "slp-o3-outpatient-evaluation",
+ "pack": "med-slp-speech-language-v1",
+ "file": "files/slp-o3-outpatient-evaluation.txt",
+ "sha256": "5f9d6fa63d77eacb7ed03f3b5365a63ae60a555f9b98428d319a9b594caff72a",
+ "chars": 4832,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 40,
+   "text": "Crosswind Speech and Language Associates",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     17,
+     20
+    ],
+    [
+     21,
+     29
+    ],
+    [
+     30,
+     40
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 41,
+   "end": 93,
+   "text": "1180 Crosswind Parkway, Suite 240, Houston, TX 77090",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     41,
+     45
+    ],
+    [
+     46,
+     55
+    ],
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     70
+    ],
+    [
+     71,
+     74
+    ],
+    [
+     76,
+     83
+    ],
+    [
+     88,
+     93
+    ]
+   ],
+   "regionParts": [
+    [
+     85,
+     87
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 100,
+   "end": 114,
+   "text": "(713) 555-0152",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     101,
+     104
+    ],
+    [
+     106,
+     109
+    ],
+    [
+     110,
+     114
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 120,
+   "end": 134,
+   "text": "(713) 555-0153",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     121,
+     124
+    ],
+    [
+     126,
+     129
+    ],
+    [
+     130,
+     134
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 142,
+   "end": 178,
+   "text": "intake@crosswind-slp.mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     142,
+     148
+    ],
+    [
+     149,
+     158
+    ],
+    [
+     159,
+     162
+    ],
+    [
+     163,
+     166
+    ],
+    [
+     167,
+     174
+    ],
+    [
+     175,
+     178
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 261,
+   "end": 273,
+   "text": "Galen Barone",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     261,
+     266
+    ],
+    [
+     267,
+     273
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 289,
+   "end": 299,
+   "text": "02/17/2019",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     289,
+     291
+    ],
+    [
+     292,
+     294
+    ],
+    [
+     295,
+     299
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 333,
+   "end": 376,
+   "text": "2214 Alder Hollow Drive, Pearland, TX 77584",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     333,
+     337
+    ],
+    [
+     338,
+     343
+    ],
+    [
+     344,
+     350
+    ],
+    [
+     351,
+     356
+    ],
+    [
+     358,
+     366
+    ],
+    [
+     371,
+     376
+    ]
+   ],
+   "regionParts": [
+    [
+     368,
+     370
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 397,
+   "end": 408,
+   "text": "Karlyn Hein",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     397,
+     403
+    ],
+    [
+     404,
+     408
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 426,
+   "end": 440,
+   "text": "(713) 555-0167",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     427,
+     430
+    ],
+    [
+     432,
+     435
+    ],
+    [
+     436,
+     440
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 449,
+   "end": 482,
+   "text": "k.hein@brightline.mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-emails",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     449,
+     450
+    ],
+    [
+     451,
+     455
+    ],
+    [
+     456,
+     466
+    ],
+    [
+     467,
+     470
+    ],
+    [
+     471,
+     478
+    ],
+    [
+     479,
+     482
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 490,
+   "end": 521,
+   "text": "Lone Star Pediatric Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     490,
+     494
+    ],
+    [
+     495,
+     499
+    ],
+    [
+     500,
+     509
+    ],
+    [
+     510,
+     516
+    ],
+    [
+     517,
+     521
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 535,
+   "end": 551,
+   "text": "SYN-MCD-40817263",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     535,
+     538
+    ],
+    [
+     539,
+     542
+    ],
+    [
+     543,
+     551
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 568,
+   "end": 582,
+   "text": "SYN-ACC-615208",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     568,
+     571
+    ],
+    [
+     572,
+     575
+    ],
+    [
+     576,
+     582
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 596,
+   "end": 610,
+   "text": "Beatrix Landau",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     596,
+     603
+    ],
+    [
+     604,
+     610
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 635,
+   "end": 645,
+   "text": "02/10/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000018",
+   "start": 661,
+   "end": 671,
+   "text": "02/13/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 694,
+   "end": 709,
+   "text": "Mariella Conant",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     694,
+     702
+    ],
+    [
+     703,
+     709
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 730,
+   "end": 744,
+   "text": "SYN-NPI-718304",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     730,
+     733
+    ],
+    [
+     734,
+     737
+    ],
+    [
+     738,
+     744
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 758,
+   "end": 772,
+   "text": "Anneka Dawkins",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     758,
+     764
+    ],
+    [
+     765,
+     772
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 820,
+   "end": 825,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     820,
+     825
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 846,
+   "end": 852,
+   "text": "Landau",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     846,
+     852
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1144,
+   "end": 1154,
+   "text": "01/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000027",
+   "start": 1346,
+   "end": 1351,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1346,
+     1351
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1361,
+   "end": 1369,
+   "text": "Pearland",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1361,
+     1369
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1387,
+   "end": 1393,
+   "text": "Karlyn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1387,
+     1393
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1420,
+   "end": 1426,
+   "text": "Dayton",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1420,
+     1426
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1470,
+   "end": 1489,
+   "text": "Harbor Dental Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1470,
+     1476
+    ],
+    [
+     1477,
+     1483
+    ],
+    [
+     1484,
+     1489
+    ]
+   ],
+   "distinctive": [
+    [
+     1470,
+     1476
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1520,
+   "end": 1524,
+   "text": "Gale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1520,
+     1524
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1526,
+   "end": 1531,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1526,
+     1531
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1540,
+   "end": 1566,
+   "text": "Larkmoor Elementary School",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1540,
+     1548
+    ],
+    [
+     1549,
+     1559
+    ],
+    [
+     1560,
+     1566
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1602,
+   "end": 1616,
+   "text": "Ronak Amundson",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1602,
+     1607
+    ],
+    [
+     1608,
+     1616
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 2403,
+   "end": 2408,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2403,
+     2408
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 2480,
+   "end": 2485,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2480,
+     2485
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2686,
+   "end": 2698,
+   "text": "Galen Barone",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2686,
+     2691
+    ],
+    [
+     2692,
+     2698
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 2708,
+   "end": 2712,
+   "text": "G.B.",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2708,
+     2709
+    ],
+    [
+     2710,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 2719,
+   "end": 2729,
+   "text": "02/17/2019",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2719,
+     2721
+    ],
+    [
+     2722,
+     2724
+    ],
+    [
+     2725,
+     2729
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 2760,
+   "end": 2772,
+   "text": "Galen Barone",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2760,
+     2765
+    ],
+    [
+     2766,
+     2772
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 2779,
+   "end": 2789,
+   "text": "02/17/2019",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2779,
+     2781
+    ],
+    [
+     2782,
+     2784
+    ],
+    [
+     2785,
+     2789
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 2803,
+   "end": 2813,
+   "text": "02/10/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000062",
+   "start": 2845,
+   "end": 2850,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2845,
+     2850
+    ]
+   ]
+  },
+  {
+   "id": "target-000088",
+   "start": 4415,
+   "end": 4419,
+   "text": "Hein",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4415,
+     4419
+    ]
+   ]
+  },
+  {
+   "id": "target-000089",
+   "start": 4471,
+   "end": 4476,
+   "text": "Galen",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     4471,
+     4476
+    ]
+   ]
+  },
+  {
+   "id": "target-000090",
+   "start": 4535,
+   "end": 4541,
+   "text": "Landau",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     4535,
+     4541
+    ]
+   ]
+  },
+  {
+   "id": "target-000091",
+   "start": 4568,
+   "end": 4594,
+   "text": "Larkmoor Elementary School",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     4568,
+     4576
+    ],
+    [
+     4577,
+     4587
+    ],
+    [
+     4588,
+     4594
+    ]
+   ]
+  },
+  {
+   "id": "target-000092",
+   "start": 4650,
+   "end": 4660,
+   "text": "04/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000093",
+   "start": 4711,
+   "end": 4726,
+   "text": "Mariella Conant",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     4711,
+     4719
+    ],
+    [
+     4720,
+     4726
+    ]
+   ]
+  },
+  {
+   "id": "target-000094",
+   "start": 4751,
+   "end": 4761,
+   "text": "02/13/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000095",
+   "start": 4762,
+   "end": 4776,
+   "text": "Anneka Dawkins",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     4762,
+     4768
+    ],
+    [
+     4769,
+     4776
+    ]
+   ]
+  },
+  {
+   "id": "target-000096",
+   "start": 4821,
+   "end": 4831,
+   "text": "02/13/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000008",
+   "start": 319,
+   "end": 323,
+   "text": "6;11",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000024",
+   "start": 1040,
+   "end": 1045,
+   "text": "F80.2",
+   "reason": "icd-ten-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000026",
+   "start": 1212,
+   "end": 1239,
+   "text": "ear tubes (PE tubes) placed",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000097",
+   "start": 1243,
+   "end": 1252,
+   "text": "18 months",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000035",
+   "start": 1568,
+   "end": 1575,
+   "text": "Grade 1",
+   "reason": "school-grade",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1786,
+   "end": 1792,
+   "text": "CELF-5",
+   "reason": "test-name",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1820,
+   "end": 1853,
+   "text": "standard score 74, 4th percentile",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1882,
+   "end": 1915,
+   "text": "standard score 77, 6th percentile",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1933,
+   "end": 1937,
+   "text": "4;10",
+   "reason": "age-equivalent",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1970,
+   "end": 1974,
+   "text": "6;11",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000042",
+   "start": 1991,
+   "end": 2001,
+   "text": "30 percent",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 2003,
+   "end": 2012,
+   "text": "83 months",
+   "reason": "chronological-age",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000044",
+   "start": 2021,
+   "end": 2030,
+   "text": "58 months",
+   "reason": "age-equivalent",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 2039,
+   "end": 2045,
+   "text": "CASL-2",
+   "reason": "test-name",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 2067,
+   "end": 2100,
+   "text": "standard score 80, 9th percentile",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 2128,
+   "end": 2162,
+   "text": "standard score 82, 12th percentile",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 2188,
+   "end": 2197,
+   "text": "Subtest 2",
+   "reason": "test-item-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 2200,
+   "end": 2241,
+   "text": "items 1-18 administered; item 12 repeated",
+   "reason": "test-item-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 2305,
+   "end": 2307,
+   "text": "4%",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 2371,
+   "end": 2380,
+   "text": "3.6 words",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000053",
+   "start": 2418,
+   "end": 2428,
+   "text": "/l/ as [w]",
+   "reason": "phonetic-notation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000054",
+   "start": 2452,
+   "end": 2465,
+   "text": "4 of 5 trials",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000063",
+   "start": 3179,
+   "end": 3222,
+   "text": "2 x 45 min individual per week for 24 weeks",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 3224,
+   "end": 3264,
+   "text": "90 minutes per week, 2,160 minutes total",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000065",
+   "start": 3280,
+   "end": 3285,
+   "text": "92523",
+   "reason": "cpt-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000066",
+   "start": 3319,
+   "end": 3324,
+   "text": "92507",
+   "reason": "cpt-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000067",
+   "start": 3375,
+   "end": 3381,
+   "text": "Goal 1",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 3383,
+   "end": 3394,
+   "text": "Will follow",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000069",
+   "start": 3437,
+   "end": 3458,
+   "text": "8 of 10 opportunities",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000070",
+   "start": 3569,
+   "end": 3575,
+   "text": "Obj 1a",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000071",
+   "start": 3577,
+   "end": 3588,
+   "text": "Will follow",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000072",
+   "start": 3614,
+   "end": 3617,
+   "text": "mod",
+   "reason": "cue-level",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000073",
+   "start": 3626,
+   "end": 3639,
+   "text": "4 of 5 trials",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000074",
+   "start": 3723,
+   "end": 3729,
+   "text": "Obj 1b",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000075",
+   "start": 3731,
+   "end": 3742,
+   "text": "Will follow",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 3768,
+   "end": 3771,
+   "text": "min",
+   "reason": "cue-level",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000077",
+   "start": 3780,
+   "end": 3793,
+   "text": "4 of 5 trials",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000078",
+   "start": 3885,
+   "end": 3891,
+   "text": "Goal 2",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 3893,
+   "end": 3905,
+   "text": "Will produce",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000080",
+   "start": 3955,
+   "end": 3976,
+   "text": "8 of 10 opportunities",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000081",
+   "start": 4078,
+   "end": 4084,
+   "text": "Goal 3",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000082",
+   "start": 4086,
+   "end": 4098,
+   "text": "Will produce",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000083",
+   "start": 4099,
+   "end": 4102,
+   "text": "/l/",
+   "reason": "phonetic-notation",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000084",
+   "start": 4142,
+   "end": 4155,
+   "text": "4 of 5 trials",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000085",
+   "start": 4246,
+   "end": 4252,
+   "text": "Goal 4",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000086",
+   "start": 4254,
+   "end": 4262,
+   "text": "Will ask",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000087",
+   "start": 4324,
+   "end": 4345,
+   "text": "8 of 10 opportunities",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    289,
+    299
+   ],
+   [
+    635,
+    645
+   ],
+   [
+    661,
+    671
+   ],
+   [
+    1144,
+    1154
+   ],
+   [
+    2719,
+    2729
+   ],
+   [
+    2779,
+    2789
+   ],
+   [
+    2803,
+    2813
+   ],
+   [
+    4650,
+    4660
+   ],
+   [
+    4751,
+    4761
+   ],
+   [
+    4821,
+    4831
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    635,
+    645
+   ],
+   [
+    661,
+    671
+   ],
+   [
+    1144,
+    1154
+   ],
+   [
+    2803,
+    2813
+   ],
+   [
+    4650,
+    4660
+   ],
+   [
+    4751,
+    4761
+   ],
+   [
+    4821,
+    4831
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     612,
+     614
+    ],
+    "text": "MD",
+    "target": [
+     596,
+     610
+    ]
+   },
+   {
+    "word": [
+     842,
+     844
+    ],
+    "text": "Dr",
+    "target": [
+     846,
+     852
+    ]
+   },
+   {
+    "word": [
+     4411,
+     4413
+    ],
+    "text": "Ms",
+    "target": [
+     4415,
+     4419
+    ]
+   },
+   {
+    "word": [
+     4531,
+     4533
+    ],
+    "text": "Dr",
+    "target": [
+     4535,
+     4541
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

@@ -1,0 +1,130 @@
+Merged chart export, 12 documents
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| | Bill to | Ship to |
+|---|---|---|
+| Name | [Patient] | [Facility] |
+|  | [Address] | [Address] |
+|  | [Address] | [Address] |
+|  | [Address] | Canada |
+|  | Canada |  |
+|  | [Phone] |  |
+|  | [Email] |  |
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+[Facility]   [Address], [City], AZ [ZIP]
+Tel. [Phone]   Re: Follow-up letter for [Person]
+Dr. [Clinician], Family physician   Patient phone: [Phone]
+Your results were reviewed at the visit and the plan is unchanged. Please call the clinic if symptoms change.
+
+[page 3]
+
+Section 1: Enclosures
+Date of letter: [2026-08]
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+Daytime telephone number: [Phone]
+Office: Juniper Vale Records Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+[page 4]
+
+[Facility], Orchard Unit census board
+Age	Name
+49	[Patient]
+66	[Patient]
+83	[Patient]
+Empty beds are left off this sheet.
+
+[page 5]
+
+DAILY MEDICATION GRID
+Patient: [Patient] | DOB: [Age 18–45] | MRN: [MRN] | Encounter: [Health ID] | Health card: [PHN] | Age: [Age 18–45] | Admitted: [Age 0–17]
+
+[Facility], [Address], [City], ON [ZIP]
+Prescriber: Dr. [Clinician], MD
+Pharmacy: [Facility]
+Grid date: [2026-09]
+
+| Medication | Dose | Route | Frequency | 08:00 | 12:00 | 17:00 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Metformin | 500 mg | PO | BID with meals | [Nurse] | - | [Nurse] |
+| Ramipril | 5 mg | PO | daily | [Nurse] | - | - |
+| Pantoprazole | 40 mg | PO | daily | [Nurse] | - | - |
+
+| Glucose check | Result | By |
+| --- | --- | --- |
+| 08:00 | 7.8 mmol/L | [Nurse] |
+| 12:00 | 10.4 mmol/L | [Nurse] |
+| 17:00 | 9.6 mmol/L | [Nurse] |
+
+PRN acetaminophen 500 mg PO was given at 12:10 for a headache scored 4/10. The score was 2/10 when reassessed at 12:40. Dr. [Clinician] was told about the morning glucose.
+Before the next visit, [Patient] asked for a copy of the glucose log.
+Grid completed by [Nurse], RN.
+
+[page 6]
+
+ADDRESS SERVICE REQUESTED
+TIME SENSITIVE ENCLOSED
+Stonebridge Attorneys at Law
+[Address], [City], WV [ZIP]
+Phone: [Phone]
+Email: [Email]
+
+[page 7]
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+DOB: [Age 46–64]  |  Collected: [2026-01] 09:33
+Received: [2026-01] 10:33  |  Reported: [2026-01]
+Hemoglobin: 14.1 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 9.3 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+[page 8]
+
+Transfer summary card
+Patient name:   [Patient]
+                [Patient]
+Visit date:     [2026]
+Date of birth:  [Age 46–64]
+Unit:           Rm 498-C
+Page 1 of 8
+
+[page 9]
+
+Application for assistance, page 1
+Applicant name: [Patient]
+Telephone: not provided.
+Signature required on page 4.
+Notes from [Patient], the sibling of the client, are attached.
+
+[page 10]
+
+Agent: And an email for the receipt?
+Caller: Sure, it's [Email].
+Agent: Let me read that back: [Email].
+
+[page 11]
+
+SCHOOL DATA FORM
+Student: [Patient]  ID [ID]
+Families receive a copy of the completed sheet; the counselor reviews the form each term.
+
+[page 12]
+
+Registro de cribado 10: Participante: [Person] | Fecha de nacimiento: [Age 0–17] | Ciudad: [Place] | Código postal: [ZIP] | Tutor: [Person]

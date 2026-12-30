@@ -1,0 +1,190 @@
+FAX PACKET - 13 PAGES
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Ship to	Bill to
+Quenby Thorlax	Brindle Medical Group LLC
+35 Wren Street	77 Harbour Road
+Ashby, OR 97401	Port Elgin, NS B0H 1H0
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+[page 2]
+
+SEXUAL HEALTH SOAP NOTE
+Service: Sexual health
+Encounter date: 2026-07-19
+
+IDENTIFICATION
+Patient: Kezia Noll
+Date of birth: 1997-01-26
+MRN: SYN-MSN-0024
+PHN: 91024-7024
+Home address: 124 Briarwood Crescent, Alder Prairie, AB T0Z 0A1
+Patient phone: (780) 555-0124
+Patient email: soap24.patient@example.invalid
+Clinician: Rhea Dusk, MD
+Facility: Copper Finch Sexual Health Clinic
+Office phone: (780) 555-1124
+Office email: clinician24@example.invalid
+
+SUBJECTIVE
+Patient reports two days of burning with urination and urinary frequency after a new sexual partner. There is no fever, flank pain, vomiting, visible blood, genital ulcer, abnormal bleeding, or significant pelvic pain.
+Barrier protection was used inconsistently. Patient requests testing and confidential notification options. There is no known allergy to the proposed treatment and no antibiotic use in the past three months.
+
+OBJECTIVE
+Temperature 36.6 C, BP 110/70, pulse 76. Abdomen was soft with mild suprapubic discomfort and no guarding. There was no costovertebral angle tenderness.
+Urinalysis showed leukocytes without nitrite or blood. Pregnancy test was negative where clinically applicable. Specimens for culture and nucleic acid testing were collected with consent.
+
+ASSESSMENT
+1. Dysuria with mild pyuria. Differential includes uncomplicated cystitis and urethritis; microbiology is pending.
+2. No fever, flank pain, pregnancy concern, pelvic tenderness, or systemic illness to suggest pyelonephritis or pelvic inflammatory disease.
+
+PLAN
+1. Send urine culture and nucleic acid testing. Discussed empiric treatment choices and the patient selected treatment today.
+2. Avoid sexual contact until results are known and the advised treatment interval is complete. Use the confidential partner notification service if a test is positive.
+3. Drink to thirst and use the recommended simple analgesic. Do not use leftover antibiotics.
+4. Return urgently for fever, flank pain, vomiting, worsening pelvic pain, fainting, or pregnancy concern. Clinic will send results through the secure portal.
+
+[page 3]
+
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:1134d3a4-3afa-a046-9e2b-55c0d1e8f7a2",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "1134d3a4-3afa-a046-9e2b-55c0d1e8f7a2",
+        "name": [{ "use": "official", "family": "Ostrander", "given": ["Delphine"] }],
+        "birthDate": "1964-11-02",
+        "address": [{ "text": "77 Larkspur Way, Red Deer, AB T4N 2K8" }]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:07be5c21-9d40-f3c8-6a15-c2d90b4e71f6",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "07be5c21-9d40-f3c8-6a15-c2d90b4e71f6",
+        "status": "finished",
+        "subject": { "reference": "urn:uuid:1134d3a4-3afa-a046-9e2b-55c0d1e8f7a2", "display": "Delphine Ostrander" },
+        "participant": [{ "individual": { "reference": "urn:uuid:5a8f31c6-e072-c94b-1d6e-b7a30f52d8e4" } }]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c9e20a7d-1b64-0d85-7f3a-4e8b6d21a9c0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "c9e20a7d-1b64-0d85-7f3a-4e8b6d21a9c0",
+        "status": "final",
+        "code": { "coding": [{ "system": "http://loinc.org", "code": "8480-6", "display": "Systolic blood pressure" }] },
+        "subject": { "reference": "Patient/1134d3a4-3afa-a046-9e2b-55c0d1e8f7a2" },
+        "encounter": { "reference": "Encounter/07be5c21-9d40-f3c8-6a15-c2d90b4e71f6" },
+        "valueQuantity": { "value": 128, "unit": "mm[Hg]" }
+      }
+    }
+  ]
+}
+
+[page 4]
+
+Result review | Specimen reconciliation
+Patient information
+Given name: Dorian
+Surname: Ashbourne
+Date of birth: 1968-11-02
+MRN: 8095136
+
+Specimen information
+MRN assigning authority: Sedge Rim Hospital
+Reagent lot: 4471290
+Rerun completed on a fresh aliquot.
+
+[page 5]
+
+Redfield Cedarbrook Hardware Ltd.
+671 Willow Drive, Phoenix, AZ 85027
+Main (602) 555-0108
+Shop mobile: (602) 555-0109
+Re: Supplier credit application for Tessa Lee
+Please text the owner first, and send the signed form to the main address above.
+Page 1 of 1 | Redfield Cedarbrook Hardware Ltd.
+
+[page 6]
+
+SCHOOL REGISTRATION FORM
+Student: Guntaas Hartwell  ID SYN-SLH-11274959
+Families receive a copy of the completed sheet; questions go to the school office.
+
+[page 7]
+
+Dossier de consultation
+Clinique Rivage-Nord
+Date de visite: 2024-11-16
+Date: 2025-01-02
+Approuvé formulaire de consentement: 2025-12-31
+Expire: 2026-12-31
+SpO2 98%
+
+[page 8]
+
+Dear Doctor,
+
+Zofia Wrzesniewska grew up in a village near Kraków and has lived in Dundee since 2015.
+She was treated for Lyme disease last summer and has no joint pain now.
+
+Yours sincerely
+
+[page 9]
+
+PAY STATEMENT COPY
+Kestrel Ridge Staffing Partners
+Phone: (612) 555-0199
+Dyllan Levin   ****0844   Active
+Pay period: 11 of 26
+Regular earnings: $1,938.13
+Year to date gross: $21,319.43
+
+[page 10]
+
+JOB 0866
+CSID (563) 555-0170 RESULT OK
+Cedar Valley Fax Relay, support line (563) 555-0131
+Recipient: Leon Ogle
+Sender: Rahul Rahman, Bettendorf Internal Medicine
+Phone: (563) 555-0101
+Pages sent: 3 of 3
+Lab results dated 2026-09-28 are on pages two and three.
+
+[page 11]
+
+Home care visit list
+Unit: Wexcombe Creek Spine Annex
+| Patient | DOB | Room | MRN |
+| --- | --- | --- | --- |
+| Mendez, Gregory | 09/01/1958 | Rm 780-A  Follow-up visit | SYN-WTB-1320971 |
+| Rose            |            |                           |                 |
+Page 5 of 10
+
+[page 12]
+
+Sable Fork Orthopedic Associates, Patient census
+Patient no.   Patient   DOB
+SYN-PLR-51050533   LI, Yan Grace (walker)   10/18/1963
+Reason: Telehealth review
+
+[page 13]
+
+CARE DETAIL
+Veldmoor Imaging Center
+Policyholder’s name: Joaquim
+Name: Jerrica Malinowski
+The billing office can send a second copy of this page on request.

@@ -1,0 +1,65 @@
+From: [Patient] <[Email]>
+To: PMG CARE TEAM POOL
+Sent: [2026-04] 9:03 PM
+Subject: Question about my After Visit Summary - [Patient]
+
+Dr. [Clinician]’s team,
+
+I’m reading through the After Visit Summary from my visit on [2026-04] and I’m confused about my blood pressure pills. I pasted the part I mean below so you can see what I’m looking at.
+
+---- pasted from the After Visit Summary ----
+AFTER VISIT SUMMARY
+[Patient]   DOB: [Age 65–74]   MRN: [MRN]
+Visit date: [2026-04]   Provider: [Clinician], MD
+[Facility], [Address], [City], OR [ZIP]   [Phone]
+
+Today’s diagnoses
+  Essential hypertension (I10)
+  Chronic kidney disease, stage 3a (N18.31)
+  Vitamin D deficiency (E559)
+
+Procedures today
+  Electrocardiogram (93000)
+  Urine microalbumin (82043)
+
+Medication changes
+  START   losartan 50 mg tablet - take 1 tablet by mouth daily
+  STOP    hydrochlorothiazide 25 mg tablet
+  CHANGE  vitamin D3 2000 units daily (was 1000 units)
+
+Labs ordered: basic metabolic panel in 2 weeks, due by [2026-04]
+Your next appointment: [2026] at 9:20 AM with [Clinician], MD
+Preferred pharmacy: [Facility], [Address], [City], OR [ZIP], [Phone]
+---- end of paste ----
+
+The summary says “STOP hydrochlorothiazide” but the pharmacy filled both the losartan and the hydrochlorothiazide on [2026-04], and the hydrochlorothiazide bottle still says take 1 daily. Should I take both or only the losartan? I took both this morning. My pressure tonight was 112/70 and I felt a little woozy getting out of the chair, which isn’t like me.
+
+Also, which pharmacy did the new one go to? I asked for [Facility] on Merrow, [Phone], not the one by the hospital. My cell is [Phone] if it’s easier to call.
+
+And one more question: the summary says my kidneys are “stage 3a.” Is that new? Nobody used that word with me in the room, and it scared me a bit when I read it at home.
+
+Thanks,
+[Patient]
+
+--- Reply above this line ---
+
+From: [Nurse], RN
+To: [Patient]
+Sent: [2026-04] 8:22 AM
+Subject: RE: Question about my After Visit Summary - [Patient]
+
+Hi [Patient],
+
+Thank you for sending the summary; that made it easy to see the problem. Please take only the losartan 50 mg tablet from now on. Dr. [Clinician] stopped the hydrochlorothiazide at your visit because your potassium was on the low side, and taking both is the likely reason you felt woozy at 112/70. Skip it from today, drink fluids, and stand up slowly for the next few days.
+
+I called [Facility] at [Phone] this morning and they cancelled the hydrochlorothiazide refill. They will take the bottle back if it is unopened.
+
+About your kidneys: Dr. [Clinician] looked back over two years of your labs, and your kidney function has been at the same mild level the whole time. Stage 3a means a mild decrease. It is part of why he chose losartan, which protects the kidneys, and why he wants the basic metabolic panel by [2026-04]. He will go over it with you on [2026].
+
+If your top number is under 100 or you faint, call us at [Phone] or go to the ER.
+
+[Nurse], RN
+[Facility] | PMG CARE TEAM POOL
+[Phone]
+
+Sent with Kestrelline Messenger. [Facility], [Address], [City], OR [ZIP].

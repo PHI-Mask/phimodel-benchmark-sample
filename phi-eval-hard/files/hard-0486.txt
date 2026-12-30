@@ -1,0 +1,134 @@
+Merged chart export, 11 documents
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+| Bill to | Ship to |
+|---|---|
+| Northgate Pharmacy Ltd. | Jonah Pettibone |
+| 410 Mercer Boulevard | 2190 Osgood Lane |
+| Kestrel, MB R3C 4T3 | Apt 3 |
+| Canada | Fairmont, WV 26554 |
+|  | United States |
+|  | (304) 555-0163 |
+|  | jonah.p@example.invalid |
+
+| Patient | Ship to |
+|---|---|
+| Owen Brightley | Quillfeather Supply Inc. |
+| 14 Birchmount Road | 500 Quillfeather Street |
+| Fernhill, QC H3A 1B2 | Westbury, BC V6B 2W9 |
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+RECORDS REQUEST LETTER
+Date: 07/26/2025
+Alder Basin Medical Clinic
+Phone: (813) 555-0115
+Re: Compensation claim, Santino Blackmon, file reference CAO-3827 SSN 952 26 5314
+Form 21-526EZ is enclosed for your records.
+Station 856. Program: survivor benefits
+
+PAGE 3 / 11
+
+Exam request, page one
+Veteran: Jin Settle
+Examination requested: headaches
+SSN: XXX-XX-9683   Station 207   Benefit type: compensation
+Request date: April 4, 2026
+Requested by: Glenrock Falls Regional Office
+
+PAGE 4 / 11
+
+FAMILY MEMBER CONTACT NOTE
+Agency: Northwind Family Counselling
+Agency telephone: (780) 555-0176
+Client: Noor Kim
+Date of birth: 1972-06-02
+Client telephone: (780) 555-0181
+Chart number: SYN-NW-906413
+Contact date: 2026-09-10
+Family member: Theo Patel (adult child)
+Family member telephone: (780) 555-0193
+Clinician: Hamza Aziz, MSW
+
+Summary of the call
+The adult child phoned after a weekend of poor sleep and very low mood, and asked how to support the client through a major depressive episode. The clinician explained safety planning and reviewed the crisis numbers: 988 and 911 for an emergency.
+
+Clinical status
+Medication: mirtazapine 15 mg at night, unchanged. Last PHQ-9 total of 17 recorded at the last session. Visit count: session 3 of 10.
+Next steps: the client will decide whether to include the adult child in session 4, and the clinician will call back after that decision.
+
+PAGE 5 / 11
+
+Tallow Ridge Community Health Center, Coverage list
+| SYN-PLR-11983317 | MURPHY, Esther (Sue) | Mar 13, 1964 | Day Surgery 3, Bed 5 |
+| Clinician | Degree |
+| COOPER, Naomi (Mike) | OT |
+| RICHARDSON, Michael | PhD |
+Type: Results screen
+
+PAGE 6 / 11
+
+Quillhaven Eye Institute
+
+Re: Oren DeHarnick
+DOB: 30/09/1949
+
+Admission date: 02/12/2026
+Discharge date: 05/12/2026
+
+Mr DeHarnick was treated for uveitis. His neighbour, Mrs DeHarnick, collected him.
+
+PAGE 7 / 11
+
+Outpatient ledger
+
+Patient: Casimir Thornquist
+MRN: 471830629
+Visit 471830629/2 was closed by the clerk. Visit 471830629/3 is still open.
+
+PAGE 8 / 11
+
+[06:33] TidyGannet5 ace, that worked
+[06:34] salty_nettle that build was lovely
+[06:36] crooked.urchin.rye the queue was mental today
+06:37 xthimble22: chuckleWick chuckleWick
+[06:39] the_drowsy_weasel the rain's got into my headphones
+
+PAGE 9 / 11
+
+Subpoena duces tecum compliance letter
+Marrowby Claims Service is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: Giana Fogg, claimant, Tel. (812) 555-0175
+
+PAGE 10 / 11
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<smses count="4">
+<sms protocol="0" address="+12145550122" date="1792524720000" type="2" body="Hi, it is Rosa Gutierrez. This is my new number, 214-555-0134. Can you call me about the Tuesday visit?" readable_date="Oct 20, 2026 2:32:00 PM" contact_name="Intake Desk" />
+<sms protocol="0" address="+12145550122" date="1792525200000" type="1" body="Yes, Tuesday at 10:30 works. Please bring the bills." readable_date="Oct 20, 2026 2:40:00 PM" contact_name="Intake Desk" />
+<sms protocol="0" address="+14695550126" date="1792587911000" type="1" body="Hi Rosa, it is Mateo. I can drive you on Tuesday." readable_date="Oct 21, 2026 8:05:11 AM" contact_name="Mateo Morales" />
+<sms protocol="0" address="+12145550122" date="1792588020000" type="1" body="Keep the receipts for the car rental." readable_date="Oct 21, 2026 8:07:00 AM" contact_name="Intake Desk" />
+</smses>
+
+PAGE 11 / 11
+
+DISCHARGE INSTRUCTIONS - BENJAMIN QUENNELL
+Mercy Valley Hospital, Observation Unit
+Date of discharge: September 9, 2026
+Account #: MV-7714203
+
+You were treated for dehydration after a stomach virus. You received IV fluids and an anti-sickness drug, ondansetron. Drink small amounts often. Return if you cannot keep fluids down for 12 hours or you feel faint.
+
+Questions? Call the unit on (319) 555-0122.
+Discharging physician: Dr Oluwaseun Frayne

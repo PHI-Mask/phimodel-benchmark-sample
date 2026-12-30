@@ -1,0 +1,474 @@
+{
+ "entry": "clinical-soap-challenge-10-mixed-telehealth-interpreter",
+ "pack": "clinical-soap-notes-v2",
+ "file": "files/clinical-soap-challenge-10-mixed-telehealth-interpreter.txt",
+ "sha256": "26c2da35790fa4afcfeafd9d20de742cd84f8f5bc94822553e90b38b8b859ce6",
+ "chars": 2285,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 111,
+   "end": 120,
+   "text": "Eris Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.patient-name.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     111,
+     115
+    ],
+    [
+     116,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 136,
+   "end": 146,
+   "text": "1993-12-04",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.date-of-birth.1",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     136,
+     140
+    ],
+    [
+     141,
+     143
+    ],
+    [
+     144,
+     146
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 152,
+   "end": 164,
+   "text": "VQM-MRN-0010",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.medical-record-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     152,
+     155
+    ],
+    [
+     156,
+     159
+    ],
+    [
+     160,
+     164
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 170,
+   "end": 180,
+   "text": "92010-7010",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.provincial-health-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     170,
+     175
+    ],
+    [
+     176,
+     180
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 195,
+   "end": 241,
+   "text": "110 Storybook Drive, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.home-address.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     195,
+     198
+    ],
+    [
+     199,
+     208
+    ],
+    [
+     209,
+     214
+    ],
+    [
+     216,
+     221
+    ],
+    [
+     222,
+     229
+    ],
+    [
+     234,
+     237
+    ],
+    [
+     238,
+     241
+    ]
+   ],
+   "regionParts": [
+    [
+     231,
+     233
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 257,
+   "end": 271,
+   "text": "(780) 555-0120",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.patient-phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     258,
+     261
+    ],
+    [
+     263,
+     266
+    ],
+    [
+     267,
+     271
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 287,
+   "end": 316,
+   "text": "v2-10.patient@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.patient-email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     287,
+     289
+    ],
+    [
+     290,
+     292
+    ],
+    [
+     293,
+     300
+    ],
+    [
+     301,
+     304
+    ],
+    [
+     305,
+     312
+    ],
+    [
+     313,
+     316
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 328,
+   "end": 338,
+   "text": "Nix Calder",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.clinician-name.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     328,
+     331
+    ],
+    [
+     332,
+     338
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 357,
+   "end": 371,
+   "text": "(780) 555-0119",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.office-phone.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     358,
+     361
+    ],
+    [
+     363,
+     366
+    ],
+    [
+     367,
+     371
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 386,
+   "end": 416,
+   "text": "v2-10.provider@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.office-email.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     386,
+     388
+    ],
+    [
+     389,
+     391
+    ],
+    [
+     392,
+     400
+    ],
+    [
+     401,
+     404
+    ],
+    [
+     405,
+     412
+    ],
+    [
+     413,
+     416
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 427,
+   "end": 452,
+   "text": "Cloudberry Virtual Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.facility.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     427,
+     437
+    ],
+    [
+     438,
+     445
+    ],
+    [
+     446,
+     452
+    ]
+   ],
+   "distinctive": [
+    [
+     427,
+     437
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 466,
+   "end": 475,
+   "text": "Nera Vale",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.identification.interpreter.name.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     466,
+     470
+    ],
+    [
+     471,
+     475
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 495,
+   "end": 509,
+   "text": "(780) 555-0154",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.identification.interpreter.phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     496,
+     499
+    ],
+    [
+     501,
+     504
+    ],
+    [
+     505,
+     509
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 529,
+   "end": 558,
+   "text": "interpreter10@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "clinical-note.identification.interpreter.email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     529,
+     542
+    ],
+    [
+     543,
+     546
+    ],
+    [
+     547,
+     554
+    ],
+    [
+     555,
+     558
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    75,
+    85
+   ],
+   [
+    136,
+    146
+   ]
+  ],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     340,
+     342
+    ],
+    "text": "NP",
+    "target": [
+     328,
+     338
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

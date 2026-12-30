@@ -1,0 +1,21 @@
+[Facility]
+[Address], [City], OH [ZIP]
+Phone [Phone] | Fax [Fax]
+
+Patient: [Client] | Date of birth: [Age 46–64] | MRN: [MRN] | Accession: [Accession]
+
+Dear [Client],
+
+Your hemoglobin A1c and related chemistry values from the sample collected on [2026-07] at 9:40 AM are shown below, with the reference intervals our laboratory uses. The report was released on [2026-07] at 11:05 AM. Your ordering clinician is Dr. [Clinician], MD, at [Facility].
+
+| Test | Result | Unit | Reference | Flag |
+| --- | --- | --- | --- | --- |
+| Hemoglobin A1c | 6.2 | % | 4.8-5.6 | H |
+| Glucose, fasting | 118 | mg/dL | 70-99 | H |
+| Creatinine | 0.82 | mg/dL | 0.57-1.00 |  |
+| Albumin | 4.4 | g/dL | 3.5-5.0 |  |
+
+Please discuss the HbA1c result with your clinician. The laboratory can be reached at [Phone].
+
+Sincerely,
+[Facility] Client Services

@@ -1,0 +1,214 @@
+Records request: 11 documents attached
+
+=== Document 1 of 11 ===
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to                       Ship to
+Halyard Pharmacy Ltd.         Bram Okonkwo-Lisle
+125 Dockside Boulevard        3350 Hollis Terrace
+Wexcombe, SK S4P 2L9          Apt 8
+Canada                        Marlowe, MN 55401
+                              United States
+                              (612) 555-0191
+                              bram.ol@example.invalid
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+=== Document 2 of 11 ===
+
+CADDIS CREEK CLINICAL LABORATORY
+Laboratory Report Summary by Accession
+Patient: Simran Kaur
+Date of birth: 1992-01-09
+Health card: SYN-5570 291 468 JN
+Medical record number: SYN-MRN-2756419
+Accession number: SYN-LB26-001986
+Ordering provider: Dr. Daniel Hardy, MD
+Pathologist: Dr. Eleanor Crane, MD
+Ordering clinic: Sable Hill Medical Group
+Specimen: Serum, separator tube
+Collected: 2026-02-03 08:20
+Received: 2026-02-03 10:05
+Reported: 2026-02-04 09:48
+
+Analyte                 Result  Unit    Reference  Flag
+Ferritin                46      ug/L    30-400     
+Iron                    13.2    umol/L  9.0-30.4   
+Transferrin saturation  21      %       20-50      
+Vitamin B12             310     pmol/L  150-650    
+Folate, serum           6.1     nmol/L  10-45      L
+
+Comments: Folate is below the interval. No hemolysis was noted. Transferrin saturation is calculated from serum iron and the total iron binding capacity.
+Released electronically by CADDIS CREEK CLINICAL LABORATORY. Lab contact (905) 555-0191 (fax (905) 555-0192), 62 Alder Mill Court, Hamilton, ON L8P 3W2.
+
+=== Document 3 of 11 ===
+
+Forwarded message from Kofi Hughes   Tel. 902-555-0104
+To: Elena Bennett, intake desk intake@westmere-harbourside-records-office.example.invalid   Our reply block: Westmere Harbourside Records Office, Tel. 782-555-0102
+Please confirm the mailing address with Kofi Hughes before the next letter goes out.
+
+=== Document 4 of 11 ===
+
+Larkspur Ridge Regional Hospital - Inpatient Discharge Abstract
+Patient: Lucas Nguyen
+MRN: SYN-EDT-83352
+Health card: SYN-100009896
+| DOB | May 21, 1990 |
+| Admitted | May 21, 2026 14:56 |
+Discharged: May 25, 2026  |  Length of stay: 4 days
+Attending: Dr. Monica Vasquez, MD  |  Age at admission: 36 years
+Principal diagnosis: acute appendicitis
+Procedure: open appendectomy
+Prior admission: 2022
+
+=== Document 5 of 11 ===
+
+Health Care Advance Directive
+Clinic: Alder Point Internal Medicine
+Clinic address: 210 Mercer Street, Trenton, NJ 08608
+Patient:
+  Walter Dillard
+Home address:
+  62 Sycamore Terrace, Trenton, NJ 08618
+Telephone: 551-555-0104
+MRN: SYN-ACP-88021534
+Birth date: May 2, 1939
+
+This directive follows New Jersey Advance Directives for Health Care Act. I, Walter Dillard, name the health care agent below to decide for me when I cannot decide for myself, and I ask that my agent be asked first about any change in my care.
+Agent:
+  Marisol Delgado
+Agent address:
+  9 Linden Court, Trenton, NJ 08618
+Telephone: (551) 555-0105
+Alternate agent:
+  Gregory Pruitt
+Alternate agent address:
+  41 Garden Street, Trenton, NJ 08610
+Telephone: (551) 555-0111
+
+On 2026-01-08 at 10:30 I signed this directive while two adult witnesses looked on, and both of them signed below.
+Witness:
+  Kavya Shah
+Witness:
+  Teresa Holloway (niece of the patient)
+Witness signatures dated 01/08/2026.
+
+Notary public: Harold Goode, Notary Public of New Jersey
+My commission expires 09/14/2028.
+Form 14-DIR (Rev. 2023)
+
+=== Document 6 of 11 ===
+
+JOB 0830
+To: Rebecca Mendoza
+Fax: (252) 555-0142
+From: Pinecrest Cardiology Associates
+Fax: (252) 555-0102
+Email: intake@pinecrestcardiologyassociates.example.invalid
+Status: sent, 4 pages
+Re: Immunization record for Rebecca Mendoza, MRN SYN-FXC-21150461
+The dose history below was current on 2026-10-16. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+=== Document 7 of 11 ===
+
+Clinic team  ·  Taber Family Practice
+Chat
+
+Andriy Shevchenko  1:58 PM
+fyi 20 booked today, 1 walk-in so far
+
+Yaa Mensah  2:01 PM
+Iyer, Rahul arrived, rm 1
+
+Yaa Mensah  2:06 PM
+Zielinski, Jakub checked in, rm 2
+
+Andriy Shevchenko  2:10 PM
+who has the key for the supply cupboard?
+
+Andriy Shevchenko  2:13 PM
+rm 1 vitals done - BP 121/77, HR 90, 20M here for low mood and poor sleep
+
+Yaa Mensah  2:19 PM
+printer in rm 4 jammed again, put a ticket in
+
+Andriy Shevchenko  2:22 PM
+rm 2 vitals done - BP 116/74, HR 100, 20M here for cough and fever for 4 days
+
+Sang-hoon Yoon  2:31 PM
+seen Jakub Zielinski - Community-acquired pneumonia, right lower lobe. Amoxicillin 1 g TID x 5 days
+
+Yaa Mensah  2:33 PM
+Marek (father) called re Jakub - wants an update, 403-555-0147
+
+Priya Kapoor  2:38 PM
+done with Rahul Iyer - Moderate depressive episode. Start sertraline 50 mg daily, CBT referral, follow up in 2 weeks
+👀 1
+
+Yaa Mensah  2:42 PM
+Arjun (brother) called re Rahul - wants an update, 403-555-0142
+✅ 1
+
+Yaa Mensah  2:49 PM
+booked f/u for Iyer, Rahul 2026-11-27
+
+Sang-hoon Yoon  2:50 PM
+can someone call Marek back before close? 403-555-0147
+
+Yaa Mensah  2:52 PM
+off at 5, Andriy has the phones
+✅ 2
+
+Andriy Shevchenko  2:54 PM
+on it
+
+=== Document 8 of 11 ===
+
+Formulario de admisión, sección B
+Campo 1. Participante: Mateo Lee
+Campo 2. Año de nacimiento registrado: 1926
+Campo 3. Edad al diagnóstico: 63 años
+
+=== Document 9 of 11 ===
+
+RE: QUILLABRAND, ROSALIND | 01/17/2024 | Visit 04/09/2024
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.
+
+=== Document 10 of 11 ===
+
+Clinic schedule export
+Unit: Quillon Valley Geriatric Ward
+| MRN | Patient | DOB | Room |
+| --- | --- | --- | --- |
+| SYN-WTB-1336809 | Rahman,  | 07/15/1960 | Rm 854-C |
+|                 | Maya Sue |            |          |
+Page 7 of 12
+
+=== Document 11 of 11 ===
+
+RADIOLOGY REPORT
+Patient: Michael Alvarez
+DOB: 1980-04-12
+MRN: SYN-RAD-014281
+Accession: SYN-IMG26-01703
+Ordering clinician: Dr. Andrew Robinson, MD
+Examination: CT chest without contrast
+Exam date: 2026-09-01
+Exam time: 08:15
+Comparison: 2025-08-22
+
+FINDINGS
+Thin-section images were obtained through the thorax with coronal and sagittal reformats. A smooth solid nodule in the right lower lobe measures 5 mm. Its contour and density are unchanged. There is no pleural effusion or enlarged mediastinal node. The central airways are patent. No destructive osseous lesion is seen. Mild linear scarring remains at the left base.
+
+IMPRESSION
+Stable small pulmonary nodule. No new focal air-space opacity or acute intrathoracic finding.

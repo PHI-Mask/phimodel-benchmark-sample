@@ -1,0 +1,142 @@
+{
+ "entry": "clinical-precision-samesurname-001",
+ "pack": "clinical-precision-notes-v1",
+ "file": "files/clinical-precision-samesurname-001.txt",
+ "sha256": "3f858ec21e5494677d1e4d6fc439092b0f0c3a56b35cfbf25dec02e9734b87f3",
+ "chars": 123,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 12,
+   "end": 29,
+   "text": "Najwa el-Ghadamsi",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12,
+     17
+    ],
+    [
+     18,
+     20
+    ],
+    [
+     21,
+     29
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 61,
+   "end": 67,
+   "text": "Wilson",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     61,
+     67
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 92,
+   "end": 98,
+   "text": "Wilson",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     92,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 106,
+   "end": 111,
+   "text": "Najwa",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     106,
+     111
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000003",
+   "start": 72,
+   "end": 86,
+   "text": "Wilson disease",
+   "reason": "medical-eponym",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     57,
+     59
+    ],
+    "text": "Dr",
+    "target": [
+     61,
+     67
+    ]
+   },
+   {
+    "word": [
+     88,
+     90
+    ],
+    "text": "Dr",
+    "target": [
+     92,
+     98
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

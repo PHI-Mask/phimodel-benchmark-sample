@@ -1,0 +1,134 @@
+Records request: 11 documents attached
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Ship to | Bill to
+--- | ---
+[Patient] | [Facility]
+[Address]
+[City], OR [ZIP] | [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+From: [Person] <[Email]>
+To: [Person], clinic intake [Email]
+Reply-to: [Email]
+Subject: Referral for [Person] to the sleep service
+Thank you for the referral. [Facility] will book the first visit and send the intake form to the address on file.
+
+[page 3]
+
+Cinder Falls Regional Office
+Date of letter: [2026-09]
+Veteran: [Patient]
+SSN: [Gov ID]   Ratings: lumbar spine 70 percent, migraine headaches 50 percent   Combined: 90 percent
+This letter explains the decision on your claim.
+
+[page 4]
+
+[Facility], Birch Unit sign-out sheet
+Patient         Age
+[Patient]    [Age 18–45]
+[Patient]    [Age 18–45]
+[Patient]    [Age 46–64]
+Reviewed at handoff by the charge nurse.
+
+[page 5]
+
+Fax from : [Fax] [Date] Pg 1/3
+
+FAX COVER SHEET
+
+TO: Dr. [Clinician]
+FAX NO: [Fax]
+PHONE: [Phone]
+FROM: [Facility] - Client Services
+ATTN: [Patient], Results Desk
+DATE: [2024-11]
+PAGES (including cover): 3
+RE: Lab printout - [ID] Pt: [Patient] (MRN [MRN])
+
+URGENT  PLEASE REVIEW
+
+CONFIDENTIALITY NOTICE: This facsimile contains confidential personal health information intended only for the named recipient. If you are not the intended recipient, any review, disclosure or copying is prohibited. If you received this in error, please call [Phone] immediately and destroy all pages.
+
+--- page 2 ---
+Fax from : [Fax]  [Date]  Pg 2/3
+
+[Facility]
+Patient:  [Patient]   Sex: X   DOB: [Age 75–84]
+PHN: [PHN]   MRN: [MRN]
+Ordering: Dr. [Clinician]   cc: Dr. [Clinician]
+Substitute decision maker: [Person] (cell [Phone])
+
+Collected: [2024-11] 08:10
+Reported: [2024-11] 16:47
+
+Test                 Result    Ref Range
+Hemoglobin           108 L     120-160 g/L
+Potassium            5.4 H     3.5-5.0 mmol/L
+Creatinine           141 H     50-110 umol/L
+eGFR                 38 L      >60
+
+[handwritten: call pt re K+]
+
+[page 6]
+
+Patient: [Patient]
+MRN: [MRN]
+
+Admitted with unstable angina. Cardiac catheterization on [2026-11] showed a tight LAD lesion, one stent placed. Chest X-ray on [2026-11] was clear.
+Aspirin and ticagrelor for 12 months. BP 124/68 at discharge.
+Cardiology follow up with Dr. [Clinician] in 2 weeks.
+
+[page 7]
+
+[ID] hat auf deinen Beitrag geantwortet
+[ID] folgt dir jetzt
+User ID [ID]
+[ID] gefällt dein Clip
+Neue Nachricht von [ID]
+
+[page 8]
+
+Progress note, [2026-12]
+Patient: [Patient]
+The patient was discharged to a skilled nursing facility in [Place].
+Hashimoto thyroiditis on levothyroxine.
+
+[page 9]
+
+Patient: [Patient]   DOB: [Age 46–64]   MRN: [MRN]
+Subjective
+Two weeks of right knee pain on stairs, no fall, no swelling noticed at home.
+Assessment: Mild patellofemoral pain from overuse, no instability on exam.
+Goals: Walk one mile without pain by the next visit.
+Plan: Quadriceps strengthening three times a week and ice after activity.
+Follow-up: Return in four weeks, or sooner if the knee swells.
+Clinician: [Nurse], NP
+
+[page 10]
+
+Client: [Patient]
+Mailing address: [Address]
+[Place], MB
+Second-degree AV block noted on the tracing.
+
+[page 11]
+
+Discharge Note
+Patient: [Patient]
+MRN: [MRN]
+[Patient], male or unknown
+Admitting Diagnosis: Unknown
+Mr [Patient] had a rash of unknown source.
+The rash faded after two days of cream.

@@ -1,0 +1,1548 @@
+{
+ "entry": "clinical-portal-message-09-nurse-triage-note-thread",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-09-nurse-triage-note-thread.txt",
+ "sha256": "2e49ab0078ba59bb84f9657bf14ce159447e41856f1fb84c5e440c0cddaaf6d7",
+ "chars": 3041,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 9,
+   "end": 25,
+   "text": "Cosmo Pellow-Ito",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     25
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 34,
+   "end": 44,
+   "text": "12/03/1990",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     34,
+     36
+    ],
+    [
+     37,
+     39
+    ],
+    [
+     40,
+     44
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 53,
+   "end": 62,
+   "text": "LF6630915",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     53,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 160,
+   "end": 176,
+   "text": "Cosmo Pellow-Ito",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     160,
+     165
+    ],
+    [
+     166,
+     172
+    ],
+    [
+     173,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 178,
+   "end": 202,
+   "text": "cosmo.pi@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     178,
+     183
+    ],
+    [
+     184,
+     186
+    ],
+    [
+     187,
+     190
+    ],
+    [
+     191,
+     198
+    ],
+    [
+     199,
+     202
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 214,
+   "end": 224,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000020",
+   "start": 276,
+   "end": 286,
+   "text": "Pellow-Ito",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     276,
+     282
+    ],
+    [
+     283,
+     286
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 324,
+   "end": 334,
+   "text": "09/15/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 348,
+   "end": 365,
+   "text": "blood in my stool",
+   "cls": "medical-finding",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     348,
+     353
+    ],
+    [
+     354,
+     356
+    ],
+    [
+     357,
+     359
+    ],
+    [
+     360,
+     365
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 497,
+   "end": 507,
+   "text": "09/01/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000024",
+   "start": 881,
+   "end": 891,
+   "text": "4135550116",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     881,
+     891
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 933,
+   "end": 938,
+   "text": "Cosmo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     933,
+     938
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 980,
+   "end": 992,
+   "text": "Oriel Vashti",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     980,
+     985
+    ],
+    [
+     986,
+     992
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 997,
+   "end": 1007,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 1119,
+   "end": 1129,
+   "text": "09/15/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 1183,
+   "end": 1205,
+   "text": "ferrous sulfate 325 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1183,
+     1190
+    ],
+    [
+     1191,
+     1198
+    ],
+    [
+     1199,
+     1202
+    ],
+    [
+     1203,
+     1205
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1209,
+   "end": 1219,
+   "text": "09/01/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000035",
+   "start": 1335,
+   "end": 1338,
+   "text": "CBC",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1335,
+     1338
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1339,
+   "end": 1349,
+   "text": "08/28/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000037",
+   "start": 1477,
+   "end": 1499,
+   "text": "iron deficiency anemia",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1477,
+     1481
+    ],
+    [
+     1482,
+     1492
+    ],
+    [
+     1493,
+     1499
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1587,
+   "end": 1606,
+   "text": "Sallowmere Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1587,
+     1597
+    ],
+    [
+     1598,
+     1606
+    ]
+   ],
+   "distinctive": [
+    [
+     1587,
+     1597
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1748,
+   "end": 1760,
+   "text": "413-555-0186",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1748,
+     1751
+    ],
+    [
+     1752,
+     1755
+    ],
+    [
+     1756,
+     1760
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1867,
+   "end": 1877,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000049",
+   "start": 1886,
+   "end": 1898,
+   "text": "Oriel Vashti",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1886,
+     1891
+    ],
+    [
+     1892,
+     1898
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1934,
+   "end": 1943,
+   "text": "Torvanger",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1934,
+     1943
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 1981,
+   "end": 1990,
+   "text": "Torvanger",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1981,
+     1990
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2003,
+   "end": 2022,
+   "text": "Sallowmere Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2003,
+     2013
+    ],
+    [
+     2014,
+     2022
+    ]
+   ],
+   "distinctive": [
+    [
+     2003,
+     2013
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 2119,
+   "end": 2130,
+   "text": "colonoscopy",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2119,
+     2130
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 2164,
+   "end": 2174,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000061",
+   "start": 2186,
+   "end": 2191,
+   "text": "Cosmo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2186,
+     2191
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 2240,
+   "end": 2259,
+   "text": "Sallowmere Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2240,
+     2250
+    ],
+    [
+     2251,
+     2259
+    ]
+   ],
+   "distinctive": [
+    [
+     2240,
+     2250
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 2367,
+   "end": 2376,
+   "text": "Torvanger",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2367,
+     2376
+    ]
+   ]
+  },
+  {
+   "id": "target-000064",
+   "start": 2597,
+   "end": 2611,
+   "text": "(413) 555-0116",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2598,
+     2601
+    ],
+    [
+     2603,
+     2606
+    ],
+    [
+     2607,
+     2611
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 2636,
+   "end": 2641,
+   "text": "Oriel",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2636,
+     2641
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 2645,
+   "end": 2668,
+   "text": "Larchmoor Family Health",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2645,
+     2654
+    ],
+    [
+     2655,
+     2661
+    ],
+    [
+     2662,
+     2668
+    ]
+   ],
+   "distinctive": [
+    [
+     2645,
+     2654
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2692,
+   "end": 2704,
+   "text": "802-555-0152",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2692,
+     2695
+    ],
+    [
+     2696,
+     2699
+    ],
+    [
+     2700,
+     2704
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 2724,
+   "end": 2742,
+   "text": "Gunnhild Torvanger",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2724,
+     2732
+    ],
+    [
+     2733,
+     2742
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 2743,
+   "end": 2753,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000073",
+   "start": 2775,
+   "end": 2794,
+   "text": "Sallowmere Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2775,
+     2785
+    ],
+    [
+     2786,
+     2794
+    ]
+   ],
+   "distinctive": [
+    [
+     2775,
+     2785
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 2804,
+   "end": 2824,
+   "text": "internal hemorrhoids",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2804,
+     2812
+    ],
+    [
+     2813,
+     2824
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 2917,
+   "end": 2932,
+   "text": "docusate 100 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2917,
+     2925
+    ],
+    [
+     2926,
+     2929
+    ],
+    [
+     2930,
+     2932
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 2946,
+   "end": 2957,
+   "text": "Colonoscopy",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2946,
+     2957
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 3012,
+   "end": 3022,
+   "text": "09/25/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 7,
+   "text": "Patient",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 29,
+   "end": 32,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 48,
+   "end": 51,
+   "text": "MRN",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 63,
+   "end": 67,
+   "text": "Pool",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 69,
+   "end": 87,
+   "text": "LFH RN TRIAGE POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 88,
+   "end": 96,
+   "text": "Priority",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 98,
+   "end": 111,
+   "text": "High priority",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 112,
+   "end": 118,
+   "text": "Status",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 120,
+   "end": 137,
+   "text": "Awaiting callback",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 138,
+   "end": 153,
+   "text": "Patient Message",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 154,
+   "end": 158,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 204,
+   "end": 212,
+   "text": "Received",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 233,
+   "end": 240,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000081",
+   "start": 642,
+   "end": 644,
+   "text": "35",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000082",
+   "start": 680,
+   "end": 687,
+   "text": "fifties",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000026",
+   "start": 940,
+   "end": 959,
+   "text": "Telephone Encounter",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 962,
+   "end": 979,
+   "text": "Nurse Triage Note",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 994,
+   "end": 996,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1064,
+   "end": 1066,
+   "text": "Pt",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1563,
+   "end": 1565,
+   "text": "Pt",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1670,
+   "end": 1672,
+   "text": "Pt",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1702,
+   "end": 1704,
+   "text": "ED",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1762,
+   "end": 1764,
+   "text": "Dx",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 1766,
+   "end": 1771,
+   "text": "K62.5",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000045",
+   "start": 1803,
+   "end": 1808,
+   "text": "D50.9",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000046",
+   "start": 1833,
+   "end": 1839,
+   "text": "Status",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 1841,
+   "end": 1847,
+   "text": "Routed",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 1900,
+   "end": 1902,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 1908,
+   "end": 1926,
+   "text": "LFH RN TRIAGE POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000053",
+   "start": 1946,
+   "end": 1968,
+   "text": "LFH PCP FOLLOW-UP POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 1992,
+   "end": 1994,
+   "text": "pt",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000057",
+   "start": 2081,
+   "end": 2084,
+   "text": "f/u",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000058",
+   "start": 2095,
+   "end": 2097,
+   "text": "ED",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 2642,
+   "end": 2644,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 2671,
+   "end": 2689,
+   "text": "LFH RN TRIAGE POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000070",
+   "start": 2706,
+   "end": 2719,
+   "text": "Provider Note",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000074",
+   "start": 2795,
+   "end": 2797,
+   "text": "ED",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 3024,
+   "end": 3030,
+   "text": "Status",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000080",
+   "start": 3032,
+   "end": 3040,
+   "text": "Resolved",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    34,
+    44
+   ],
+   [
+    214,
+    224
+   ],
+   [
+    225,
+    232
+   ],
+   [
+    324,
+    334
+   ],
+   [
+    497,
+    507
+   ],
+   [
+    997,
+    1007
+   ],
+   [
+    1008,
+    1015
+   ],
+   [
+    1119,
+    1129
+   ],
+   [
+    1209,
+    1219
+   ],
+   [
+    1339,
+    1349
+   ],
+   [
+    1867,
+    1877
+   ],
+   [
+    1878,
+    1885
+   ],
+   [
+    2164,
+    2174
+   ],
+   [
+    2175,
+    2182
+   ],
+   [
+    2743,
+    2753
+   ],
+   [
+    2754,
+    2761
+   ],
+   [
+    3012,
+    3022
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    214,
+    224
+   ],
+   [
+    324,
+    334
+   ],
+   [
+    497,
+    507
+   ],
+   [
+    997,
+    1007
+   ],
+   [
+    1119,
+    1129
+   ],
+   [
+    1209,
+    1219
+   ],
+   [
+    1339,
+    1349
+   ],
+   [
+    1867,
+    1877
+   ],
+   [
+    2164,
+    2174
+   ],
+   [
+    2743,
+    2753
+   ],
+   [
+    3012,
+    3022
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     994,
+     996
+    ],
+    "text": "RN",
+    "target": [
+     980,
+     992
+    ]
+   },
+   {
+    "word": [
+     1900,
+     1902
+    ],
+    "text": "RN",
+    "target": [
+     1886,
+     1898
+    ]
+   },
+   {
+    "word": [
+     1930,
+     1932
+    ],
+    "text": "Dr",
+    "target": [
+     1934,
+     1943
+    ]
+   },
+   {
+    "word": [
+     1977,
+     1979
+    ],
+    "text": "Dr",
+    "target": [
+     1981,
+     1990
+    ]
+   },
+   {
+    "word": [
+     2363,
+     2365
+    ],
+    "text": "Dr",
+    "target": [
+     2367,
+     2376
+    ]
+   },
+   {
+    "word": [
+     2642,
+     2644
+    ],
+    "text": "RN",
+    "target": [
+     2636,
+     2641
+    ]
+   },
+   {
+    "word": [
+     2720,
+     2722
+    ],
+    "text": "Dr",
+    "target": [
+     2724,
+     2742
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

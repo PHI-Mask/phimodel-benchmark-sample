@@ -1,0 +1,142 @@
+Merged chart export, 12 documents
+
+----- Page 1 of 12 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Cobalt Freight Company
+[Person]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 12 -----
+
+Section 3: Correspondence
+Date of letter: [2026-07]
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+Last four of SSN: [Gov ID]
+Office: Stonevale Records Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+----- Page 3 of 12 -----
+
+[Facility], On-call roster
+| Patient no. | Client name | Born |
+| [MRN] | [Patient] ([Patient]) | [1952-09] |
+| Clinician | Role |
+| [Patient] ([Person]) | RD |
+| [Patient] | PT |
+Service: Blood pressure screen
+
+----- Page 4 of 12 -----
+
+REFERRAL SHEET
+[Facility]
+Visit type: Follow-up
+Identify	[Patient], DOB [Age 18–45]
+Plan reviewed with the family and the care team.
+
+----- Page 5 of 12 -----
+
+[Facility]
+Accession Report, Serum Liver Enzymes
+Patient: [Patient]
+DOB: [Age 18–45]
+Chart number: [MRN]
+Accession no.: [Health ID]
+Specimen type: Serum
+Drawn: [2026-09] 6:40 AM
+Arrived: [2026-09] 8:12 AM
+Signed out: [2026-09] 12:03 PM
+Requesting physician: Dr. [Clinician], MD
+Pathologist: Dr. [Clinician], MD
+Clinic: [Facility]
+
+Test                        Result  Units  Interval  H/L
+Alanine aminotransferase    23      U/L    7-35      
+Aspartate aminotransferase  27      U/L    8-33      
+Alkaline phosphatase        88      U/L    44-147    
+Gamma-glutamyl transferase  61      U/L    9-48      H
+Total bilirubin             0.6     mg/dL  0.1-1.2   
+Albumin                     4.1     g/dL   3.5-5.0   
+
+Comments: Gamma-glutamyl transferase is above its interval. The remaining values are within their reference intervals.
+Verified against the accession log. [Facility] | [Address], [City], OH [ZIP] | [Phone], fax [Fax]
+
+----- Page 6 of 12 -----
+
+CLINIC INTAKE PACK, page 1 (unfilled template)
+First Name | [First Name]
+Last Name | [Last Name]
+Date of Birth | [DD/MM/YYYY]
+
+Page 2 (completed copy, respiratory outpatients)
+First Name | [Person]
+Last Name | [Person]
+Date of Birth | [Age 65–74]
+
+----- Page 7 of 12 -----
+
+Glenhollow Parkview Law Group
+[Address], [City] BC [ZIP]
+[Clinician], Counsel of record
+Direct line [Phone]
+Email [Email]
+Re: Motion schedule for [Patient]
+
+----- Page 8 of 12 -----
+
+JOB 0738
+To: [Patient]
+Fax: [Fax]
+From: [Facility]
+Fax: [Fax]
+Email: [Email]
+Status: sent, 4 pages
+Re: Immunization record for [Patient], MRN [MRN]
+The dose history below was current on [2026]. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+----- Page 9 of 12 -----
+
+Discharge and transfer summary dictated by Dr. [Clinician], colorectal surgery, [Facility], for patient [Patient], date of birth [DOB], medical record number [MRN], hospital account number [ID], admitted [2026-08] and transferred [2026-08] to [Facility] at [Address], [City], PA [ZIP], accepting physician Dr. [Clinician], report given by phone to [Phone]. Mrs. [Patient] is a [Age 65–74] year old woman admitted through the emergency department with perforated sigmoid diverticulitis with purulent peritonitis, ICD K57.20, Hinchey grade 3 on CT. She underwent open sigmoid colectomy with end colostomy, the Hartmann procedure, CPT 44143, on [2026-08]. Her course was complicated by postoperative ileus that resolved by postoperative day 5 after nasogastric decompression and by new onset atrial flutter on [2026-08], managed by Dr. [Clinician] of cardiology with diltiazem 30 mg every 6 hours and then diltiazem extended release 180 mg daily, now in sinus rhythm, with apixaban 5 mg started on [2026-08] after surgical clearance. She also had a superficial surgical site infection of the midline wound opened at the bedside on [2026-08] with a negative pressure wound dressing placed. Wound culture [Accession] grew Proteus mirabilis sensitive to first-generation cephalosporins, and she has 3 more days of cefuroxime 500 mg twice a day. Final pathology [Accession] showed perforated diverticulitis without malignancy. She received ertapenem through day 4. The ostomy is pink and functioning with soft stool, and the wound ostomy nurse [Nurse] has taught her and her son. Medications on transfer are cefuroxime as above through [2026-08], diltiazem extended release 180 mg daily, apixaban 5 mg twice a day, oxycodone 2.5 mg every 4 hours as needed for severe pain, senna at bedtime, and her home levetiracetam 500 mg twice a day for her seizure disorder. Please change the wound vac every Monday, Wednesday and Friday, and keep her on a low residue diet for 2 weeks. She should see me in clinic in 2 weeks, return by [2026-08], with discussion of colostomy reversal in 3 to 6 months, and her primary care physician, Dr. [Clinician], has been sent a copy. Her son and emergency contact is [Person], phone [Phone]. End of dictation.
+
+----- Page 10 of 12 -----
+
+Case presentation
+A [Age 18–45]-year-old woman, [Person], presented to the ED with abdominal pain and vomiting for two days. She had type 1 diabetes
+since age [Age 0–17] and had run out of pump supplies the week before. She lives alone in [Place] and drove herself in.
+On arrival she was tachycardic to 118, with dry mucous membranes and diffuse tenderness without guarding. Venous gas: pH 7.08,
+bicarbonate 7 mmol/L, anion gap 29. Glucose 412 mg/dL, beta-hydroxybutyrate 6.9 mmol/L, potassium 4.9 mEq/L.
+CT of the abdomen was negative. A diagnosis of severe DKA was made and she was moved to the MICU for an insulin infusion with
+potassium repletion. The anion gap closed by the next morning and she was transitioned to subcutaneous insulin on day 2.
+Her mother, [Relative], brought replacement pump supplies. At follow-up in the endocrine clinic, glycaemic control was
+discussed; recurrent episodes of DKA were reviewed with Dr. [Clinician].
+
+----- Page 11 of 12 -----
+
+DISCHARGE SUMMARY
+
+PATIENT NAME: [Patient]
+MEDICAL RECORD NUMBER: [MRN]
+DATE OF ADMISSION: [Date]
+DATE OF DISCHARGE: [Date]
+
+DISCHARGE DIAGNOSIS: Diverticulitis.
+DISCHARGE MEDICATIONS: Ciprofloxacin and metronidazole for 10 days. Pain at discharge 2/10.
+
+----- Page 12 of 12 -----
+
+RE: [Patient] | [Age 0–17] | Admitted [2024]
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.

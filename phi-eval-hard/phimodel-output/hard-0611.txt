@@ -1,0 +1,133 @@
+Records request: 12 documents attached
+
+[page 1]
+
+EXAM REQUEST BANNER
+Alder Basin Veterans Service Office
+Date of service: [2026-04]
+Benefits line: [Phone]
+Phone: [Phone]
+Station 904. Benefit type: compensation
+
+[page 2]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Sold to | Bill to | Ship to | Deliver to
+--- | --- | --- | ---
+[Patient] | [Patient] | [Facility] | [Facility]
+[Address] | [Address] | [Address]
+[City], WV [ZIP] | [Address] | [Address] | [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 3]
+
+Mrs [Person] is a [Age 46–64]-year-old retired teacher followed at [Facility] for chronic obstructive pulmonary disease. Her healthcare provider, Dr [Clinician], last reviewed her inhaler technique on [October]. Her record number is [MRN], her email address is [Email] and her phone is [Phone]. If you have questions about her care, you can reach us at [Phone] or write to the care team at [Email]. The clinic is located at [Address], and our fax is [Fax].
+
+[page 4]
+
+Disability examination report, worksheet
+Veteran: [Patient]
+Last four of SSN: [Gov ID]   Rank SPC   Specialty 68W Combat Medic
+Examiner: [Clinician], MD
+Examination date: [2026]
+Facility: [Facility]
+
+[page 5]
+
+[Facility]
+BASIC METABOLIC PANEL WITH ADD-ON TESTS
+Collected: [2026] 7:20 AM
+Received: [2026] 9:00 AM
+Reported: [2026] 4:45 PM
+Ordering provider: Dr. [Clinician], MD
+Ordering clinic: [Facility]
+Patient: [Patient]
+Date of birth: [DOB]
+Chart number: [MRN]
+Lab accession: [Accession]
+
+Component            Value  Units   Range      Abnormal
+Glucose              98     mg/dL   70-99      
+Blood urea nitrogen  17     mg/dL   7-20       
+Creatinine           1.31   mg/dL   0.70-1.30  H
+Sodium               141    mmol/L  136-145    
+Potassium            3.9    mmol/L  3.5-5.1    
+Chloride             104    mmol/L  98-107     
+Carbon dioxide       25     mmol/L  22-29      
+Calcium              9.4    mg/dL   8.6-10.2   
+
+Page 2 continued for [Patient], birth date [DOB], chart [MRN], accession [Accession]
+Component       Value  Units  Range    Abnormal
+Hemoglobin A1c  5.9    %      4.8-5.6  H
+Magnesium       2.0    mg/dL  1.7-2.2  
+Phosphorus      3.4    mg/dL  2.5-4.5  
+
+Creatinine sits slightly above its interval on this specimen. Hemoglobin A1c is reported as a percentage of total hemoglobin.
+Questions to the results desk at [Phone], fax [Fax]. [Facility], [Address], [City], FL [ZIP].
+
+[page 6]
+
+Cobble Creek Parkview Law Group   [Address], [City] MB [ZIP]
+[Clinician], Counsel of record   Direct line [Phone]
+Email [Email]   Re: Motion schedule for [Clinician]
+
+[page 7]
+
+Clinic visit record
+[Facility]
+Patient: [Patient]
+MRN: [MRN]
+Date of birth: [Age 75–84]
+SpO2 98%
+ECG
+
+[page 8]
+
+[Facility], Clinic list
+MRN: [MRN]
+Name: [Patient]
+DOB: [Age 18–45]
+Room: Unit 7B, Bed 5
+Type: Dressing assessment
+
+[page 9]
+
+EXAMINER SIGNATURE BLOCK, Part 5
+CLAIMANT, Cell J
+The patient confirmed the mailing address for the rating decision letter.
+Exam date: [2026-10]
+Name: [Patient]
+Location: [Place], PA
+
+[page 10]
+
+Demande de consultation — Gastroentérologie
+Adresse civique du patient : [Address]
+Adresse de la clinique : [Address]
+Indication : diarrhée chronique et calprotectine fécale élevée
+
+[page 11]
+
+Theme
+Dark
+Connected apps
+3
+Profile photo
+Change
+Serial [ID] registered
+Email notifications
+Weekly digest
+Contact email
+[Email]
+
+[page 12]
+
+Antenatal visit, 28 weeks
+Mrs [Person] (seen on [Date]). BP 112/68, fundal height 28 cm, Hb 11.2 g/dL. Next visit between [July] and [2023-07].

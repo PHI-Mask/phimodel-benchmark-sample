@@ -1,0 +1,582 @@
+{
+ "entry": "med-claims-eob-prior-auth-05-pa-decision-physical-therapy-foxmere",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-05-pa-decision-physical-therapy-foxmere.txt",
+ "sha256": "f55152cadd7e46e484b07eb331e5393cfddfa741ea087a263349f1f2710d625a",
+ "chars": 1442,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 52,
+   "end": 82,
+   "text": "Foxmere Benefit Administrators",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     52,
+     59
+    ],
+    [
+     60,
+     67
+    ],
+    [
+     68,
+     82
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 114,
+   "end": 144,
+   "text": "1700 Larimer Street, Suite 900",
+   "cls": "postal-address",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     114,
+     118
+    ],
+    [
+     119,
+     126
+    ],
+    [
+     127,
+     133
+    ],
+    [
+     135,
+     140
+    ],
+    [
+     141,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 175,
+   "end": 189,
+   "text": "(303) 555-0161",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     176,
+     179
+    ],
+    [
+     181,
+     184
+    ],
+    [
+     185,
+     189
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 200,
+   "end": 214,
+   "text": "(303) 555-0163",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     201,
+     204
+    ],
+    [
+     206,
+     209
+    ],
+    [
+     210,
+     214
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 232,
+   "end": 242,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 261,
+   "end": 271,
+   "text": "09/10/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 285,
+   "end": 295,
+   "text": "09/11/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000008",
+   "start": 304,
+   "end": 317,
+   "text": "Oliver Keller",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     304,
+     310
+    ],
+    [
+     311,
+     317
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 329,
+   "end": 344,
+   "text": "SYN-MEM-3381506",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     329,
+     332
+    ],
+    [
+     333,
+     336
+    ],
+    [
+     337,
+     344
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 367,
+   "end": 382,
+   "text": "SYN-PA-26031562",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     367,
+     370
+    ],
+    [
+     371,
+     373
+    ],
+    [
+     374,
+     382
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 404,
+   "end": 436,
+   "text": "Northbrook Spine and Pain Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     404,
+     414
+    ],
+    [
+     415,
+     420
+    ],
+    [
+     421,
+     424
+    ],
+    [
+     425,
+     429
+    ],
+    [
+     430,
+     436
+    ]
+   ],
+   "distinctive": [
+    [
+     404,
+     414
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 459,
+   "end": 469,
+   "text": "Edwin Choi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     459,
+     464
+    ],
+    [
+     465,
+     469
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 475,
+   "end": 490,
+   "text": "SYN-NPI-6035187",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     475,
+     478
+    ],
+    [
+     479,
+     482
+    ],
+    [
+     483,
+     490
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 636,
+   "end": 646,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000017",
+   "start": 655,
+   "end": 665,
+   "text": "10/09/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 1170,
+   "end": 1182,
+   "text": "Celia Medina",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1170,
+     1175
+    ],
+    [
+     1176,
+     1182
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 1206,
+   "end": 1221,
+   "text": "SYN-NPI-4420876",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1206,
+     1209
+    ],
+    [
+     1210,
+     1213
+    ],
+    [
+     1214,
+     1221
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 146,
+   "end": 152,
+   "text": "Denver",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     146,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 157,
+   "end": 162,
+   "text": "80202",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     157,
+     162
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000014",
+   "start": 511,
+   "end": 516,
+   "text": "97110",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000015",
+   "start": 582,
+   "end": 587,
+   "text": "97110",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000018",
+   "start": 788,
+   "end": 808,
+   "text": "lumbar radiculopathy",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 816,
+   "end": 843,
+   "text": "positive straight-leg raise",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 860,
+   "end": 900,
+   "text": "weakness of the extensor hallucis longus",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    232,
+    242
+   ],
+   [
+    261,
+    271
+   ],
+   [
+    285,
+    295
+   ],
+   [
+    636,
+    646
+   ],
+   [
+    655,
+    665
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    232,
+    242
+   ],
+   [
+    261,
+    271
+   ],
+   [
+    285,
+    295
+   ],
+   [
+    636,
+    646
+   ],
+   [
+    655,
+    665
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     1166,
+     1168
+    ],
+    "text": "Dr",
+    "target": [
+     1170,
+     1182
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

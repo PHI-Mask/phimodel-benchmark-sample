@@ -1,0 +1,129 @@
+FAX PACKET - 11 PAGES
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Sold to                    Bill to                  Ship to
+[Facility]  [Facility]  [Patient]
+[Email]  [Address]     [Address]
+                           [Address]      [Address]
+                                                    [Address]
+                                                    [Phone]
+                                                    [Email]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+[Facility]
+[Address], [City], GA [ZIP]
+Tel. [Phone]  Fax [Fax]
+Clinic fax: [Fax]
+Re: Referral letter for [Patient]
+Please keep the attached results in the chart and send a copy to the referring office.
+Page 1 of 1 | [Facility]
+
+PAGE 3 / 11
+
+[Facility], Clinic list
+Record ID   Patient name   Birth date
+[MRN]   [Patient] (transfer pending)   [1989-12]
+Type: Pre-op appointment
+
+PAGE 4 / 11
+
+[Facility]
+Urine Culture and Susceptibility Report
+Patient: [Patient] | Date of birth: [Age 46–64] | MRN: [MRN] | Accession: [Accession]
+Ordering provider: Dr. [Clinician], MD | Ordering clinic: [Facility] | Collected: [2026-09] 10:15 AM | Received: [2026-09] 1:40 PM | Final report: [2026-09] 4:20 PM
+Specimen: clean catch midstream urine
+Organism: Escherichia coli, colony count 100,000 CFU/mL
+
+Susceptibility by automated broth microdilution
+Antibiotic                     Interpretation
+Ampicillin                     R
+Cefazolin                      S
+Ciprofloxacin                  S
+Nitrofurantoin                 S
+Trimethoprim-sulfamethoxazole  S
+Gentamicin                     I
+
+Comments: Ampicillin resistance is common in this organism, and the remaining agents were read from the same panel. The report is final.
+Final report approved by: Dr. [Clinician], MD
+Laboratory: [Facility], [Address], [City], CO [ZIP]
+Phone [Phone] | Fax [Fax]
+
+PAGE 5 / 11
+
+JOB 0582
+To: [Patient]
+Fax: [Fax]
+From: [Facility]
+Fax: [Fax]
+Email: [Email]
+Status: sent, 4 pages
+Re: Immunization record for [Patient], MRN [MRN]
+The dose history below was current on [2026-08]. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+PAGE 6 / 11
+
+[Facility], Juniper Wing bed list
+PatientAgeMRN
+[Patient]  30  [MRN]
+[Patient]  47  [MRN]
+[Patient]  64  [MRN]
+Reviewed at handoff by the charge nurse.
+
+PAGE 7 / 11
+
+Title Services
+[2026-03]
+[Patient]
+[Address]
+[City], AR [ZIP]
+[Phone]
+[Email]
+We have updated the mailing address on file for your matter.
+Sincerely,
+[Person]
+Page 1 of 3
+
+PAGE 8 / 11
+
+SCHOOL REGISTRATION FORM
+Student: [Patient]  ID [ID]
+Families receive a copy of the completed sheet; questions go to the school office.
+
+PAGE 9 / 11
+
+ANTICOAGULATION CLINIC RECORD
+Name: [Person]
+Indication: non-valvular atrial fibrillation, CHA2DS2-VASc 4.
+Edoxaban was chosen following ENGAGE AF-TIMI 48; rivaroxaban data from ROCKET AF and post-ACS dosing from ATLAS ACS 2-TIMI 51 were reviewed.
+Renal function adequate for standard dose.
+Daughter [Relative] is the contact for appointments.
+
+PAGE 10 / 11
+
+CLINIC INTAKE PACK, page 1 (unfilled template)
+First Name | [First Name]
+Last Name | [Last Name]
+Date of Birth | [DD/MM/YYYY]
+
+Page 2 (completed copy, respiratory outpatients)
+First Name | [Person]
+Last Name | [Person]
+Date of Birth | [Age 65–74]
+
+PAGE 11 / 11
+
+Re: [Person], follow-up of the knee injury
+Thank you for the update. The imaging was arranged through the satellite clinic, and the result is awaited.
+Note on file: the patient's spouse is [Person].

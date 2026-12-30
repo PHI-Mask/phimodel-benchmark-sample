@@ -1,0 +1,137 @@
+FAX PACKET - 12 PAGES
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Ship to                       Bill to
+Harrow Street Pharmacy        Owen Brightley
+300 Harrow Street             14 Birchmount Road
+Lakefield, NY 12345           Fernhill, QC H3A 1B2
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+CLAIM STATUS HEADER
+Veteran: Mikko Keeling
+Social Security Number: 950-16-5342   Date of birth: 07/15/1960
+Form 21-526EZ is enclosed for your records.
+Fairmont Gate Claims Processing Center
+Phone: (614) 555-0115
+Fax: (614) 555-0176
+Station 336. Program: pension
+
+=== Document 3 of 12 ===
+
+Briarwood Health Campus, Orchard Unit bed list
+| Patient | Bed | Age | Room |
+| --- | --- | --- | --- |
+| Kelli Mcallister | 93 | 94 | 95 |
+| Quang Foreman | 100 | 99 | 102 |
+| Zola Puckett | 107 | 104 | 110 |
+Empty beds are left off this sheet.
+
+=== Document 4 of 12 ===
+
+Exam request, review
+Veteran: Bradey Tudor   SSN: XXX-XX-8484
+Examination requested: ankle
+VA Form 21-0781, statement in support of claim for PTSD
+Request date: March 18, 2026
+Requested by: Dalton Crossing Regional Office
+
+=== Document 5 of 12 ===
+
+/usr/sbin/mysqld, Version: 8.0.36 (MySQL Community Server - GPL). started with:
+Tcp port: 3306  Unix socket: /var/run/mysqld/mysqld.sock
+Time                 Id Command    Argument
+2026-11-04T16:45:40.567761Z	  534 Connect	emr_app@10.4.5.234 on emr using TCP/IP
+2026-11-04T16:45:41.831213Z	   42 Query	CALL mpi_find('McGinnis', 'Dorothy', '1943-02-05')
+2026-11-04T16:45:44.445288Z	   42 Query	INSERT INTO pt VALUES (50551131, 'McGinnis', 'Dorothy', '1943-02-05', '941 Settler Way', '780-555-0127', NOW())
+2026-11-04T16:45:44.485588Z	   42 Query	COMMIT
+2026-11-04T16:45:44.521295Z	   42 Query	INSERT INTO audit_event VALUES ('u_10816', 'PT_CREATE', 50551131, NOW())
+2026-11-04T16:45:44.524297Z	   42 Query	COMMIT
+2026-11-04T16:47:39.766892Z	  160 Query	SELECT id, starts_at, room FROM appt_slot WHERE clinic_id = 7 AND day = '2026-11-04'
+2026-11-04T16:50:36.544537Z	  534 Query	SELECT 1
+2026-11-04T16:52:08.076089Z	  160 Query	UPDATE session SET last_seen = NOW() WHERE sid = '40c09707e9ee'
+2026-11-04T16:52:18.129088Z	  534 Query	SELECT count(*) FROM inbox_item WHERE owner_id = 10750 AND read_at IS NULL
+2026-11-04T16:54:41.253763Z	  534 Query	COMMIT
+2026-11-04T17:07:05.656989Z	  534 Query	COMMIT
+2026-11-04T17:12:08.504343Z	  803 Query	COMMIT
+2026-11-04T17:12:30.792197Z	  803 Query	COMMIT
+2026-11-04T17:13:59.926786Z	  534 Query	SELECT id, starts_at, room FROM appt_slot WHERE clinic_id = 32 AND day = '2026-11-04'
+2026-11-04T17:14:44.295744Z	  534 Query	SELECT count(*) FROM inbox_item WHERE owner_id = 10725 AND read_at IS NULL
+2026-11-04T17:15:27.914201Z	  221 Query	CALL mpi_find('Odhiambo', 'Omondi', '1986-02-22')
+2026-11-04T17:15:31.590555Z	  221 Query	INSERT INTO pt VALUES (7364685, 'Odhiambo', 'Omondi', '1986-02-22', '592 Southview Dr', '403-555-0100', NOW())
+2026-11-04T17:15:31.620085Z	  221 Query	COMMIT
+2026-11-04T17:15:31.652672Z	  221 Query	INSERT INTO audit_event VALUES ('u_10901', 'PT_CREATE', 7364685, NOW())
+2026-11-04T17:15:31.655769Z	  221 Query	COMMIT
+2026-11-04T17:18:11.651752Z	  534 Query	COMMIT
+2026-11-04T17:18:48.418947Z	  534 Query	UPDATE session SET last_seen = NOW() WHERE sid = 'e8403f600898'
+2026-11-04T17:18:54.990764Z	  803 Query	SELECT 1
+2026-11-04T17:18:55.777256Z	  534 Quit	
+
+=== Document 6 of 12 ===
+
+Cardiology clinic letter
+Dear Dr Wickersham,
+I saw Mrs Beatrix Halloran again on Thu, 18 May 2023. Echo shows EF 50-55%, BP 132/84. She was admitted between 2 January and 14 February 2022 with heart failure. Her device (model 20160923) was interrogated; no alerts.
+Yours sincerely, Dr Maelys Torvald
+
+=== Document 7 of 12 ===
+
+CLINIC SHEET
+Corravale Diagnostic Laboratory
+Visit type: Follow-up
+Joint visit
+Partner A: Aadhira Barnum
+Partner B: Afrah Bertram
+Plan reviewed with the family and the care team.
+
+=== Document 8 of 12 ===
+
+Closing Services
+January 5, 2026
+Keane Brackett
+PO Box 6227
+Ames, IA 50010
+We have updated the mailing address on file for your matter.
+Sincerely,
+Aarushi Corson
+Page 9 of 11
+
+=== Document 9 of 12 ===
+
+Poster caption, row 2: Jamal completing the questionnaire in the clinic room.
+Listed contact for the patient: Jamal, spouse.
+
+=== Document 10 of 12 ===
+
+Dr. Imogen Esterhazy, Family Medicine
+Suite 560, 6849 Highway 128
+Red Deer, AB H7E 3T6
+
+Re: Deepali Pemberley
+Second-degree AV block noted on the tracing.
+
+=== Document 11 of 12 ===
+
+Group session note
+
+Summary: Summary Okafor attended the afternoon session with the facilitator Dr. Pilar Vandenberghe.
+Plan: Okafor will return next week.
+Impression: Impression Halvorsen joined late and Halvorsen left early.
+
+=== Document 12 of 12 ===
+
+Ashbourne Cedarbrook Trust Company
+523 Sumner Road, Austin, TX 78720
+Private trustee contact: Tel. (737) 555-0105
+Re: Distribution to beneficiary Yusuf Kim
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.

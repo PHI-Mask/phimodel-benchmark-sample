@@ -1,0 +1,129 @@
+Scanned packet, 11 pages, text layer
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+[Patient]                [Patient]
+[Address]            [Address]
+[City], QC [ZIP]          [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+CARDIAC DEVICE CLINIC RECORD
+Patient: [Patient]
+Date of birth: [DOB]
+Health card: [PHN]
+MRN: [MRN]
+Clinic: [Facility]
+Clinic address: [Address], [City], QC [ZIP]
+
+Device check completed on [2026-08] at 10:15.
+Device: Dual-chamber pacemaker, serial [ID].
+Leads: atrial pacing lead and ventricular pacing lead. Both leads are bipolar designs.
+Monitor: implantable loop recorder, serial [ID].
+Settings: rate-responsive mode is on. MR-conditional system confirmed on the manufacturer card.
+Power: lithium battery with an estimated life of nine years. Telemetry module reviewed and working.
+Device clinician: Dr. [Clinician], MD. Clinic line [Phone].
+
+PAGE 3 / 11
+
+Correspondence Unit
+Millbrook Law Group
+[Address], [City], AR [ZIP]
+[2026]
+[Patient]
+[Address]
+[Address]
+[Phone]
+[Email]
+Please keep this letter with your records for the file.
+Sincerely,
+[Person]
+Page 5 of 6
+
+PAGE 4 / 11
+
+Section 6: Dependents
+Enclosures
+Item | Document | Pages
+1 | VA Form 21-22 (revised JUL 2023) | 2
+2 | Copy of your discharge papers | 3
+3 | Medical evidence summary | 4
+Date of birth: [DOB]
+Sent from Wexmoor Claims Office | Phone: [Phone]
+Sent on [2026]
+
+PAGE 5 / 11
+
+Northwind Relay Fax JOB 0905 RESULT OK
+FROM: [Phone]  TO: [Phone]  PAGES: 2  PAGE 1 OF 2
+Support: [Phone]
+RE: Appointment letter for [Patient], visit [2026-08] at 2:39 PM
+Sender note: [Person] asked that the letter reach the patient before the [2026-08] visit.
+Confidential health information. Do not read if this fax reached you in error.
+
+PAGE 6 / 11
+
+[Facility] - Problem List and Medical History
+Patient: [Patient]
+MRN: [MRN]
+| DOB | [DOB] |
+| Visit date | [2026-09] |
+Hypertension, diagnosed January 2025
+Last tetanus booster: July 2025
+Surgical history: tonsillectomy
+Medications: lisinopril 10 mg daily  |  Age: [Age 18–45] years at visit
+Recent blood pressure 128/82 mmHg. Thyroid nodule first noted in 2026.
+
+PAGE 7 / 11
+
+[Facility], Laurel Unit sign-out sheet
+Pt Name        Bed   Age
+[Patient]    108   [Age 75–84]
+[Patient]   115    [Age 18–45]
+[Patient]   122   [Age 46–64]
+Confirm each name against the wristband before the round.
+
+PAGE 8 / 11
+
+[Facility]              DISCHARGE SUMMARY
+PATIENT: [Patient]         MEDICAL RECORD NUMBER: [MRN]
+REGISTERED BY DR. [Clinician]        DOB: [Age 18–45]
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: ACUTE APPENDICITIS
+MEDS: IBUPROFEN AS NEEDED
+
+PAGE 9 / 11
+
+Reply to: Personal mailbox [Email]   Harrow Ridge Riverbend Ledger Services Inc.
+Re: Joint account paperwork for [Patient]   Tel. [Phone]
+Please keep both mailboxes copied on every reply until the joint account is closed.
+
+PAGE 10 / 11
+
+Rapport d’évolution de lésion professionnelle
+Retour au travail
+Éviter la flexion répétée du tronc
+Signé par le clinicien traitant [Person]
+The reporting witness is [Person]
+Signé par le clinicien traitant
+Witness: [Person]
+
+PAGE 11 / 11
+
+[ID] started following you
+[ID] liked your clip
+New message from [ID]
+r/gardenbench · u/[ID]
+[ID] subscribed at Tier 1
+[ID] replied to your post

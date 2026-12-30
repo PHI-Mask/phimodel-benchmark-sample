@@ -1,0 +1,9 @@
+CHILD AND FAMILY INTAKE
+Child: [Person]   Born: [Age 0–17]
+Grade: sixth grade   Referral date: [2026-08]
+Adult relative   [Person]   [Phone]
+Clinician   [Clinician], LPC   [Phone]
+Crisis line, Montgomery County   [Facility]   [Phone]
+Clinic   [Facility]   [Address], [City], TN [ZIP]
+Write to the clinic at [Email].
+For an emergency, call 988 or 911.

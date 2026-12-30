@@ -1,0 +1,214 @@
+Records request: 11 documents attached
+
+=== Document 1 of 11 ===
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+[Facility]         [Patient]
+[Address]        [Address]
+[City], SK [ZIP]          [Address]
+Canada                        [Address]
+                              United States
+                              [Phone]
+                              [Email]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+=== Document 2 of 11 ===
+
+[Facility]
+Laboratory Report Summary by Accession
+Patient: [Patient]
+Date of birth: [Age 18–45]
+Health card: [PHN]
+Medical record number: [MRN]
+Accession number: [Accession]
+Ordering provider: Dr. [Clinician], MD
+Pathologist: Dr. [Clinician], MD
+Ordering clinic: [Facility]
+Specimen: Serum, separator tube
+Collected: [2026-02] 08:20
+Received: [2026-02] 10:05
+Reported: [2026-02] 09:48
+
+Analyte                 Result  Unit    Reference  Flag
+Ferritin                46      ug/L    30-400     
+Iron                    13.2    umol/L  9.0-30.4   
+Transferrin saturation  21      %       20-50      
+Vitamin B12             310     pmol/L  150-650    
+Folate, serum           6.1     nmol/L  10-45      L
+
+Comments: Folate is below the interval. No hemolysis was noted. Transferrin saturation is calculated from serum iron and the total iron binding capacity.
+Released electronically by [Facility]. Lab contact [Phone] (fax [Fax]), [Address], [City], ON [ZIP].
+
+=== Document 3 of 11 ===
+
+Forwarded message from [Patient]   Tel. [Phone]
+To: [Person], intake desk [Email]   Our reply block: Westmere Harbourside Records Office, Tel. [Phone]
+Please confirm the mailing address with [Patient] before the next letter goes out.
+
+=== Document 4 of 11 ===
+
+[Facility] - Inpatient Discharge Abstract
+Patient: [Patient]
+MRN: [MRN]
+Health card: [PHN]
+| DOB | [Age 18–45] |
+| Admitted | [2026-05] 14:56 |
+Discharged: [2026-05]  |  Length of stay: 4 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 36 years
+Principal diagnosis: acute appendicitis
+Procedure: open appendectomy
+Prior admission: 2022
+
+=== Document 5 of 11 ===
+
+Health Care Advance Directive
+Clinic: [Facility]
+Clinic address: [Address], [City], NJ [ZIP]
+Patient:
+  [Patient]
+Home address:
+  [Address], [City], NJ [ZIP]
+Telephone: [Phone]
+MRN: [MRN]
+Birth date: [DOB]
+
+This directive follows New Jersey Advance Directives for Health Care Act. I, [Patient], name the health care agent below to decide for me when I cannot decide for myself, and I ask that my agent be asked first about any change in my care.
+Agent:
+  [Person]
+Agent address:
+  [Address], [City], NJ [ZIP]
+Telephone: [Phone]
+Alternate agent:
+  [Person]
+Alternate agent address:
+  [Address], [City], NJ [ZIP]
+Telephone: [Phone]
+
+On [2026-01] at 10:30 I signed this directive while two adult witnesses looked on, and both of them signed below.
+Witness:
+  [Person]
+Witness:
+  [Person] (niece of the patient)
+Witness signatures dated [2026].
+
+Notary public: [Person], Notary Public of New Jersey
+My commission expires [2028-09].
+Form 14-DIR (Rev. 2023)
+
+=== Document 6 of 11 ===
+
+JOB 0830
+To: [Patient]
+Fax: [Fax]
+From: [Facility]
+Fax: [Fax]
+Email: [Email]
+Status: sent, 4 pages
+Re: Immunization record for [Patient], MRN [MRN]
+The dose history below was current on [2026-10]. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+=== Document 7 of 11 ===
+
+Clinic team  ·  [Facility]
+Chat
+
+[Person]  1:58 PM
+fyi 20 booked today, 1 walk-in so far
+
+[Person]  2:01 PM
+[Patient] arrived, rm 1
+
+[Person]  2:06 PM
+[Patient] checked in, rm 2
+
+[Person]  2:10 PM
+who has the key for the supply cupboard?
+
+[Person]  2:13 PM
+rm 1 vitals done - BP 121/77, HR 90, 20M here for low mood and poor sleep
+
+[Person]  2:19 PM
+printer in rm 4 jammed again, put a ticket in
+
+[Person]  2:22 PM
+rm 2 vitals done - BP 116/74, HR 100, 20M here for cough and fever for 4 days
+
+[Person]  2:31 PM
+seen [Patient] - Community-acquired pneumonia, right lower lobe. Amoxicillin 1 g TID x 5 days
+
+[Person]  2:33 PM
+[Person] (father) called re [Patient] - wants an update, [Phone]
+
+[Person]  2:38 PM
+done with [Patient] - Moderate depressive episode. Start sertraline 50 mg daily, CBT referral, follow up in 2 weeks
+👀 1
+
+[Person]  2:42 PM
+[Person] (brother) called re [Patient] - wants an update, [Phone]
+✅ 1
+
+[Person]  2:49 PM
+booked f/u for [Patient] [2026-11]
+
+[Person]  2:50 PM
+can someone call [Person] back before close? [Phone]
+
+[Person]  2:52 PM
+off at 5, [Person] has the phones
+✅ 2
+
+[Person]  2:54 PM
+on it
+
+=== Document 8 of 11 ===
+
+Formulario de admisión, sección B
+Campo 1. Participante: [Person]
+Campo 2. Año de nacimiento registrado: [Age 85+]
+Campo 3. Edad al diagnóstico: 63 años
+
+=== Document 9 of 11 ===
+
+RE: [Person] | [Age 0–17] | Visit [2024]
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.
+
+=== Document 10 of 11 ===
+
+Clinic schedule export
+Unit: Quillon Valley Geriatric Ward
+| MRN | Patient | DOB | Room |
+| --- | --- | --- | --- |
+| [MRN] | [Person],  | [DOB] | Rm 854-C |
+|                 | [Patient] |            |          |
+Page 7 of 12
+
+=== Document 11 of 11 ===
+
+RADIOLOGY REPORT
+Patient: [Patient]
+DOB: [DOB]
+MRN: [MRN]
+Accession: [Accession]
+Ordering clinician: Dr. [Clinician], MD
+Examination: CT chest without contrast
+Exam date: [2026-09]
+Exam time: 08:15
+Comparison: [2025-08]
+
+FINDINGS
+Thin-section images were obtained through the thorax with coronal and sagittal reformats. A smooth solid nodule in the right lower lobe measures 5 mm. Its contour and density are unchanged. There is no pleural effusion or enlarged mediastinal node. The central airways are patent. No destructive osseous lesion is seen. Mild linear scarring remains at the left base.
+
+IMPRESSION
+Stable small pulmonary nodule. No new focal air-space opacity or acute intrathoracic finding.

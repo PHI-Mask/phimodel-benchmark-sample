@@ -1,0 +1,1131 @@
+{
+ "entry": "grounded-structured-030-p10-payer-transitions",
+ "pack": "grounded-structured-v1",
+ "file": "files/grounded-structured-030-p10-payer-transitions.txt",
+ "sha256": "270c8f6235fe8394be2f713a7a5675d292f727686dbdebf6a82447e6ad6fef46",
+ "chars": 1698,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 85,
+   "end": 121,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000001",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     85,
+     93
+    ],
+    [
+     94,
+     98
+    ],
+    [
+     99,
+     103
+    ],
+    [
+     104,
+     108
+    ],
+    [
+     109,
+     121
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 122,
+   "end": 133,
+   "text": "8R71YV9TH02",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000002",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     122,
+     133
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 219,
+   "end": 249,
+   "text": "José Luis de la Cruz Hernández",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000003",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     219,
+     223
+    ],
+    [
+     224,
+     228
+    ],
+    [
+     229,
+     231
+    ],
+    [
+     232,
+     234
+    ],
+    [
+     235,
+     239
+    ],
+    [
+     240,
+     249
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 250,
+   "end": 286,
+   "text": "80702209-30cb-4f57-b665-c04c4ba68ac9",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000004",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     250,
+     258
+    ],
+    [
+     259,
+     263
+    ],
+    [
+     264,
+     268
+    ],
+    [
+     269,
+     273
+    ],
+    [
+     274,
+     286
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 287,
+   "end": 297,
+   "text": "W572088504",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000005",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     287,
+     297
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 383,
+   "end": 397,
+   "text": "Dong-hyun Baek",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000006",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     383,
+     387
+    ],
+    [
+     388,
+     392
+    ],
+    [
+     393,
+     397
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 398,
+   "end": 434,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000007",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     398,
+     406
+    ],
+    [
+     407,
+     411
+    ],
+    [
+     412,
+     416
+    ],
+    [
+     417,
+     421
+    ],
+    [
+     422,
+     434
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 435,
+   "end": 446,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000008",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     435,
+     446
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 536,
+   "end": 560,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000009",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     536,
+     543
+    ],
+    [
+     544,
+     552
+    ],
+    [
+     553,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 561,
+   "end": 597,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000010",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     561,
+     569
+    ],
+    [
+     570,
+     574
+    ],
+    [
+     575,
+     579
+    ],
+    [
+     580,
+     584
+    ],
+    [
+     585,
+     597
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 598,
+   "end": 609,
+   "text": "8R71YV9TH02",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000011",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     598,
+     609
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 699,
+   "end": 729,
+   "text": "José Luis de la Cruz Hernández",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000012",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     699,
+     703
+    ],
+    [
+     704,
+     708
+    ],
+    [
+     709,
+     711
+    ],
+    [
+     712,
+     714
+    ],
+    [
+     715,
+     719
+    ],
+    [
+     720,
+     729
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 730,
+   "end": 766,
+   "text": "80702209-30cb-4f57-b665-c04c4ba68ac9",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000013",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     730,
+     738
+    ],
+    [
+     739,
+     743
+    ],
+    [
+     744,
+     748
+    ],
+    [
+     749,
+     753
+    ],
+    [
+     754,
+     766
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 767,
+   "end": 777,
+   "text": "W572088504",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000014",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     767,
+     777
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 867,
+   "end": 881,
+   "text": "Dong-hyun Baek",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000015",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     867,
+     871
+    ],
+    [
+     872,
+     876
+    ],
+    [
+     877,
+     881
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 882,
+   "end": 918,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000016",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     882,
+     890
+    ],
+    [
+     891,
+     895
+    ],
+    [
+     896,
+     900
+    ],
+    [
+     901,
+     905
+    ],
+    [
+     906,
+     918
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 919,
+   "end": 930,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000017",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     919,
+     930
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 1020,
+   "end": 1044,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000018",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1020,
+     1027
+    ],
+    [
+     1028,
+     1036
+    ],
+    [
+     1037,
+     1044
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 1045,
+   "end": 1081,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000019",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1045,
+     1053
+    ],
+    [
+     1054,
+     1058
+    ],
+    [
+     1059,
+     1063
+    ],
+    [
+     1064,
+     1068
+    ],
+    [
+     1069,
+     1081
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 1082,
+   "end": 1093,
+   "text": "8R71YV9TH02",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000020",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1082,
+     1093
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 1183,
+   "end": 1213,
+   "text": "José Luis de la Cruz Hernández",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000021",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1183,
+     1187
+    ],
+    [
+     1188,
+     1192
+    ],
+    [
+     1193,
+     1195
+    ],
+    [
+     1196,
+     1198
+    ],
+    [
+     1199,
+     1203
+    ],
+    [
+     1204,
+     1213
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 1214,
+   "end": 1250,
+   "text": "80702209-30cb-4f57-b665-c04c4ba68ac9",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000022",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1214,
+     1222
+    ],
+    [
+     1223,
+     1227
+    ],
+    [
+     1228,
+     1232
+    ],
+    [
+     1233,
+     1237
+    ],
+    [
+     1238,
+     1250
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 1251,
+   "end": 1261,
+   "text": "W572088504",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000023",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1251,
+     1261
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1351,
+   "end": 1365,
+   "text": "Dong-hyun Baek",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000024",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1351,
+     1355
+    ],
+    [
+     1356,
+     1360
+    ],
+    [
+     1361,
+     1365
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1366,
+   "end": 1402,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000025",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1366,
+     1374
+    ],
+    [
+     1375,
+     1379
+    ],
+    [
+     1380,
+     1384
+    ],
+    [
+     1385,
+     1389
+    ],
+    [
+     1390,
+     1402
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1403,
+   "end": 1414,
+   "text": "6VJ2GP6FE66",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000026",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1403,
+     1414
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1504,
+   "end": 1528,
+   "text": "Wiesław Pietrzak-Nowicki",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000027",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1504,
+     1511
+    ],
+    [
+     1512,
+     1520
+    ],
+    [
+     1521,
+     1528
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1529,
+   "end": 1565,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000028",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1529,
+     1537
+    ],
+    [
+     1538,
+     1542
+    ],
+    [
+     1543,
+     1547
+    ],
+    [
+     1548,
+     1552
+    ],
+    [
+     1553,
+     1565
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1566,
+   "end": 1577,
+   "text": "8R71YV9TH02",
+   "cls": "us-medicare-mbi",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000029",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1566,
+     1577
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1667,
+   "end": 1697,
+   "text": "José Luis de la Cruz Hernández",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000030",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1667,
+     1671
+    ],
+    [
+     1672,
+     1676
+    ],
+    [
+     1677,
+     1679
+    ],
+    [
+     1680,
+     1682
+    ],
+    [
+     1683,
+     1687
+    ],
+    [
+     1688,
+     1697
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [
+  {
+   "start": 85,
+   "end": 121,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 176,
+   "end": 212,
+   "text": "df166300-5a78-3502-a46a-832842197811",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 250,
+   "end": 286,
+   "text": "80702209-30cb-4f57-b665-c04c4ba68ac9",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 340,
+   "end": 376,
+   "text": "df166300-5a78-3502-a46a-832842197811",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 398,
+   "end": 434,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 489,
+   "end": 525,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 561,
+   "end": 597,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 652,
+   "end": 688,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 730,
+   "end": 766,
+   "text": "80702209-30cb-4f57-b665-c04c4ba68ac9",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 820,
+   "end": 856,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 882,
+   "end": 918,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 973,
+   "end": 1009,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1045,
+   "end": 1081,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1136,
+   "end": 1172,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1214,
+   "end": 1250,
+   "text": "80702209-30cb-4f57-b665-c04c4ba68ac9",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1304,
+   "end": 1340,
+   "text": "8fa6c185-e44e-3e34-8bd8-39be8694f4ce",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1366,
+   "end": 1402,
+   "text": "bf61dc7c-4a33-4aea-9d57-90efac6ecb90",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1457,
+   "end": 1493,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1529,
+   "end": 1565,
+   "text": "f56f8ef9-4f05-4623-82c6-0e2aeca54afa",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1620,
+   "end": 1656,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  }
+ ],
+ "mayHide": {
+  "dates": [
+   [
+    134,
+    154
+   ],
+   [
+    155,
+    175
+   ],
+   [
+    298,
+    318
+   ],
+   [
+    319,
+    339
+   ],
+   [
+    447,
+    467
+   ],
+   [
+    468,
+    488
+   ],
+   [
+    610,
+    630
+   ],
+   [
+    631,
+    651
+   ],
+   [
+    778,
+    798
+   ],
+   [
+    799,
+    819
+   ],
+   [
+    931,
+    951
+   ],
+   [
+    952,
+    972
+   ],
+   [
+    1094,
+    1114
+   ],
+   [
+    1115,
+    1135
+   ],
+   [
+    1262,
+    1282
+   ],
+   [
+    1283,
+    1303
+   ],
+   [
+    1415,
+    1435
+   ],
+   [
+    1436,
+    1456
+   ],
+   [
+    1578,
+    1598
+   ],
+   [
+    1599,
+    1619
+   ]
+  ],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

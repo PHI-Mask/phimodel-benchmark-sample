@@ -1,0 +1,572 @@
+{
+ "entry": "med-claims-eob-prior-auth-13-pa-request-cardiac-mri-greyfield",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-13-pa-request-cardiac-mri-greyfield.txt",
+ "sha256": "9e5fe9cf5381e2974a835973e6f2c76f4532a0720daf65772e2db90a3eabf3c4",
+ "chars": 1220,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 41,
+   "end": 65,
+   "text": "Cobble Creek Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     41,
+     47
+    ],
+    [
+     48,
+     53
+    ],
+    [
+     54,
+     60
+    ],
+    [
+     61,
+     65
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 85,
+   "end": 114,
+   "text": "Greyfield Cardiology Partners",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     85,
+     94
+    ],
+    [
+     95,
+     105
+    ],
+    [
+     106,
+     114
+    ]
+   ],
+   "distinctive": [
+    [
+     85,
+     94
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 131,
+   "end": 185,
+   "text": "4105 Lakeview Parkway, Suite 220, Minnetonka, MN 55343",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     131,
+     135
+    ],
+    [
+     136,
+     144
+    ],
+    [
+     145,
+     152
+    ],
+    [
+     154,
+     159
+    ],
+    [
+     160,
+     163
+    ],
+    [
+     165,
+     175
+    ],
+    [
+     180,
+     185
+    ]
+   ],
+   "regionParts": [
+    [
+     177,
+     179
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 200,
+   "end": 214,
+   "text": "(952) 555-0187",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     201,
+     204
+    ],
+    [
+     206,
+     209
+    ],
+    [
+     210,
+     214
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 227,
+   "end": 241,
+   "text": "(952) 555-0188",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     228,
+     231
+    ],
+    [
+     233,
+     236
+    ],
+    [
+     237,
+     241
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 264,
+   "end": 279,
+   "text": "Gloria Quintero",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     264,
+     270
+    ],
+    [
+     271,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 285,
+   "end": 300,
+   "text": "SYN-NPI-8512097",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     285,
+     288
+    ],
+    [
+     289,
+     292
+    ],
+    [
+     293,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 314,
+   "end": 324,
+   "text": "Owen Chang",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     314,
+     318
+    ],
+    [
+     319,
+     324
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 338,
+   "end": 352,
+   "text": "(952) 555-0191",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     339,
+     342
+    ],
+    [
+     344,
+     347
+    ],
+    [
+     348,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 367,
+   "end": 377,
+   "text": "09/21/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 386,
+   "end": 397,
+   "text": "Sofia Novak",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     386,
+     391
+    ],
+    [
+     392,
+     397
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 413,
+   "end": 423,
+   "text": "09/12/1977",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     413,
+     415
+    ],
+    [
+     416,
+     418
+    ],
+    [
+     419,
+     423
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 435,
+   "end": 450,
+   "text": "SYN-MEM-6614307",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     435,
+     438
+    ],
+    [
+     439,
+     442
+    ],
+    [
+     443,
+     450
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 465,
+   "end": 479,
+   "text": "SYN-GRP-240873",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     465,
+     468
+    ],
+    [
+     469,
+     472
+    ],
+    [
+     473,
+     479
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 494,
+   "end": 508,
+   "text": "(651) 555-0113",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     495,
+     498
+    ],
+    [
+     500,
+     503
+    ],
+    [
+     504,
+     508
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 609,
+   "end": 619,
+   "text": "10/12/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000020",
+   "start": 756,
+   "end": 766,
+   "text": "07/30/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000016",
+   "start": 529,
+   "end": 534,
+   "text": "75561",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000018",
+   "start": 668,
+   "end": 673,
+   "text": "I42.9",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000019",
+   "start": 674,
+   "end": 701,
+   "text": "cardiomyopathy, unspecified",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 799,
+   "end": 809,
+   "text": "45 percent",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 920,
+   "end": 929,
+   "text": "312 pg/mL",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 959,
+   "end": 979,
+   "text": "metoprolol succinate",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 981,
+   "end": 1013,
+   "text": "No focal wall motion abnormality",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    367,
+    377
+   ],
+   [
+    413,
+    423
+   ],
+   [
+    609,
+    619
+   ],
+   [
+    756,
+    766
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    367,
+    377
+   ],
+   [
+    609,
+    619
+   ],
+   [
+    756,
+    766
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

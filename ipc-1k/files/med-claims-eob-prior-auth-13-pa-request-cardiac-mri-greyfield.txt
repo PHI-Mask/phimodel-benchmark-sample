@@ -1,0 +1,22 @@
+PRIOR AUTHORIZATION REQUEST
+Health plan: Cobble Creek Health Plan
+Requesting clinic: Greyfield Cardiology Partners
+Clinic address: 4105 Lakeview Parkway, Suite 220, Minnetonka, MN 55343
+Clinic phone: (952) 555-0187
+Clinic fax: (952) 555-0188
+Requesting clinician: Gloria Quintero, NPI SYN-NPI-8512097
+Coordinator: Owen Chang, direct line (952) 555-0191
+Request date: 09/21/2026
+Member: Sofia Novak
+Date of birth: 09/12/1977
+Member ID: SYN-MEM-6614307
+Group number: SYN-GRP-240873
+Member phone: (651) 555-0113
+
+Requested service: 75561 cardiac MRI with and without contrast, complex
+Requested date of service: 10/12/2026, at the clinic's imaging suite above
+Diagnosis: I42.9 cardiomyopathy, unspecified
+
+Clinical summary: The most recent echocardiogram, on 07/30/2026, showed an ejection fraction of 45 percent with mild left ventricular dilation. The member reports chest discomfort with exertion, and the NT-proBNP was 312 pg/mL. Current medication includes metoprolol succinate. No focal wall motion abnormality was seen on the prior study, and the symptom pattern has been stable.
+
+This is a standard request. The imaging result will guide the next treatment decision, which fits the plan's 15-day standard timeline.

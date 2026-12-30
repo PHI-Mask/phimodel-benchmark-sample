@@ -1,0 +1,1076 @@
+{
+ "entry": "res-ibd-longitudinal-bundle-05-ulcerative-colitis-kelowna-partial-mayo",
+ "pack": "res-ibd-longitudinal-bundle-v1",
+ "file": "files/res-ibd-longitudinal-bundle-05-ulcerative-colitis-kelowna-partial-mayo.txt",
+ "sha256": "6bf6fbf5457e70509da92012137ce91e93ac8622540bfe7c9eba860ea198f932",
+ "chars": 2096,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 85,
+   "end": 95,
+   "text": "2020-10-06",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000002",
+   "start": 104,
+   "end": 132,
+   "text": "Westerly Bowel Health Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     104,
+     112
+    ],
+    [
+     113,
+     118
+    ],
+    [
+     119,
+     125
+    ],
+    [
+     126,
+     132
+    ]
+   ],
+   "distinctive": [
+    [
+     104,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 148,
+   "end": 159,
+   "text": "Samuel Gill",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     148,
+     154
+    ],
+    [
+     155,
+     159
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 173,
+   "end": 184,
+   "text": "Hana Tanaka",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     173,
+     177
+    ],
+    [
+     178,
+     184
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 200,
+   "end": 210,
+   "text": "1990-01-27",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     200,
+     204
+    ],
+    [
+     205,
+     207
+    ],
+    [
+     208,
+     210
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 216,
+   "end": 230,
+   "text": "SYN-IBD-860153",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     216,
+     219
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     224,
+     230
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 248,
+   "end": 264,
+   "text": "SYN-9047 215 368",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     248,
+     251
+    ],
+    [
+     252,
+     256
+    ],
+    [
+     257,
+     260
+    ],
+    [
+     261,
+     264
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 272,
+   "end": 284,
+   "text": "250-555-0134",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     272,
+     275
+    ],
+    [
+     276,
+     279
+    ],
+    [
+     280,
+     284
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 292,
+   "end": 319,
+   "text": "hana.tanaka@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     292,
+     296
+    ],
+    [
+     297,
+     303
+    ],
+    [
+     304,
+     307
+    ],
+    [
+     308,
+     315
+    ],
+    [
+     316,
+     319
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 365,
+   "end": 375,
+   "text": "2018-09-04",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 509,
+   "end": 516,
+   "text": "Kelowna",
+   "cls": "place",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     509,
+     516
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 540,
+   "end": 543,
+   "text": "V1Y",
+   "cls": "postal-code",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     540,
+     543
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 854,
+   "end": 864,
+   "text": "2023-04-12",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 873,
+   "end": 901,
+   "text": "Westerly Bowel Health Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     873,
+     881
+    ],
+    [
+     882,
+     887
+    ],
+    [
+     888,
+     894
+    ],
+    [
+     895,
+     901
+    ]
+   ],
+   "distinctive": [
+    [
+     873,
+     881
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 917,
+   "end": 928,
+   "text": "Samuel Gill",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     917,
+     923
+    ],
+    [
+     924,
+     928
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 942,
+   "end": 953,
+   "text": "Hana Tanaka",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     942,
+     946
+    ],
+    [
+     947,
+     953
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 969,
+   "end": 979,
+   "text": "1990-01-27",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     969,
+     973
+    ],
+    [
+     974,
+     976
+    ],
+    [
+     977,
+     979
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 985,
+   "end": 999,
+   "text": "SYN-IBD-860153",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     985,
+     988
+    ],
+    [
+     989,
+     992
+    ],
+    [
+     993,
+     999
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1017,
+   "end": 1033,
+   "text": "SYN-9047 215 368",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1017,
+     1020
+    ],
+    [
+     1021,
+     1025
+    ],
+    [
+     1026,
+     1029
+    ],
+    [
+     1030,
+     1033
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1442,
+   "end": 1452,
+   "text": "2025-08-21",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000030",
+   "start": 1461,
+   "end": 1489,
+   "text": "Westerly Bowel Health Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1461,
+     1469
+    ],
+    [
+     1470,
+     1475
+    ],
+    [
+     1476,
+     1482
+    ],
+    [
+     1483,
+     1489
+    ]
+   ],
+   "distinctive": [
+    [
+     1461,
+     1469
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1505,
+   "end": 1516,
+   "text": "Samuel Gill",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1505,
+     1511
+    ],
+    [
+     1512,
+     1516
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1530,
+   "end": 1541,
+   "text": "Hana Tanaka",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1530,
+     1534
+    ],
+    [
+     1535,
+     1541
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1557,
+   "end": 1567,
+   "text": "1990-01-27",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1557,
+     1561
+    ],
+    [
+     1562,
+     1564
+    ],
+    [
+     1565,
+     1567
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1573,
+   "end": 1587,
+   "text": "SYN-IBD-860153",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1573,
+     1576
+    ],
+    [
+     1577,
+     1580
+    ],
+    [
+     1581,
+     1587
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1605,
+   "end": 1621,
+   "text": "SYN-9047 215 368",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1605,
+     1608
+    ],
+    [
+     1609,
+     1613
+    ],
+    [
+     1614,
+     1617
+    ],
+    [
+     1618,
+     1621
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 2011,
+   "end": 2052,
+   "text": "1180 Burrard Place, Vancouver, BC V6Z 1Y2",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2011,
+     2015
+    ],
+    [
+     2016,
+     2023
+    ],
+    [
+     2024,
+     2029
+    ],
+    [
+     2031,
+     2040
+    ],
+    [
+     2045,
+     2048
+    ],
+    [
+     2049,
+     2052
+    ]
+   ],
+   "regionParts": [
+    [
+     2042,
+     2044
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 2064,
+   "end": 2076,
+   "text": "604-555-0148",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2064,
+     2067
+    ],
+    [
+     2068,
+     2071
+    ],
+    [
+     2072,
+     2076
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 2082,
+   "end": 2094,
+   "text": "604-555-0149",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2082,
+     2085
+    ],
+    [
+     2086,
+     2089
+    ],
+    [
+     2090,
+     2094
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000011",
+   "start": 408,
+   "end": 422,
+   "text": "Montreal E2 S0",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 582,
+   "end": 593,
+   "text": "30-year-old",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000015",
+   "start": 659,
+   "end": 689,
+   "text": "1 g rectal suppository nightly",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 700,
+   "end": 710,
+   "text": "mesalamine",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 711,
+   "end": 731,
+   "text": "2.4 g by mouth daily",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 1054,
+   "end": 1072,
+   "text": "Partial Mayo score",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 1325,
+   "end": 1338,
+   "text": "Sigmoidoscopy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 1361,
+   "end": 1374,
+   "text": "rectal mucosa",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 1379,
+   "end": 1394,
+   "text": "patchy erythema",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1642,
+   "end": 1652,
+   "text": "Hemoglobin",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1658,
+   "end": 1661,
+   "text": "g/L",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1663,
+   "end": 1683,
+   "text": "reference 120 to 160",
+   "reason": "reference-range",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1685,
+   "end": 1703,
+   "text": "Fecal calprotectin",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1708,
+   "end": 1712,
+   "text": "ug/g",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1714,
+   "end": 1732,
+   "text": "reference under 50",
+   "reason": "reference-range",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 1872,
+   "end": 1882,
+   "text": "mesalamine",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1883,
+   "end": 1903,
+   "text": "2.4 g by mouth daily",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    85,
+    95
+   ],
+   [
+    200,
+    210
+   ],
+   [
+    365,
+    375
+   ],
+   [
+    854,
+    864
+   ],
+   [
+    969,
+    979
+   ],
+   [
+    1442,
+    1452
+   ],
+   [
+    1557,
+    1567
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    85,
+    95
+   ],
+   [
+    365,
+    375
+   ],
+   [
+    854,
+    864
+   ],
+   [
+    1442,
+    1452
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     144,
+     146
+    ],
+    "text": "Dr",
+    "target": [
+     148,
+     159
+    ]
+   },
+   {
+    "word": [
+     161,
+     163
+    ],
+    "text": "MD",
+    "target": [
+     148,
+     159
+    ]
+   },
+   {
+    "word": [
+     913,
+     915
+    ],
+    "text": "Dr",
+    "target": [
+     917,
+     928
+    ]
+   },
+   {
+    "word": [
+     930,
+     932
+    ],
+    "text": "MD",
+    "target": [
+     917,
+     928
+    ]
+   },
+   {
+    "word": [
+     1501,
+     1503
+    ],
+    "text": "Dr",
+    "target": [
+     1505,
+     1516
+    ]
+   },
+   {
+    "word": [
+     1518,
+     1520
+    ],
+    "text": "MD",
+    "target": [
+     1505,
+     1516
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

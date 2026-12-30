@@ -1,0 +1,138 @@
+Merged chart export, 12 documents
+
+----- Page 1 of 12 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Billed to	Shipped to
+[Patient]	Quillfeather Supply Inc.
+[Address]	Attn: [Person]
+[City], WV [ZIP]	[Address]
+	[City], BC [ZIP]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 12 -----
+
+Sable Bluff Regional Office
+Date of letter: [2026-05]
+Veteran: [Patient]   SSN: [Gov ID]
+VA Form 21-22a, appointment of individual as claimant's representative
+This letter explains the decision on your claim.
+
+----- Page 3 of 12 -----
+
+[Facility], Orchard Unit census board
+Age	Name
+49	[Patient]
+66	[Patient]
+83	[Patient]
+Empty beds are left off this sheet.
+
+----- Page 4 of 12 -----
+
+[Facility]
+Hemoglobin, Creatinine, eGFR and Potassium Trend
+Patient:
+  [Patient]
+Date of birth:
+  [Age 18–45]
+Health card:
+  [PHN]
+Medical record number:
+  [MRN]
+Accession:
+  [Accession]
+Ordering provider:
+  Dr. [Clinician], MD
+Ordering clinic:
+  [Facility]
+
+Analyte                [2026-01]  [2026-03]  [2026-05]  [2026-07]  Reference
+Hemoglobin (g/L)       128         124         119 L       117 L       120-170
+Creatinine (umol/L)    84          91          103         118 H       60-110
+eGFR (mL/min/1.73 m2)  88          82          71          58 L        >=60
+Potassium (mmol/L)     4.2         4.4         4.9         5.3 H       3.5-5.1
+
+Trend generated: [2026-07] 14:05
+
+Comments: Hemoglobin and eGFR fell across the four collections while creatinine rose. Potassium crossed the upper limit at the last collection only.
+[Facility] [Address], [City], ON [ZIP]
+Telephone [Phone], fax [Fax]
+
+----- Page 5 of 12 -----
+
+Travel medical claim - claimant's statement
+
+I, [Person] (policy [Policy]), was admitted to [Facility] while on holiday and stayed three nights as an inpatient with appendicitis (K35.80). My employer, [Organization], has given me a letter confirming my leave dates.
+
+Please reimburse the enclosed invoice.
+
+[Person]
+
+----- Page 6 of 12 -----
+
+Discharge note
+Patient: [Patient]
+DOB: [Age 46–64]
+
+[Patient] did well after the thyroidectomy. Voice normal, calcium stable. Started on levothyroxine. Drain removed on [March].
+Dr [Clinician] will see her in clinic in six weeks.
+
+----- Page 7 of 12 -----
+
+FILE UPDATE
+Quarrydale Legal Associates LLP
+[Person]
+Dear [Person] and [Person],
+Our records department can send a second copy of this letter on request.
+
+----- Page 8 of 12 -----
+
+ANTICOAGULATION CLINIC RECORD
+Name: [Person]
+Indication: non-valvular atrial fibrillation, CHA2DS2-VASc 4.
+Edoxaban was chosen following ENGAGE AF-TIMI 48; rivaroxaban data from ROCKET AF and post-ACS dosing from ATLAS ACS 2-TIMI 51 were reviewed.
+Renal function adequate for standard dose.
+Daughter [Relative] is the contact for appointments.
+
+----- Page 9 of 12 -----
+
+Patient list export
+Clinic: [Facility]
+Room  Patient  Record no.
+      Name
+Rm 267-[Person]   MRN: [MRN]
+          [Patient]
+Page 2 of 4
+
+----- Page 10 of 12 -----
+
+Notes d’évolution
+Nom : [Patient] N° de dossier : # [MRN] Page 1 sur 2
+Date de naissance : [DOB]
+Sommeil plus régulier.
+Notes d’évolution
+Nom : [Patient] N° de dossier : #[MRN] Référence de stock : #[MRN] Page 2 sur 2
+Date de naissance : [DOB]
+Poursuivre la respiration guidée.
+
+----- Page 11 of 12 -----
+
+Message from patient [Patient]:
+Hi, my interpreter [Person] was with me at the last visit. Grace period for refills explained. Is the Stevens-Johnson syndrome result back?
+Reply (clinic): Hi [Patient], results reviewed by Dr. [Clinician].
+
+----- Page 12 of 12 -----
+
+Thornhill Cedarbrook Hardware Ltd.
+[Address], [City] MB [ZIP]
+Main [Phone]
+Shop mobile: [Phone]
+Re: Supplier credit application for [Person]
+Please text the owner first, and send the signed form to the main address above.

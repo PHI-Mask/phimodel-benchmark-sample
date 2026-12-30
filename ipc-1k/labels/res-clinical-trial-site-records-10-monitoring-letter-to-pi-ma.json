@@ -1,0 +1,468 @@
+{
+ "entry": "res-clinical-trial-site-records-10-monitoring-letter-to-pi-ma",
+ "pack": "res-clinical-trial-site-records-v1",
+ "file": "files/res-clinical-trial-site-records-10-monitoring-letter-to-pi-ma.txt",
+ "sha256": "ed00c814c1a14590f0aa95ad1d638205d870e7647a554986ef37f2a6477a97a8",
+ "chars": 1074,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 25,
+   "end": 59,
+   "text": "Quarry Hill Clinical Research Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     25,
+     31
+    ],
+    [
+     32,
+     36
+    ],
+    [
+     37,
+     45
+    ],
+    [
+     46,
+     54
+    ],
+    [
+     55,
+     59
+    ]
+   ],
+   "distinctive": [
+    [
+     25,
+     31
+    ],
+    [
+     32,
+     36
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 61,
+   "end": 97,
+   "text": "74 Canal Street, Worcester, MA 01608",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     61,
+     63
+    ],
+    [
+     64,
+     69
+    ],
+    [
+     70,
+     76
+    ],
+    [
+     78,
+     87
+    ],
+    [
+     92,
+     97
+    ]
+   ],
+   "regionParts": [
+    [
+     89,
+     91
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 111,
+   "end": 121,
+   "text": "2026-05-21",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 163,
+   "end": 173,
+   "text": "2026-05-14",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 177,
+   "end": 211,
+   "text": "Quarry Hill Clinical Research Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     177,
+     183
+    ],
+    [
+     184,
+     188
+    ],
+    [
+     189,
+     197
+    ],
+    [
+     198,
+     206
+    ],
+    [
+     207,
+     211
+    ]
+   ],
+   "distinctive": [
+    [
+     177,
+     183
+    ],
+    [
+     184,
+     188
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 269,
+   "end": 300,
+   "text": "Cedar Ferry Clinical Operations",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     269,
+     274
+    ],
+    [
+     275,
+     280
+    ],
+    [
+     281,
+     289
+    ],
+    [
+     290,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 307,
+   "end": 318,
+   "text": "Leon Rahman",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     307,
+     311
+    ],
+    [
+     312,
+     318
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 551,
+   "end": 567,
+   "text": "SYN-MRX-351-0963",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     551,
+     554
+    ],
+    [
+     555,
+     558
+    ],
+    [
+     559,
+     562
+    ],
+    [
+     563,
+     567
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 715,
+   "end": 731,
+   "text": "SYN-MRX-351-0963",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     715,
+     718
+    ],
+    [
+     719,
+     722
+    ],
+    [
+     723,
+     726
+    ],
+    [
+     727,
+     731
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 950,
+   "end": 993,
+   "text": "monitor.letters@quarry-hill.mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     950,
+     957
+    ],
+    [
+     958,
+     965
+    ],
+    [
+     966,
+     972
+    ],
+    [
+     973,
+     977
+    ],
+    [
+     978,
+     981
+    ],
+    [
+     982,
+     989
+    ],
+    [
+     990,
+     993
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 1007,
+   "end": 1019,
+   "text": "351-555-0112",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1007,
+     1010
+    ],
+    [
+     1011,
+     1014
+    ],
+    [
+     1015,
+     1019
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 1031,
+   "end": 1040,
+   "text": "Lena Kaur",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1031,
+     1035
+    ],
+    [
+     1036,
+     1040
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000006",
+   "start": 234,
+   "end": 244,
+   "text": "IND 919274",
+   "reason": "regulatory-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 572,
+   "end": 579,
+   "text": "Visit 3",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 759,
+   "end": 766,
+   "text": "Visit 3",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 801,
+   "end": 828,
+   "text": "Day 56 plus or minus 3 days",
+   "reason": "visit-window",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    111,
+    121
+   ],
+   [
+    163,
+    173
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    111,
+    121
+   ],
+   [
+    163,
+    173
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     320,
+     322
+    ],
+    "text": "MD",
+    "target": [
+     307,
+     318
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

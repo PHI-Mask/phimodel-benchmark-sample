@@ -1,0 +1,175 @@
+FAX PACKET - 13 PAGES
+
+[page 1]
+
+[Facility], Daily patient list
+RECORD NUMBER                 NAME                              DOB
+[MRN]              [Employee] "[Person]"              [Age 75–84]
+Service: Blood pressure review
+
+[page 2]
+
+[Facility]
+Molecular pathology report, Aspen vault
+Subject ID [ID]
+Order no. [Order]
+Specimen collected [2025-11]
+Coded entry: 2160-0 Creatinine, serum
+Second coded entry: 2093-3 Cholesterol, total
+Reference entry: 718-7 Hemoglobin
+Interpretation follows the laboratory's current reporting policy. Filed from the Aspen vault.
+
+[page 3]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+[Employee]	[Facility]
+[Address]	[Address]
+[Address]	[Address]
+[Place], AB [T2P]	Canada
+Canada
+[Phone]
+[Email]
+
+Patient	Ship to
+[Employee]	[Facility]
+[Address]	[Address]
+[Place], ON [K7L]	[Place], MB [R3C]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 4]
+
+Discharge medication list
+Mrs [Person] was discharged on [Date], [2023-08].
+1. Amlodipine/valsartan 5/160 mg - one tablet each morning.
+2. Warfarin 3 mg - take 1/2 tab on Mondays.
+BP at discharge 118/76, pain 3/10.
+
+[page 5]
+
+Outpatient Referral Office
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026-08]
+[Employee]
+[Age 18–45]
+[Address]
+[City], IA [ZIP]
+[Phone]
+Reason for referral: dizziness on standing that has come and gone for weeks
+Page 4 of 11
+
+[page 6]
+
+Registro de consulta
+[Facility] | Historia clínica: [MRN]
+Fecha de nacimiento: [DOB]
+Fecha de visita: [2025-05]
+Edad: [AGE] años
+SpO2 98%
+
+[page 7]
+
+TPA PRE-AUTHORISATION REQUEST
+[Facility]
+Patient
+  name: [Employee]
+Date of
+  birth: [Age 46–64]
+Age: [Age 46–64] years
+Address: [Address]
+Insured PAN: [Gov ID]
+Policy | [Policy]
+Claim | [Policy]
+Treating doctor reg. | [License]
+Admitted [2026-07] and discharged [2026-07] after 4 days.
+Provisional diagnosis: acute pancreatitis, ICD-10 K85.9. Package GI-PAN-02 covers admission, fluid resuscitation and Inj. Pantoprazole 40 mg.
+Item | Amount (Rs.)
+Room and nursing | 36,000.00
+Investigations | 14,300.00
+Medicines and consumables | 9,750.00
+Professional fees | 17,500.00
+Total | 77,550.00
+Sum insured: Rs. 3,00,000.00
+Reviewed by: Dr. [Clinician]
+
+[page 8]
+
+Stonebridge Parkview Trust Company
+[Address], [City] MB [ZIP]
+Trust office contact: Tel. [Phone]
+Re: Distribution to beneficiary [Employee]
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.
+Page 1 of 1 | Stonebridge Parkview Trust Company
+
+[page 9]
+
+Formulaire d'admission, section B
+Champ 1. Participant : [Person]
+Champ 2. Code postal : [J9X]
+Champ 3. RTA : J9X
+Champ 4. Tuteur : [Person]
+
+[page 10]
+
+Theme
+Dark
+Connected apps
+3
+Profile photo
+Change
+Serial [ID] registered
+Email notifications
+Weekly digest
+Contact email
+[Email]
+
+[page 11]
+
+RADIOLOGY REPORT
+Patient: [Employee] | DOB: [Age 18–45] | MRN: [MRN] | Accession: [Accession]
+Ordering clinician: Dr. [Clinician], MD
+Examination: Right upper quadrant ultrasound
+Exam date: [2026]
+Exam time: 07:55
+
+FINDINGS
+Several mobile shadowing gallstones are present. The largest measures 14 mm. The gallbladder wall is not thickened. No pericholecystic fluid is seen. The sonographic Murphy sign is negative. There is no intrahepatic biliary dilatation. The visualized liver has homogeneous echotexture, without a focal lesion in the imaged portions.
+
+IMPRESSION
+Cholelithiasis without sonographic findings of acute cholecystitis.
+
+[page 12]
+
+[Facility]
+
+Re: [Person]
+DOB: [Age 65–74]
+
+Admission date: [2026]
+Discharge date: [2026]
+
+Mr [Person] had a cataract removed without complication.
+
+[page 13]
+
+PAYSLIP | Verdun Plastiques Ltée | [Address]
+Pay date [2026-02] | Period [2026-01] to [2026-01]
+Employee [Employee] | Employee No. [Employee ID]
+Payroll contact [Person] | Pay frequency biweekly | Province of employment Quebec
+Earnings | Current | YTD
+REG Regular salary | $2,310.00 | $6,930.00
+QPP | $139.22 | $417.66
+QPIP | $11.41 | $34.23
+EI premiums | $30.26 | $90.78
+Federal income tax | $355.74 | $1,067.22
+Quebec income tax | $207.90 | $623.70
+Total deductions | $744.53 | $2,233.59
+Net pay | $1,565.47 | $4,696.41
+Payroll note: QPP and QPIP apply to employees who live in the province, and the two income tax lines are printed separately.

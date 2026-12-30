@@ -1,0 +1,987 @@
+{
+ "entry": "med-claims-eob-prior-auth-07-cms1500-immunization-coppergate",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-07-cms1500-immunization-coppergate.txt",
+ "sha256": "e9ad30969ff7878d117611fdaa56a0363e02b463c0acdc84c856eb2bcc89839e",
+ "chars": 1150,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 61,
+   "end": 76,
+   "text": "SYN-MEM-8130549",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     61,
+     64
+    ],
+    [
+     65,
+     68
+    ],
+    [
+     69,
+     76
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 96,
+   "end": 108,
+   "text": "MEHTA, ARJUN",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     96,
+     101
+    ],
+    [
+     103,
+     108
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 134,
+   "end": 144,
+   "text": "11 02 1994",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     134,
+     136
+    ],
+    [
+     137,
+     139
+    ],
+    [
+     140,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 164,
+   "end": 176,
+   "text": "MEHTA, ARJUN",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     164,
+     169
+    ],
+    [
+     171,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 199,
+   "end": 221,
+   "text": "6612 North Hayden Road",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     199,
+     203
+    ],
+    [
+     204,
+     209
+    ],
+    [
+     210,
+     216
+    ],
+    [
+     217,
+     221
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 246,
+   "end": 253,
+   "text": "Gilbert",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     246,
+     253
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 258,
+   "end": 263,
+   "text": "85234",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     258,
+     263
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 288,
+   "end": 302,
+   "text": "(480) 555-0132",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     289,
+     292
+    ],
+    [
+     294,
+     297
+    ],
+    [
+     298,
+     302
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 347,
+   "end": 361,
+   "text": "SYN-GRP-772901",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     347,
+     350
+    ],
+    [
+     351,
+     354
+    ],
+    [
+     355,
+     361
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 388,
+   "end": 410,
+   "text": "Coppergate Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     388,
+     398
+    ],
+    [
+     399,
+     405
+    ],
+    [
+     406,
+     410
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 451,
+   "end": 462,
+   "text": "Adam Turner",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     451,
+     455
+    ],
+    [
+     456,
+     462
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 536,
+   "end": 552,
+   "text": "SYN-ACCT-5513908",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     536,
+     539
+    ],
+    [
+     540,
+     544
+    ],
+    [
+     545,
+     552
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 571,
+   "end": 578,
+   "text": "$248.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     572,
+     575
+    ],
+    [
+     576,
+     578
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 598,
+   "end": 603,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     599,
+     600
+    ],
+    [
+     601,
+     603
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 671,
+   "end": 681,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000024",
+   "start": 682,
+   "end": 692,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000027",
+   "start": 711,
+   "end": 718,
+   "text": "$172.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     712,
+     715
+    ],
+    [
+     716,
+     718
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 725,
+   "end": 740,
+   "text": "SYN-NPI-9247130",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     725,
+     728
+    ],
+    [
+     729,
+     732
+    ],
+    [
+     733,
+     740
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 741,
+   "end": 751,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000031",
+   "start": 752,
+   "end": 762,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000034",
+   "start": 778,
+   "end": 784,
+   "text": "$28.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     779,
+     781
+    ],
+    [
+     782,
+     784
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 791,
+   "end": 806,
+   "text": "SYN-NPI-9247130",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     791,
+     794
+    ],
+    [
+     795,
+     798
+    ],
+    [
+     799,
+     806
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 807,
+   "end": 817,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000038",
+   "start": 818,
+   "end": 828,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000041",
+   "start": 844,
+   "end": 850,
+   "text": "$48.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     845,
+     847
+    ],
+    [
+     848,
+     850
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 857,
+   "end": 872,
+   "text": "SYN-NPI-9247130",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     857,
+     860
+    ],
+    [
+     861,
+     864
+    ],
+    [
+     865,
+     872
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 896,
+   "end": 925,
+   "text": "Desert Willow Family Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     896,
+     902
+    ],
+    [
+     903,
+     909
+    ],
+    [
+     910,
+     916
+    ],
+    [
+     917,
+     925
+    ]
+   ],
+   "distinctive": [
+    [
+     896,
+     902
+    ],
+    [
+     903,
+     909
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 927,
+   "end": 970,
+   "text": "3100 East Shea Boulevard, Phoenix, AZ 85028",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     927,
+     931
+    ],
+    [
+     932,
+     936
+    ],
+    [
+     937,
+     941
+    ],
+    [
+     942,
+     951
+    ],
+    [
+     953,
+     960
+    ],
+    [
+     965,
+     970
+    ]
+   ],
+   "regionParts": [
+    [
+     962,
+     964
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 999,
+   "end": 1013,
+   "text": "(602) 555-0159",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1000,
+     1003
+    ],
+    [
+     1005,
+     1008
+    ],
+    [
+     1009,
+     1013
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1019,
+   "end": 1034,
+   "text": "SYN-NPI-7360152",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1019,
+     1022
+    ],
+    [
+     1023,
+     1026
+    ],
+    [
+     1027,
+     1034
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000012",
+   "start": 492,
+   "end": 497,
+   "text": "J06.9",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000013",
+   "start": 502,
+   "end": 505,
+   "text": "Z23",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000017",
+   "start": 605,
+   "end": 608,
+   "text": "24A",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 617,
+   "end": 620,
+   "text": "24B",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 627,
+   "end": 630,
+   "text": "24D",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 637,
+   "end": 640,
+   "text": "24F",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 651,
+   "end": 654,
+   "text": "24G",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 663,
+   "end": 666,
+   "text": "24J",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 695,
+   "end": 697,
+   "text": "11",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000026",
+   "start": 700,
+   "end": 705,
+   "text": "99214",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000028",
+   "start": 721,
+   "end": 722,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 765,
+   "end": 767,
+   "text": "11",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000033",
+   "start": 770,
+   "end": 775,
+   "text": "90471",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000035",
+   "start": 787,
+   "end": 788,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 831,
+   "end": 833,
+   "text": "11",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000040",
+   "start": 836,
+   "end": 841,
+   "text": "90656",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000042",
+   "start": 853,
+   "end": 854,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    671,
+    681
+   ],
+   [
+    682,
+    692
+   ],
+   [
+    741,
+    751
+   ],
+   [
+    752,
+    762
+   ],
+   [
+    807,
+    817
+   ],
+   [
+    818,
+    828
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    671,
+    681
+   ],
+   [
+    682,
+    692
+   ],
+   [
+    741,
+    751
+   ],
+   [
+    752,
+    762
+   ],
+   [
+    807,
+    817
+   ],
+   [
+    818,
+    828
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     464,
+     466
+    ],
+    "text": "MD",
+    "target": [
+     451,
+     462
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

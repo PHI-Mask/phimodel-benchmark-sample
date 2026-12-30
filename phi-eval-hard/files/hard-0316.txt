@@ -1,0 +1,168 @@
+Scanned packet, 11 pages, text layer
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Customer            Ship to
+Jonah Pettibone     Westbrook Family Clinic
+2190 Osgood Lane    9 Kingsway Court
+Fairmont, WV 26554  Elmira, ON  N3B 2C7
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+EXAM CONFIRMATION SHEET
+Elkhorn Bend Veterans Service Office
+Phone: (512) 555-0162
+Fax: (512) 555-0195
+Reuben Michael, SSN: 956-25-5311
+Mail to: 299 Ardmore Drive, Austin, TX 78797-8552
+Station 217. Review type: survivor benefits
+
+PAGE 3 / 11
+
+INPUT AND OUTPUT SHEET
+Facility:
+  Redstone Harbor Medical Center
+Address:
+  7720 Harbor View Road, Bellevue, WA 98004
+Patient:
+  Gloria Pickett
+DOB:
+  June 30, 1939
+MRN:
+  SYN-NF-864031
+Encounter:
+  SYN-FIN-5526173
+Admitted:
+  September 16, 2026
+Age:
+  87
+
+Shift date: September 18, 2026
+
+| Shift | Intake | Output | Net | By |
+| --- | --- | --- | --- | --- |
+| Day, 07:00 to 19:00 | 1,320 mL | 1,065 mL | +255 mL | BK |
+| Night, 19:00 to 07:00 | 980 mL | 840 mL | +140 mL | TK |
+| 24 hours | 2,300 mL | 1,905 mL | +395 mL | - |
+
+Source       Day     Night
+Oral intake  900 mL  560 mL
+IV intake    420 mL  420 mL
+Urine        950 mL  790 mL
+Drain        115 mL  50 mL
+Remarks:
+  Patient refused the afternoon fluid cup twice and then accepted the same juice at 16:30 through a straw.
+
+Urine was pale and clear at each check. The drain was emptied at 07:00 and again at 19:00, and Gloria sat up for both meals.
+Signed off by Beverly Kennedy, RN.
+Night row initials TK: Terrence Kowalski, RN, on duty from 19:00 to 07:00.
+
+PAGE 4 / 11
+
+Transcript: Dunhollow Behavioral Health Group
+Speaker 2: yes this is filip chen calling about the refill, and the name on the account is filip chen.
+
+PAGE 5 / 11
+
+{
+  "resourceType": "MedicationRequest",
+  "id": "rx-5521",
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [{ "system": "http://example.org/local-drugs", "code": "DR842", "display": "heparin sodium 5000 UNITS/ML" }],
+    "text": "heparin sodium 5000 UNITS/ML injection"
+  },
+  "subject": { "reference": "Patient/pt-8841", "display": "Ludovica Aspen" },
+  "authoredOn": "2026-11-20T11:05:00Z",
+  "requester": { "reference": "Practitioner/pr-1177", "display": "Dr. Tamsin Okereke-Lund" },
+  "reasonReference": [{ "reference": "Condition/cond-90", "display": "Deep vein thrombosis of left leg" }],
+  "dosageInstruction": [{
+    "text": "5000 UNITS subcutaneously every 12 hours",
+    "doseAndRate": [{ "doseQuantity": { "value": 1, "unit": "mL" } }]
+  }],
+  "note": [{ "text": "Patient Ludovica Aspen to be monitored for heparin-induced thrombocytopenia." }]
+}
+
+PAGE 6 / 11
+
+Patient: Kwabena Owusuansah
+MRN: 2917460
+
+adm 10/5 dc 10/9
+Dx: diabetic ketoacidosis
+Insulin drip, then insulin glargine. Strength 5/5 throughout, pain 2/10.
+Home with his wife. Dr. Graciela Montesdeoca to see him in 1 week.
+
+PAGE 7 / 11
+
+Progress note, 2026-11-20
+Patient: Orrin Lindqvist
+The patient was discharged to a skilled nursing facility in Bowling Green.
+Hashimoto thyroiditis on levothyroxine.
+
+PAGE 8 / 11
+
+Here is my lab panel with my info blacked out, can someone explain which values are flagged and what the H/L marks mean?
+
+RIDGEMONT CLINICAL PATHOLOGY LAB
+1140 Cedar Hollow Rd, Suite 300, Dayton, OH 45417
+MRN: 7O4418 2 | Page 1 of l
+_____________________________________________
+
+Patient Name: [REDACTED]
+DOB: 03/l2/1968 Sex: M
+Collected: 0l/09/2025 0712 Received: 0l/09/2025 0944
+Ordering Provider: Halvorsen Pruitt, MD
+Accession #: RCP-25-0l84475
+
+COMPREHENSIVE METABOLIC PANEL
+Glucose 1O2 H (70-99 mg/dL)
+BUN l8 (7-25 mg/dL)
+Creatinine 1.1 (0.7-1.3 mg/dL)
+ALT 6l (7-55 U/L) H
+Potassium 4.l (3.5-5.2 mmol/L)
+
+HEMOGLOBIN A1c 6.l % H
+
+Comments: Fasting status not confirmed.
+
+cc: Dana Okafor, NP
+Lab Director: Simone Achterberg, MD
+Phone: (937) 555-0168 Fax: (937) 555-0170
+
+PAGE 9 / 11
+
+Estimado participante:
+Los registros de esta visita incluyen lo siguiente.
+  Participante: Walter Torres
+  Persona de 99 años
+  Edad al diagnóstico: 51 años
+Comuníquese con el centro si hay alguna corrección.
+
+PAGE 10 / 11
+
+Reply to: Shared intake mailbox intake@westmere-riverbend-ledger-services-inc.example.invalid   Westmere Riverbend Ledger Services Inc.
+Re: Joint account paperwork for Lucia Park   Tel. (602) 555-0117
+Please keep both mailboxes copied on every reply until the joint account is closed.
+
+PAGE 11 / 11
+
+Cobalt Creek Diagnostic Laboratory - Laboratory Requisition and Results
+Patient: Omar Mercer
+MRN: SYN-EDT-558492
+| DOB | May 25, 1953 |
+| Collected | Aug 25, 2026 14:28 |
+Received: Aug 25, 2026 15:28  |  Reported: Aug 25, 2026
+Hemoglobin: 12.6 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 6.8 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. Monica Henderson, MD

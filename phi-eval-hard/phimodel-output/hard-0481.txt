@@ -1,0 +1,155 @@
+FAX PACKET - 12 PAGES
+
+=== Document 1 of 12 ===
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to
+--- | ---
+Saltmarsh Logistics Company | [Patient]
+Attn: [Patient] | [Address]
+[City], MB [ZIP]
+[Address] | 
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+=== Document 2 of 12 ===
+
+Secure messaging log export, [Facility] unit 4 North
+Log date [2026-10]. Retrieved [2026-10] 07:15
+Time | Sender | Recipient | Message
+06:52 | [Patient], charge nurse | [Clinician], MD | [Person] in room 12A: glucose 142 this morning, recheck at noon.
+07:04 | [Clinician] | [Patient] | Ok. Hold the metformin until the recheck. Page me if it is above 180.
+09:30 | [Patient] | [Clinician] | [Person] asked about a hallway walk. The patient's son [Relative] will be on the unit this afternoon.
+09:44 | [Patient] | [Clinician] | Yes, with assist. Unit desk is [Phone].
+12:10 | [Clinician] | [Patient] | Recheck 118. Discharge planning can start.
+14:25 | [Patient] | Team | Discharge planned for [2026-10] at 11:00 AM.
+
+=== Document 3 of 12 ===
+
+Intake sheet
+Household member: [Patient]
+Household size: three.
+Payment schedule: August.
+[Patient], the guardian of the client, was told the result by phone.
+
+=== Document 4 of 12 ===
+
+[Facility]
+[Address], [City], ON [ZIP]
+Telephone: [Phone]
+Email: [Email]
+
+[DATE OF MAILING]
+
+<<PATIENT FULL NAME>>
+{{mailing_address}}
+Member number: {{member_number}}
+
+Dear <<PATIENT FULL NAME>>:
+
+We are writing to tell you that on
+  [EVENT DATE] an unauthorized person
+  signed in to a shared drive account at our clinic and copied intake forms.
+The forms may have included your name, telephone number and mailing address.
+
+We are required to tell you about this under the Personal Health Information Protection Act, 2004. We have also reported the incident to the Information and Privacy Commissioner of Ontario.
+
+What we are doing: we rotated every password on shared accounts, turned on multi-factor sign-in for all staff, and retrained staff on sign-in alerts.
+You may ask for a record of who accessed your file, and we will answer within the time the law sets.
+
+Yours truly,
+
+[Person]
+Clinic Director
+[Facility]
+Questions: call [Phone].
+
+=== Document 5 of 12 ===
+
+Fiche d'accueil
+Nom : [Person]
+Permis de conduire : [License]
+Téléphone : [Phone]
+Motif : douleur lombaire depuis deux semaines.
+
+=== Document 6 of 12 ===
+
+JOB 0752
+FROM: [Phone]  TO: [Phone]  PAGES: 2
+RESULT OK
+Re: Referral letter for [Person] dated [2026-08]
+Contact: [Person]
+Phone: [Phone]
+This is the referral letter and the imaging request that [Person] signed on [2026-08]. The imaging is due within thirty days.
+This fax is confidential and meant only for the addressee.
+
+=== Document 7 of 12 ===
+
+Infectious diseases consult
+Mrs. [Person], 58, lives in [Place], returned from pilgrimage 9 days ago with cough and low-grade fever.
+Middle East respiratory syndrome was ruled out by PCR on a lower respiratory sample. Influenza and RSV negative;
+chest X-ray clear. She remains under observation, with home monitoring if discharged. Her daughter [Relative] was
+advised to self-monitor for symptoms.
+Consultant: Dr. [Clinician].
+
+=== Document 8 of 12 ===
+
+Pediatric Referral Intake
+[Facility]
+[Address], [City], AR [ZIP]
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026]
+[Person]
+[1976-11]
+[Address]
+[City], AR [ZIP]
+Reason for referral: back pain that runs into the left leg when walking
+Page 1 of 8
+
+=== Document 9 of 12 ===
+
+Section 3: Decision reasons
+Date of letter: [2026-04]
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+E-mail address: [Email]
+Office: Elmsworth Records Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+=== Document 10 of 12 ===
+
+DISCHARGE SUMMARY
+Patient: [Patient]   MRN: [MRN]
+Admitted: [2026]   Discharged: [2026]
+
+Diagnosis: acute appendicitis
+Procedure: laparoscopic appendectomy
+Tolerating diet, ambulating, pain controlled with ibuprofen.
+Surgeon: Dr. [Clinician]
+
+=== Document 11 of 12 ===
+
+[Facility], Harbor Unit sign-out sheet
+Resident          Bed   Age   Room
+[Patient]   123   [Age 85+]   122
+[Patient]   115    [Age 85+]    115
+[Patient]   122   [Age 85+]    123
+Keep this sheet with the unit census file.
+
+=== Document 12 of 12 ===
+
+Bonjour,
+Les données de cette visite comprennent les renseignements suivants.
+  Code postal : [J2W]
+  RTA : J2W
+  Site : [Facility]
+  Adresse du site : [Address]
+Veuillez communiquer avec le site pour toute correction.

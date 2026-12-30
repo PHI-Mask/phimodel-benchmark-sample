@@ -1,0 +1,134 @@
+Merged chart export, 11 documents
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Bill to | Ship to |
+|---|---|
+| [Facility] | [Client] |
+| [Address] | [Address] |
+| [Address] | [Address] |
+| Canada | [Address] |
+|  | United States |
+|  | [Phone] |
+|  | [Email] |
+
+| Patient | Ship to |
+|---|---|
+| [Client] | Quillfeather Supply Inc. |
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+RECORDS REQUEST LETTER
+Date: [2025-07]
+[Facility]
+Phone: [Phone]
+Re: Compensation claim, [Person], file reference [ID] SSN [SSN]
+Form 21-526EZ is enclosed for your records.
+Station 856. Program: survivor benefits
+
+PAGE 3 / 11
+
+Exam request, page one
+Veteran: [Client]
+Examination requested: headaches
+SSN: [Gov ID]   Station 207   Benefit type: compensation
+Request date: [2026-04]
+Requested by: Glenrock Falls Regional Office
+
+PAGE 4 / 11
+
+FAMILY MEMBER CONTACT NOTE
+Agency: [Facility]
+Agency telephone: [Phone]
+Client: [Client]
+Date of birth: [Age 46–64]
+Client telephone: [Phone]
+Chart number: [MRN]
+Contact date: [2026-09]
+Family member: [Person] (adult child)
+Family member telephone: [Phone]
+Clinician: [Clinician], MSW
+
+Summary of the call
+The adult child phoned after a weekend of poor sleep and very low mood, and asked how to support the client through a major depressive episode. The clinician explained safety planning and reviewed the crisis numbers: 988 and 911 for an emergency.
+
+Clinical status
+Medication: mirtazapine 15 mg at night, unchanged. Last PHQ-9 total of 17 recorded at the last session. Visit count: session 3 of 10.
+Next steps: the client will decide whether to include the adult child in session 4, and the clinician will call back after that decision.
+
+PAGE 5 / 11
+
+[Facility], Coverage list
+| [MRN] | [Client] ([Person]) | [1964-03] | Day Surgery 3, Bed 5 |
+| Clinician | Degree |
+| [Client] ([Client]) | OT |
+| [Client] | PhD |
+Type: Results screen
+
+PAGE 6 / 11
+
+[Facility]
+
+Re: [Person]
+DOB: [Age 75–84]
+
+Admission date: [2026]
+Discharge date: [2026]
+
+Mr [Person] was treated for uveitis. His neighbour, Mrs [Person], collected him.
+
+PAGE 7 / 11
+
+Outpatient ledger
+
+Patient: [Client]
+MRN: [MRN]
+Visit [MRN]/2 was closed by the clerk. Visit [MRN]/3 is still open.
+
+PAGE 8 / 11
+
+[06:33] [ID] ace, that worked
+[06:34] [ID] that build was lovely
+[06:36] [ID] the queue was mental today
+06:37 [ID]: chuckleWick chuckleWick
+[06:39] [ID] the rain's got into my headphones
+
+PAGE 9 / 11
+
+Subpoena duces tecum compliance letter
+Marrowby Claims Service is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: [Client], claimant, Tel. [Phone]
+
+PAGE 10 / 11
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<smses count="4">
+<sms protocol="0" address="[Phone]" date="1792524720000" type="2" body="Hi, it is [Person]. This is my new number, [Phone]. Can you call me about the Tuesday visit?" readable_date="[2026-10] 2:32:00 PM" contact_name="Intake Desk" />
+<sms protocol="0" address="[Phone]" date="1792525200000" type="1" body="Yes, Tuesday at 10:30 works. Please bring the bills." readable_date="[2026-10] 2:40:00 PM" contact_name="Intake Desk" />
+<sms protocol="0" address="[Phone]" date="1792587911000" type="1" body="Hi [Person], it is [Person]. I can drive you on Tuesday." readable_date="[2026-10] 8:05:11 AM" contact_name="[Person]" />
+<sms protocol="0" address="[Phone]" date="1792588020000" type="1" body="Keep the receipts for the car rental." readable_date="[2026-10] 8:07:00 AM" contact_name="Intake Desk" />
+</smses>
+
+PAGE 11 / 11
+
+DISCHARGE INSTRUCTIONS - [Person]
+[Facility], Observation Unit
+Date of discharge: [2026-09]
+Account #: [ID]
+
+You were treated for dehydration after a stomach virus. You received IV fluids and an anti-sickness drug, ondansetron. Drink small amounts often. Return if you cannot keep fluids down for 12 hours or you feel faint.
+
+Questions? Call the unit on [Phone].
+Discharging physician: Dr [Clinician]

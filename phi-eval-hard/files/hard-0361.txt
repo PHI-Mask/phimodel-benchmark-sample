@@ -1,0 +1,149 @@
+Scanned packet, 13 pages, text layer
+
+PAGE 1 / 13
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to | Ship to
+--- | ---
+Quillfeather Supply Inc. | Rhea Testwell
+500 Quillfeather Street | 61 Juniper Crescent
+Westbury, BC V6B 2W9 | Halden, ON K7L 3N6
+ | rhea.testwell@example.invalid
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+PAGE 2 / 13
+
+Foothills Workplace Health Services
+OCCUPATIONAL HEALTH SOAP NOTE
+Clinic address: 418 Ogden Road SE, Calgary, AB T2C 1A6
+Clinic phone: (403) 555-0101
+Patient: Brandon Castillo
+DOB: 1984-02-17
+Alberta health no.: SYN-512604173
+Chart: SYN-OHC-418207
+Employee no.: SYN-EMP-730142
+Employer: Redwater Pipe and Fabrication Ltd.
+Visit: 2026-06-09 08:40
+Seen by: Sandra Hughes, RN
+
+S: c/o low back pain since lifting a 25 kg drum at work on 2026-05-28. Pain right greater than left, 6/10 at worst, worse with bending and with sitting over 30 minutes. Denies numbness, tingling, bowel or bladder change. Taking ibuprofen PRN with partial relief.
+O: NAD, walks without an aid.
+MSK: Lumbar ROM: flexion 50 deg with pain at end range, extension 15 deg. SLR negative both sides. Paraspinal tenderness at L4-L5 on the right. Strength 5/5 in both lower limbs, reflexes symmetric.
+A: lumbar strain, acute and mechanical, work-related. No red flags on screening.
+P: Reviewed with Dr. Carla Mendez. Physiotherapy six visits. Continue ibuprofen TID with food for 7 days. Restriction for the millwright role: no lifting over 10 kg and no repetitive bending. Recheck on 2026-06-23.
+Chart copy: Brandon Castillo, SYN-OHC-418207.
+
+PAGE 3 / 13
+
+CONSENT TO REMOTE MONITORING
+
+I, Odalys Fennimore, agree to the home monitoring plan.
+
+Your biometric identifier, VRN-6150398274, unlocks the home unit. The clinic also holds a biometric identifier of H29504718366 from an earlier visit. The biometric identifier for this patient is VRN-6150398281.
+
+Readings are sent from the device with identifier BXM8T3R6LKQD. The device identifier BXM8T3R6LKQF belongs to the spare unit I keep at home.
+
+The biometric identifier format follows ISO-24745. The device identifier is printed on the back of the unit.
+
+Signed on 14/09/2032.
+
+PAGE 4 / 13
+
+Progress note, 2025-05-02
+Patient: Lorcan Merriweather
+The patient moved out to Rosedale Corners last spring.
+West Nile virus serology negative.
+
+PAGE 5 / 13
+
+Varley Hollow Regional Hospital - Inpatient Discharge Abstract
+Patient: Diego Mercer
+MRN: SYN-EDT-138785
+DOB: Apr 18, 1967  |  Admitted: Apr 22, 2026 09:45
+Discharged: Apr 27, 2026  |  Length of stay: 5 days
+Attending: Dr. Peter Moreno, MD  |  Age at admission: 59 years
+Principal diagnosis: right renal mass
+Procedure: partial nephrectomy
+Prior admission: 2020
+
+PAGE 6 / 13
+
+Intake form, section B
+Field 1. Participant: Beverly Martinez
+Field 2. Visit date: 14/04/2024
+Field 3. City: Toronto
+Field 4. Postal code: M5V 4K7
+Field 5. Guardian: Irene Lee
+
+PAGE 7 / 13
+
+Examiner certification, part three
+Veteran: Emilia Hogg
+Patient ID: H7705   ICD-10-CM M25.561 pain in right knee
+Examiner: Aisley Giron, LCSW
+Examination date: 05/17/2026
+Facility: Rowan Basin VA Medical Center
+
+PAGE 8 / 13
+
+Tallow Ridge Orthopedic Associates, Patient roster
+MRN   Full name   Birth date
+SYN-PLR-25524345   VU Minh Khang "Addie"   Mar 17, 2008
+Reason: Wound assessment
+
+PAGE 9 / 13
+
+NOTICE OF RECEIPT
+Date: 08/22/2025
+RE: Ariel Crutcher, SSN 954 28 5330
+Page 84 of 88, Bates 410858
+Larkmoor Commons Veterans Service Office
+Phone: (916) 555-0118
+Station 714. Program: increase request
+
+PAGE 10 / 13
+
+Portal message from Sibongile Wairimu (sibongile.wairimu@example.invalid), DOB 06/22/1979.
+Account #: 5530-118-764
+Assessment: Blood sugar is improving since the last visit.
+Notes: Patient asked about diet changes, dietitian referral placed.
+Follow-up: HbA1c
+Repeat in three months, fasting if possible.
+
+PAGE 11 / 13
+
+DISCHARGE SUMMARY
+Patient: Marisol Teverbaugh   MRN 70418829
+DOB 19/07/1977
+Discharge medications:
+  Ramipril 5 mg once daily
+  Atorvastatin 40 mg at night
+  Apixaban 5 mg twice daily
+Review in 6 weeks. Seen in clinic 3 days ago.
+
+PAGE 12 / 13
+
+Waitlist extract
+Unit: Quarry Bend Respiratory Hall
+| Date of birth | Bed | Record no. | Name |
+| --- | --- | --- | --- |
+| 02/08/1977 | Rm 373-B | SYN-WTB-1233862 | Booker-   |
+|            |          |                 | Diaz, Eli |
+Page 3 of 7
+
+PAGE 13 / 13
+
+LETTER OF EMPLOYMENT CONFIRMATION
+Harrow Vale Logistics Group
+Phone: (404) 555-0165
+Re: Ireoluwa Jameson
+SSN: ****0688
+We confirm that the employee named above works the schedule listed on the payroll register.
+Employment status: seasonal, part time

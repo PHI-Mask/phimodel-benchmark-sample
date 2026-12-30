@@ -1,0 +1,41 @@
+UB-04 OUTPATIENT SURGERY CLAIM EXTRACT
+FL 1 Provider:
+  [Facility]
+FL 1 Address:
+  [Address], [City], OH [ZIP]
+FL 1 Phone:
+  [Phone]
+FL 3a Patient control number:
+  [Account]
+FL 3b Medical record number:
+  [MRN]
+FL 4 Type of bill:
+  131
+FL 8 Patient name:
+  [Member]
+FL 9 Patient address:
+  [Address], [City], OH [ZIP]
+FL 10 Birthdate:
+  [Age 18–45]
+FL 50 Payer:
+  Thistlewood Health Plan
+FL 56 Billing NPI:
+  [NPI]
+FL 60 Insured's unique ID:
+  [Health ID]
+FL 63 Treatment authorization code:
+  [ID]
+
+FL 6 Statement covers period: [2026] through [2026]
+FL 12 Admission date: [2026]
+FL 67 Principal diagnosis: K35.80 acute appendicitis, unspecified
+Operating physician: Dr. [Clinician], NPI [NPI]
+
+FL 42 REV CD   FL 43 DESCRIPTION   FL 44 HCPCS   FL 46 UNITS   FL 45 SERV DATE   FL 47 TOTAL
+0360   OPERATING ROOM SERVICES   44970   1   [2026]   $2,180.00
+0370   ANESTHESIA   1   [2026]   $640.00
+0710   RECOVERY ROOM   1   [2026]   $380.00
+0250   PHARMACY   1   [2026]   $96.50
+0001   TOTAL CHARGES   $3,296.50
+
+The member was admitted to outpatient surgery for laparoscopic appendectomy and discharged home the same day. Discharge status 01. Pharmacy charges cover the post-operative medication dispensed in recovery.

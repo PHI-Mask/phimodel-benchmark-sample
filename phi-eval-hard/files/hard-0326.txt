@@ -1,0 +1,164 @@
+Records request: 13 documents attached
+
+PAGE 1 / 13
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+| Bill to | Ship to |
+|---|---|
+| Rhea Testwell | Quillfeather Supply Inc. |
+| 61 Juniper Crescent | 500 Quillfeather Street |
+| Halden, ON K7L 3N6 | Westbury, BC V6B 2W9 |
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+PAGE 2 / 13
+
+PAYROLL REGISTER (PRINT)
+Employer: Cedar Glen Family Medicine, LLC
+Address: 1880 Larkfield Road, Suite 210, Newark, OH 43055
+Pay period ending 2026-09-30   Check date 2026-10-02
+Funding account routing 514667476 at First Ashgrove Community Bank
+--------------------------------------------------------------
+Emp No: 976138
+Name: Nadia Shah   Title: Owner-employee physician
+Hire date 2019-07-01   Gross $14,840.00   Net $9,912.37
+SSN XXX-XX-6552   Direct deposit account ****2026
+--------------------------------------------------------------
+Emp No: 3188454
+Name: Priya Olsen   Title: Staff physician
+Hire date 2020-02-17   Gross $9,950.00   Net $7,064.50
+SSN XXX-XX-4989   Direct deposit account ****5704
+--------------------------------------------------------------
+Emp No: 453399
+Name: Marcus Tran   Title: Staff physician
+Hire date 2016-06-13   Gross $10,940.00   Net $7,612.40
+SSN XXX-XX-8915   Direct deposit account ****8423
+--------------------------------------------------------------
+Emp No: 7668715
+Name: Keisha Harris   Title: Office manager
+Hire date 2019-03-04   Gross $6,120.00   Net $4,402.18
+SSN XXX-XX-7316   Direct deposit account ****3309
+--------------------------------------------------------------
+Emp No: 3541584
+Name: Dwayne Freeman   Title: Medical assistant
+Hire date 2021-01-18   Gross $3,480.00   Net $2,611.07
+SSN XXX-XX-0047   Direct deposit account ****0568
+--------------------------------------------------------------
+Emp No: 234664
+Name: Connor Walsh   Title: Controller
+Hire date 2014-02-10   Gross $8,930.00   Net $6,240.55
+SSN XXX-XX-2271   Direct deposit account ****6190
+--------------------------------------------------------------
+Page 1 total gross $54,260.00. Register continues on page 2 (3 more employees, overtime and garnishment lines).
+
+PAGE 3 / 13
+
+Kestrel Eastgate Pediatric Associates | 198 Ross Avenue, Toronto ON M5V 2N4 | Tel. 437-555-0104  Fax 647-555-0102 | Clinic fax: 647-555-0103 | Re: Referral letter for Isaac Saleh | Please keep the attached results in the chart and send a copy to the referring office.
+
+PAGE 4 / 13
+
+CLAIM NOTE
+Greyhollow Imaging Center
+Name: Henriette Quan
+Plan group: CAPITAL Quan household, tier CORE.
+Our claims team is open for walk-in questions on weekdays.
+
+PAGE 5 / 13
+
+PATIENT INTAKE FORM - aeromedical clinic
+Patient name: Odalys Fenwick
+Date of birth: 1978-02-11
+Medical record number: 7305116428
+Health plan beneficiary number: 6420 118 7305 KT
+Driver licence number: NV 29417733
+Certificate licence number: 61420377
+Biometric identifier: FPX-9024417365
+Unique identifier: b1c94e07d2a85f3361e9a4c07b25d8f6903ae14c57d2b8f0e6a319c4d7058e2f
+Kiosk PIN: 4471
+Arrival time: 13:10
+BP 120/80, pulse 64
+
+PAGE 6 / 13
+
+Millstream Urgent Care
+Problem list reviewed February 9, 2026 (SNOMED CT, Granite loft)
+Medical record no. 7426140
+Patient: Kelton Mullins
+1. SNOMED CT concept 49727002 Cough
+2. SNOMED CT concept 25064002 Headache
+3. SNOMED CT concept 271737000 Anemia
+Copy shared with the referring clinic on request. Filed from the Granite loft.
+Discussed with Kelton Mullins before the referral was sent from the Granite loft.
+
+PAGE 7 / 13
+
+PLAN ELECTION SUMMARY
+Northgate Freight Services
+Phone: (615) 555-0192
+Participant: Breena Marino
+SSN (last 4): XXX-XX-0537
+Coverage tier: employee and one dependent
+The employer contribution is shown on the plan summary.
+
+PAGE 8 / 13
+
+Poster caption, row 2: Jamal completing the questionnaire in the clinic room.
+Listed contact for the patient: Jamal, spouse.
+
+PAGE 9 / 13
+
+NAME         Ravindra Hartigan
+CITY/TOWN             Saskatoon
+PROVINCE              Saskatchewan
+Seen for Lyme disease follow-up.
+
+PAGE 10 / 13
+
+ED Triage 14:30   CTAS 3 / ESI 2
+Pt: Leopold Anstruther-Vance   DOB 02/17/1955   MRN: 00917263
+Rm 4B  Bed 12
+
+CC: chest tightness x 2h, radiates L arm, pain 6/10
+Vitals: BP 158/94  HR 102  RR 20  T 37.2  SpO2 97% RA  GCS 15 (E4V5M6)
+Wt 82 kg  Ht 175 cm  BMI 26.8
+ECG: NSR 72 -> ST dep V4-V6, QTc 430
+Troponin <0.01 (0.4 at 3h)   D-dimer 0.4   CRP 12
+Na 138 K 4.1 Cl 101 HCO3 24 BUN 14 Cr 0.9 Glu 102
+Hb 13.2 WBC 9.4 Plt 245   INR 1.1   eGFR >90
+Dx codes: I20.0, I10, E78.5
+Plan: ASA 324 chewed, repeat trop 6h, tele, cards consult. Braden 22, Morse 25.
+
+PAGE 11 / 13
+
+Ashford Hollow Senior Living, Juniper Unit census grid
+Pt Name            Bed   Room   Dose     Count
+Stephane Fee       90    102    114 mg   90
+Avraj Crittenden   97    110    123 mg   100
+Grazia Izaguirre   104   118    96 mg    110
+Reviewed at handoff by the charge nurse.
+
+PAGE 12 / 13
+
+Clinic schedule export
+Unit: Quillon Valley Geriatric Ward
+| MRN | Patient | DOB | Room |
+| --- | --- | --- | --- |
+| SYN-WTB-1336809 | Rahman,  | 07/15/1960 | Rm 854-C |
+|                 | Maya Sue |            |          |
+Page 7 of 12
+
+PAGE 13 / 13
+
+Patient: Etienne Larochambeau
+Going home instructions
+
+You were treated for pneumonia. Finish your amoxicillin even if you feel better.
+Come back to the clinic on August 28 for a chest X-ray.
+Your doctor is Dr. Yasmin Karimeh.
+Call 911 if you cannot catch your breath.

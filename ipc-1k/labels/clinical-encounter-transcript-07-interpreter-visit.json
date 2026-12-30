@@ -1,0 +1,1945 @@
+{
+ "entry": "clinical-encounter-transcript-07-interpreter-visit",
+ "pack": "clinical-encounter-transcripts-v1",
+ "file": "files/clinical-encounter-transcript-07-interpreter-visit.txt",
+ "sha256": "aefdc884d7ba09c58ac3f95a3567403f16726d9a66c09ac1bc8e21a2d254e15b",
+ "chars": 3780,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 24,
+   "end": 51,
+   "text": "Easthollow Community Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     24,
+     34
+    ],
+    [
+     35,
+     44
+    ],
+    [
+     45,
+     51
+    ]
+   ],
+   "distinctive": [
+    [
+     24,
+     34
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 53,
+   "end": 68,
+   "text": "October 2, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 73,
+   "end": 78,
+   "text": "Petra",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     73,
+     78
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 169,
+   "end": 175,
+   "text": "Ji-woo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     169,
+     171
+    ],
+    [
+     172,
+     175
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 187,
+   "end": 192,
+   "text": "40917",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unknown-id-code-numbers",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     187,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 199,
+   "end": 220,
+   "text": "Velloran Interpreting",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     199,
+     207
+    ],
+    [
+     208,
+     220
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 261,
+   "end": 274,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     261,
+     268
+    ],
+    [
+     269,
+     274
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 287,
+   "end": 293,
+   "text": "Ji-woo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     287,
+     289
+    ],
+    [
+     290,
+     293
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 303,
+   "end": 323,
+   "text": "Ramona Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     303,
+     309
+    ],
+    [
+     310,
+     317
+    ],
+    [
+     318,
+     323
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 403,
+   "end": 427,
+   "text": "four zero nine one seven",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unknown-id-code-numbers",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     403,
+     407
+    ],
+    [
+     408,
+     412
+    ],
+    [
+     413,
+     417
+    ],
+    [
+     418,
+     421
+    ],
+    [
+     422,
+     427
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 433,
+   "end": 446,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     433,
+     440
+    ],
+    [
+     441,
+     446
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 556,
+   "end": 578,
+   "text": "Seo-yeon Hwang-Marquez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     556,
+     559
+    ],
+    [
+     560,
+     564
+    ],
+    [
+     565,
+     570
+    ],
+    [
+     571,
+     578
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 595,
+   "end": 628,
+   "text": "nineteen forty-eight, May twelfth",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     595,
+     603
+    ],
+    [
+     604,
+     609
+    ],
+    [
+     610,
+     615
+    ],
+    [
+     617,
+     620
+    ],
+    [
+     621,
+     628
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 640,
+   "end": 682,
+   "text": "thirty-one oh five Halloway Avenue, unit B",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     640,
+     646
+    ],
+    [
+     647,
+     650
+    ],
+    [
+     651,
+     653
+    ],
+    [
+     654,
+     658
+    ],
+    [
+     659,
+     667
+    ],
+    [
+     668,
+     674
+    ],
+    [
+     676,
+     680
+    ],
+    [
+     681,
+     682
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 689,
+   "end": 695,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     689,
+     695
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 725,
+   "end": 745,
+   "text": "Daniel Hwang-Marquez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     725,
+     731
+    ],
+    [
+     732,
+     737
+    ],
+    [
+     738,
+     745
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 829,
+   "end": 842,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     829,
+     836
+    ],
+    [
+     837,
+     842
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 866,
+   "end": 872,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     866,
+     872
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 882,
+   "end": 895,
+   "text": "Hwang-Marquez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     882,
+     887
+    ],
+    [
+     888,
+     895
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 990,
+   "end": 1008,
+   "text": "third of September",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000028",
+   "start": 1110,
+   "end": 1123,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1110,
+     1117
+    ],
+    [
+     1118,
+     1123
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1129,
+   "end": 1148,
+   "text": "shortness of breath",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1129,
+     1138
+    ],
+    [
+     1139,
+     1141
+    ],
+    [
+     1142,
+     1148
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1150,
+   "end": 1160,
+   "text": "chest pain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1150,
+     1155
+    ],
+    [
+     1156,
+     1160
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1316,
+   "end": 1322,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1316,
+     1322
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1405,
+   "end": 1420,
+   "text": "September third",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000037",
+   "start": 1442,
+   "end": 1448,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1442,
+     1448
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1453,
+   "end": 1458,
+   "text": "Petra",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1453,
+     1458
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1485,
+   "end": 1507,
+   "text": "thirty-eight point one",
+   "cls": "medical-biometric",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1485,
+     1491
+    ],
+    [
+     1492,
+     1497
+    ],
+    [
+     1498,
+     1503
+    ],
+    [
+     1504,
+     1507
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1516,
+   "end": 1536,
+   "text": "ninety-three percent",
+   "cls": "medical-biometric",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1516,
+     1522
+    ],
+    [
+     1523,
+     1528
+    ],
+    [
+     1529,
+     1536
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1601,
+   "end": 1614,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1601,
+     1608
+    ],
+    [
+     1609,
+     1614
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1811,
+   "end": 1824,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1811,
+     1818
+    ],
+    [
+     1819,
+     1824
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1833,
+   "end": 1859,
+   "text": "crackles at the right base",
+   "cls": "medical-finding",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1833,
+     1841
+    ],
+    [
+     1842,
+     1844
+    ],
+    [
+     1845,
+     1848
+    ],
+    [
+     1849,
+     1854
+    ],
+    [
+     1855,
+     1859
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1909,
+   "end": 1937,
+   "text": "community-acquired pneumonia",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1909,
+     1918
+    ],
+    [
+     1919,
+     1927
+    ],
+    [
+     1928,
+     1937
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1950,
+   "end": 1961,
+   "text": "chest X-ray",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1950,
+     1955
+    ],
+    [
+     1956,
+     1957
+    ],
+    [
+     1958,
+     1961
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1974,
+   "end": 1994,
+   "text": "complete blood count",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1974,
+     1982
+    ],
+    [
+     1983,
+     1988
+    ],
+    [
+     1989,
+     1994
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 2061,
+   "end": 2074,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2061,
+     2068
+    ],
+    [
+     2069,
+     2074
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 2252,
+   "end": 2258,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2252,
+     2258
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 2271,
+   "end": 2281,
+   "text": "amlodipine",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2271,
+     2281
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2305,
+   "end": 2318,
+   "text": "levothyroxine",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2305,
+     2318
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2420,
+   "end": 2433,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2420,
+     2427
+    ],
+    [
+     2428,
+     2433
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 2482,
+   "end": 2505,
+   "text": "amoxicillin clavulanate",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2482,
+     2493
+    ],
+    [
+     2494,
+     2505
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 2522,
+   "end": 2534,
+   "text": "azithromycin",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2522,
+     2534
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 2692,
+   "end": 2705,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2692,
+     2699
+    ],
+    [
+     2700,
+     2705
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 2707,
+   "end": 2713,
+   "text": "Ji-woo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2707,
+     2709
+    ],
+    [
+     2710,
+     2713
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 2896,
+   "end": 2901,
+   "text": "Petra",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2896,
+     2901
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 2928,
+   "end": 2934,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2928,
+     2934
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 3005,
+   "end": 3051,
+   "text": "two oh six, five five five, oh one three three",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3005,
+     3008
+    ],
+    [
+     3009,
+     3011
+    ],
+    [
+     3012,
+     3015
+    ],
+    [
+     3017,
+     3021
+    ],
+    [
+     3022,
+     3026
+    ],
+    [
+     3027,
+     3031
+    ],
+    [
+     3033,
+     3035
+    ],
+    [
+     3036,
+     3039
+    ],
+    [
+     3040,
+     3045
+    ],
+    [
+     3046,
+     3051
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 3058,
+   "end": 3064,
+   "text": "Daniel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3058,
+     3064
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 3106,
+   "end": 3151,
+   "text": "two oh six, five five five, oh one three four",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3106,
+     3109
+    ],
+    [
+     3110,
+     3112
+    ],
+    [
+     3113,
+     3116
+    ],
+    [
+     3118,
+     3122
+    ],
+    [
+     3123,
+     3127
+    ],
+    [
+     3128,
+     3132
+    ],
+    [
+     3134,
+     3136
+    ],
+    [
+     3137,
+     3140
+    ],
+    [
+     3141,
+     3146
+    ],
+    [
+     3147,
+     3151
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 3203,
+   "end": 3208,
+   "text": "Petra",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3203,
+     3208
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 3258,
+   "end": 3300,
+   "text": "two oh six, five five five, oh one oh four",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3258,
+     3261
+    ],
+    [
+     3262,
+     3264
+    ],
+    [
+     3265,
+     3268
+    ],
+    [
+     3270,
+     3274
+    ],
+    [
+     3275,
+     3279
+    ],
+    [
+     3280,
+     3284
+    ],
+    [
+     3286,
+     3288
+    ],
+    [
+     3289,
+     3292
+    ],
+    [
+     3293,
+     3295
+    ],
+    [
+     3296,
+     3300
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 3321,
+   "end": 3334,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3321,
+     3328
+    ],
+    [
+     3329,
+     3334
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 3367,
+   "end": 3380,
+   "text": "October ninth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000082",
+   "start": 3583,
+   "end": 3592,
+   "text": "the ninth",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000077",
+   "start": 3617,
+   "end": 3630,
+   "text": "Quiroga-Nnadi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3617,
+     3624
+    ],
+    [
+     3625,
+     3630
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 3643,
+   "end": 3649,
+   "text": "Ji-woo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3643,
+     3645
+    ],
+    [
+     3646,
+     3649
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 3742,
+   "end": 3748,
+   "text": "Ji-woo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3742,
+     3744
+    ],
+    [
+     3745,
+     3748
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 3753,
+   "end": 3758,
+   "text": "40917",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unknown-id-code-numbers",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     3753,
+     3758
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 22,
+   "text": "Visit audio transcript",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 70,
+   "end": 72,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 129,
+   "end": 140,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 374,
+   "end": 385,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 532,
+   "end": 543,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 684,
+   "end": 687,
+   "text": "Son",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 955,
+   "end": 966,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1186,
+   "end": 1197,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1311,
+   "end": 1314,
+   "text": "Son",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 1422,
+   "end": 1429,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1431,
+   "end": 1436,
+   "text": "Thank",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1450,
+   "end": 1452,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1710,
+   "end": 1721,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1996,
+   "end": 2007,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 2247,
+   "end": 2250,
+   "text": "Son",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 2367,
+   "end": 2378,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 2658,
+   "end": 2665,
+   "text": "Patient",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000060",
+   "start": 2667,
+   "end": 2670,
+   "text": "Yes",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000063",
+   "start": 2796,
+   "end": 2807,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 2893,
+   "end": 2895,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 3053,
+   "end": 3056,
+   "text": "Son",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000071",
+   "start": 3200,
+   "end": 3202,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 3531,
+   "end": 3542,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 3698,
+   "end": 3709,
+   "text": "Interpreter",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    53,
+    68
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    53,
+    68
+   ],
+   [
+    990,
+    1008
+   ],
+   [
+    1405,
+    1420
+   ],
+   [
+    3367,
+    3380
+   ],
+   [
+    3583,
+    3592
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     70,
+     72
+    ],
+    "text": "RN",
+    "target": [
+     73,
+     78
+    ]
+   },
+   {
+    "word": [
+     257,
+     259
+    ],
+    "text": "Dr",
+    "target": [
+     261,
+     274
+    ]
+   },
+   {
+    "word": [
+     299,
+     301
+    ],
+    "text": "Dr",
+    "target": [
+     303,
+     323
+    ]
+   },
+   {
+    "word": [
+     429,
+     431
+    ],
+    "text": "Dr",
+    "target": [
+     433,
+     446
+    ]
+   },
+   {
+    "word": [
+     825,
+     827
+    ],
+    "text": "Dr",
+    "target": [
+     829,
+     842
+    ]
+   },
+   {
+    "word": [
+     877,
+     880
+    ],
+    "text": "Mrs",
+    "target": [
+     882,
+     895
+    ]
+   },
+   {
+    "word": [
+     1106,
+     1108
+    ],
+    "text": "Dr",
+    "target": [
+     1110,
+     1123
+    ]
+   },
+   {
+    "word": [
+     1450,
+     1452
+    ],
+    "text": "RN",
+    "target": [
+     1453,
+     1458
+    ]
+   },
+   {
+    "word": [
+     1597,
+     1599
+    ],
+    "text": "Dr",
+    "target": [
+     1601,
+     1614
+    ]
+   },
+   {
+    "word": [
+     1807,
+     1809
+    ],
+    "text": "Dr",
+    "target": [
+     1811,
+     1824
+    ]
+   },
+   {
+    "word": [
+     2057,
+     2059
+    ],
+    "text": "Dr",
+    "target": [
+     2061,
+     2074
+    ]
+   },
+   {
+    "word": [
+     2416,
+     2418
+    ],
+    "text": "Dr",
+    "target": [
+     2420,
+     2433
+    ]
+   },
+   {
+    "word": [
+     2688,
+     2690
+    ],
+    "text": "Dr",
+    "target": [
+     2692,
+     2705
+    ]
+   },
+   {
+    "word": [
+     2893,
+     2895
+    ],
+    "text": "RN",
+    "target": [
+     2896,
+     2901
+    ]
+   },
+   {
+    "word": [
+     3200,
+     3202
+    ],
+    "text": "RN",
+    "target": [
+     3203,
+     3208
+    ]
+   },
+   {
+    "word": [
+     3317,
+     3319
+    ],
+    "text": "Dr",
+    "target": [
+     3321,
+     3334
+    ]
+   },
+   {
+    "word": [
+     3613,
+     3615
+    ],
+    "text": "Dr",
+    "target": [
+     3617,
+     3630
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

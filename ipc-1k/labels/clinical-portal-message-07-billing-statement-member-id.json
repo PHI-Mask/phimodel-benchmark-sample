@@ -1,0 +1,1781 @@
+{
+ "entry": "clinical-portal-message-07-billing-statement-member-id",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-07-billing-statement-member-id.txt",
+ "sha256": "c97400ba9184a4f8fe32657d26905055dac2411435b7373e8b4d68e8dda146cb",
+ "chars": 3035,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 6,
+   "end": 27,
+   "text": "Graciela Vaskelis-Paz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6,
+     14
+    ],
+    [
+     15,
+     23
+    ],
+    [
+     24,
+     27
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 29,
+   "end": 56,
+   "text": "graciela.vp@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     29,
+     37
+    ],
+    [
+     38,
+     40
+    ],
+    [
+     41,
+     44
+    ],
+    [
+     45,
+     52
+    ],
+    [
+     53,
+     56
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 91,
+   "end": 101,
+   "text": "10/02/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000009",
+   "start": 142,
+   "end": 154,
+   "text": "Vaskelis-Paz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     142,
+     150
+    ],
+    [
+     151,
+     154
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 203,
+   "end": 213,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 323,
+   "end": 335,
+   "text": "ST2609-40718",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     323,
+     329
+    ],
+    [
+     330,
+     335
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 361,
+   "end": 370,
+   "text": "G30417726",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     361,
+     370
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 510,
+   "end": 523,
+   "text": "Sten Vaskelis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     510,
+     514
+    ],
+    [
+     515,
+     523
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 545,
+   "end": 557,
+   "text": "BWQ204817733",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     545,
+     557
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 577,
+   "end": 584,
+   "text": "G-40917",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     577,
+     578
+    ],
+    [
+     579,
+     584
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 614,
+   "end": 621,
+   "text": "January",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 696,
+   "end": 706,
+   "text": "08/25/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 861,
+   "end": 871,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 921,
+   "end": 928,
+   "text": "$248.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     922,
+     925
+    ],
+    [
+     926,
+     928
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 932,
+   "end": 937,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     933,
+     934
+    ],
+    [
+     935,
+     937
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 943,
+   "end": 950,
+   "text": "$248.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     944,
+     947
+    ],
+    [
+     948,
+     950
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 951,
+   "end": 961,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000026",
+   "start": 975,
+   "end": 987,
+   "text": "Venipuncture",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     975,
+     987
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1011,
+   "end": 1017,
+   "text": "$18.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1012,
+     1014
+    ],
+    [
+     1015,
+     1017
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1022,
+   "end": 1027,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1023,
+     1024
+    ],
+    [
+     1025,
+     1027
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1033,
+   "end": 1039,
+   "text": "$18.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1034,
+     1036
+    ],
+    [
+     1037,
+     1039
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1040,
+   "end": 1050,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 1064,
+   "end": 1093,
+   "text": "Comprehensive metabolic panel",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1064,
+     1077
+    ],
+    [
+     1078,
+     1087
+    ],
+    [
+     1088,
+     1093
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1100,
+   "end": 1106,
+   "text": "$64.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1101,
+     1103
+    ],
+    [
+     1104,
+     1106
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1111,
+   "end": 1116,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1112,
+     1113
+    ],
+    [
+     1114,
+     1116
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1122,
+   "end": 1128,
+   "text": "$64.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1123,
+     1125
+    ],
+    [
+     1126,
+     1128
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1129,
+   "end": 1139,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000038",
+   "start": 1153,
+   "end": 1167,
+   "text": "Hemoglobin A1c",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1153,
+     1163
+    ],
+    [
+     1164,
+     1167
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1189,
+   "end": 1195,
+   "text": "$41.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1190,
+     1192
+    ],
+    [
+     1193,
+     1195
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1200,
+   "end": 1205,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1201,
+     1202
+    ],
+    [
+     1203,
+     1205
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1211,
+   "end": 1217,
+   "text": "$41.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1212,
+     1214
+    ],
+    [
+     1215,
+     1217
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1322,
+   "end": 1329,
+   "text": "$371.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1323,
+     1326
+    ],
+    [
+     1327,
+     1329
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1364,
+   "end": 1370,
+   "text": "$30.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1365,
+     1367
+    ],
+    [
+     1368,
+     1370
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1487,
+   "end": 1494,
+   "text": "$371.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1488,
+     1491
+    ],
+    [
+     1492,
+     1494
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 1625,
+   "end": 1646,
+   "text": "Graciela Vaskelis-Paz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1625,
+     1633
+    ],
+    [
+     1634,
+     1642
+    ],
+    [
+     1643,
+     1646
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1647,
+   "end": 1661,
+   "text": "(207) 555-0112",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1648,
+     1651
+    ],
+    [
+     1653,
+     1656
+    ],
+    [
+     1657,
+     1661
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 1700,
+   "end": 1717,
+   "text": "Priscila Montague",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1700,
+     1708
+    ],
+    [
+     1709,
+     1717
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 1746,
+   "end": 1767,
+   "text": "Graciela Vaskelis-Paz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1746,
+     1754
+    ],
+    [
+     1755,
+     1763
+    ],
+    [
+     1764,
+     1767
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 1774,
+   "end": 1784,
+   "text": "10/05/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000060",
+   "start": 1829,
+   "end": 1841,
+   "text": "Vaskelis-Paz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1829,
+     1837
+    ],
+    [
+     1838,
+     1841
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1852,
+   "end": 1864,
+   "text": "Vaskelis-Paz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1852,
+     1860
+    ],
+    [
+     1861,
+     1864
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 1923,
+   "end": 1933,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000063",
+   "start": 2014,
+   "end": 2024,
+   "text": "08/25/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000064",
+   "start": 2069,
+   "end": 2091,
+   "text": "Halvergate Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2069,
+     2079
+    ],
+    [
+     2080,
+     2086
+    ],
+    [
+     2087,
+     2091
+    ]
+   ]
+  },
+  {
+   "id": "target-000065",
+   "start": 2109,
+   "end": 2122,
+   "text": "Sten Vaskelis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2109,
+     2113
+    ],
+    [
+     2114,
+     2122
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 2148,
+   "end": 2160,
+   "text": "BWQ204817733",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2148,
+     2160
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 2171,
+   "end": 2178,
+   "text": "G-40917",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2171,
+     2172
+    ],
+    [
+     2173,
+     2178
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 2230,
+   "end": 2240,
+   "text": "PC-4472917",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2230,
+     2232
+    ],
+    [
+     2233,
+     2240
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2253,
+   "end": 2265,
+   "text": "ST2609-40718",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2253,
+     2259
+    ],
+    [
+     2260,
+     2265
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 2277,
+   "end": 2286,
+   "text": "G30417726",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2277,
+     2286
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 2374,
+   "end": 2396,
+   "text": "Halvergate Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2374,
+     2384
+    ],
+    [
+     2385,
+     2391
+    ],
+    [
+     2392,
+     2396
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 2548,
+   "end": 2554,
+   "text": "$30.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2549,
+     2551
+    ],
+    [
+     2552,
+     2554
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 2663,
+   "end": 2671,
+   "text": "Vaskelis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2663,
+     2671
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 2712,
+   "end": 2724,
+   "text": "603-555-0189",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2712,
+     2715
+    ],
+    [
+     2716,
+     2719
+    ],
+    [
+     2720,
+     2724
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 2775,
+   "end": 2787,
+   "text": "207-555-0181",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2775,
+     2778
+    ],
+    [
+     2779,
+     2782
+    ],
+    [
+     2783,
+     2787
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 2840,
+   "end": 2854,
+   "text": "(207) 555-0112",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2841,
+     2844
+    ],
+    [
+     2846,
+     2849
+    ],
+    [
+     2850,
+     2854
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 2856,
+   "end": 2873,
+   "text": "Priscila Montague",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2856,
+     2864
+    ],
+    [
+     2865,
+     2873
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 2922,
+   "end": 2956,
+   "text": "Ashvale Patient Financial Services",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2922,
+     2929
+    ],
+    [
+     2930,
+     2937
+    ],
+    [
+     2938,
+     2947
+    ],
+    [
+     2948,
+     2956
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 2957,
+   "end": 2969,
+   "text": "207-555-0181",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2957,
+     2960
+    ],
+    [
+     2961,
+     2964
+    ],
+    [
+     2965,
+     2969
+    ]
+   ]
+  },
+  {
+   "id": "target-000082",
+   "start": 2972,
+   "end": 3003,
+   "text": "billing@ashvale.mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2972,
+     2979
+    ],
+    [
+     2980,
+     2987
+    ],
+    [
+     2988,
+     2991
+    ],
+    [
+     2992,
+     2999
+    ],
+    [
+     3000,
+     3003
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 3004,
+   "end": 3034,
+   "text": "PO Box 4410, Ashvale, VT 05341",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     3004,
+     3006
+    ],
+    [
+     3007,
+     3010
+    ],
+    [
+     3011,
+     3015
+    ],
+    [
+     3017,
+     3024
+    ],
+    [
+     3029,
+     3034
+    ]
+   ],
+   "regionParts": [
+    [
+     3026,
+     3028
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 4,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 58,
+   "end": 60,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 62,
+   "end": 84,
+   "text": "BILLING INQUIRIES POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 85,
+   "end": 89,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 108,
+   "end": 115,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 771,
+   "end": 786,
+   "text": "Date of service",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 788,
+   "end": 791,
+   "text": "CPT",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 878,
+   "end": 883,
+   "text": "99214",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000025",
+   "start": 968,
+   "end": 973,
+   "text": "36415",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000031",
+   "start": 1057,
+   "end": 1062,
+   "text": "80053",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000037",
+   "start": 1146,
+   "end": 1151,
+   "text": "83036",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000042",
+   "start": 1218,
+   "end": 1233,
+   "text": "Diagnosis codes",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1235,
+   "end": 1239,
+   "text": "E119",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000044",
+   "start": 1241,
+   "end": 1248,
+   "text": "Z13.220",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000045",
+   "start": 1249,
+   "end": 1258,
+   "text": "Total due",
+   "reason": "monetary-amount",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 1667,
+   "end": 1688,
+   "text": "Reply above this line",
+   "reason": "email-thread-marker",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000052",
+   "start": 1694,
+   "end": 1698,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000054",
+   "start": 1719,
+   "end": 1741,
+   "text": "Billing Representative",
+   "reason": "professional-role-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 1742,
+   "end": 1744,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000057",
+   "start": 1768,
+   "end": 1772,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 1791,
+   "end": 1798,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000078",
+   "start": 2874,
+   "end": 2896,
+   "text": "Billing Representative",
+   "reason": "professional-role-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000079",
+   "start": 2899,
+   "end": 2921,
+   "text": "BILLING INQUIRIES POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    91,
+    101
+   ],
+   [
+    102,
+    107
+   ],
+   [
+    203,
+    213
+   ],
+   [
+    696,
+    706
+   ],
+   [
+    861,
+    871
+   ],
+   [
+    951,
+    961
+   ],
+   [
+    1040,
+    1050
+   ],
+   [
+    1129,
+    1139
+   ],
+   [
+    1774,
+    1784
+   ],
+   [
+    1785,
+    1790
+   ],
+   [
+    1923,
+    1933
+   ],
+   [
+    2014,
+    2024
+   ],
+   [
+    2812,
+    2816
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    91,
+    101
+   ],
+   [
+    203,
+    213
+   ],
+   [
+    696,
+    706
+   ],
+   [
+    861,
+    871
+   ],
+   [
+    951,
+    961
+   ],
+   [
+    1040,
+    1050
+   ],
+   [
+    1129,
+    1139
+   ],
+   [
+    1774,
+    1784
+   ],
+   [
+    1923,
+    1933
+   ],
+   [
+    2014,
+    2024
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     1848,
+     1850
+    ],
+    "text": "Ms",
+    "target": [
+     1852,
+     1864
+    ]
+   },
+   {
+    "word": [
+     2659,
+     2661
+    ],
+    "text": "Mr",
+    "target": [
+     2663,
+     2671
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

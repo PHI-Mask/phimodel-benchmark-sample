@@ -1,0 +1,145 @@
+Merged chart export, 11 documents
+
+----- Page 1 of 11 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+[Patient]
+[Address]
+[City], WV [ZIP]
+
+Ship to
+Quillfeather Supply Inc.
+[Email]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 11 -----
+
+Section 1: Enclosures
+Date of letter: [2026-08]
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+Daytime telephone number: [Phone]
+Office: Juniper Vale Records Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+----- Page 3 of 11 -----
+
+[Facility]
+[Address], [City], IL [ZIP]
+Tel. [Phone]
+Re: Follow-up letter for [Person]
+Dr. [Clinician], Family physician
+Clinician cell: [Phone]
+Your results were reviewed at the visit and the plan is unchanged. Please call the clinic if symptoms change.
+Page 1 of 1 | [Facility]
+
+----- Page 4 of 11 -----
+
+VITAL SIGNS AND ASSESSMENT GRID
+Facility: [Facility]
+Address: [Address], [City], OH [ZIP]
+Patient: [Patient]
+DOB: [DOB]
+MRN: [MRN]
+Encounter: [Health ID]
+Admitted: [2026-09]
+Age: [Age 75–84]
+Allergies: No known drug allergies
+
+Flowsheet date: [2026-09]
+
+Time   BP           Pulse   Resp    Temp    SpO2  Pain  Morse  By
+07:00  128/76 mmHg  78 bpm  16/min  98.6 F  97%   2/10  45     [Nurse]
+11:00  122/74 mmHg  82 bpm  18/min  99.1 F  96%   3/10  -      [Nurse]
+15:00  118/70 mmHg  76 bpm  16/min  98.8 F  97%   2/10  -      [Nurse]
+19:00  131/80 mmHg  88 bpm  20/min  99.4 F  95%   4/10  -      [Nurse]
+23:00  126/72 mmHg  74 bpm  16/min  98.4 F  98%   1/10  -      [Nurse]
+03:00  120/68 mmHg  70 bpm  14/min  98.2 F  98%   0/10  -      [Nurse]
+
+[Patient] reported no dizziness on standing at 07:00 and walked the hallway twice with a walker and a standby assist. Pain stayed at 4/10 or lower, and the scheduled acetaminophen 650 mg was enough, so no PRN dose was needed.
+Documented by [Nurse], RN. Night charge nurse [Nurse], RN.
+
+----- Page 5 of 11 -----
+
+[Facility] PRE-HOSPITAL PATIENT HANDOVER
+Ambulance unit: Medic 22    Run number: [ID]
+Primary paramedic: [Person]
+Attendant: [Patient]
+Patient: [Patient]    Date of birth: [DOB]    Age: [Age 65–74]
+Ontario health card: [PHN]
+Date: [2026-10]
+Dispatched 07:14, on scene 07:22, left scene 07:41, arrived at the emergency department 07:58, handover at 08:06.
+Complaint: chest pressure radiating to the left arm, sweaty and short of breath when the crew arrived.
+Scene vitals: BP 88/54 mmHg, HR 118, SpO2 91% on room air, glucose 3.1 mmol/L. GCS 13 (E3 V4 M6).
+Treatment: ASA 160 mg chewed, oxygen 4 L/min by nasal cannula, 12-lead ECG transmitted to the receiving physician.
+Next of kin: [Relative], adult child, reached at [Phone]. No medication list was available at the scene.
+
+----- Page 6 of 11 -----
+
+Intake note. [Patient], born 1961, has a health plan beneficiary number of [Health ID]. She has 2 children and sees us every 6 months.
+
+----- Page 7 of 11 -----
+
+[Facility], Patient list
+CHART #                       PATIENT                           BIRTH DATE
+[MRN]              [Patient] "[Patient]"       [Age 18–45]
+Visit type: Post-op reassessment
+
+----- Page 8 of 11 -----
+
+Home care referral
+Patient name:   [Patient]
+                [Patient]
+Visit date:     [2026]
+Date of birth:  [Age 46–64]
+Unit:           Rm 609-B
+Page 4 of 11
+
+----- Page 9 of 11 -----
+
+Chemistry panel
+Patient: [Patient]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [N6A]
+| Test | Result | Flag | Reference range |
+| Potassium | 5.6 | H | 3.5-5.1 |
+| Sodium | 131 | L | 135-145 |
+
+----- Page 10 of 11 -----
+
+DISCHARGE SUMMARY
+Patient: [Patient]      DOB: [Age 46–64]      MRN: [MRN]
+Admitted: [2025-07]      Discharged: [2025-07]
+Address: [Address]
+Attending: Dr. [Clinician]
+
+Diagnosis
+1. Lyme disease, early disseminated, with right facial palsy
+2. Hypertension
+
+Hospital course
+[DOB] man admitted from the ED with a 2-day facial droop and a prior expanding rash on the flank. Lumbar puncture was
+consistent with lymphocytic pleocytosis. He was treated with IV ceftriaxone and switched to doxycycline 100 mg BID to complete
+21 days. His wife, [Relative], was given tick-avoidance advice.
+
+Follow-up: Dr. [Clinician] in 2 weeks. Return if worsening headache or weakness.
+
+----- Page 11 of 11 -----
+
+Estimado participante:
+Los registros de esta visita incluyen lo siguiente.
+  ZIP+4: [ZIP]
+  Centro: Grupo médico Tidewater
+  Dirección del centro: [Address], [City], MS [ZIP]
+Comuníquese con el centro si hay alguna corrección.

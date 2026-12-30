@@ -1,0 +1,1030 @@
+{
+ "entry": "leg-ime-qme-report-stratum-04-california-qme-waddell-lumbar",
+ "pack": "leg-ime-qme-report-stratum-v1",
+ "file": "files/leg-ime-qme-report-stratum-04-california-qme-waddell-lumbar.txt",
+ "sha256": "4a7e81e43535775901524ef7b8271618f6ee3bc32674575fac395594fd554704",
+ "chars": 2286,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 54,
+   "end": 70,
+   "text": "Roberta Chandler",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     54,
+     61
+    ],
+    [
+     62,
+     70
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 115,
+   "end": 146,
+   "text": "Sierra Vale Medical Evaluations",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     115,
+     121
+    ],
+    [
+     122,
+     126
+    ],
+    [
+     127,
+     134
+    ],
+    [
+     135,
+     146
+    ]
+   ],
+   "distinctive": [
+    [
+     115,
+     121
+    ],
+    [
+     122,
+     126
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 148,
+   "end": 197,
+   "text": "9140 Shoreline Plaza, Suite 300, Fresno, CA 93720",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     148,
+     152
+    ],
+    [
+     153,
+     162
+    ],
+    [
+     163,
+     168
+    ],
+    [
+     170,
+     175
+    ],
+    [
+     176,
+     179
+    ],
+    [
+     181,
+     187
+    ],
+    [
+     192,
+     197
+    ]
+   ],
+   "regionParts": [
+    [
+     189,
+     191
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 211,
+   "end": 223,
+   "text": "559-555-0182",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     211,
+     214
+    ],
+    [
+     215,
+     218
+    ],
+    [
+     219,
+     223
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 245,
+   "end": 262,
+   "text": "SYN-LIC-CA-A49173",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     245,
+     248
+    ],
+    [
+     249,
+     252
+    ],
+    [
+     253,
+     255
+    ],
+    [
+     256,
+     262
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 276,
+   "end": 290,
+   "text": "Gerald Waddell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     276,
+     282
+    ],
+    [
+     283,
+     290
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 308,
+   "end": 324,
+   "text": "October 30, 1968",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     308,
+     315
+    ],
+    [
+     316,
+     318
+    ],
+    [
+     320,
+     324
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 336,
+   "end": 377,
+   "text": "2750 Canyon Ridge Road, Modesto, CA 95350",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     336,
+     340
+    ],
+    [
+     341,
+     347
+    ],
+    [
+     348,
+     353
+    ],
+    [
+     354,
+     358
+    ],
+    [
+     360,
+     367
+    ],
+    [
+     372,
+     377
+    ]
+   ],
+   "regionParts": [
+    [
+     369,
+     371
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 391,
+   "end": 403,
+   "text": "209-555-0136",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     391,
+     394
+    ],
+    [
+     395,
+     398
+    ],
+    [
+     399,
+     403
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 416,
+   "end": 442,
+   "text": "Keystone Freight Logistics",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     416,
+     424
+    ],
+    [
+     425,
+     432
+    ],
+    [
+     433,
+     442
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 459,
+   "end": 474,
+   "text": "SYN-WC-26-55018",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     459,
+     462
+    ],
+    [
+     463,
+     465
+    ],
+    [
+     466,
+     468
+    ],
+    [
+     469,
+     474
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 495,
+   "end": 506,
+   "text": "ADJ19408256",
+   "cls": "us-court-docket",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     495,
+     506
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 533,
+   "end": 549,
+   "text": "SYN-POL-63184-11",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     533,
+     536
+    ],
+    [
+     537,
+     540
+    ],
+    [
+     541,
+     546
+    ],
+    [
+     547,
+     549
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 574,
+   "end": 604,
+   "text": "Bellmere Claims Administration",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     574,
+     582
+    ],
+    [
+     583,
+     589
+    ],
+    [
+     590,
+     604
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 615,
+   "end": 628,
+   "text": "Eileen Stroud",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     615,
+     621
+    ],
+    [
+     622,
+     628
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 647,
+   "end": 660,
+   "text": "April 3, 2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 683,
+   "end": 695,
+   "text": "May 12, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000034",
+   "start": 714,
+   "end": 726,
+   "text": "June 1, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000035",
+   "start": 736,
+   "end": 743,
+   "text": "Waddell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     736,
+     743
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 844,
+   "end": 857,
+   "text": "April 3, 2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000037",
+   "start": 1000,
+   "end": 1007,
+   "text": "Waddell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1000,
+     1007
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1251,
+   "end": 1258,
+   "text": "Waddell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1251,
+     1258
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 1920,
+   "end": 1927,
+   "text": "Waddell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1920,
+     1927
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 1964,
+   "end": 1971,
+   "text": "Waddell",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1964,
+     1971
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 2265,
+   "end": 2281,
+   "text": "Roberta Chandler",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2265,
+     2272
+    ],
+    [
+     2273,
+     2281
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 41,
+   "end": 50,
+   "text": "Evaluator",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 95,
+   "end": 111,
+   "text": "Evaluator clinic",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 198,
+   "end": 207,
+   "text": "Telephone",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 224,
+   "end": 241,
+   "text": "Evaluator license",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 263,
+   "end": 272,
+   "text": "Applicant",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 291,
+   "end": 304,
+   "text": "Date of birth",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 325,
+   "end": 332,
+   "text": "Address",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 378,
+   "end": 387,
+   "text": "Telephone",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 404,
+   "end": 412,
+   "text": "Employer",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 443,
+   "end": 455,
+   "text": "Claim number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 475,
+   "end": 491,
+   "text": "WCAB case number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 507,
+   "end": 529,
+   "text": "Employer policy number",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 550,
+   "end": 570,
+   "text": "Claims administrator",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 629,
+   "end": 643,
+   "text": "Date of injury",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 661,
+   "end": 679,
+   "text": "Date of evaluation",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 696,
+   "end": 710,
+   "text": "Date of report",
+   "reason": "field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1167,
+   "end": 1184,
+   "text": "gabapentin 300 mg",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1369,
+   "end": 1379,
+   "text": "42 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1394,
+   "end": 1404,
+   "text": "14 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 1429,
+   "end": 1439,
+   "text": "70 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1456,
+   "end": 1466,
+   "text": "72 degrees",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 1514,
+   "end": 1527,
+   "text": "Waddell signs",
+   "reason": "medical-eponym",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 1545,
+   "end": 1551,
+   "text": "3 of 5",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 1634,
+   "end": 1644,
+   "text": "38 percent",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000047",
+   "start": 1673,
+   "end": 1682,
+   "text": "9 percent",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000048",
+   "start": 1693,
+   "end": 1718,
+   "text": "AMA Guides, Fifth Edition",
+   "reason": "impairment-guide-reference",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1857,
+   "end": 1862,
+   "text": "L4-L5",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 1868,
+   "end": 1888,
+   "text": "lumbar radiculopathy",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000051",
+   "start": 1900,
+   "end": 1906,
+   "text": "M51.26",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000052",
+   "start": 1911,
+   "end": 1917,
+   "text": "M54.16",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000055",
+   "start": 1984,
+   "end": 2012,
+   "text": "light work, 20 lb occasional",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000056",
+   "start": 2088,
+   "end": 2113,
+   "text": "Labor Code section 4062.2",
+   "reason": "public-statute-reference",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000057",
+   "start": 2227,
+   "end": 2262,
+   "text": "Workers' Compensation Appeals Board",
+   "reason": "public-agency-name",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    308,
+    324
+   ],
+   [
+    647,
+    660
+   ],
+   [
+    683,
+    695
+   ],
+   [
+    714,
+    726
+   ],
+   [
+    844,
+    857
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    647,
+    660
+   ],
+   [
+    683,
+    695
+   ],
+   [
+    714,
+    726
+   ],
+   [
+    844,
+    857
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     72,
+     74
+    ],
+    "text": "MD",
+    "target": [
+     54,
+     70
+    ]
+   },
+   {
+    "word": [
+     2283,
+     2285
+    ],
+    "text": "MD",
+    "target": [
+     2265,
+     2281
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

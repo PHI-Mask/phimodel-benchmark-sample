@@ -1,0 +1,164 @@
+Records request: 11 documents attached
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+Invoice number: 8172640935
+Bill to	Ship to	
+Rhea Testwell	Quillfeather Supply Inc.	(514) 555-0187
+61 Juniper Crescent	500 Quillfeather Street	owen.b@example.invalid
+Halden, ON K7L 3N6	Westbury, BC V6B 2W9	Account 70000
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+[page 2]
+
+Appointment list, extract
+Patient: Ines Granger
+Appointment date: 09/06/2026
+VistA ID: G9465   Rank SrA   Specialty 3D0X2 Cyber Systems Operator
+Clinic: Cinder Crossing VA Clinic
+
+[page 3]
+
+To: Ananya Rivera, Brandvold Pace Law Office
+Fax: (618) 555-0126
+From: Mei Gupta, Shawnee Ridge Orthopedics
+Phone: (618) 555-0109
+Pages (including cover): 3
+Date: August 29, 2026
+Re: Records request for your client Owen Ortiz, File No. SYN-FXC-21934442
+Enclosed are the requested discharge pages for Owen Ortiz. The date of birth on the request you sent is 1960-01-09.
+Reach the client at the numbers below.
+Phone: (618) 555-0163
+Email: oortiz63@mailbox.example.invalid
+Protected information for the named counsel only.
+
+[page 4]
+
+EXAMINATION REPORT
+Name: Majorie Brasher   SSN: 953-24-5301   Exam date: 06/01/2026
+Form 21-4192 OMB control number 2900-0065
+Glenrock Point Claims Processing Center
+Phone: (704) 555-0112
+Fax: (704) 555-0162
+Station 407. Claim type: survivor benefits
+
+[page 5]
+
+Do Not Resuscitate Order | Ridgecrest Primary Care | 1140 Langhorne Road, Harrisonburg, VA 22801
+Patient: Lorraine Booker | MRN: SYN-ACP-9024613
+Home: 3015 Kemper Street, Harrisonburg, VA 22802 | Telephone: 571-555-0128 | Born: 1941-03-22
+Order: no chest compressions and no intubation if the patient's breathing or heartbeat stops. Oxygen and comfort medicines should continue.
+The patient has end-stage COPD with recurrent pneumonia. This order follows the patient's current care plan, and other treatment continues unless the patient or the agent says otherwise.
+Health care agent: Raymond Whitfield | Address: 530 Rivermont Avenue, Harrisonburg, VA 22803 | Telephone: (571) 555-0135
+Physician: Dr. Carlos Esparza, MD | Order date: 2026-01-30 | Time: 09:50
+Agent signature date: 01/30/2026 | DNR-VA-3 (Rev. 2022)
+
+[page 6]
+
+NURSING HANDOVER, EMERGENCY ROOM
+From: Nadia Solis, BSN, RN
+To: Priya Gutierrez, RN
+Charge: Dwight Keane, RN, reviewed the plan at the bedside.
+Patient: Thomas Oakley, 88 y/o, in ED 12. MRN SYN-SRL-6182047.
+Family: Lucia Oakley (spouse) is at the bedside and asked about the discharge plan. Their adult child, Curtis Oakley, is on the way from out of state.
+Fall at home on 10/16/2026 at 22:10. CT head ordered and read as no acute bleed. No anticoagulant is listed on the medication sheet. Keep the patient nothing by mouth until the swallow screen is done.
+Consulting service: Westbrook Geriatric Consult Group will see the patient in the morning.
+
+[page 7]
+
+Registration summary
+Patient: Tobias Wrenfield
+Health card: 6612 904 318 RM
+MRN: 0077120
+Home postal code: K7L 4V2
+Patient Access Representative: front desk, east entrance
+Sent: registration packet
+
+[page 8]
+
+From: Austin Lusardi-Nakoa <austin.ln@example.invalid>
+To: AIM FORMS POOL
+Sent: Tue 9/29/2026 12:31 PM
+Subject: FMLA paperwork and work note - Lusardi-Nakoa
+Attachments: AustinLusardiNakoa_work_note.pdf; work_note_template.pdf
+
+Hi Dr. Abernook,
+
+My employer, Quarrendon Freight Logistics, needs the FMLA certification (form WH-380-E) filled out for my back. HR gave me until 10/09/2026 to turn it in. I attached the work note you wrote me on 09/14/2026 and the template HR sent over.
+
+The dates I need covered are 09/14/2026 to 10/30/2026 for continuous leave, and then intermittent leave for physical therapy twice a week after that. My job is loading at the docks and driving a forklift, so there is no light duty for me there. My supervisor said the form should list the diagnosis from the MRI of the lumbar spine on 09/10/2026.
+
+Can you fax it straight to HR? Their fax number is on page 1 of the form. Or I can pick it up, whichever is faster. I have been out since 09/14/2026 and my pay stops after 10/09/2026 unless the paperwork is in, so anything you can do to hurry it helps.
+
+Thanks,
+Austin
+
+--- Reply above this line ---
+From: Ysabeau Tessaro, Forms Coordinator
+To: Austin Lusardi-Nakoa
+Sent: Wed 9/30/2026 9:05 AM
+Subject: RE: FMLA paperwork and work note - Lusardi-Nakoa
+
+Hi Austin,
+
+I received your FMLA form and the work note. Dr. Abernook will complete the WH-380-E by 10/07/2026, ahead of your HR deadline. There is no fee for Family and Medical Leave Act paperwork. Once it is signed I will fax it to the HR number on page 1 and post a copy to your portal under Letters.
+
+The diagnosis on the form will be lumbar disc herniation with radiculopathy, M51.16, with M62830 as secondary, based on the MRI report.
+
+To finish it, I need you to confirm two things by replying here:
+1. Your job title at Quarrendon Freight Logistics, and whether lifting over 25 pounds is an essential function.
+2. That the leave runs 09/14/2026 through 10/30/2026 continuous, then intermittent for therapy twice weekly for about eight weeks.
+
+We have your phone as 802-555-0124 in case the doctor has questions.
+Ysabeau Tessaro
+Forms Coordinator | AIM FORMS POOL
+Ashvale Internal Medicine | 802-555-0156 | Fax 802-555-0157
+
+From: Austin Lusardi-Nakoa <austin.ln@example.invalid>
+Sent: Wed 9/30/2026 6:48 PM
+Subject: RE: FMLA paperwork and work note - Lusardi-Nakoa
+
+Hi Ysabeau,
+
+1. Dock lead, second shift. Yes, lifting up to 50 pounds is in the job description.
+2. Yes, those dates are right.
+
+Thanks for doing this so fast.
+Austin
+
+Sent through Lanternway Portal for Ashvale Internal Medicine.
+
+[page 9]
+
+Dr. Lee: Good morning. Come in and sit down.
+Ingrid Solheim: Thanks. The walk in was slow with this knee.
+Dr. Lee: How has the swelling been since the last visit?
+Ingrid Solheim: A little better in the mornings, worse by supper.
+Dr. Lee: Are you still icing it?
+Ingrid Solheim: Twice a day, like you said.
+Dr. Lee: Good. The front desk wants to update your file.
+Ingrid Solheim: Sure, go ahead.
+Dr. Lee: Can I get your address, please?
+Ingrid Solheim: 61 Cedar Ridge Road, Medley Falls AB T0K 1A9
+Dr. Lee: Got it. We will mail the results there.
+
+[page 10]
+
+Discharges today, 4 West
+
+Quintavar, Marisela   MRN 4406271   DOB 05/09/1984
+Home with her sister, ondansetron script given. Diagnosis was gastroenteritis. Dr. Pellathorne signed the orders at 10:40.
+
+[page 11]
+
+Accounts awaiting a password reset
+
+| **User ID** | **Reset sent** |
+| :--- | :---: |
+| pumice | Yes |
+| bollard | No |
+| fenwick_o | Yes |

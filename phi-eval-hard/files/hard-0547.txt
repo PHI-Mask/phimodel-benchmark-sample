@@ -1,0 +1,130 @@
+Merged chart export, 12 documents
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+| | Bill to | Ship to |
+|---|---|---|
+| Name | Mara Kellison | Brindle Medical Group LLC |
+|  | 882 Larch Avenue NW | 77 Harbour Road |
+|  | Suite 9 | Port Elgin, NS B0H 1H0 |
+|  | Calder, AB T2P 0C5 | Canada |
+|  | Canada |  |
+|  | (403) 555-0119 |  |
+|  | mkellison@example.invalid |  |
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+[page 2]
+
+Harrow Ridge Summit Family Clinic   441 Willow Drive, Phoenix, AZ 85037
+Tel. (602) 555-0102   Re: Follow-up letter for Yara Gupta
+Dr. Alan Lim, Family physician   Patient phone: (480) 555-0100
+Your results were reviewed at the visit and the plan is unchanged. Please call the clinic if symptoms change.
+
+[page 3]
+
+Section 1: Enclosures
+Date of letter: 08/22/2026
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+Daytime telephone number: (325) 555-0115
+Office: Juniper Vale Records Office
+Phone: (319) 555-0158
+Signed: Gurjot Gillis, Claims Analyst
+Template revised MAR 2024
+
+[page 4]
+
+Larchmont Care Center, Orchard Unit census board
+Age	Name
+49	Nichol Hayes
+66	Vianna Snyder
+83	Cassius Vazquez
+Empty beds are left off this sheet.
+
+[page 5]
+
+DAILY MEDICATION GRID
+Patient: Oksana Kovacs | DOB: 1983-05-14 | MRN: SYN-NF-931462 | Encounter: SYN-ENC-3396750 | Health card: SYN-6058 417 302 LM | Age: 43 | Admitted: 2026-09-18
+
+Pinecliff Community Health Centre, 77 Kingsbridge Crescent, Waterloo, ON N2L 4G8
+Prescriber: Dr. Tuan Pham, MD
+Pharmacy: Northfield Dispensary Services
+Grid date: 2026-09-21
+
+| Medication | Dose | Route | Frequency | 08:00 | 12:00 | 17:00 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Metformin | 500 mg | PO | BID with meals | RG | - | RG |
+| Ramipril | 5 mg | PO | daily | RG | - | - |
+| Pantoprazole | 40 mg | PO | daily | RG | - | - |
+
+| Glucose check | Result | By |
+| --- | --- | --- |
+| 08:00 | 7.8 mmol/L | RG |
+| 12:00 | 10.4 mmol/L | RG |
+| 17:00 | 9.6 mmol/L | RG |
+
+PRN acetaminophen 500 mg PO was given at 12:10 for a headache scored 4/10. The score was 2/10 when reassessed at 12:40. Dr. Pham was told about the morning glucose.
+Before the next visit, Oksana asked for a copy of the glucose log.
+Grid completed by Renee Gill, RN.
+
+[page 6]
+
+ADDRESS SERVICE REQUESTED
+TIME SENSITIVE ENCLOSED
+Stonebridge Attorneys at Law
+209 Hawthorn Circle, Suite 201, Huntington, WV 25701-6492
+Phone: (304) 555-0121
+Email: intake@stonebridgeattorneysatlaw.example.invalid
+
+[page 7]
+
+Pinecrest Reference Laboratory - Laboratory Requisition and Results
+Patient: Jamal Washington
+MRN: SYN-EDT-518897
+DOB: Apr 18, 1967  |  Collected: Jan 22, 2026 09:33
+Received: Jan 22, 2026 10:33  |  Reported: Jan 22, 2026
+Hemoglobin: 14.1 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 9.3 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. Gabriel Simmons, MD
+
+[page 8]
+
+Transfer summary card
+Patient name:   Olga Beth
+                Kelly
+Visit date:     09/07/2026
+Date of birth:  07/15/1972
+Unit:           Rm 498-C
+Page 1 of 8
+
+[page 9]
+
+Application for assistance, page 1
+Applicant name: Brandon Sebastian
+Telephone: not provided.
+Signature required on page 4.
+Notes from Brandon Sebastian, the sibling of the client, are attached.
+
+[page 10]
+
+Agent: And an email for the receipt?
+Caller: Sure, it's s dot h a l v o at example dot invalid.
+Agent: Let me read that back: s dot h a l v o at example dot invalid.
+
+[page 11]
+
+SCHOOL DATA FORM
+Student: Darrell Emerick  ID SYN-SLH-11227445
+Families receive a copy of the completed sheet; the counselor reviews the form each term.
+
+[page 12]
+
+Registro de cribado 10: Participante: Gloria Sanchez | Fecha de nacimiento: 8 jul 2026 | Ciudad: Houston | Código postal: 77019 | Tutor: Gordon Anderson

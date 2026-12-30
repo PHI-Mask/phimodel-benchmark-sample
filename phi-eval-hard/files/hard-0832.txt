@@ -1,0 +1,116 @@
+Merged chart export, 11 documents
+
+----- Page 1 of 11 -----
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to                               Ship to
+Saltmarsh Logistics Company   Idris Fenwhistle
+8800 Wharf Drive              903 Cormorant Way
+Brackett, OH 44115            Harlow Bay, NS B3H 2M4
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+----- Page 2 of 11 -----
+
+Examiner certification, notes
+Veteran: Elim Sledge
+Last four of SSN: 7110   Diagnostic code 5206 (forearm, limitation of flexion)
+Examiner: Adrianna Hurt, NP
+Examination date: 09/15/2026
+Facility: Marrow Basin VA Medical Center
+
+----- Page 3 of 11 -----
+
+Glenhollow Oakhurst Benefits Office   732 Sumner Road, Winnipeg MB R3C 8T6
+Case unit, Tel. 1-855-555-0100   Re: Case review for Isaac Dugan
+Case contact Agency intake line 431-555-0111   The review is scheduled for the next cycle, and no action is needed until the notice arrives.
+
+----- Page 4 of 11 -----
+
+Intake coordination letter
+Brackwell Navigation Clinic asks that calls go through the front desk first.
+The applicant, Prabhdeep Jonas, can be reached at Tel. 224-555-0187 during business hours.
+
+----- Page 5 of 11 -----
+
+Waverly Park Health Campus, Ridge Wing census grid
+| Name | Bed | Room | Dose | Count |
+| --- | --- | --- | --- | --- |
+| Ishika Raymond | 120 | 118 | 116 mg | 114 |
+| Marilou Herring | 91 | 90 | 125 mg | 124 |
+| Sophia Levy | 98 | 98 | 98 mg | 98 |
+Confirm each name against the wristband before the round.
+
+----- Page 6 of 11 -----
+
+JOB 0476
+Attn: Leah Abdullah
+Tennant Pruitt Law Group
+Fax (563) 555-0122  Page 1 of 4
+Client fax: (563) 555-0158
+From Walter Alvarez, Duck Creek Family Practice
+Phone (563) 555-0105
+Re: Discharge summary, Kenji Dubois, dated 2026-10-28
+Our release form for Kenji Dubois is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page
+
+----- Page 7 of 11 -----
+
+Intake desk contacts export, 2026-09-30 16:40
+Saved view: All contacts
+Name,Role,Organization,Phone,Email,Notes
+Imran Ortega,Prospect,,972-555-0147,imran.ortega@example.invalid,"Intake call 2026-09-28. Date of loss 2026-09-12. Claim SYN-CLM-7726081 opened with Ashgrove Mutual Indemnity. Asked about contingency fees and was told the first consultation is free. No retainer sent. Not signed yet; follow up by phone one week after the last call."
+Ricardo Ochoa,Treating physician,Ironwood Orthopedic Associates,469-555-0173,,"Seen 2026-09-15."
+Luis Ruiz,At-fault driver,,469-555-0129,,"Insurer: Ashgrove Mutual Indemnity."
+Harbor Gate Lien Services,Lienholder,,214-555-0131,,"Provider lien letter received on the physician's account, balance $4,380.00, dated 2026-09-29."
+
+----- Page 8 of 11 -----
+
+DISCHARGE SUMMARY
+Patient: Imelda Crane
+Discharge disposition: Home, 905 Gorse Avenue, Lindqvist
+Primary care visit within seven days.
+
+----- Page 9 of 11 -----
+
+Your hospital stay
+
+Name: Bich Ngoc Truong
+Height 5' 2", weight 54 kg
+Albuterol 2 puffs when you wheeze
+Prednisolone syrup 10 cc with breakfast
+See Dr. Hollis Drummeld on April 15.
+
+----- Page 10 of 11 -----
+
+NURSING SHIFT NOTES
+07:40 Constance Eze 1.25 mg given, Constance resting.
+08:10 Anselm Tran 500 mg given with food.
+12:30 Constance Eze aged 69, weight 118 pounds, height 61 inches.
+14:00 Vaccine 0.5 mL IM, lot PN9981K, given to Anselm Tran.
+Discharge address for Constance Eze: 815 Lantern Hollow Road.
+Report to Nurse Oliver Danso.
+
+----- Page 11 of 11 -----
+
+Special Authorization Request - Prior Therapy
+
+Patient: Zyrelle Vexholm
+
+Previous therapy (drug name and dose)           Intolerant (describe)
+
+Diuretic (Name)                                 Refractory
+
+Antiviral (Name)                                Refractory
+
+Opioid (Name)                                   Sedative (Name)
+
+Analgesic (Name)                                Intolerant
+
+Laxative (Name)                                 Antiemetic (Name)

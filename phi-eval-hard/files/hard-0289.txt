@@ -1,0 +1,159 @@
+Scanned packet, 13 pages, text layer
+
+=== Document 1 of 13 ===
+
+HARROWGATE COMMUNITY PATHOLOGY GROUP
+88 Elmcrest Avenue, Toronto, ON M4W 2K9
+Telephone (416) 555-0181, fax (416) 555-0182
+
+Iron Studies and Red Cell Trend, Five Collections
+Patient: Adriana Vega
+Date of birth: 1964-05-22
+Health card: SYN-2863 490 127 DT
+Medical record number: SYN-MRN-2194636
+Accession: SYN-LB26-013854
+Ordering provider: Dr. Kenneth Mosley, MD
+Ordering clinic: Greystone Family Health Centre
+Trend generated: 2026-10-14 09:30
+
+Analyte           2026-02-10  2026-04-14  2026-06-16  2026-08-18  2026-10-13
+Ferritin (ug/L)   14 L        19 L        27 L        38          52
+Hemoglobin (g/L)  109 L       113 L       118 L       124         128
+MCV (fL)          74 L        76 L        79 L        83          86
+
+Reference intervals: ferritin 30-400 ug/L, hemoglobin 120-160 g/L, MCV 80-100 fL.
+
+Comments: Ferritin and hemoglobin were lowest at the first two collections and have risen since oral iron was started.
+HARROWGATE COMMUNITY PATHOLOGY GROUP
+
+=== Document 2 of 13 ===
+
+Section 2: Enclosures
+Date of letter: September 1, 2026
+Dear Veteran:
+Your claim was decided under 38 CFR 3.655 because the examination you were scheduled for was not completed.
+Email: vetclaims116@veteran-post.example.invalid
+Office: Kettlebrook Records Office
+Phone: 320-555-0161
+Fax: 336-555-0177
+Signed: Sloane Windsor, Claims Analyst
+Template revised MAR 2024
+
+=== Document 3 of 13 ===
+
+Psychiatry intake - outpatient
+Pt: Evander Pennywhistle-Okafor   DOB 1982-03-19   MRN: 6610442
+Clinician: Dr. Saoirse Valdemar-Lindqvist, Larkspur Wellness Center
+
+MSE:
+Appearance: disheveled, stated age, poor eye contact, malodorous
+Behavior: psychomotor retardation, cooperative
+Speech: soft, slow, latency to respond, decreased amount
+Mood: "I'm just tired of everything"
+Affect: constricted, congruent, dysphoric
+Thought process: linear, goal-directed
+Thought content: passive death wish, no plan or intent; no delusions
+Perception: denies AH/VH, not RIS
+Cognition: A&Ox3, attention intact (serial 7s x5), memory grossly intact
+Insight: fair
+Judgment: fair
+SI: passive, no plan/intent/means. HI: denied.
+PHQ-9 19, GAD-7 14. C-SSRS low risk.
+Dx: MDD recurrent severe F33.2. Start Lexapro 10 mg, safety plan done, f/u 2 wks.
+
+=== Document 4 of 13 ===
+
+Reply to: Personal mailbox wendell.ortiz@postbox-net.example.invalid
+Blackwater Riverbend Ledger Services Inc.
+Re: Joint account paperwork for Wendell Ortiz
+Tel. (512) 555-0122
+Please keep both mailboxes copied on every reply until the joint account is closed.
+
+=== Document 5 of 13 ===
+
+JOB 0178
+To: Omar Cheng
+Fax: (479) 555-0142
+From: Ozark Ridge Orthopedics
+Fax: (479) 555-0102
+Email: intake@ozarkridgeorthopedics.example.invalid
+Status: sent, 4 pages
+Re: Immunization record for Omar Cheng, MRN SYN-FXC-21087109
+The dose history below was current on September 2, 2026. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+=== Document 6 of 13 ===
+
+Millstream Urgent Care
+Problem list reviewed February 9, 2026 (SNOMED CT, Granite loft)
+Medical record no. 7426140
+Patient: Kelton Mullins
+1. SNOMED CT concept 49727002 Cough
+2. SNOMED CT concept 25064002 Headache
+3. SNOMED CT concept 271737000 Anemia
+Copy shared with the referring clinic on request. Filed from the Granite loft.
+Discussed with Kelton Mullins before the referral was sent from the Granite loft.
+
+=== Document 7 of 13 ===
+
+Clinic letter, internal medicine
+Clinic: Fernhollow Pediatric Associates
+London Quach was reviewed for the knee pain. The imaging request was sent to London, Ontario.
+
+=== Document 8 of 13 ===
+
+Agent: And an email for the receipt?
+Caller: Sure, it's s dot h a l v o at example dot invalid.
+Agent: Let me read that back: s dot h a l v o at example dot invalid.
+
+=== Document 9 of 13 ===
+
+EXAM REPORT FOOTER, Part 5
+PATIENT, Cell E
+The veteran asked that a copy of this cell be sent to the home address on file.
+Exam date: October 25, 2026
+Name: Zahra Rhoads
+Location: Erie, PA
+
+=== Document 10 of 13 ===
+
+Clinic schedule export
+Unit: Quillon Valley Geriatric Ward
+| MRN | Patient | DOB | Room |
+| --- | --- | --- | --- |
+| SYN-WTB-1336809 | Rahman,  | 07/15/1960 | Rm 854-C |
+|                 | Maya Sue |            |          |
+Page 7 of 12
+
+=== Document 11 of 13 ===
+
+# Clinic visit summary
+__Patient name__: Ilona Zhukov
+__MRN__: 55-012-904
+__Date of birth__: 1979-03-14
+__Phone__: (503) 555-0142
+__Email__: mailbox4417@example.invalid
+Reason for visit: right knee pain after a fall on the stairs, about three weeks ago.
+Exam: mild swelling, full range of motion, no locking.
+Next steps: ice, rest, and a return visit if the swelling gets worse.
+
+=== Document 12 of 13 ===
+
+DISCHARGE SUMMARY
+Patient: Marisol Teverbaugh   MRN 70418829
+DOB 19/07/1977
+Discharge medications:
+  Ramipril 5 mg once daily
+  Atorvastatin 40 mg at night
+  Apixaban 5 mg twice daily
+Review in 6 weeks. Seen in clinic 3 days ago.
+
+=== Document 13 of 13 ===
+
+EMPLOYEE PAY STATEMENT
+Larchmont Supply Co.
+Phone: (404) 555-0185
+Sarah Hamann | Accounts | ****0650 | Active
+Pay period: 9 of 26
+Regular earnings: $1,814.95
+Year to date gross: $16,334.55

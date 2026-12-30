@@ -1,0 +1,144 @@
+Scanned packet, 12 pages, text layer
+
+=== Document 1 of 12 ===
+
+[Facility], Maple Unit bed board
+| Patient | Bed | Age | Room |
+| [Patient] | 99 | [Age 46–64] | 90 |
+| [Patient] | 106 | [Age 75–84] | 98 |
+| [Patient] | 113 | [Age 18–45] | 106 |
+Keep this sheet with the unit census file.
+
+=== Document 2 of 12 ===
+
+[Facility]
+[Address], [City], OH [ZIP]
+Phone [Phone] | Fax [Fax]
+
+Patient: [Patient] | Date of birth: [Age 46–64] | MRN: [MRN] | Accession: [Accession]
+
+Dear [Patient],
+
+Your hemoglobin A1c and related chemistry values from the sample collected on [2026-07] at 9:40 AM are shown below, with the reference intervals our laboratory uses. The report was released on [2026-07] at 11:05 AM. Your ordering clinician is Dr. [Clinician], MD, at [Facility].
+
+| Test | Result | Unit | Reference | Flag |
+| --- | --- | --- | --- | --- |
+| Hemoglobin A1c | 6.2 | % | 4.8-5.6 | H |
+| Glucose, fasting | 118 | mg/dL | 70-99 | H |
+| Creatinine | 0.82 | mg/dL | 0.57-1.00 |  |
+| Albumin | 4.4 | g/dL | 3.5-5.0 |  |
+
+Please discuss the HbA1c result with your clinician. The laboratory can be reached at [Phone].
+
+Sincerely,
+[Facility] Client Services
+
+=== Document 3 of 12 ===
+
+Northcote Crossing Regional Office
+Date of letter: [2026-08]
+Veteran: [Patient]   SSN: [Gov ID]
+VA Form 21-0966, intent to file a claim for compensation and/or pension
+This letter explains the decision on your claim.
+
+=== Document 4 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+Cobalt Freight Company	[Patient]
+[Address]
+[City], QC [ZIP]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 5 of 12 ===
+
+Workplace vaccination record
+Name: [Patient]
+Staff ID: [ID]
+Employer: [Organization]
+Vaccine: hepatitis B, dose 2 of 3, given [2026-07].
+Given at [Facility]. Guidance from CDC.
+
+=== Document 6 of 12 ===
+
+PAY ADVICE
+Sable Point Logistics Group
+Phone: [Phone]
+Employee: [Clinician]
+SSN: [Gov ID]
+Pay period: 11 of 26
+Regular earnings: $1,721.93
+Year to date gross: $18,941.23
+
+=== Document 7 of 12 ===
+
+RADIOLOGY REPORT
+Patient: [Patient]
+DOB: [Age 18–45]
+MRN: [MRN]
+Accession: [Accession]
+Ordering clinician: Dr. [Clinician], MD
+Examination: CT abdomen and pelvis with contrast
+Exam date: [2026-09]
+Exam time: 18:05
+
+FINDINGS
+This addendum corrects a transcribed measurement in the signed report. The images were reviewed again. The appendiceal tip is air filled, without adjacent inflammatory change. No periappendiceal collection or free air is seen. The remainder of the findings and the original impression are unchanged.
+
+ADDENDUM
+Addendum date: [2026-09]
+Correction
+The maximum appendiceal diameter is 6 mm, not 16 mm. No CT evidence of acute appendicitis. This correction replaces only the stated measurement.
+
+=== Document 8 of 12 ===
+
+Nursing discharge note
+[Person] [Age 85+]-year-old female rm 412, discharged home at 14:30 with her son.
+IV removed, site clean. Teaching on furosemide done, patient verbalized understanding.
+Belongings and prescriptions given. Follow up with Dr. [Clinician] on [May].
+
+=== Document 9 of 12 ===
+
+speaker 1: what's your date of birth
+speaker 2: um [DOB]
+speaker 1: ok and a phone number where we can reach you
+speaker 2: [Phone]
+speaker 1: thanks, the nurse will call in about 40 minutes
+
+=== Document 10 of 12 ===
+
+Progress note, [2026-04]
+Patient: [Patient]
+The patient is now at home in [Place], California, with home care.
+Parkinson disease, stable on carbidopa-levodopa.
+
+=== Document 11 of 12 ===
+
+DISCHARGE PLANNING LIST
+Unit: [Facility]
+ROOM  Client  Record no.
+      name
+Rm 507-[Person],  MRN [MRN]
+          [Patient]
+Page 3 of 5
+
+=== Document 12 of 12 ===
+
+Dr. [Clinician]: Good morning. Come in and sit down.
+[Person]: Thanks. The walk in was slow with this knee.
+Dr. [Clinician]: How has the swelling been since the last visit?
+[Person]: A little better in the mornings, worse by supper.
+Dr. [Clinician]: Are you still icing it?
+[Person]: Twice a day, like you said.
+Dr. [Clinician]: Good. The front desk wants to update your file.
+[Person]: Sure, go ahead.
+Dr. [Clinician]: Can I get your address, please?
+[Person]: [Address], [City] AB [ZIP]
+Dr. [Clinician]: Got it. We will mail the results there.

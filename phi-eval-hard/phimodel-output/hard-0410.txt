@@ -1,0 +1,136 @@
+FAX PACKET - 13 PAGES
+
+=== Document 1 of 13 ===
+
+Exam request, summary
+Veteran: [Patient]   SSN: [Gov ID]
+Examination requested: scars
+VA Form 21-4142, authorization to disclose information
+Request date: [2026-09]
+Requested by: Hollis Bluff Regional Office
+
+=== Document 2 of 13 ===
+
+NOTICE OF SCHEDULE CHANGE
+Veteran: [Patient]
+Our ref: [ID] SSN: [SSN]
+Benefits line: [Phone]
+[Facility]
+Phone: [Phone]
+Fax: [Fax]
+Station 737. Review type: pension
+
+=== Document 3 of 13 ===
+
+DISCHARGE LOG
+[Facility]
+Visit type: Follow-up
+Joint visit
+Partner A	[Person]
+Partner B	[Person]
+Specimen received in good condition and logged.
+
+=== Document 4 of 13 ===
+
+[Patient]
+====================
+Race:           White
+Ethnicity:      Non-Hispanic
+Gender:         M
+Birth Date:     [Age 46–64]
+Marital Status: M
+Address:        [Address], [City], VT [ZIP]
+Employer:       [Organization]
+--------------------------------------------------------------------------------
+ALLERGIES: N/A
+--------------------------------------------------------------------------------
+CONDITIONS:
+  [2022-02] -            : Essential hypertension (disorder)
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  [2022-02] : Body Height                                                                          168.3 cm
+  [2022-02] : Body Weight                                                                          74.1 kg
+  [2022-02] : US Preventive Services Task Force [USPSTF] recommendation                            Grade B
+  [2022-02] : Systolic Blood Pressure                                                              128 mm[Hg]
+--------------------------------------------------------------------------------
+
+=== Document 5 of 13 ===
+
+Redfield Lakeside Marine Supply Ltd.
+[Address], [City], AZ [ZIP]
+Tel. [Phone]
+Re: Account for [Patient]
+Reply to Personal mailbox [Email]
+Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+=== Document 6 of 13 ===
+
+RESULT OK
+Recipient | [Patient] | Fax | [Fax]
+Sender | [Facility] | Phone | [Phone]
+Sent | [2026] 9:35 AM
+Re: Records for [Patient], Claim No. [ID]
+Please forward the deposition summary once it is ready. [Patient] has asked that copies go only to counsel.
+This communication may be privileged. Read it only if you are the intended recipient.
+
+=== Document 7 of 13 ===
+
+Custodian declaration cover letter
+Ashgrove Litigation Group can answer general questions about this matter.
+Questions about the records subpoena go to [Person], plaintiff (Tél. [Phone]), who can confirm the next step in writing.
+
+=== Document 8 of 13 ===
+
+Dr. [Clinician]: Good morning. Come in and sit down.
+[Person]: Thanks. The walk in was slow with this knee.
+Dr. [Clinician]: How has the swelling been since the last visit?
+[Person]: A little better in the mornings, worse by supper.
+Dr. [Clinician]: Are you still icing it?
+[Person]: Twice a day, like you said.
+Dr. [Clinician]: Good. The front desk wants to update your file.
+[Person]: Sure, go ahead.
+Dr. [Clinician]: Can I get your address, please?
+[Person]: [Address], [City] AB [ZIP]
+Dr. [Clinician]: Got it. We will mail the results there.
+
+=== Document 9 of 13 ===
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+| DOB | [Age 0–17] |
+| Collected | [2026-06] 10:44 |
+Received: [2026-06] 11:44  |  Reported: [2026-06]
+Hemoglobin: 14.8 g/dL  (reference 11.5-15.5 g/dL)
+WBC: 10.4 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+=== Document 10 of 13 ===
+
+Registro de consulta
+[Facility]
+Paciente: [Patient]
+Historia clínica: [MRN] - [1950-06]
+SpO2 98%
+ECG
+
+=== Document 11 of 13 ===
+
+Caseworker notes
+[Patient] signed the consent on page two.
+Next contact planned for [Patient] by letter.
+Contact on file: [Patient], the client's spouse.
+
+=== Document 12 of 13 ===
+
+Bloc démographique du CRF
+Code postal : [G5L]
+Site : [Facility]
+Adresse du site : [Address]
+
+=== Document 13 of 13 ===
+
+DISCHARGE SUMMARY
+Patient: [Patient]
+Discharge disposition: Home, [Address]
+Primary care visit within seven days.

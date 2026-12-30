@@ -1,0 +1,17 @@
+Juniper Ridge Hospital, Denver
+Roster for 6 South, pulled 09/02/2026 at 06:20. Unit phone (303) 555-0191.
+
+| Bed | Name (export) | MRN | DOB | Age | Admitted | Attending | Problem | Code | Severity |
+|---|---|---|---|---|---|---|---|---|---|
+| 6S-601 | HANSE, KHAL | SYN-MRN-645623 | 02/05/1973 | 53 | 08/31/2026 | Dr. Hana Suzuki | Hyponatremia, improving | Full code | Stable |
+| 6S-603 | VILLA, OLIV | SYN-MRN-981186 | 11/01/1947 | 78 | 08/27/2026 | Dr. Mei Greene | Aspiration pneumonia | DNR | Watcher |
+| 6S-605 | JU, NIKO | SYN-MRN-821333 | 01/10/1996 | 30 | 09/01/2026 | Dr. Hana Suzuki | Chest pain, observation | Full code | Stable |
+| 6S-607 | KELL, LAKS | SYN-MRN-890616 | 02/02/1992 | 34 | 08/29/2026 | Dr. Mei Greene | Cellulitis, left arm | Full code | Stable |
+| 6S-609 | ELL, HENR | SYN-MRN-666327 | 01/21/1993 | 33 | 08/24/2026 | Dr. Hana Suzuki | Urinary tract infection | Limited code: no intubation | Watcher |
+| 6S-611 | JACKS, KEN | SYN-MRN-732919 | 10/26/1964 | 61 | 08/30/2026 | Dr. Mei Greene | Diabetic ketoacidosis, resolved | Full code | Stable |
+| 6S-613 | CHE, YUS | SYN-MRN-679349 | 10/24/1964 | 61 | 08/28/2026 | Dr. Hana Suzuki | Atrial flutter, on diltiazem | Full code | Stable |
+| 6S-615 | LARS, MURR | SYN-MRN-569288 | 03/12/1946 | 80 | 08/31/2026 | Dr. Mei Greene | Gastroenteritis, dehydrated | Full code | Stable |
+| 6S-617 | CHEN, NADI | SYN-MRN-424619 | 04/14/1954 | 72 | 08/26/2026 | Dr. Hana Suzuki | Heart failure exacerbation | Full code | Watcher |
+| 6S-619 | COLE, AMI | SYN-MRN-889670 | 07/28/1986 | 40 | 09/01/2026 | Dr. Mei Greene | Ureteral calculus, passed | Full code | Stable |
+| 6S-621 | SIMM, THU | SYN-MRN-807573 | 09/16/1949 | 76 | 08/23/2026 | Dr. Hana Suzuki | Cholangitis, resolving | Full code | Stable |
+| 6S-623 | ZH, YOUS | SYN-MRN-246216 | 04/15/1945 | 81 | 08/29/2026 | Dr. Mei Greene | Transient ischemic attack, workup | Full code | Stable |

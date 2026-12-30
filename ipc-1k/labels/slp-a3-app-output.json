@@ -1,0 +1,903 @@
+{
+ "entry": "slp-a3-app-output",
+ "pack": "med-slp-speech-language-v1",
+ "file": "files/slp-a3-app-output.txt",
+ "sha256": "b8cf55d3a824bb24a0080b82e09cfa9366176927b1ad287aeb454879ce1cc1f1",
+ "chars": 3441,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 46,
+   "end": 74,
+   "text": "Harbor Point Speech Services",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     46,
+     52
+    ],
+    [
+     53,
+     58
+    ],
+    [
+     59,
+     65
+    ],
+    [
+     66,
+     74
+    ]
+   ],
+   "distinctive": [
+    [
+     46,
+     52
+    ],
+    [
+     53,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 92,
+   "end": 106,
+   "text": "(518) 555-0161",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     93,
+     96
+    ],
+    [
+     98,
+     101
+    ],
+    [
+     102,
+     106
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 108,
+   "end": 155,
+   "text": "telepractice@harborpoint-speech.mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     108,
+     120
+    ],
+    [
+     121,
+     132
+    ],
+    [
+     133,
+     139
+    ],
+    [
+     140,
+     143
+    ],
+    [
+     144,
+     151
+    ],
+    [
+     152,
+     155
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 176,
+   "end": 186,
+   "text": "11/07/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 205,
+   "end": 215,
+   "text": "09/02/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 219,
+   "end": 229,
+   "text": "11/07/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 424,
+   "end": 434,
+   "text": "09/03/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000008",
+   "start": 545,
+   "end": 555,
+   "text": "09/04/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000009",
+   "start": 641,
+   "end": 651,
+   "text": "09/05/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 748,
+   "end": 758,
+   "text": "09/05/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 828,
+   "end": 838,
+   "text": "09/06/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 927,
+   "end": 937,
+   "text": "09/08/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 1267,
+   "end": 1277,
+   "text": "09/09/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 1280,
+   "end": 1290,
+   "text": "10:00 a.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 1361,
+   "end": 1371,
+   "text": "09/11/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000017",
+   "start": 1374,
+   "end": 1384,
+   "text": "10:00 a.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000018",
+   "start": 1526,
+   "end": 1536,
+   "text": "09/16/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 1539,
+   "end": 1548,
+   "text": "2:15 p.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 1753,
+   "end": 1763,
+   "text": "11/07/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000023",
+   "start": 1780,
+   "end": 1808,
+   "text": "Harbor Point Speech Services",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1780,
+     1786
+    ],
+    [
+     1787,
+     1792
+    ],
+    [
+     1793,
+     1799
+    ],
+    [
+     1800,
+     1808
+    ]
+   ],
+   "distinctive": [
+    [
+     1780,
+     1786
+    ],
+    [
+     1787,
+     1792
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 2219,
+   "end": 2229,
+   "text": "11/18/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 2233,
+   "end": 2242,
+   "text": "1:30 p.m.",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000036",
+   "start": 2473,
+   "end": 2483,
+   "text": "03/02/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000039",
+   "start": 2753,
+   "end": 2763,
+   "text": "09/09/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000040",
+   "start": 2787,
+   "end": 2797,
+   "text": "11/04/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000044",
+   "start": 3306,
+   "end": 3343,
+   "text": "Capital Region Family Support Council",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     3306,
+     3313
+    ],
+    [
+     3314,
+     3320
+    ],
+    [
+     3321,
+     3327
+    ],
+    [
+     3328,
+     3335
+    ],
+    [
+     3336,
+     3343
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 3347,
+   "end": 3361,
+   "text": "(518) 555-0172",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     3348,
+     3351
+    ],
+    [
+     3353,
+     3356
+    ],
+    [
+     3357,
+     3361
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 3429,
+   "end": 3439,
+   "text": "11/07/2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000011",
+   "start": 761,
+   "end": 772,
+   "text": "not started",
+   "reason": "negation-phrase",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 1640,
+   "end": 1655,
+   "text": "max verbal cues",
+   "reason": "cue-level",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 1688,
+   "end": 1699,
+   "text": "independent",
+   "reason": "cue-level",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 1880,
+   "end": 1894,
+   "text": "Goal 2, Obj 1b",
+   "reason": "goal-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 1934,
+   "end": 1941,
+   "text": "Correct",
+   "reason": "app-scoring-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 1944,
+   "end": 1950,
+   "text": "Almost",
+   "reason": "app-scoring-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 1953,
+   "end": 1959,
+   "text": "Missed",
+   "reason": "app-scoring-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 1997,
+   "end": 2007,
+   "text": "4/5 trials",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 2022,
+   "end": 2026,
+   "text": "Will",
+   "reason": "goal-stem",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 2145,
+   "end": 2150,
+   "text": "92507",
+   "reason": "cpt-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000033",
+   "start": 2334,
+   "end": 2341,
+   "text": "2025-26",
+   "reason": "school-year",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 2359,
+   "end": 2388,
+   "text": "Speech or Language Impairment",
+   "reason": "disability-category",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 2417,
+   "end": 2453,
+   "text": "extra processing time for directions",
+   "reason": "accommodation-text",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 2606,
+   "end": 2636,
+   "text": "2 x 30 min individual per week",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 2721,
+   "end": 2739,
+   "text": "30 min per session",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 2818,
+   "end": 2863,
+   "text": "360 minutes delivered of 480 minutes required",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 2874,
+   "end": 2891,
+   "text": "12 of 16 sessions",
+   "reason": "trial-ratio",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 2917,
+   "end": 2928,
+   "text": "120 minutes",
+   "reason": "service-minutes",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    176,
+    186
+   ],
+   [
+    205,
+    215
+   ],
+   [
+    219,
+    229
+   ],
+   [
+    424,
+    434
+   ],
+   [
+    545,
+    555
+   ],
+   [
+    641,
+    651
+   ],
+   [
+    748,
+    758
+   ],
+   [
+    828,
+    838
+   ],
+   [
+    927,
+    937
+   ],
+   [
+    1267,
+    1277
+   ],
+   [
+    1280,
+    1290
+   ],
+   [
+    1361,
+    1371
+   ],
+   [
+    1374,
+    1384
+   ],
+   [
+    1526,
+    1536
+   ],
+   [
+    1539,
+    1548
+   ],
+   [
+    1753,
+    1763
+   ],
+   [
+    2219,
+    2229
+   ],
+   [
+    2233,
+    2242
+   ],
+   [
+    2473,
+    2483
+   ],
+   [
+    2753,
+    2763
+   ],
+   [
+    2787,
+    2797
+   ],
+   [
+    3429,
+    3439
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    176,
+    186
+   ],
+   [
+    205,
+    215
+   ],
+   [
+    219,
+    229
+   ],
+   [
+    424,
+    434
+   ],
+   [
+    545,
+    555
+   ],
+   [
+    641,
+    651
+   ],
+   [
+    748,
+    758
+   ],
+   [
+    828,
+    838
+   ],
+   [
+    927,
+    937
+   ],
+   [
+    1267,
+    1277
+   ],
+   [
+    1361,
+    1371
+   ],
+   [
+    1526,
+    1536
+   ],
+   [
+    1753,
+    1763
+   ],
+   [
+    2219,
+    2229
+   ],
+   [
+    2473,
+    2483
+   ],
+   [
+    2753,
+    2763
+   ],
+   [
+    2787,
+    2797
+   ],
+   [
+    3429,
+    3439
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": [
+   {
+    "word": [
+     2230,
+     2232
+    ],
+    "text": "at",
+    "left": 2229,
+    "right": 2233,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

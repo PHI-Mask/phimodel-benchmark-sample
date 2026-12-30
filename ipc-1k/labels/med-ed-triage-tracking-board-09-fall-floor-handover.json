@@ -1,0 +1,390 @@
+{
+ "entry": "med-ed-triage-tracking-board-09-fall-floor-handover",
+ "pack": "med-ed-triage-tracking-board-v1",
+ "file": "files/med-ed-triage-tracking-board-09-fall-floor-handover.txt",
+ "sha256": "fb0ee765c77dca15a4eda6c9c81a424bced49a98e8b06407c4bcc3db879a44b0",
+ "chars": 735,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 28,
+   "text": "Thornmere Paramedic Services",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     19
+    ],
+    [
+     20,
+     28
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 276,
+   "end": 286,
+   "text": "2026-10-12",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 299,
+   "end": 304,
+   "text": "22:08",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 328,
+   "end": 333,
+   "text": "22:31",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 346,
+   "end": 351,
+   "text": "22:47",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000008",
+   "start": 362,
+   "end": 367,
+   "text": "22:55",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 399,
+   "end": 409,
+   "text": "Yusuf Amin",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     399,
+     404
+    ],
+    [
+     405,
+     409
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 424,
+   "end": 439,
+   "text": "Solomon Ibrahim",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     424,
+     431
+    ],
+    [
+     432,
+     439
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 462,
+   "end": 471,
+   "text": "Lena Tran",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     462,
+     466
+    ],
+    [
+     467,
+     471
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 487,
+   "end": 497,
+   "text": "1942-03-18",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     487,
+     491
+    ],
+    [
+     492,
+     494
+    ],
+    [
+     495,
+     497
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 519,
+   "end": 535,
+   "text": "SYN-7726 310 948",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     519,
+     522
+    ],
+    [
+     523,
+     527
+    ],
+    [
+     528,
+     531
+    ],
+    [
+     532,
+     535
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 549,
+   "end": 560,
+   "text": "Sadie Nowak",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     549,
+     554
+    ],
+    [
+     555,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 572,
+   "end": 586,
+   "text": "(416) 555-0118",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     573,
+     576
+    ],
+    [
+     578,
+     581
+    ],
+    [
+     582,
+     586
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 213,
+   "end": 226,
+   "text": "Left hip pain",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 228,
+   "end": 232,
+   "text": "5/10",
+   "reason": "clinical-score",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 379,
+   "end": 388,
+   "text": "Unit 4417",
+   "reason": "ems-unit-code",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 503,
+   "end": 505,
+   "text": "84",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000018",
+   "start": 638,
+   "end": 696,
+   "text": "BP 146/84 mmHg, HR 88 irregular, RR 22, temperature 36.1 C",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    276,
+    286
+   ],
+   [
+    299,
+    304
+   ],
+   [
+    328,
+    333
+   ],
+   [
+    346,
+    351
+   ],
+   [
+    362,
+    367
+   ],
+   [
+    487,
+    497
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    276,
+    286
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

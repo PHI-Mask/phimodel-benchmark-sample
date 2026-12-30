@@ -1,0 +1,1441 @@
+{
+ "entry": "legal-medical-chronology-07-demand-premises",
+ "pack": "legal-medical-chronology-v1",
+ "file": "files/legal-medical-chronology-07-demand-premises.txt",
+ "sha256": "fe79965ba85700154659c0bffd716405b711b0bf843be8d82efe6b6b2fb9b571",
+ "chars": 2217,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 21,
+   "text": "Basalt & Fernhill LLP",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     0,
+     6
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     18,
+     21
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 22,
+   "end": 74,
+   "text": "1720 SW Alder Terrace, Suite 900, Portland, OR 97205",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     22,
+     26
+    ],
+    [
+     27,
+     29
+    ],
+    [
+     30,
+     35
+    ],
+    [
+     36,
+     43
+    ],
+    [
+     45,
+     50
+    ],
+    [
+     51,
+     54
+    ],
+    [
+     56,
+     64
+    ],
+    [
+     69,
+     74
+    ]
+   ],
+   "regionParts": [
+    [
+     66,
+     68
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 75,
+   "end": 87,
+   "text": "503-555-0124",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     75,
+     78
+    ],
+    [
+     79,
+     82
+    ],
+    [
+     83,
+     87
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 89,
+   "end": 105,
+   "text": "November 4, 2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 107,
+   "end": 120,
+   "text": "Kendra Voight",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     107,
+     113
+    ],
+    [
+     114,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 140,
+   "end": 169,
+   "text": "Westerly Homeowners Assurance",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     140,
+     148
+    ],
+    [
+     149,
+     159
+    ],
+    [
+     160,
+     169
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 175,
+   "end": 182,
+   "text": "Dunmore",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     175,
+     182
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 186,
+   "end": 191,
+   "text": "Ashby",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     186,
+     191
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 193,
+   "end": 222,
+   "text": "Tillicum County Circuit Court",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     193,
+     201
+    ],
+    [
+     202,
+     208
+    ],
+    [
+     209,
+     216
+    ],
+    [
+     217,
+     222
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 232,
+   "end": 241,
+   "text": "25CV18342",
+   "cls": "us-court-docket",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     232,
+     241
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 253,
+   "end": 269,
+   "text": "Philippa Dunmore",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     253,
+     261
+    ],
+    [
+     262,
+     269
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 280,
+   "end": 295,
+   "text": "Cornelius Ashby",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     280,
+     289
+    ],
+    [
+     290,
+     295
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 303,
+   "end": 319,
+   "text": "WHA-PL-0925-6612",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     303,
+     306
+    ],
+    [
+     307,
+     309
+    ],
+    [
+     310,
+     314
+    ],
+    [
+     315,
+     319
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 325,
+   "end": 335,
+   "text": "11/02/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 344,
+   "end": 356,
+   "text": "HO3-552810-7",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     344,
+     347
+    ],
+    [
+     348,
+     354
+    ],
+    [
+     355,
+     356
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 367,
+   "end": 373,
+   "text": "Voight",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     367,
+     373
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 425,
+   "end": 432,
+   "text": "Dunmore",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     425,
+     432
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 491,
+   "end": 498,
+   "text": "Dunmore",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     491,
+     498
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 524,
+   "end": 562,
+   "text": "2214 NE Wren Hollow Ct, Bend, OR 97701",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     524,
+     528
+    ],
+    [
+     529,
+     531
+    ],
+    [
+     532,
+     536
+    ],
+    [
+     537,
+     543
+    ],
+    [
+     544,
+     546
+    ],
+    [
+     548,
+     552
+    ],
+    [
+     557,
+     562
+    ]
+   ],
+   "regionParts": [
+    [
+     554,
+     556
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 672,
+   "end": 677,
+   "text": "Ashby",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     672,
+     677
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 891,
+   "end": 930,
+   "text": "trimalleolar fracture of the left ankle",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     891,
+     903
+    ],
+    [
+     904,
+     912
+    ],
+    [
+     913,
+     915
+    ],
+    [
+     916,
+     919
+    ],
+    [
+     920,
+     924
+    ],
+    [
+     925,
+     930
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1003,
+   "end": 1013,
+   "text": "11/04/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 1021,
+   "end": 1037,
+   "text": "Halvard Lindgren",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1021,
+     1028
+    ],
+    [
+     1029,
+     1037
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1063,
+   "end": 1073,
+   "text": "06/10/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000035",
+   "start": 1203,
+   "end": 1211,
+   "text": "Lindgren",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1203,
+     1211
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1226,
+   "end": 1268,
+   "text": "post-traumatic arthritis of the left ankle",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1226,
+     1230
+    ],
+    [
+     1231,
+     1240
+    ],
+    [
+     1241,
+     1250
+    ],
+    [
+     1251,
+     1253
+    ],
+    [
+     1254,
+     1257
+    ],
+    [
+     1258,
+     1262
+    ],
+    [
+     1263,
+     1268
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1309,
+   "end": 1319,
+   "text": "$68,912.33",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1310,
+     1312
+    ],
+    [
+     1313,
+     1316
+    ],
+    [
+     1317,
+     1319
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1330,
+   "end": 1340,
+   "text": "$41,207.18",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1331,
+     1333
+    ],
+    [
+     1334,
+     1337
+    ],
+    [
+     1338,
+     1340
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1388,
+   "end": 1403,
+   "text": "Odalys Ferreira",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1388,
+     1394
+    ],
+    [
+     1395,
+     1403
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1474,
+   "end": 1481,
+   "text": "Dunmore",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1474,
+     1481
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1485,
+   "end": 1495,
+   "text": "09/16/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000043",
+   "start": 1517,
+   "end": 1525,
+   "text": "Lindgren",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1517,
+     1525
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1552,
+   "end": 1569,
+   "text": "ankle arthrodesis",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1552,
+     1557
+    ],
+    [
+     1558,
+     1569
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1608,
+   "end": 1618,
+   "text": "$52,400.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1609,
+     1611
+    ],
+    [
+     1612,
+     1615
+    ],
+    [
+     1616,
+     1618
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1663,
+   "end": 1682,
+   "text": "ankle-foot orthosis",
+   "cls": "medical-device",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1663,
+     1668
+    ],
+    [
+     1669,
+     1673
+    ],
+    [
+     1674,
+     1682
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1713,
+   "end": 1722,
+   "text": "$1,850.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1714,
+     1715
+    ],
+    [
+     1716,
+     1719
+    ],
+    [
+     1720,
+     1722
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 1772,
+   "end": 1781,
+   "text": "meloxicam",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1772,
+     1781
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1819,
+   "end": 1827,
+   "text": "Ferreira",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1819,
+     1827
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1858,
+   "end": 1869,
+   "text": "$187,640.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1859,
+     1862
+    ],
+    [
+     1863,
+     1866
+    ],
+    [
+     1867,
+     1869
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1875,
+   "end": 1882,
+   "text": "Dunmore",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1875,
+     1882
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 2024,
+   "end": 2035,
+   "text": "$475,000.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2025,
+     2028
+    ],
+    [
+     2029,
+     2032
+    ],
+    [
+     2033,
+     2035
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2132,
+   "end": 2155,
+   "text": "Wendeline Okafor-Breach",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2132,
+     2141
+    ],
+    [
+     2142,
+     2148
+    ],
+    [
+     2149,
+     2155
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 2156,
+   "end": 2177,
+   "text": "Basalt & Fernhill LLP",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2156,
+     2162
+    ],
+    [
+     2165,
+     2173
+    ],
+    [
+     2174,
+     2177
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2183,
+   "end": 2197,
+   "text": "Lucan Treharne",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2183,
+     2188
+    ],
+    [
+     2189,
+     2197
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 2199,
+   "end": 2216,
+   "text": "Pryce Malvern LLP",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2199,
+     2204
+    ],
+    [
+     2205,
+     2212
+    ],
+    [
+     2213,
+     2216
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000010",
+   "start": 223,
+   "end": 231,
+   "text": "Case No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 243,
+   "end": 251,
+   "text": "Claimant",
+   "reason": "legal-role-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 271,
+   "end": 278,
+   "text": "Insured",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 297,
+   "end": 302,
+   "text": "Claim",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 321,
+   "end": 324,
+   "text": "D/L",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 337,
+   "end": 343,
+   "text": "Policy",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 802,
+   "end": 811,
+   "text": "Defendant",
+   "reason": "legal-role-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 932,
+   "end": 940,
+   "text": "S82.852A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000030",
+   "start": 993,
+   "end": 998,
+   "text": "27822",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000034",
+   "start": 1075,
+   "end": 1080,
+   "text": "20680",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000037",
+   "start": 1270,
+   "end": 1277,
+   "text": "M12.572",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000045",
+   "start": 1571,
+   "end": 1576,
+   "text": "27870",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    89,
+    105
+   ],
+   [
+    325,
+    335
+   ],
+   [
+    1003,
+    1013
+   ],
+   [
+    1063,
+    1073
+   ],
+   [
+    1485,
+    1495
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    89,
+    105
+   ],
+   [
+    325,
+    335
+   ],
+   [
+    1003,
+    1013
+   ],
+   [
+    1063,
+    1073
+   ],
+   [
+    1485,
+    1495
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     363,
+     365
+    ],
+    "text": "Ms",
+    "target": [
+     367,
+     373
+    ]
+   },
+   {
+    "word": [
+     421,
+     423
+    ],
+    "text": "Ms",
+    "target": [
+     425,
+     432
+    ]
+   },
+   {
+    "word": [
+     487,
+     489
+    ],
+    "text": "Ms",
+    "target": [
+     491,
+     498
+    ]
+   },
+   {
+    "word": [
+     668,
+     670
+    ],
+    "text": "Mr",
+    "target": [
+     672,
+     677
+    ]
+   },
+   {
+    "word": [
+     1017,
+     1019
+    ],
+    "text": "Dr",
+    "target": [
+     1021,
+     1037
+    ]
+   },
+   {
+    "word": [
+     1199,
+     1201
+    ],
+    "text": "Dr",
+    "target": [
+     1203,
+     1211
+    ]
+   },
+   {
+    "word": [
+     1384,
+     1386
+    ],
+    "text": "Dr",
+    "target": [
+     1388,
+     1403
+    ]
+   },
+   {
+    "word": [
+     1470,
+     1472
+    ],
+    "text": "Ms",
+    "target": [
+     1474,
+     1481
+    ]
+   },
+   {
+    "word": [
+     1513,
+     1515
+    ],
+    "text": "Dr",
+    "target": [
+     1517,
+     1525
+    ]
+   },
+   {
+    "word": [
+     1815,
+     1817
+    ],
+    "text": "Dr",
+    "target": [
+     1819,
+     1827
+    ]
+   },
+   {
+    "word": [
+     1871,
+     1873
+    ],
+    "text": "Ms",
+    "target": [
+     1875,
+     1882
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

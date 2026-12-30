@@ -1,0 +1,151 @@
+FAX PACKET - 13 PAGES
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Ship to | Bill to |
+|---|---|
+| [Patient] | Cobalt Freight Company |
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Statement of account
+[Facility]
+[Address], [City], WV [ZIP]
+Statement date: [2026-06]
+Account number: [ID]
+[Patient]
+[Address]
+[Address]
+Amount due: $3,841.63
+Page 1 of 5
+
+[page 3]
+
+VITAL SIGNS AND ASSESSMENT GRID
+Facility: [Facility]
+Address: [Address], [City], OH [ZIP]
+Patient: [Patient]
+DOB: [DOB]
+MRN: [MRN]
+Encounter: [Health ID]
+Admitted: [2026-09]
+Age: [Age 75–84]
+Allergies: No known drug allergies
+
+Flowsheet date: [2026-09]
+
+Time   BP           Pulse   Resp    Temp    SpO2  Pain  Morse  By
+07:00  128/76 mmHg  78 bpm  16/min  98.6 F  97%   2/10  45     [Nurse]
+11:00  122/74 mmHg  82 bpm  18/min  99.1 F  96%   3/10  -      [Nurse]
+15:00  118/70 mmHg  76 bpm  16/min  98.8 F  97%   2/10  -      [Nurse]
+19:00  131/80 mmHg  88 bpm  20/min  99.4 F  95%   4/10  -      [Nurse]
+23:00  126/72 mmHg  74 bpm  16/min  98.4 F  98%   1/10  -      [Nurse]
+03:00  120/68 mmHg  70 bpm  14/min  98.2 F  98%   0/10  -      [Nurse]
+
+[Patient] reported no dizziness on standing at 07:00 and walked the hallway twice with a walker and a standby assist. Pain stayed at 4/10 or lower, and the scheduled acetaminophen 650 mg was enough, so no PRN dose was needed.
+Documented by [Nurse], RN. Night charge nurse [Nurse], RN.
+
+[page 4]
+
+Harrow Ridge Lakeside Storage Services Inc.
+Tel. [Phone]
+Office address: [Address], [City] AB [ZIP]
+Re: Lease renewal for the storage unit on the south lot
+Please return the signed renewal form by mail. Our front counter will confirm the unit number with [Person] before the lock change.
+Page 1 of 1 | Harrow Ridge Lakeside Storage Services Inc.
+
+[page 5]
+
+EXAM RECORD
+[Facility]
+Visit type: Follow-up
+Identify: [Patient], DOB [Age 18–45]
+Follow up as scheduled with the primary office.
+
+[page 6]
+
+MEMBER STATEMENT
+[Facility]
+PARTY DETAILS
+Name: [Patient]
+
+CLAIM DETAILS
+Other insured: [Person]
+The records office will confirm the next step by phone this week.
+
+[page 7]
+
+Dr. [Clinician]: Good morning. Come in and sit down.
+[Person]: Thanks. The walk in was slow with this knee.
+Dr. [Clinician]: How has the swelling been since the last visit?
+[Person]: A little better in the mornings, worse by supper.
+Dr. [Clinician]: Are you still icing it?
+[Person]: Twice a day, like you said.
+Dr. [Clinician]: Good. The front desk wants to update your file.
+[Person]: Sure, go ahead.
+Dr. [Clinician]: Pharmacy address?
+[Person]: [Address]
+Dr. [Clinician]: Thanks. I will send the prescription to that store.
+
+[page 8]
+
+DAY CENTRE HANDOVER
+
+Two members with cataracts aged [Age 85+] and [Age 85+] joined the lunch table.
+The gentleman who repairs clocks is aged about, say, [Age 85+] and manages the stairs slowly.
+One newcomer, a patient aged [Age 46–64], brought the signed forms back.
+Couple in room by the garden, aged [Age 85+]/[Age 85+], both declined the outing.
+Accounts receivable aged 90 and over were sent to the office.
+
+[page 9]
+
+[Facility], Member roster
+Member ID   Client name   Date of birth
+[Member ID]   [Patient] ([Patient]) (coverage pending)   [Age 46–64]
+Service: Sick consult
+
+[page 10]
+
+Intake form, section B
+Field 1. Participant: [Person]
+Field 2. Age band: [AGE]
+Field 3. Age at diagnosis: 62 years
+Field 4. Guardian: [Person]
+
+[page 11]
+
+Patient: [Patient]
+Phone: [Phone]
+Cell: [Phone]
+Plan: amlodipine 5 mg daily; BP 142/88; eGFR 61.
+
+[page 12]
+
+Endoscopy clinical note
+Patient name: [Patient]
+The patient asked to have a relative present while signing.
+
+Consent for endoscopy
+The patient confirmed the discussion and signed the form.
+Witness signature: [Nurse], RPN, patient’s sister
+Pre-procedure check: Fasting status confirmed.
+
+[page 13]
+
+SOAP NOTE
+Patient: [Patient]   DOB: [Age 75–84]
+S: [Patient] reports worsening symptoms x2 wks. Son [Relative] translates. Frank blood per rectum denied.
+O: BP 130/80, HR 70. Positive Murphy's sign. Negative Babinski sign.
+A: Known Crohn disease, Wells score of 1.
+P: F/U 2 wks. Seen with Dr. [Clinician].

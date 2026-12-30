@@ -1,0 +1,413 @@
+{
+ "entry": "ent-hr-leave-disability-benefit-forms-08-insurer-claim-acknowledgment-letter",
+ "pack": "ent-hr-leave-disability-benefit-forms-v1",
+ "file": "files/ent-hr-leave-disability-benefit-forms-08-insurer-claim-acknowledgment-letter.txt",
+ "sha256": "1b78d90152f6040d7ab478a19cf34333f9367e80faf29439c569d71e78f2272b",
+ "chars": 782,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 29,
+   "text": "Granite Harbor Life Assurance",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     0,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     19
+    ],
+    [
+     20,
+     29
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 58,
+   "end": 68,
+   "text": "04/02/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 80,
+   "end": 95,
+   "text": "SYN-DSB-9024471",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     80,
+     83
+    ],
+    [
+     84,
+     87
+    ],
+    [
+     88,
+     95
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 101,
+   "end": 117,
+   "text": "Samuel Kowalczyk",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     101,
+     107
+    ],
+    [
+     108,
+     117
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 197,
+   "end": 207,
+   "text": "03/23/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 261,
+   "end": 270,
+   "text": "$1,800.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     262,
+     263
+    ],
+    [
+     264,
+     267
+    ],
+    [
+     268,
+     270
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 452,
+   "end": 464,
+   "text": "Vernon Lowry",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     452,
+     458
+    ],
+    [
+     459,
+     464
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 513,
+   "end": 542,
+   "text": "Granite Harbor Life Assurance",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     513,
+     520
+    ],
+    [
+     521,
+     527
+    ],
+    [
+     528,
+     532
+    ],
+    [
+     533,
+     542
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 568,
+   "end": 582,
+   "text": "(989) 555-0159",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     569,
+     572
+    ],
+    [
+     574,
+     577
+    ],
+    [
+     578,
+     582
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 619,
+   "end": 635,
+   "text": "2650 Eastman Ave",
+   "cls": "postal-address",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     619,
+     623
+    ],
+    [
+     624,
+     631
+    ],
+    [
+     632,
+     635
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 671,
+   "end": 687,
+   "text": "Samuel Kowalczyk",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     671,
+     677
+    ],
+    [
+     678,
+     687
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 701,
+   "end": 716,
+   "text": "SYN-DSB-9024471",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     701,
+     704
+    ],
+    [
+     705,
+     708
+    ],
+    [
+     709,
+     716
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 637,
+   "end": 644,
+   "text": "Midland",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     637,
+     644
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 649,
+   "end": 654,
+   "text": "48642",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     649,
+     654
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 30,
+   "end": 57,
+   "text": "Claim acknowledgment letter",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 369,
+   "end": 386,
+   "text": "29 CFR 2560.503-1",
+   "reason": "statute",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 466,
+   "end": 481,
+   "text": "claims adjuster",
+   "reason": "job-title",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    58,
+    68
+   ],
+   [
+    197,
+    207
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    58,
+    68
+   ],
+   [
+    197,
+    207
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

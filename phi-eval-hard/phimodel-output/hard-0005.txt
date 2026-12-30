@@ -1,0 +1,164 @@
+Merged chart export, 13 documents
+
+PAGE 1 / 13
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Bill to | Ship to |
+|---|---|
+| Saltmarsh Logistics Company | [Patient] |
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+PAGE 2 / 13
+
+NOTICE OF SCHEDULE CHANGE
+Veteran: [Patient]
+Our ref: [ID] SSN: [SSN]
+Benefits line: [Phone]
+[Facility]
+Phone: [Phone]
+Fax: [Fax]
+Station 737. Review type: pension
+
+PAGE 3 / 13
+
+Rating code sheet, extract
+Veteran: [Patient]   SSN (last 4): [Gov ID]
+Regional office station 153   Form status: received
+Effective date: [2026-09]
+Regional office: Fairmont Flats Regional Office
+
+PAGE 4 / 13
+
+NOTICE OF DISCHARGE TO RESIDENT REPRESENTATIVE
+Facility:
+  [Facility]
+Facility address: [Address], [City], MO [ZIP]
+Facility telephone: [Phone]
+Resident: [Person]
+  DOB: [Age 65–74]
+  Age: [Age 65–74]
+MRN: [MRN]
+Notice date: [2026]. Discharge effective: [2026] at 10:00.
+Reason: the resident's health has improved and the care team finds the resident no longer needs the skilled nursing services this facility provides. The facility is giving thirty days' notice, and the plan is for the resident to return to a family member's house with visiting nurse support.
+Rights: the resident and representative may appeal this discharge within the time shown on the appeal form that came with this notice, and may contact the long-term care ombudsman at any time.
+Representative: [Person], daughter, [Phone]
+  Email: [Email]
+  Address: [Address], [City], MO [ZIP]
+Discharge plan: medication teaching for the morning and evening doses, plus a referral to [Facility] for visits at home.
+Signed: [Nurse], RN, director of nursing, [2026].
+
+PAGE 5 / 13
+
+Title Services
+[2026-03]
+[Patient]
+[Address]
+[City], AR [ZIP]
+[Phone]
+[Email]
+We have updated the mailing address on file for your matter.
+Sincerely,
+[Person]
+Page 1 of 3
+
+PAGE 6 / 13
+
+Patient: [Patient]   DOB [DOB]   UHID: [Health ID]
+Mob: [Phone]
+ICU Rm 4B  Bed 3
+Admitted for DKA, now day 2.
+
+Vitals 0600: BP 110/70  HR 96  RR 24 (Kussmaul)  T 36.9  SpO2 98% RA
+ABG: pH 7.28  pCO2 28  HCO3 12  AG 22   Glu 412 -> 238
+Na 133 K 3.4 (L) Cl 99 HCO3 14 BUN 22 Cr 1.1
+HbA1c 11.4%   Ketones 4.1 mmol/L
+I/O 2400/1800  Urine 0.8 ml/kg/hr
+Insulin infusion 0.1 U/kg/hr, K replacement 20 mEq/h
+LDL 4.1  TG 260  TSH 2.1
+ICD-10 E10.10
+Repeat BSL hourly. Pain 2/10.
+
+PAGE 7 / 13
+
+[Facility], Schedule for the day
+Appt time  Date  Location  Patient  DOB  Record No.
+11:30  [2026-01]  Day Surgery 2, Bed 1  [Person] (daughter attends)  [1949-06]  [MRN]
+Type: Diabetes check
+
+PAGE 8 / 13
+
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <title>Laboratory Results</title>
+  <recordTarget>
+    <patientRole>
+      <patient><name><given>[Patient]</given><family>[Patient]</family></name></patient>
+    </patientRole>
+  </recordTarget>
+  <component>
+    <organizer classCode="BATTERY" moodCode="EVN">
+      <code code="Q24323-8" codeSystem="2.16.840.1.113883.6.1" displayName="Metabolic Panel"/>
+      <component>
+        <observation classCode="OBS" moodCode="EVN">
+          <code code="Q2345-7" codeSystem="2.16.840.1.113883.6.1" displayName="Glucose"/>
+          <value xsi:type="PQ" value="5.4" unit="mmol/L"/>
+          <interpretationCode code="N" codeSystem="2.16.840.1.113883.5.83" displayName="Normal"/>
+        </observation>
+      </component>
+    </organizer>
+  </component>
+</ClinicalDocument>
+
+PAGE 9 / 13
+
+Millbrook Lakeside Marine Supply Ltd.   [Address], [City], MA [ZIP]
+Tel. [Phone]   Re: Account for [Person]
+Reply to Personal mailbox [Email]   Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+PAGE 10 / 13
+
+[Facility], Juniper Wing census grid
+| Resident | Age | MRN |
+| --- | --- | --- |
+| [Patient] | 78 | [MRN] |
+| [Patient] | 23 | [MRN] |
+| [Patient] | 40 | [MRN] |
+Reviewed at handoff by the charge nurse.
+
+PAGE 11 / 13
+
+Result review | Specimen reconciliation
+Patient information
+Given name: [Patient]
+Surname: [Patient]
+Date of birth: [Age 46–64]
+MRN: [MRN]
+
+Specimen information
+MRN assigning authority: [Facility]
+Reagent lot: 4471290
+Rerun completed on a fresh aliquot.
+
+PAGE 12 / 13
+
+Demand for payment letter
+Brackwell Claims Service is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: [Person], plaintiff, Teléfono [Phone]; Correo [Email]
+
+PAGE 13 / 13
+
+Family history
+The patient, [Patient], 47, lives in [Place] and works as a surveyor. His grandfather, [Person], survived
+Spanish influenza as a child and later developed bronchiectasis; his father [Relative] had no chronic lung disease.
+Presenting complaint: flu-like illness for 3 days with dry cough and myalgia. Temp 38.4 C, SpO2 97% on air. No immune deficit.
+Assessment: probable seasonal influenza. Oseltamivir considered but outside the 48-hour window; advised rest, fluids and review if
+breathless.

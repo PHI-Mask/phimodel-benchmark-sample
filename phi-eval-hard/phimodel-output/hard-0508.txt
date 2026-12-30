@@ -1,0 +1,141 @@
+Scanned packet, 13 pages, text layer
+
+[page 1]
+
+EXAMINATION REPORT
+[Patient], SSN: [SSN]
+Page 59 of 64, Bates 407259
+Ironwood Hollow Veterans Service Office
+Phone: [Phone]
+Fax: [Fax]
+Station 501. Review type: reopened claim
+
+[page 2]
+
+[Facility], Spruce Wing census grid
+| Pt Name | Bed | Age | Room |
+| --- | --- | --- | --- |
+| [Patient] | 111 | [Age 75–84] | 106 |
+| [Patient] | 118 | [Age 18–45] | 114 |
+| [Patient] | 125 | [Age 18–45] | 122 |
+Keep this sheet with the unit census file.
+
+[page 3]
+
+Therapy referral notice
+[Facility]
+[Person] signed the intake form as the case manager.
+[Person]'s home line: Tél. [Phone]
+
+[page 4]
+
+FACILITY INCIDENT REPORT: FALL
+Facility: [Facility]
+Facility telephone: [Phone]
+Address: [Address], [City], TN [ZIP]
+Resident: [Person]
+DOB: [Age 75–84]   Age: [Age 75–84]
+MRN: [MRN]
+Incident date: [2026]   Time found: 06:15
+Location: Room 9, beside the bed, on the vinyl floor near the bathroom door.
+Description: unwitnessed fall; the resident was found on the floor. The resident reported getting up alone to go to the bathroom, and the call light had not been pressed. A 3 cm skin tear on the left forearm was cleaned and dressed. No head strike was reported and neurological checks were within normal limits.
+Found by: [Person], CNA
+Responding staff: [Person], CNA.
+Nurse assessment: [Nurse], LPN. Physician notified at 06:40.
+Family notice: [Person], son, [Phone], notified by telephone at 07:05.
+Follow-up: fall-risk review scheduled for [2026] and the bed height check was completed.
+Report completed: [2026]
+
+FACILITY INCIDENT REPORT - CONTINUED
+Resident: [Person]
+MRN: [MRN]
+Nursing follow-up: neurological checks are charted every shift for 72 hours and the skin tear dressing is checked daily. The care plan now adds a toileting schedule every two hours while the resident is awake, a lowered bed with a floor mat at night, and a therapy screen for balance and transfers.
+
+[page 5]
+
+DISCHARGE SUMMARY
+[Facility], Ward 7B
+
+Name: [Patient]          MRN: [MRN]
+Employer: [Organization]
+Insurer claim no.: [ID]
+
+Diagnosis: community-acquired pneumonia (J18.9)
+Treatment: intravenous co-amoxiclav for 5 days, then oral
+Discharged [2026-09]. Follow up in 2 weeks.
+
+[page 6]
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+DOB: [Age 46–64]  |  Collected: [2026-01] 09:33
+Received: [2026-01] 10:33  |  Reported: [2026-01]
+Hemoglobin: 14.1 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 9.3 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+[page 7]
+
+[Facility]
+[Address]
+Tel: [Phone]
+
+Patient: [Patient]
+Date of birth: [DOB]
+Address: As above
+
+[page 8]
+
+New patient note
+
+[Person] is 34 and lives in [Place] with her partner. She came to visit her sister and needs a repeat of her asthma inhaler.
+She was born in Finland and has no other conditions.
+
+[page 9]
+
+RADIOLOGY REPORT
+Patient: [Patient] | DOB: [Age 18–45] | MRN: [MRN] | Accession: [Accession]
+Ordering clinician: Dr. [Clinician], MD
+Examination: CT abdomen and pelvis without IV contrast
+Exam date: [2026]
+Exam time: 14:40
+
+FINDINGS
+Axial noncontrast images demonstrate a 4 x 3 mm calculus at the left ureterovesical junction. Mild upstream hydroureter is present. No right-sided collecting-system dilatation is seen. The urinary bladder is partially distended. The appendix is normal in caliber, and there is no bowel obstruction. No free intraperitoneal gas is present.
+
+IMPRESSION
+Distal left ureteral stone with mild upstream dilatation. No additional acute abdominal finding on this noncontrast examination.
+
+[page 10]
+
+Day surgery contact sheet
+
+| Field | Entry |
+|---|---|
+| Patient | [Patient] |
+| Emergency contact | [Relative] (sister) |
+| Contact phone | [Phone] |
+| Admitting nurse | [Clinician] |
+| Staff number | [ID] |
+
+Sister will drive the patient home after discharge.
+
+[page 11]
+
+DISCHARGE SUMMARY
+Patient: [Patient]
+Discharge facility: Own home, [Address]
+Return if fever above 38.5 C.
+
+[page 12]
+
+Patient: [Patient]
+Phone: [Phone]
+Cell: [Phone]
+Plan: amlodipine 5 mg daily; BP 142/88; eGFR 61.
+
+[page 13]
+
+Transcript: [Facility]
+Speaker 2: yes this is [Patient] calling about the refill, and the name on the account is [Patient].

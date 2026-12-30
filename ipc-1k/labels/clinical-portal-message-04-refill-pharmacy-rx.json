@@ -1,0 +1,1492 @@
+{
+ "entry": "clinical-portal-message-04-refill-pharmacy-rx",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-04-refill-pharmacy-rx.txt",
+ "sha256": "cc878190e573cf4277fc54f95f3c5a2cbfdbf6af69ee438869c6615bf9d5a1b8",
+ "chars": 2374,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 6,
+   "end": 16,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 29,
+   "end": 57,
+   "text": "Henrietta Strathcarron-Bligh",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     29,
+     38
+    ],
+    [
+     39,
+     51
+    ],
+    [
+     52,
+     57
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 59,
+   "end": 84,
+   "text": "hettie.sb@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     59,
+     65
+    ],
+    [
+     66,
+     68
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     73,
+     80
+    ],
+    [
+     81,
+     84
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 132,
+   "end": 150,
+   "text": "Strathcarron-Bligh",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     132,
+     144
+    ],
+    [
+     145,
+     150
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 204,
+   "end": 220,
+   "text": "lisinopril 20 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     204,
+     214
+    ],
+    [
+     215,
+     217
+    ],
+    [
+     218,
+     220
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 246,
+   "end": 265,
+   "text": "Thursday 09/17/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 293,
+   "end": 300,
+   "text": "6620417",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     293,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 340,
+   "end": 358,
+   "text": "atorvastatin 40 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     340,
+     352
+    ],
+    [
+     353,
+     355
+    ],
+    [
+     356,
+     358
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 372,
+   "end": 379,
+   "text": "6620388",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     372,
+     379
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 520,
+   "end": 547,
+   "text": "Brindlewood Pharmacy #10472",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     520,
+     531
+    ],
+    [
+     532,
+     540
+    ],
+    [
+     542,
+     547
+    ]
+   ],
+   "distinctive": [
+    [
+     520,
+     531
+    ],
+    [
+     541,
+     547
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 550,
+   "end": 564,
+   "text": "(802) 555-0172",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     551,
+     554
+    ],
+    [
+     556,
+     559
+    ],
+    [
+     560,
+     564
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 569,
+   "end": 579,
+   "text": "6620417-02",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     569,
+     576
+    ],
+    [
+     577,
+     579
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 589,
+   "end": 599,
+   "text": "08/18/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000020",
+   "start": 622,
+   "end": 651,
+   "text": "STRATHCARRON-BLIGH, HENRIETTA",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     622,
+     634
+    ],
+    [
+     635,
+     640
+    ],
+    [
+     642,
+     651
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 652,
+   "end": 672,
+   "text": "LISINOPRIL 20 MG TAB",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     652,
+     662
+    ],
+    [
+     663,
+     665
+    ],
+    [
+     666,
+     668
+    ],
+    [
+     669,
+     672
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 738,
+   "end": 749,
+   "text": "C. Abernook",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     738,
+     739
+    ],
+    [
+     741,
+     749
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 771,
+   "end": 798,
+   "text": "Brindlewood Pharmacy #10472",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     771,
+     782
+    ],
+    [
+     783,
+     791
+    ],
+    [
+     793,
+     798
+    ]
+   ],
+   "distinctive": [
+    [
+     771,
+     782
+    ],
+    [
+     792,
+     798
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 802,
+   "end": 811,
+   "text": "Calder Rd",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     802,
+     808
+    ],
+    [
+     809,
+     811
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 813,
+   "end": 825,
+   "text": "802-555-0172",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     813,
+     816
+    ],
+    [
+     817,
+     820
+    ],
+    [
+     821,
+     825
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 838,
+   "end": 850,
+   "text": "802-555-0118",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     838,
+     841
+    ],
+    [
+     842,
+     845
+    ],
+    [
+     846,
+     850
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 906,
+   "end": 916,
+   "text": "04/11/1957",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     906,
+     908
+    ],
+    [
+     909,
+     911
+    ],
+    [
+     912,
+     916
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1006,
+   "end": 1025,
+   "text": "blood pressure cuff",
+   "cls": "medical-device",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1006,
+     1011
+    ],
+    [
+     1012,
+     1020
+    ],
+    [
+     1021,
+     1025
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1030,
+   "end": 1038,
+   "text": "Abernook",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1030,
+     1038
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1152,
+   "end": 1162,
+   "text": "10/26/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 1176,
+   "end": 1182,
+   "text": "Hettie",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1176,
+     1182
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1190,
+   "end": 1200,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000037",
+   "start": 1213,
+   "end": 1230,
+   "text": "Yesenia Cardenosa",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1213,
+     1220
+    ],
+    [
+     1221,
+     1230
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1240,
+   "end": 1268,
+   "text": "Henrietta Strathcarron-Bligh",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1240,
+     1249
+    ],
+    [
+     1250,
+     1262
+    ],
+    [
+     1263,
+     1268
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1299,
+   "end": 1317,
+   "text": "Strathcarron-Bligh",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1299,
+     1311
+    ],
+    [
+     1312,
+     1317
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1322,
+   "end": 1328,
+   "text": "Hettie",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1322,
+     1328
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1370,
+   "end": 1386,
+   "text": "lisinopril 20 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1370,
+     1380
+    ],
+    [
+     1381,
+     1383
+    ],
+    [
+     1384,
+     1386
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1414,
+   "end": 1433,
+   "text": "Thursday 09/17/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000046",
+   "start": 1440,
+   "end": 1448,
+   "text": "Abernook",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1440,
+     1448
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1469,
+   "end": 1485,
+   "text": "lisinopril 20 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1469,
+     1479
+    ],
+    [
+     1480,
+     1482
+    ],
+    [
+     1483,
+     1485
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1490,
+   "end": 1508,
+   "text": "atorvastatin 40 mg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1490,
+     1502
+    ],
+    [
+     1503,
+     1505
+    ],
+    [
+     1506,
+     1508
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 1544,
+   "end": 1571,
+   "text": "Brindlewood Pharmacy #10472",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1544,
+     1555
+    ],
+    [
+     1556,
+     1564
+    ],
+    [
+     1566,
+     1571
+    ]
+   ],
+   "distinctive": [
+    [
+     1544,
+     1555
+    ],
+    [
+     1565,
+     1571
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1734,
+   "end": 1745,
+   "text": "lipid panel",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1734,
+     1739
+    ],
+    [
+     1740,
+     1745
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1750,
+   "end": 1779,
+   "text": "comprehensive metabolic panel",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1750,
+     1763
+    ],
+    [
+     1764,
+     1773
+    ],
+    [
+     1774,
+     1779
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1809,
+   "end": 1819,
+   "text": "10/26/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000053",
+   "start": 2060,
+   "end": 2072,
+   "text": "802-555-0118",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2060,
+     2063
+    ],
+    [
+     2064,
+     2067
+    ],
+    [
+     2068,
+     2072
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2109,
+   "end": 2126,
+   "text": "Yesenia Cardenosa",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2109,
+     2116
+    ],
+    [
+     2117,
+     2126
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 2132,
+   "end": 2157,
+   "text": "Ashvale Internal Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2132,
+     2139
+    ],
+    [
+     2140,
+     2148
+    ],
+    [
+     2149,
+     2157
+    ]
+   ],
+   "distinctive": [
+    [
+     2132,
+     2139
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 2176,
+   "end": 2190,
+   "text": "(802) 555-0156",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2177,
+     2180
+    ],
+    [
+     2182,
+     2185
+    ],
+    [
+     2186,
+     2190
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 2192,
+   "end": 2217,
+   "text": "Ashvale Internal Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2192,
+     2199
+    ],
+    [
+     2200,
+     2208
+    ],
+    [
+     2209,
+     2217
+    ]
+   ],
+   "distinctive": [
+    [
+     2192,
+     2199
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 2219,
+   "end": 2269,
+   "text": "418 Tamsworth Avenue, Suite 210, Ashvale, VT 05341",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2219,
+     2222
+    ],
+    [
+     2223,
+     2232
+    ],
+    [
+     2233,
+     2239
+    ],
+    [
+     2241,
+     2246
+    ],
+    [
+     2247,
+     2250
+    ],
+    [
+     2252,
+     2259
+    ],
+    [
+     2264,
+     2269
+    ]
+   ],
+   "regionParts": [
+    [
+     2261,
+     2263
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 2328,
+   "end": 2359,
+   "text": "noreply@ashvale.mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2328,
+     2335
+    ],
+    [
+     2336,
+     2343
+    ],
+    [
+     2344,
+     2347
+    ],
+    [
+     2348,
+     2355
+    ],
+    [
+     2356,
+     2359
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 4,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 23,
+   "end": 27,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 86,
+   "end": 88,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 90,
+   "end": 105,
+   "text": "AIM REFILL POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 106,
+   "end": 113,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 565,
+   "end": 568,
+   "text": "Rx#",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 675,
+   "end": 678,
+   "text": "NDC",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 679,
+   "end": 692,
+   "text": "51893-0514-01",
+   "reason": "ndc-drug-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000024",
+   "start": 722,
+   "end": 732,
+   "text": "Prescriber",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1184,
+   "end": 1188,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1207,
+   "end": 1211,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1232,
+   "end": 1235,
+   "text": "CMA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1236,
+   "end": 1238,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1269,
+   "end": 1276,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 2128,
+   "end": 2131,
+   "text": "CMA",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000057",
+   "start": 2160,
+   "end": 2175,
+   "text": "AIM REFILL POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000061",
+   "start": 2298,
+   "end": 2315,
+   "text": "Lanternway Portal",
+   "reason": "professional-vendor-name",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    6,
+    16
+   ],
+   [
+    17,
+    22
+   ],
+   [
+    255,
+    265
+   ],
+   [
+    589,
+    599
+   ],
+   [
+    906,
+    916
+   ],
+   [
+    1152,
+    1162
+   ],
+   [
+    1190,
+    1200
+   ],
+   [
+    1201,
+    1206
+   ],
+   [
+    1423,
+    1433
+   ],
+   [
+    1575,
+    1580
+   ],
+   [
+    1809,
+    1819
+   ],
+   [
+    1865,
+    1869
+   ],
+   [
+    1874,
+    1879
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    6,
+    16
+   ],
+   [
+    246,
+    265
+   ],
+   [
+    589,
+    599
+   ],
+   [
+    1152,
+    1162
+   ],
+   [
+    1190,
+    1200
+   ],
+   [
+    1414,
+    1433
+   ],
+   [
+    1809,
+    1819
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     734,
+     736
+    ],
+    "text": "Dr",
+    "target": [
+     738,
+     749
+    ]
+   },
+   {
+    "word": [
+     1026,
+     1028
+    ],
+    "text": "Dr",
+    "target": [
+     1030,
+     1038
+    ]
+   },
+   {
+    "word": [
+     1436,
+     1438
+    ],
+    "text": "Dr",
+    "target": [
+     1440,
+     1448
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

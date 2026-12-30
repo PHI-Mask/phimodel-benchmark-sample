@@ -1,0 +1,114 @@
+FAX PACKET - 11 PAGES
+
+=== Document 1 of 11 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+Cobalt Freight Company	[Patient]
+
+Attn: [Patient]	[Address]
+[Address]	[Address]
+[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 2 of 11 ===
+
+RESPONSE TO INQUIRY
+Date: [2026-08]
+Date of service: [2026-08]
+Benefits line: [Phone]
+[Facility]
+Phone: [Phone]
+Station 240. Program: reopened claim
+
+=== Document 3 of 11 ===
+
+Kestrel Riverbend Insurance Brokers   Office [Phone]
+Client: [Patient]   Home [Phone]
+Please reach [Patient] on the number listed first on the intake card.
+
+=== Document 4 of 11 ===
+
+Benefits referral letter
+[Facility]
+[Patient]
+Applicant
+Tel. [Phone]
+Send replies to this office and quote the matter name.
+
+=== Document 5 of 11 ===
+
+﻿Appointment List - [Facility],,,,,,,,,,,,,,,
+Printed 46366.613194 by billing,,,,,,,,,,,,,,,
+Appt ID,Appt Date,Start,MRN,Last Name,First Name,DOB,Sex,PHN,Home Phone,Provider,Visit Type,Reason,Status,Fee Code,Billed
+[ID],[Date],0.583333,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Video,lab review,Attended,03.03CV,41.86
+[ID],[Date],0.520833,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Office,form completion,Attended,03.04A,89.54
+[ID],[Date],0.427083,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Phone,lab review,Attended,03.03CV,41.86
+[ID],[Date],0.625,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Video,"chest pain, resolved",Attended,03.03CV,41.86
+[ID],[Date],0.5,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Video,blood pressure check,Attended,03.03CV,41.86
+[ID],[Date],0.34375,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Office,follow-up,Attended,03.03A,41.86
+[ID],[Date],0.385417,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Phone,follow-up,Booked,,
+,,,,,,,,,,,,,,,
+Total: 7,,,,,,,,,,,,,,,
+
+=== Document 6 of 11 ===
+
+CLAIM DETAIL
+[Facility]
+PATIENT DETAILS
+Name: [Patient]
+
+COVERAGE DETAILS
+Plan group: HORIZON [Patient] household, tier SILVER.
+The records office keeps a copy of this page on file.
+
+=== Document 7 of 11 ===
+
+Dr. [Clinician]
+[Facility]
+Tel [Phone]
+Fax [Fax]
+
+Re: [Patient]
+Plan: amlodipine 5 mg daily; BP 142/88; eGFR 61.
+
+=== Document 8 of 11 ===
+
+[Facility], Aspen Wing bed list
+NameBedRoomDoseCount
+[Patient]  105  122  103 mg  120
+[Patient]  112  94  112 mg  94
+[Patient]  119  102  121 mg  104
+Empty beds are left off this sheet.
+
+=== Document 9 of 11 ===
+
+Patient: [Patient]
+MRN: [MRN]
+
+[Patient] is a [Age 85+]-year-old male admitted [October] with community-acquired pneumonia.
+Treated with IV ceftriaxone for 5 days. 16F Foley out, 20G IV removed.
+Discharged home [October]. Follow up with Dr. [Clinician] in 2 weeks.
+
+=== Document 10 of 11 ===
+
+Outpatient Lab Services
+[Facility] | [Address], [City], AR [ZIP] | Phone: [Phone]
+Please direct questions to the office named above.
+Page 7 of 16
+
+=== Document 11 of 11 ===
+
+Visit transcript
+
+Doctor: Can you tell me your full name and date of birth?
+Patient: [Patient], [Patient]., born [DOB].
+Doctor: Thank you, and has the cough been any better this week?
+Patient: No, it is about the same as it was last week.

@@ -1,0 +1,135 @@
+FAX PACKET - 11 PAGES
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Patient
+[Member]	Ridgeback Hardware Inc.
+[Address]	[Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+PATIENT INTAKE FORM - aeromedical clinic
+Patient name: [Member]
+Date of birth: [Age 46–64]
+Medical record number: [MRN]
+Health plan beneficiary number: [Health ID]
+Driver licence number: [License]
+Certificate licence number: [License]
+Biometric identifier: [ID]
+Unique identifier: [ID]
+Kiosk PIN: [Secret]
+Arrival time: 13:10
+BP 120/80, pulse 64
+
+[page 3]
+
+Forwarded message from [Member]   Tel. [Phone]
+To: [Person], personal [Email]   Our reply block: Westmere Harbourside Records Office, Tel. [Phone]
+Please confirm the mailing address with [Member] before the next letter goes out.
+
+[page 4]
+
+CRISIS PLAN SUMMARY, YOUTH
+Client: [Member]
+Date of birth: [Age 0–17]
+Age: [Age 0–17]
+School: [School], Grade 11
+Guardian: [Person]
+Guardian phone: [Phone]
+Clinic: [Facility]
+Clinic phone: [Phone]
+Clinician: [Clinician], LICSW
+Session date: [2026-09]
+
+Early warning signs
+Sleeping much more or much less than usual, leaving basketball practice early, and not answering friends for several days in a row.
+
+Safety steps
+1. Stay with a trusted adult and keep sharp objects out of reach.
+2. Call or text 988 for the national crisis line.
+3. Call 911 if the young person is in immediate danger.
+
+Medication
+Sertraline 25 mg each morning, handled by the guardian with the pharmacy. Missed doses are reported at the next visit.
+
+Coping plan
+A short walk with the dog, a shower, and a text to the guardian before bed.
+
+Review
+Next review is set for [2026] with the guardian present by phone.
+
+[page 5]
+
+[Facility], Clinic list
+MRN   Full name   Date of birth
+[MRN]   [Person] ([Person])   [1970-09]
+Appointment: Wellness recheck
+
+[page 6]
+
+[Facility]
+Problem list reviewed [2026-02] (SNOMED CT, Granite loft)
+Medical record no. [MRN]
+Patient: [Member]
+1. SNOMED CT concept 49727002 Cough
+2. SNOMED CT concept 25064002 Headache
+3. SNOMED CT concept 271737000 Anemia
+Copy shared with the referring clinic on request. Filed from the Granite loft.
+Discussed with [Member] before the referral was sent from the Granite loft.
+
+[page 7]
+
+Patient: [Member], born [Age 46–64], MRN [MRN].
+### Plan
+Resume the home exercise program and keep the wound dry for five days.
+Return to clinic for a suture check in ten days.
+__Notes__: Interpreter not needed, patient reads English well.
+Emergency contact: [Relative] (daughter), cell [Phone].
+Nurse: [Nurse], RN
+
+[page 8]
+
+Claim investigation memo to file
+Lathmoor Claims Service asks that calls go through the front desk first.
+The borrower, [Person], can be reached at Tel. [Phone] during business hours.
+
+[page 9]
+
+[Facility]              DISCHARGE SUMMARY
+PATIENT: [Member]        MEDICAL RECORD NUMBER: [MRN]
+ADMISSION DATE: [Date]        ROOM: 207        DISCHARGE DATE: [Date]
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: COPD EXACERBATION
+MEDS: PREDNISONE TAPER, ALBUTEROL INHALER
+FOLLOW UP: DR. [Clinician] IN 10 DAYS
+
+[page 10]
+
+Clinic visit transcript
+
+Dr. [Clinician]: Any pain today?
+Patient: A little.
+Dr. [Clinician]: Where does it hurt?
+Patient: Mostly my left shoulder when I lift my arm.
+Dr. [Clinician]: How long has it been going on?
+Patient: About two weeks.
+Dr. [Clinician]: We will start with an exam and then decide about imaging.
+
+[page 11]
+
+EXPLANATION OF BENEFITS
+Plan: Grandad Health Plan
+Plan phone: [Phone]
+Plan fax: [Fax]
+Member: [Member]
+Member phone: [Phone]

@@ -1,0 +1,947 @@
+{
+ "entry": "res-ibd-longitudinal-bundle-15-vedolizumab-nanaimo-infusion-schedule",
+ "pack": "res-ibd-longitudinal-bundle-v1",
+ "file": "files/res-ibd-longitudinal-bundle-15-vedolizumab-nanaimo-infusion-schedule.txt",
+ "sha256": "af2050e10e69a133f1f7808e690711751cdbbba04fb6cca92fe9656496fcf38f",
+ "chars": 1736,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 84,
+   "end": 94,
+   "text": "2020-08-19",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000002",
+   "start": 101,
+   "end": 128,
+   "text": "Coastal Pines Infusion Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     101,
+     108
+    ],
+    [
+     109,
+     114
+    ],
+    [
+     115,
+     123
+    ],
+    [
+     124,
+     128
+    ]
+   ],
+   "distinctive": [
+    [
+     101,
+     108
+    ],
+    [
+     109,
+     114
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 145,
+   "end": 159,
+   "text": "Tyrone Samuels",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     145,
+     151
+    ],
+    [
+     152,
+     159
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 173,
+   "end": 187,
+   "text": "Dylan Yamamoto",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     173,
+     178
+    ],
+    [
+     179,
+     187
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 203,
+   "end": 213,
+   "text": "1972-12-30",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     203,
+     207
+    ],
+    [
+     208,
+     210
+    ],
+    [
+     211,
+     213
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 219,
+   "end": 233,
+   "text": "SYN-IBD-348721",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     219,
+     222
+    ],
+    [
+     223,
+     226
+    ],
+    [
+     227,
+     233
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 253,
+   "end": 269,
+   "text": "SYN-9725 083 514",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     253,
+     256
+    ],
+    [
+     257,
+     261
+    ],
+    [
+     262,
+     265
+    ],
+    [
+     266,
+     269
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 279,
+   "end": 286,
+   "text": "Nanaimo",
+   "cls": "place",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     279,
+     286
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 300,
+   "end": 303,
+   "text": "V9R",
+   "cls": "postal-code",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     300,
+     303
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 311,
+   "end": 323,
+   "text": "250-555-0126",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     311,
+     314
+    ],
+    [
+     315,
+     318
+    ],
+    [
+     319,
+     323
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 331,
+   "end": 361,
+   "text": "dylan.yamamoto@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     331,
+     336
+    ],
+    [
+     337,
+     345
+    ],
+    [
+     346,
+     349
+    ],
+    [
+     350,
+     357
+    ],
+    [
+     358,
+     361
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 581,
+   "end": 591,
+   "text": "2023-01-24",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 598,
+   "end": 625,
+   "text": "Coastal Pines Infusion Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     598,
+     605
+    ],
+    [
+     606,
+     611
+    ],
+    [
+     612,
+     620
+    ],
+    [
+     621,
+     625
+    ]
+   ],
+   "distinctive": [
+    [
+     598,
+     605
+    ],
+    [
+     606,
+     611
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 642,
+   "end": 656,
+   "text": "Tyrone Samuels",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     642,
+     648
+    ],
+    [
+     649,
+     656
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 670,
+   "end": 684,
+   "text": "Dylan Yamamoto",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     670,
+     675
+    ],
+    [
+     676,
+     684
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 700,
+   "end": 710,
+   "text": "1972-12-30",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     700,
+     704
+    ],
+    [
+     705,
+     707
+    ],
+    [
+     708,
+     710
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 716,
+   "end": 730,
+   "text": "SYN-IBD-348721",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     716,
+     719
+    ],
+    [
+     720,
+     723
+    ],
+    [
+     724,
+     730
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 750,
+   "end": 766,
+   "text": "SYN-9725 083 514",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     750,
+     753
+    ],
+    [
+     754,
+     758
+    ],
+    [
+     759,
+     762
+    ],
+    [
+     763,
+     766
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 977,
+   "end": 987,
+   "text": "2025-06-10",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000024",
+   "start": 998,
+   "end": 1016,
+   "text": "Winston Harrington",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     998,
+     1005
+    ],
+    [
+     1006,
+     1016
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1026,
+   "end": 1058,
+   "text": "Quennell Lane Specialty Pharmacy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1026,
+     1034
+    ],
+    [
+     1035,
+     1039
+    ],
+    [
+     1040,
+     1049
+    ],
+    [
+     1050,
+     1058
+    ]
+   ],
+   "distinctive": [
+    [
+     1026,
+     1034
+    ],
+    [
+     1035,
+     1039
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1070,
+   "end": 1082,
+   "text": "250-555-0140",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1070,
+     1073
+    ],
+    [
+     1074,
+     1077
+    ],
+    [
+     1078,
+     1082
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1092,
+   "end": 1106,
+   "text": "Dylan Yamamoto",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1092,
+     1097
+    ],
+    [
+     1098,
+     1106
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1122,
+   "end": 1132,
+   "text": "1972-12-30",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1122,
+     1126
+    ],
+    [
+     1127,
+     1129
+    ],
+    [
+     1130,
+     1132
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1138,
+   "end": 1152,
+   "text": "SYN-IBD-348721",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1138,
+     1141
+    ],
+    [
+     1142,
+     1145
+    ],
+    [
+     1146,
+     1152
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1172,
+   "end": 1188,
+   "text": "SYN-9725 083 514",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1172,
+     1175
+    ],
+    [
+     1176,
+     1180
+    ],
+    [
+     1181,
+     1184
+    ],
+    [
+     1185,
+     1188
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1408,
+   "end": 1435,
+   "text": "Coastal Pines Infusion Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1408,
+     1415
+    ],
+    [
+     1416,
+     1421
+    ],
+    [
+     1422,
+     1430
+    ],
+    [
+     1431,
+     1435
+    ]
+   ],
+   "distinctive": [
+    [
+     1408,
+     1415
+    ],
+    [
+     1416,
+     1421
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1447,
+   "end": 1459,
+   "text": "250-555-0177",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1447,
+     1450
+    ],
+    [
+     1451,
+     1454
+    ],
+    [
+     1455,
+     1459
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000012",
+   "start": 381,
+   "end": 392,
+   "text": "vedolizumab",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 396,
+   "end": 456,
+   "text": "300 mg intravenously at weeks 0, 2 and 6, then every 8 weeks",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 779,
+   "end": 790,
+   "text": "vedolizumab",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 791,
+   "end": 825,
+   "text": "300 mg intravenously every 8 weeks",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1216,
+   "end": 1227,
+   "text": "vedolizumab",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1228,
+   "end": 1262,
+   "text": "300 mg intravenously every 8 weeks",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 1274,
+   "end": 1287,
+   "text": "Acetaminophen",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1288,
+   "end": 1341,
+   "text": "500 mg by mouth as needed, no more than 3 times daily",
+   "reason": "dose-schedule",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    84,
+    94
+   ],
+   [
+    203,
+    213
+   ],
+   [
+    581,
+    591
+   ],
+   [
+    700,
+    710
+   ],
+   [
+    977,
+    987
+   ],
+   [
+    1122,
+    1132
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    84,
+    94
+   ],
+   [
+    581,
+    591
+   ],
+   [
+    977,
+    987
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     161,
+     163
+    ],
+    "text": "RN",
+    "target": [
+     145,
+     159
+    ]
+   },
+   {
+    "word": [
+     658,
+     660
+    ],
+    "text": "RN",
+    "target": [
+     642,
+     656
+    ]
+   },
+   {
+    "word": [
+     1018,
+     1024
+    ],
+    "text": "PharmD",
+    "target": [
+     998,
+     1016
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

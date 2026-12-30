@@ -1,0 +1,411 @@
+{
+ "entry": "ent-hr-leave-disability-benefit-forms-15-wage-verification-letter-lender",
+ "pack": "ent-hr-leave-disability-benefit-forms-v1",
+ "file": "files/ent-hr-leave-disability-benefit-forms-15-wage-verification-letter-lender.txt",
+ "sha256": "c32c634fcd8ebdd5d905fed32fd6128610c71e6a89d360097b1c5abb8edf6ba1",
+ "chars": 678,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 28,
+   "text": "Summit Hollow Logistics Inc.",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     0,
+     6
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     14,
+     23
+    ],
+    [
+     24,
+     27
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 29,
+   "end": 66,
+   "text": "3300 Hollywood Way, Burbank, CA 91506",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     29,
+     33
+    ],
+    [
+     34,
+     43
+    ],
+    [
+     44,
+     47
+    ],
+    [
+     49,
+     56
+    ],
+    [
+     61,
+     66
+    ]
+   ],
+   "regionParts": [
+    [
+     58,
+     60
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 114,
+   "end": 140,
+   "text": "Wexford Civic Credit Union",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     114,
+     121
+    ],
+    [
+     122,
+     127
+    ],
+    [
+     128,
+     134
+    ],
+    [
+     135,
+     140
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 175,
+   "end": 188,
+   "text": "Teresa Fenton",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     175,
+     181
+    ],
+    [
+     182,
+     188
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 202,
+   "end": 216,
+   "text": "SYN-WRK-917402",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     202,
+     205
+    ],
+    [
+     206,
+     209
+    ],
+    [
+     210,
+     216
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 237,
+   "end": 241,
+   "text": "2956",
+   "cls": "us-ssn",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.gov-ids",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     237,
+     241
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 254,
+   "end": 264,
+   "text": "04/14/2014",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 429,
+   "end": 435,
+   "text": "$27.40",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     430,
+     432
+    ],
+    [
+     433,
+     435
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 480,
+   "end": 490,
+   "text": "10/10/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 494,
+   "end": 504,
+   "text": "$13,535.60",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     495,
+     497
+    ],
+    [
+     498,
+     501
+    ],
+    [
+     502,
+     504
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 556,
+   "end": 570,
+   "text": "Gregor Ellison",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     556,
+     562
+    ],
+    [
+     563,
+     570
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 637,
+   "end": 651,
+   "text": "(818) 555-0197",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     638,
+     641
+    ],
+    [
+     643,
+     646
+    ],
+    [
+     647,
+     651
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 666,
+   "end": 676,
+   "text": "10/12/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000003",
+   "start": 67,
+   "end": 101,
+   "text": "Employment and income verification",
+   "reason": "form-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 103,
+   "end": 108,
+   "text": "VER-3",
+   "reason": "form-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 281,
+   "end": 295,
+   "text": "warehouse lead",
+   "reason": "job-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 572,
+   "end": 582,
+   "text": "HR manager",
+   "reason": "job-title",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    254,
+    264
+   ],
+   [
+    480,
+    490
+   ],
+   [
+    666,
+    676
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    254,
+    264
+   ],
+   [
+    480,
+    490
+   ],
+   [
+    666,
+    676
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

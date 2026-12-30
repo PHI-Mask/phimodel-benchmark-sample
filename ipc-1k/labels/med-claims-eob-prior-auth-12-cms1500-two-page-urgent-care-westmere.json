@@ -1,0 +1,1038 @@
+{
+ "entry": "med-claims-eob-prior-auth-12-cms1500-two-page-urgent-care-westmere",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-12-cms1500-two-page-urgent-care-westmere.txt",
+ "sha256": "8c237a46d0bc0d78b594d35464e9f2a4bcba186d76a8dcc85f7043257bfd8ab4",
+ "chars": 1351,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 69,
+   "end": 84,
+   "text": "SYN-MEM-7316402",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     69,
+     72
+    ],
+    [
+     73,
+     76
+    ],
+    [
+     77,
+     84
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 104,
+   "end": 123,
+   "text": "JEFFERSON, MARCUS T",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     104,
+     113
+    ],
+    [
+     115,
+     121
+    ],
+    [
+     122,
+     123
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 149,
+   "end": 159,
+   "text": "03 05 1990",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     149,
+     151
+    ],
+    [
+     152,
+     154
+    ],
+    [
+     155,
+     159
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 179,
+   "end": 198,
+   "text": "JEFFERSON, MARCUS T",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     179,
+     188
+    ],
+    [
+     190,
+     196
+    ],
+    [
+     197,
+     198
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 221,
+   "end": 240,
+   "text": "1409 Crestview Lane",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     221,
+     225
+    ],
+    [
+     226,
+     235
+    ],
+    [
+     236,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 265,
+   "end": 279,
+   "text": "Jefferson City",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     265,
+     274
+    ],
+    [
+     275,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 284,
+   "end": 289,
+   "text": "65109",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     284,
+     289
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 334,
+   "end": 348,
+   "text": "SYN-GRP-502713",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     334,
+     337
+    ],
+    [
+     338,
+     341
+    ],
+    [
+     342,
+     348
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 375,
+   "end": 399,
+   "text": "Westmere Health Benefits",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     375,
+     383
+    ],
+    [
+     384,
+     390
+    ],
+    [
+     391,
+     399
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 430,
+   "end": 446,
+   "text": "SYN-ACCT-7206819",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     430,
+     433
+    ],
+    [
+     434,
+     438
+    ],
+    [
+     439,
+     446
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 555,
+   "end": 565,
+   "text": "08/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 566,
+   "end": 576,
+   "text": "08/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 592,
+   "end": 599,
+   "text": "$148.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     593,
+     596
+    ],
+    [
+     597,
+     599
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 606,
+   "end": 621,
+   "text": "SYN-NPI-3381946",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     606,
+     609
+    ],
+    [
+     610,
+     613
+    ],
+    [
+     614,
+     621
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 622,
+   "end": 632,
+   "text": "08/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000026",
+   "start": 633,
+   "end": 643,
+   "text": "08/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000029",
+   "start": 659,
+   "end": 665,
+   "text": "$96.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     660,
+     662
+    ],
+    [
+     663,
+     665
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 672,
+   "end": 687,
+   "text": "SYN-NPI-3381946",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     672,
+     675
+    ],
+    [
+     676,
+     679
+    ],
+    [
+     680,
+     687
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 688,
+   "end": 698,
+   "text": "08/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 699,
+   "end": 709,
+   "text": "08/22/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000036",
+   "start": 725,
+   "end": 731,
+   "text": "$38.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     726,
+     728
+    ],
+    [
+     729,
+     731
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 738,
+   "end": 753,
+   "text": "SYN-NPI-3381946",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     738,
+     741
+    ],
+    [
+     742,
+     745
+    ],
+    [
+     746,
+     753
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 783,
+   "end": 798,
+   "text": "Ruben Maldonado",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     783,
+     788
+    ],
+    [
+     789,
+     798
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 817,
+   "end": 824,
+   "text": "$282.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     818,
+     821
+    ],
+    [
+     822,
+     824
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 844,
+   "end": 849,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     845,
+     846
+    ],
+    [
+     847,
+     849
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 872,
+   "end": 895,
+   "text": "Alder Point Urgent Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     872,
+     877
+    ],
+    [
+     878,
+     883
+    ],
+    [
+     884,
+     890
+    ],
+    [
+     891,
+     895
+    ]
+   ],
+   "distinctive": [
+    [
+     872,
+     877
+    ],
+    [
+     878,
+     883
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 897,
+   "end": 938,
+   "text": "2201 Broadway Terrace, Columbia, MO 65201",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     897,
+     901
+    ],
+    [
+     902,
+     910
+    ],
+    [
+     911,
+     918
+    ],
+    [
+     920,
+     928
+    ],
+    [
+     933,
+     938
+    ]
+   ],
+   "regionParts": [
+    [
+     930,
+     932
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 967,
+   "end": 981,
+   "text": "(573) 555-0166",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     968,
+     971
+    ],
+    [
+     973,
+     976
+    ],
+    [
+     977,
+     981
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 987,
+   "end": 1002,
+   "text": "SYN-NPI-5051276",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     987,
+     990
+    ],
+    [
+     991,
+     994
+    ],
+    [
+     995,
+     1002
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1035,
+   "end": 1054,
+   "text": "JEFFERSON, MARCUS T",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1035,
+     1044
+    ],
+    [
+     1046,
+     1052
+    ],
+    [
+     1053,
+     1054
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1080,
+   "end": 1095,
+   "text": "SYN-MEM-7316402",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1080,
+     1083
+    ],
+    [
+     1084,
+     1087
+    ],
+    [
+     1088,
+     1095
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1126,
+   "end": 1142,
+   "text": "SYN-ACCT-7206819",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1126,
+     1129
+    ],
+    [
+     1130,
+     1134
+    ],
+    [
+     1135,
+     1142
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000011",
+   "start": 472,
+   "end": 480,
+   "text": "S93.401A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000012",
+   "start": 489,
+   "end": 492,
+   "text": "24A",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 501,
+   "end": 504,
+   "text": "24B",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 511,
+   "end": 514,
+   "text": "24D",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 521,
+   "end": 524,
+   "text": "24F",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 535,
+   "end": 538,
+   "text": "24G",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 547,
+   "end": 550,
+   "text": "24J",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 579,
+   "end": 581,
+   "text": "20",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000021",
+   "start": 584,
+   "end": 589,
+   "text": "99213",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000023",
+   "start": 602,
+   "end": 603,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 646,
+   "end": 648,
+   "text": "20",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000028",
+   "start": 651,
+   "end": 656,
+   "text": "73610",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000030",
+   "start": 668,
+   "end": 669,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 712,
+   "end": 714,
+   "text": "20",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000035",
+   "start": 717,
+   "end": 722,
+   "text": "29540",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000037",
+   "start": 734,
+   "end": 735,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    555,
+    565
+   ],
+   [
+    566,
+    576
+   ],
+   [
+    622,
+    632
+   ],
+   [
+    633,
+    643
+   ],
+   [
+    688,
+    698
+   ],
+   [
+    699,
+    709
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    555,
+    565
+   ],
+   [
+    566,
+    576
+   ],
+   [
+    622,
+    632
+   ],
+   [
+    633,
+    643
+   ],
+   [
+    688,
+    698
+   ],
+   [
+    699,
+    709
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     779,
+     781
+    ],
+    "text": "Dr",
+    "target": [
+     783,
+     798
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

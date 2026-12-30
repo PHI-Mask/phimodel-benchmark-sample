@@ -1,0 +1,161 @@
+Records request: 13 documents attached
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+[Facility]       [Patient]
+
+[Address]          [Address]
+[City], MB [ZIP]           [Address]
+Canada                        [Address]
+                              United States
+                              [Phone]
+                              [Email]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Section 2: Dependents
+Enclosures
+Item | Document | Pages
+1 | VA Form 21-8940 (revised JUL 2024) | 2
+2 | Copy of your discharge papers | 3
+3 | Medical evidence summary | 4
+Daytime telephone number: [Phone]
+Sent from Stonevale Claims Office | Phone: [Phone]
+Sent on [2026]
+
+[page 3]
+
+Posting my 4 month old's bloodwork with the personal stuff blacked out. The doctor said the thyroid number is "probably fine" but I'm lost, can someone explain?
+
+[Facility]
+Tel: [Phone] Fax: [Fax]
+
+Patient Name: [REDACTED]
+Health Card #: [REDACTED]
+MRN: [MRN]
+DOB: [Age 0–17]
+Sex/Gender: X
+Coll ected: [2025-03] 08:41
+Ordering MD: Dr. [Clinician]
+Accession: [ID]
+
+Test | Result | Units | Ref. Range | Flag
+TSH | 3.1 | rnIU/L | 0.7-5.5 |
+Free T4 | 14.9 | pmol/L | 11-25 |
+Hemog1obin | 112 | g/L | 105-140 |
+Ferritin | 18 | ug/L | 12-80 | L
+Glucose (random) | 4.6 | mmol/L | 3.3-5.6 |
+
+Comment: Results reviewed. Recheck CBC in 8 wks.
+R e p 0 r t i s s u e d [2025-03] 1 4:20
+
+cc: Dr. [Clinician], [Facility]
+
+[page 4]
+
+[Facility], Plan members
+Member no.   Patient name   Date of birth
+[Member ID]   [Patient] (large print statement)   [Age 75–84]
+Service: Vaccine consult
+
+[page 5]
+
+[Facility], Cedar Wing sign-out sheet
+| Patient | Age | MRN |
+| [Patient] | [Age 85+] | [MRN] |
+| [Patient] | [Age 85+] | [MRN] |
+| [Patient] | [Age 85+] | [MRN] |
+Confirm each name against the wristband before the round.
+
+[page 6]
+
+[Facility]              DISCHARGE SUMMARY
+PATIENT: [Patient]         MEDICAL RECORD NUMBER: [MRN]
+REGISTERED BY DR. [Clinician]        DOB: [Age 18–45]
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: ACUTE APPENDICITIS
+MEDS: IBUPROFEN AS NEEDED
+
+[page 7]
+
+Harrow Ridge Parkview Law Group | [Address], [City] ON [ZIP] | [Clinician], Counsel of record | Direct line [Phone] | Email [Email] | Re: Motion schedule for [Person]
+
+[page 8]
+
+<recordTarget><patientRole>
+  <telecom use="HP" value="tel:[Phone]"/>
+  <telecom use="WP" value="tel:[Phone]"/>
+</patientRole></recordTarget>
+
+PID|1||||[Patient]^[Patient]||||||||[Phone]
+PID|2||||[Patient]^[Patient]||||||||^PRN^PH^^1^[Phone]^[Phone]
+
+[page 9]
+
+Registration
+
+Patient: [Patient]
+MRN: [MRN]
+
+- **Race/Ethnicity:** Cornish
+- **Preferred language:** Welsh
+- **Sexual orientation:** demisexual
+- **Political view:** Liberal Democrat
+- **Religious belief:** Church of Zarnwick
+- **Employment status:** furloughed
+- **Education level:** doctorate
+
+| Question | Answer |
+|---|---|
+| Gender | non-binary |
+| Ethnicity | Cornish |
+
+[page 10]
+
+Bonjour,
+Les données de cette visite comprennent les renseignements suivants.
+  Code postal : [J2G]
+  Tuteur : [Person]
+Veuillez communiquer avec le site pour toute correction.
+
+[page 11]
+
+CHART AUDIT EXTRACT
+Patient: [Patient]    MRN: [MRN]
+DOB [DOB]: confirmed with the patient at check-in.
+[2023-08]T09:30:00: triage note entered by RN [Clinician].
+[2023-08]T10:05:00: seen by Dr. [Clinician], cardiology.
+[2023-08]T11:40:00: discharged home with a Holter monitor.
+
+[page 12]
+
+Laboratory Test Request
+
+Patient: [Patient]
+
+Date ([2031-10])
+Signature
+Sign Above
+
+Courier the completed form to the laboratory.
+
+[page 13]
+
+Karta wizyty
+[Facility]
+Pacjent: [Patient]
+Nr karty: [MRN]
+Data urodzenia: [Age 75–84]
+SpO2 98%
+ECG

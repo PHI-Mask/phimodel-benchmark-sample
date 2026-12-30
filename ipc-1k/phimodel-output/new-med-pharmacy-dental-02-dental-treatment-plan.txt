@@ -1,0 +1,23 @@
+[Facility]
+[Address], [City], NS [ZIP]
+Phone [Phone] | [Email]
+
+TREATMENT PLAN AND ESTIMATE
+
+Patient: [Patient]
+Date of birth: [Age 18–45]
+Chart no.: [MRN]
+Insurer: Maritime Mutual Benefits, member ID [Member ID]
+Plan date: [2026-11]
+Treating dentist: Dr. [Clinician]
+
+Findings: deep distal caries on tooth 46 extending close to the pulp. Mobility
+grade 1 on tooth 31. Bleeding on probing, generalized, pockets 4 to 5 mm.
+
+Proposed treatment
+1. Root canal therapy, tooth 46 .......... $1,180.00
+2. Porcelain crown, tooth 46 ............. $1,420.00
+3. Scaling and root planing, 4 quadrants . $640.00
+
+Estimated insurance portion: $1,310.00. Patient portion: $1,930.00.
+Mr. [Patient] asked to be called at [Phone] after 5 pm. Next visit: [November].

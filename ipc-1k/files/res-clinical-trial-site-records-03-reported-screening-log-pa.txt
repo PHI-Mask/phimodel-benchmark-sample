@@ -1,0 +1,9 @@
+SCREENING AND ENROLLMENT LOG
+Protocol VLN-0912-01. Site Brandywine Ridge Clinical Trials Unit, 1180 Hanover Pike, Allentown, PA 18104.
+Phone: 484-555-0108
+Screening window: 28 days before Day 1. Day 1 is the randomization visit.
+Screening No.     Subject ID          Initials   Birth date    Consent date  Result
+SYN-S482-051     SYN-VLN-482-0313     K.N.       1959-11-06    2026-02-10    Enrolled, Day 1 completed
+SYN-S482-052     (no subject ID)     R.V.       1980-04-29    2026-02-12    Screen fail: creatinine clearance below the protocol minimum
+SYN-S482-053     SYN-VLN-482-0329     M.L.P.    1975-03-18    2026-02-19    Eligible, consent withdrawn before Day 1
+Log kept by Imani Morales, Study Coordinator. Staff initials on this page: IMR.

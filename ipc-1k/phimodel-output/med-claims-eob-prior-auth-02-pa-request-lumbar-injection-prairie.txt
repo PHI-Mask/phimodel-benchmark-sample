@@ -1,0 +1,24 @@
+PRIOR AUTHORIZATION REQUEST
+Health plan: Prairie Gate Health Plan | Plan fax: [Phone] | Request date: [2026] | Review: standard, decision within 15 days
+
+Member: [Member]
+Date of birth: [Age 46–64]
+Member ID: [Member ID]
+Group number: [ID]
+Member address: [Address], [City], IL [ZIP]
+Member phone: [Phone]
+
+Requesting clinic: [Facility]
+Clinic address: [Address], [City], IL [ZIP]
+Clinic phone: [Phone]
+Requesting clinician: Dr. [Clinician], NPI [NPI]
+Authorization coordinator: [Clinician], direct line [Phone]
+
+Requested service: 62323 lumbar interlaminar injection with imaging guidance, one level
+Facility: [Facility], [Address], [City], IL [ZIP]
+Requested service date: [2026-09]
+Diagnosis: M54.16 lumbar radiculopathy
+
+Clinical summary: The member is a [Age 46–64]-year-old with pain rated 7 of 10 for nine weeks. Six weeks of physical therapy and naproxen gave only partial relief. The lumbar MRI on [2026-08] shows a left-sided disc protrusion at L4-L5 without canal stenosis. Body mass index is 31.4. The neurologic examination shows reduced knee reflex on the left, and strength is preserved in both legs.
+
+Standard review applies. The plan decides within 15 days of receipt, and the clinic will send the procedure note once the injection is done.

@@ -1,0 +1,44 @@
+[Facility]
+[Address], [City], PA [ZIP]
+[Phone]
+
+INDEPENDENT MEDICAL EXAMINATION
+
+Examinee: [Patient]
+DOB: [Age 46–64]
+Date of injury: [2025-01]
+Date of examination: [2025]
+Examiner: Dr. [Clinician]
+Requested by: [Clinician], Brack & Halloway LLP
+Claim No.: [Policy]
+
+I explained to the examinee that I was retained by defense counsel, that no doctor-patient relationship would be formed, and that this report would go to the requesting attorney. Mr. [Patient] agreed to proceed and was accompanied by his wife, who stayed in the waiting room.
+
+Records reviewed
+
+1. Dr. [Clinician], [Facility], emergency department record ([Patient]_[ID])
+2. [Clinician], [Facility], consult and follow-up notes ([Patient]_[ID])
+3. [Clinician], DO, [Facility], procedure notes ([Patient]_[ID])
+4. [Clinician] PA-C, [Facility], two visits ([Patient]_[ID])
+5. Dr. [Clinician], [Facility], primary care records for five years before the injury ([Patient]_[ID])
+6. [Person], [Facility], lumbar MRI report ([Patient]_[ID])
+7. Dr. [Clinician], [Facility], physical therapy notes, 24 visits ([Patient]_[ID])
+8. [Clinician], DO, [Facility], physiatry evaluation ([Patient]_[ID])
+
+History
+
+The examinee reports that his car was struck on the driver's side at low speed in a parking lot. He did not go to the ED until the next day, when Dr. [Clinician] diagnosed a lumbar strain (S39.012A). The primary care chart documents chronic low back pain with three visits for back spasm in the two years before the collision, and a tramadol prescription eight months before it. The MRI ordered by Dr. [Clinician] shows multilevel degenerative disc disease with an L4-L5 disc bulge and no nerve root compression (M51.36). He received two lumbar epidural steroid injections (62323) and reports that neither helped. The pain clinic billed those visits under M54.50, M47.816 and G89.29, and the primary care chart carried M54.5 for years before the collision.
+
+Examination
+
+Height 5 ft 11 in, weight 238 lb. Gait is normal. Lumbar flexion is limited to 40 degrees with pain behavior out of proportion to the findings. Straight leg raise is negative in the seated position and positive at 30 degrees supine. Three of five Waddell signs are present. Reflexes and strength are normal in both legs.
+
+Causation and impairment
+
+Within a reasonable degree of medical certainty, the collision caused a temporary lumbar strain superimposed on pre-existing degenerative disease. That strain would ordinarily resolve within twelve weeks. The ongoing complaints and the injections are attributable to the pre-existing condition, not to this event.
+
+Using the AMA Guides to the Evaluation of Permanent Impairment, Sixth Edition, Table 17-4, lumbar spine, Class 1 for non-specific chronic low back pain, default Grade C, the whole person impairment is 2 percent, all apportioned to the pre-existing condition. No further treatment for the collision is needed.
+
+[Clinician], MD
+Diplomate, American Board of Orthopaedic Surgery
+[2025-10]

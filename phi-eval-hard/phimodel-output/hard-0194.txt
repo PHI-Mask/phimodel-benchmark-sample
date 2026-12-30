@@ -1,0 +1,104 @@
+FAX PACKET - 11 PAGES
+
+PAGE 1 / 11
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+[Patient]	[Patient] Bookkeeping
+[Address]	[Address]
+[City], NS [ZIP]	[Address]
+	[Phone]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+PAGE 2 / 11
+
+Appointment list, entries
+Patient: [Patient]
+Appointment date: [2026]
+VistA ID: [Health ID]   ICD-10-CM G47.33 obstructive sleep apnea
+Clinic: [Facility]
+
+PAGE 3 / 11
+
+From: [Person] <[Email]>   To: Harbourview Claims Office records desk
+Subject: Re: Work hours for the file of [Person]   Tel. [Phone]
+Please copy the records desk on the reply, since the work mailbox is checked only on weekdays.
+
+PAGE 4 / 11
+
+[Facility], Patient list
+CHART #                       PATIENT                           BIRTH DATE
+[MRN]              [Patient] "[Patient]"       [Age 18–45]
+Visit type: Post-op reassessment
+
+PAGE 5 / 11
+
+[Facility]                 DISCHARGE SUMMARY
+PATIENT: [Patient]            MEDICAL RECORD NUMBER: [MRN]
+AGE: [Age 85+]    SEX: F                       DOB: [Age 85+]
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: URINARY TRACT INFECTION
+MEDS: CEPHALEXIN FOR 7 DAYS
+FOLLOW UP: DR. [Clinician] IN 2 WEEKS
+
+PAGE 6 / 11
+
+PageRoute Secure Fax JOB 0161 RESULT OK
+FROM: [Phone]  TO: [Phone]  PAGES: 6
+Support: [Phone]
+Sender note: the attached claim packet is complete and needs no second page from [Facility].
+Sent [2026-09] at 8:03 AM
+Confidential business correspondence.
+
+PAGE 7 / 11
+
+Workplace vaccination record
+Name: [Patient]
+Staff ID: [ID]
+Employer: [Organization]
+Vaccine: hepatitis B, dose 2 of 3, given [2026-07].
+Given at [Facility]. Guidance from CDC.
+
+PAGE 8 / 11
+
+[Facility], Orchard Wing census board
+Name	Dose	Age	Count
+[Patient]	119 mg	[Age 85+]	96
+[Patient]	92 mg	[Age 85+]	106
+[Patient]	101 mg	[Age 85+]	116
+Empty beds are left off this sheet.
+
+PAGE 9 / 11
+
+[Facility]
+Molecular pathology report, Maple grove
+Subject ID [ID]
+Medical record no. [MRN]
+Specimen collected [2026-08]
+Coded entry: J45.909 Unspecified asthma, uncomplicated
+Second coded entry: M54.50 Low back pain, unspecified
+Reference entry: K21.9 Gastro-esophageal reflux disease without esophagitis
+Assay performed under the laboratory's validated procedure. Filed from the Maple grove.
+
+PAGE 10 / 11
+
+Social history for [Person]: he moved to [Address] last year after retiring. His sister [Relative] resides on [Address] and drives him to appointments.
+
+PAGE 11 / 11
+
+ADMISSIONS BY BED
+Unit: Ironwood Hollow Geriatric Ward
+DOB  Name    ROOM
+     (last,
+     first)
+DOB [Age 46–64]  [Patient]      Rm 114-C
+                [Patient]
+Page 5 of 8

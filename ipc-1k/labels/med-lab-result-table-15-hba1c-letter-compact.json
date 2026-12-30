@@ -1,0 +1,751 @@
+{
+ "entry": "med-lab-result-table-15-hba1c-letter-compact",
+ "pack": "med-lab-result-table-v1",
+ "file": "files/med-lab-result-table-15-hba1c-letter-compact.txt",
+ "sha256": "bf215b17df73378c8ebd19cf0e6e6a32fb51ec7289efa2c7580939000a30c394",
+ "chars": 946,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 30,
+   "text": "RIDGEBACK PATHOLOGY ASSOCIATES",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     19
+    ],
+    [
+     20,
+     30
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 31,
+   "end": 74,
+   "text": "3115 Cannon Hollow Road, Columbus, OH 43219",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     31,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     54
+    ],
+    [
+     56,
+     64
+    ],
+    [
+     69,
+     74
+    ]
+   ],
+   "regionParts": [
+    [
+     66,
+     68
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 81,
+   "end": 95,
+   "text": "(614) 555-0153",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     82,
+     85
+    ],
+    [
+     87,
+     90
+    ],
+    [
+     91,
+     95
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 102,
+   "end": 116,
+   "text": "(614) 555-0154",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     103,
+     106
+    ],
+    [
+     108,
+     111
+    ],
+    [
+     112,
+     116
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 127,
+   "end": 138,
+   "text": "Layla Saleh",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     127,
+     132
+    ],
+    [
+     133,
+     138
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 156,
+   "end": 166,
+   "text": "02/17/1969",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     156,
+     158
+    ],
+    [
+     159,
+     161
+    ],
+    [
+     162,
+     166
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 174,
+   "end": 189,
+   "text": "SYN-MRN-5832709",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     174,
+     177
+    ],
+    [
+     178,
+     181
+    ],
+    [
+     182,
+     189
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 203,
+   "end": 218,
+   "text": "SYN-RX26-226490",
+   "cls": "accession-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     203,
+     206
+    ],
+    [
+     207,
+     211
+    ],
+    [
+     212,
+     218
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 225,
+   "end": 236,
+   "text": "Layla Saleh",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     225,
+     230
+    ],
+    [
+     231,
+     236
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 317,
+   "end": 327,
+   "text": "07/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 331,
+   "end": 338,
+   "text": "9:40 AM",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 433,
+   "end": 443,
+   "text": "07/15/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 447,
+   "end": 455,
+   "text": "11:05 AM",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 488,
+   "end": 501,
+   "text": "Chloe Stewart",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     488,
+     493
+    ],
+    [
+     494,
+     501
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 510,
+   "end": 532,
+   "text": "Bluestem Family Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     510,
+     518
+    ],
+    [
+     519,
+     525
+    ],
+    [
+     526,
+     532
+    ]
+   ],
+   "distinctive": [
+    [
+     510,
+     518
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 675,
+   "end": 678,
+   "text": "118",
+   "cls": "measurement",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     675,
+     678
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 716,
+   "end": 720,
+   "text": "0.82",
+   "cls": "measurement",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     716,
+     717
+    ],
+    [
+     718,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 758,
+   "end": 761,
+   "text": "4.4",
+   "cls": "measurement",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     758,
+     759
+    ],
+    [
+     760,
+     761
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 871,
+   "end": 885,
+   "text": "(614) 555-0153",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     872,
+     875
+    ],
+    [
+     877,
+     880
+    ],
+    [
+     881,
+     885
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 899,
+   "end": 929,
+   "text": "RIDGEBACK PATHOLOGY ASSOCIATES",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     899,
+     908
+    ],
+    [
+     909,
+     918
+    ],
+    [
+     919,
+     929
+    ]
+   ],
+   "distinctive": [
+    [
+     899,
+     908
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000016",
+   "start": 613,
+   "end": 627,
+   "text": "Hemoglobin A1c",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 630,
+   "end": 633,
+   "text": "6.2",
+   "reason": "medical-percentage",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 636,
+   "end": 637,
+   "text": "%",
+   "reason": "measurement-unit",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 640,
+   "end": 647,
+   "text": "4.8-5.6",
+   "reason": "reference-range",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 650,
+   "end": 651,
+   "text": "H",
+   "reason": "result-flag",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 656,
+   "end": 672,
+   "text": "Glucose, fasting",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 681,
+   "end": 686,
+   "text": "mg/dL",
+   "reason": "measurement-unit",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 689,
+   "end": 694,
+   "text": "70-99",
+   "reason": "reference-range",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 697,
+   "end": 698,
+   "text": "H",
+   "reason": "result-flag",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 703,
+   "end": 713,
+   "text": "Creatinine",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 723,
+   "end": 728,
+   "text": "mg/dL",
+   "reason": "measurement-unit",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 731,
+   "end": 740,
+   "text": "0.57-1.00",
+   "reason": "reference-range",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 748,
+   "end": 755,
+   "text": "Albumin",
+   "reason": "medical-lab",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 764,
+   "end": 768,
+   "text": "g/dL",
+   "reason": "measurement-unit",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 771,
+   "end": 778,
+   "text": "3.5-5.0",
+   "reason": "reference-range",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    156,
+    166
+   ],
+   [
+    317,
+    327
+   ],
+   [
+    331,
+    338
+   ],
+   [
+    433,
+    443
+   ],
+   [
+    447,
+    456
+   ],
+   [
+    733,
+    740
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    317,
+    327
+   ],
+   [
+    433,
+    443
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     484,
+     486
+    ],
+    "text": "Dr",
+    "target": [
+     488,
+     501
+    ]
+   },
+   {
+    "word": [
+     503,
+     505
+    ],
+    "text": "MD",
+    "target": [
+     488,
+     501
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     328,
+     330
+    ],
+    "text": "at",
+    "left": 327,
+    "right": 331,
+    "rightIsTarget": true
+   },
+   {
+    "word": [
+     444,
+     446
+    ],
+    "text": "at",
+    "left": 443,
+    "right": 447,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

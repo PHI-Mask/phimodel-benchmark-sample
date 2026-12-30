@@ -1,0 +1,192 @@
+FAX PACKET - 12 PAGES
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to | Ship to | 
+--- | --- | ---
+Cobalt Freight Company | Rhea Testwell | (514) 555-0187
+Attn: Mara Kellison | 61 Juniper Crescent | owen.b@example.invalid
+1200 Commerce Drive | Halden, ON K7L 3N6 | Account 70005
+Dunmore, PA 18512 |  | 
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+[page 2]
+
+Intake review memo
+Sorrell Records Office
+Questions: Lillian Champion (plaintiff), Teléfono 224-555-0167; Correo lillian.champion@mailbox.example.invalid
+Please keep the file number with any call.
+
+[page 3]
+
+Colleague Dr. Philippa Mwangi, 38F, GP partner, was seen at Ormeside Fertility Clinic on 20 May. AMH low. Her email is pmwangi@example.org. Counsel on egg freezing?
+
+[page 4]
+
+Discharge note for Etienne Larochambeau, room 5
+
+Follow up with Dr. Yasmin Karimeh on August 28 for a chest X-ray. Pt asks to have results sent to etienne.larochambeau@example.com
+Amoxicillin until finished.
+
+[page 5]
+
+Psychiatric assessment
+Patient: Dariusz Fenwhistle
+Health card: 7720-418-053-JP
+MRN: 0052409
+Home postal code: L9T 6E1
+Criterion A: Persistent Depressed Mood
+Criterion B: Markedly Diminished Interest
+Meets criteria for Major Depressive Disorder, recurrent, moderate.
+
+[page 6]
+
+ROUTING SHEET
+Juniper Hollow Claims Processing Center
+Date of service: 08/03/2026
+Benefits line: (615) 555-0107
+Phone: (615) 555-0105
+Station 620. Program: increase request
+
+[page 7]
+
+Fairlane Skilled Nursing, Summit Wing bed board
+Age   Resident
+45    Rafay Buenrostro
+62    Aanya Krauss
+79    Darius Gass
+Empty beds are left off this sheet.
+
+[page 8]
+
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <title>Vital Signs Summary</title>
+  <effectiveTime value="20250311"/>
+  <recordTarget>
+    <patientRole>
+      <patient>
+        <name><given>Odessa</given><family>Pruvett</family></name>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <component>
+    <observation classCode="OBS" moodCode="EVN">
+      <code code="Q8867-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Heart Rate"/>
+      <value xsi:type="PQ" value="72" unit="/min"/>
+    </observation>
+    <observation classCode="OBS" moodCode="EVN">
+      <code code="Q9279-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Respiratory Rate"/>
+      <value xsi:type="PQ" value="16" unit="/min"/>
+    </observation>
+    <observation classCode="OBS" moodCode="EVN">
+      <code code="Q29463-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Body Weight"/>
+      <value xsi:type="PQ" value="68.2" unit="kg"/>
+    </observation>
+  </component>
+</ClinicalDocument>
+
+[page 9]
+
+LABOR PROGRESS NOTE - Harlow Creek Regional Hospital
+Patient: Brianna Coleman
+MRN: SYN-MAT-630582
+DOB: 03/09/1997
+Admitted 09/18/2026 at 10:40 p.m. with estimated due date 09/22/2026.
+Gestational age on admission 39 weeks 3 days. Gravida and para: G1P0000. Age 29 years.
+
+Membranes ruptured spontaneously at 11:55 p.m., with clear fluid.
+At 1:15 a.m. the cervix was 6 cm dilated, 80 percent effaced, station -1.
+Fetal heart rate 140 bpm with moderate variability and accelerations present.
+Epidural analgesia was placed at 2:50 a.m.
+Slow progress led to oxytocin at 4:30 a.m.
+
+Page 1 of 2
+
+Patient: Brianna Coleman
+MRN: SYN-MAT-630582
+DOB: 03/09/1997
+
+Nurse: Jordan Hayes, RN. Attending: Priya Singh, MD.
+Support at the bedside: Imani Coleman, sister, and Denise Coleman, their mother.
+Plan: reassess the cervix at 6:00 a.m. and review the tracing with the attending.
+Page 2 of 2
+
+[page 10]
+
+Here is my pathology report with the personal info removed. Can someone explain what the diagnosis line means and whether the margins matter?
+
+CEDAR RIDGE PATHOLOGY SERVICES
+Surgical Pathology Report
+Suite 310, 1185 Juniper Crescent, Red Deer, AB T4N 6C2
+Tel: (403) 555-0167   Fax: (403) 555-0168
+
+Patient Name:                        Sex: F    Age: 
+MRN:              
+Health Care No.:                     
+DOB:                    
+Ordering Provider: Dr. Marisol Tennant
+Accession No.:                 
+Date Collected: 2024-03-11    Date Received: 2024-03-11
+Date Reported: 2024-03-14
+
+SPECIMEN: Skin, left upper back, excision
+
+CLINICAL HISTORY: Changing pigmented lesion, approx. 9 mm, noted by patient over 8 months. Family history of melanoma (details not provided).
+
+GROSS DESCRIPTION: Received in formalin labelled with patient name and "L upper back" is an ellipse of skin measuring 2.2 x 1.1 x 0.6 cm. Overlying a 0.9 cm tan-brown to dark brown macule with irregular borders. Sectioned and entirely submitted in cassettes A1-A4.
+
+MICROSCOPIC DESCRIPTION: Sections show a junctional and compound melanocytic proliferation with nests of atypical melanocytes extending along the dermoepidermal junction. Mild cytologic atypia with enlarged nuclei and prominent nucleoli is present. Mitoses are rare (<1/mm2), none atypical. Dermal component shows maturation toward the base. No ulceration. Background solar elastosis.
+
+Breslow thickness: 0.4 mm
+Clark level: II
+Mitotic rate: 1/mm2
+Ulceration: Absent
+
+DIAGNOSIS:
+Skin, left upper back, excision:
+- Melanocytic nevus with architectural and cytologic atypia (dysplastic nevus), moderate.
+- Margins: Peripheral and deep margins involved by atypical melanocytic nevus cells, focally within 1 mm of the peripheral margin.
+
+COMMENT: Features are in keeping with a dysplastic nevus. Melanoma is not identified. Given the margin involvement, re-excision with 2 mm margins is recommended to clear the lesion. Correlation with clinical follow-up advised.
+
+Electronically signed by: Dr. Paul Engquist, MD, FRCPC
+Date: 2024-03-14 16:42
+
+Page 1 of 2
+
+[page 11]
+
+RADIOLOGY REPORT
+Patient: Christopher Cheng
+DOB: 1981-06-17
+MRN: SYN-RAD-034281
+Accession: 
+  SYN-IMG26-03703
+Ordering clinician: Dr. William Turner, MD
+Examination: MRI lumbar spine without contrast
+Exam date: 2026-09-03
+Exam time: 10:25
+
+FINDINGS
+Sagittal and axial sequences show maintained vertebral alignment. Small Schmorl nodes are present at adjacent endplates. At L4-L5 a broad disc bulge indents the ventral thecal sac, with residual anteroposterior diameter of 9 mm. Mild bilateral foraminal narrowing is present. The conus medullaris terminates at a normal level. There is no acute compression deformity or paraspinal collection.
+The remaining lumbar levels show no high-grade canal narrowing.
+
+IMPRESSION
+Mild lower lumbar degenerative change, greatest at L4-L5. No acute osseous abnormality.
+
+[page 12]
+
+Thornhill Cedarbrook Hardware Ltd.
+634 Ross Avenue, Winnipeg MB R3C 6G2
+Main 204-555-0107
+Shop mobile: 204-555-0108
+Re: Supplier credit application for Lucia Haddad
+Please text the owner first, and send the signed form to the main address above.

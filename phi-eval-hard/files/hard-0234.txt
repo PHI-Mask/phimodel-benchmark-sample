@@ -1,0 +1,140 @@
+Merged chart export, 12 documents
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to | Ship to | 
+--- | --- | ---
+Cobalt Freight Company | Rhea Testwell | (514) 555-0187
+Attn: Mara Kellison | 61 Juniper Crescent | owen.b@example.invalid
+1200 Commerce Drive | Halden, ON K7L 3N6 | Account 70005
+Dunmore, PA 18512 |  | 
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+Foothills Workplace Health Services
+OCCUPATIONAL HEALTH SOAP NOTE
+Clinic address: 418 Ogden Road SE, Calgary, AB T2C 1A6
+Clinic phone: (403) 555-0101
+Patient: Brandon Castillo
+DOB: 1984-02-17
+Alberta health no.: SYN-512604173
+Chart: SYN-OHC-418207
+Employee no.: SYN-EMP-730142
+Employer: Redwater Pipe and Fabrication Ltd.
+Visit: 2026-06-09 08:40
+Seen by: Sandra Hughes, RN
+
+S: c/o low back pain since lifting a 25 kg drum at work on 2026-05-28. Pain right greater than left, 6/10 at worst, worse with bending and with sitting over 30 minutes. Denies numbness, tingling, bowel or bladder change. Taking ibuprofen PRN with partial relief.
+O: NAD, walks without an aid.
+MSK: Lumbar ROM: flexion 50 deg with pain at end range, extension 15 deg. SLR negative both sides. Paraspinal tenderness at L4-L5 on the right. Strength 5/5 in both lower limbs, reflexes symmetric.
+A: lumbar strain, acute and mechanical, work-related. No red flags on screening.
+P: Reviewed with Dr. Carla Mendez. Physiotherapy six visits. Continue ibuprofen TID with food for 7 days. Restriction for the millwright role: no lifting over 10 kg and no repetitive bending. Recheck on 2026-06-23.
+Chart copy: Brandon Castillo, SYN-OHC-418207.
+
+=== Document 3 of 12 ===
+
+DIETITIAN INTAKE: SUPPLEMENT HISTORY
+Patient: Rohan Iqbal
+Date of birth: 08/05/1992
+MRN: SYN-SUP-958137
+Clinic: Lantern Nutrition Associates
+Clinic address: 640 North Maple Terrace, Chicago, IL 60611
+
+Intake completed on 09/01/2026 with a 24-hour recall. Products listed by the patient:
+- Vitamin B12 1000 mcg sublingual, most days.
+- Zinc picolinate 15 mg with breakfast.
+- Vitamin C 500 mg chewable.
+- Ashwagandha 300 mg in the evening for sleep.
+- Fish oil 1200 mg on workdays.
+- Multivitamin with iron each morning.
+- Psyllium husk 5 g stirred into water.
+Allergy noted: tree nuts. Weight 79.5 kg, waist 84 cm.
+Dietitian: Ellen Brandt, RD, CDCES. Office (312) 555-0134.
+Partner Bianca Mendoza helps with meal planning.
+
+=== Document 4 of 12 ===
+
+Specialty Intake
+Tidewater Point Medical Group
+474 Millrace Road, Suite 286, Wheeling, WV 26003-9557
+Referring clinician: Dr. Sejal Mcgough, MD
+Referral date: 02/04/2026
+Josslyn Wei
+07/15/1948
+942 Kestrel Way
+Huntington, WV 25701
+304-555-0162
+josslyn.wei@webmail.example.invalid
+Reason for referral: numbness in two fingers of the right hand at night
+Page 5 of 12
+
+=== Document 5 of 12 ===
+
+Ashbourne Riverbend Insurance Brokers | Office 613-555-0112 | Client: Imani Jung | Home 343-555-0107 | Please reach Imani Jung on the number listed first on the intake card.
+
+=== Document 6 of 12 ===
+
+PATIENT DETAIL
+Greyhollow Family Medicine
+ACCOUNT INFORMATION
+Name: Giovanna Hollis
+
+CARE INFORMATION
+Subscriber’s name: Gregor
+The records office is open for walk-in questions on weekdays.
+
+=== Document 7 of 12 ===
+
+Lab order table
+Unit: Sedgewick Ridge Respiratory Hall
+| Record no. | Name | Date of birth | Bed |
+| --- | --- | --- | --- |
+| SYN-WTB-1313052 | Lopez, Isabel | 04/22/1957 | Rm 743-D |
+|                 | May           |            |          |
+Page 4 of 9
+
+=== Document 8 of 12 ===
+
+Insured name            Mireille Wexford
+Patient address       8085 Birchwood Court, Unit 950
+Second-degree AV block noted on the tracing.
+
+=== Document 9 of 12 ===
+
+Intake narrative
+Diagnosed at 97, the resident started outpatient therapy.
+Now ninety-five, she walks with a cane indoors.
+
+=== Document 10 of 12 ===
+
+Phone message. Caller named Annelise says her father Rutger is more confused since starting oxybutynin. Call back at 555-0173.
+
+Route to Dr. Haverkamp.
+
+=== Document 11 of 12 ===
+
+Visit summary
+Date: 2024-11-20
+Patient: Oriel Oakhurstle
+Visits: 2024-09-12, 2024-10-10, 2024-11-20
+Haemoglobin 131 g/L.
+
+=== Document 12 of 12 ===
+
+CLAIM STATUS HEADER
+Veteran: Mikko Keeling
+Social Security Number: 950-16-5342   Date of birth: 07/15/1960
+Form 21-526EZ is enclosed for your records.
+Fairmont Gate Claims Processing Center
+Phone: (614) 555-0115
+Fax: (614) 555-0176
+Station 336. Program: pension

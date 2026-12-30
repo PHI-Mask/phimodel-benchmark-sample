@@ -1,0 +1,153 @@
+{
+ "entry": "clinical-precision-dictation-000",
+ "pack": "clinical-precision-notes-v1",
+ "file": "files/clinical-precision-dictation-000.txt",
+ "sha256": "80379a8163abefe9e1345d51e9ba4c6d8dfa01a9940334a09b75ca33e7e33777",
+ "chars": 237,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 12,
+   "end": 28,
+   "text": "Ines Castellanos",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     12,
+     16
+    ],
+    [
+     17,
+     28
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 42,
+   "end": 58,
+   "text": "QAUNAQ, Aqsarniq",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     42,
+     48
+    ],
+    [
+     50,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 91,
+   "end": 106,
+   "text": "Aqsarniq Qaunaq",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     91,
+     99
+    ],
+    [
+     100,
+     106
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000004",
+   "start": 107,
+   "end": 115,
+   "text": "Pleasant",
+   "reason": "word-after-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 116,
+   "end": 121,
+   "text": "40 yo",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000005",
+   "start": 158,
+   "end": 172,
+   "text": "Graves disease",
+   "reason": "medical-eponym",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 185,
+   "end": 203,
+   "text": "Glasgow Coma Scale",
+   "reason": "medical-eponym",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     8,
+     10
+    ],
+    "text": "Dr",
+    "target": [
+     12,
+     28
+    ]
+   },
+   {
+    "word": [
+     87,
+     89
+    ],
+    "text": "Mr",
+    "target": [
+     91,
+     106
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

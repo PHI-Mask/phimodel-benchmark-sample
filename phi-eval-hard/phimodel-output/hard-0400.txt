@@ -1,0 +1,123 @@
+Records request: 12 documents attached
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+[Patient]
+[Address]
+[City], ON [ZIP]
+
+Ship to
+Quillfeather Supply Inc.
+[Address]
+[City], BC [ZIP]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+[Facility]
+Outpatient order sheet, Aspen bay
+Medical record no. [MRN]
+Patient name: [Patient]
+Ordered [2025-04]
+Order line 1: NDC 00378-1805-01 amlodipine besylate tablet, 5 mg
+Order line 2: NDC 51079-0466-20 ibuprofen tablet, 400 mg
+No refills are authorized on this order; renewals go through the prescriber. Filed from the Aspen bay.
+
+=== Document 3 of 12 ===
+
+CLAIM RECORD
+Greyhollow Health Plan
+Name: [Patient]
+Other insured: [Person]
+The care coordinator reviews any change that arrives in writing.
+
+=== Document 4 of 12 ===
+
+Claim form, reverse side
+Veteran name: [Patient]
+Date signed: [2026-01]
+SSN: [Gov ID]   Ratings: left wrist 20 percent, left knee 30 percent   Combined: 40 percent
+Regional office: Marrow Crossing Regional Office
+
+=== Document 5 of 12 ===
+
+[Facility] - Problem List and Medical History
+Patient: [Patient]
+MRN: [MRN]
+DOB: [DOB]
+Visit date: [2026-01]
+Hypertension, diagnosed 07/1982
+Last tetanus booster: 09/1979
+Surgical history: ankle fracture fixation
+Medications: losartan 50 mg daily  |  Age: [Age 65–74] years at visit
+Recent blood pressure 118/76 mmHg. Thyroid nodule first noted in 1983.
+
+=== Document 6 of 12 ===
+
+PAYROLL LETTER TO EMPLOYEE
+Larchmont Logistics Group
+Phone: [Phone]
+Re: [Person]
+SSN: [Gov ID]
+Human resources has no open items on the employee named above, and the record is complete.
+Employment status: temporary, full time
+
+=== Document 7 of 12 ===
+
+EXAM SCHEDULING SHEET
+Veteran name: [Patient]
+Patient/Veteran's Social Security Number: [SSN]
+Benefits line: [Phone]
+Juniper Hollow Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Station 620. Benefit type: compensation
+
+=== Document 8 of 12 ===
+
+Progress note, [2026-10]
+Patient: [Patient]
+The patient was discharged to a skilled nursing facility in [Place].
+Hashimoto thyroiditis on levothyroxine.
+
+=== Document 9 of 12 ===
+
+Occupational injury progress report
+Worker’s name [Person]
+Claim number: [Claim]
+Signed by treating clinician [Clinician]
+
+=== Document 10 of 12 ===
+
+Your profile
+[Patient]
+[Address]
+[City], OK [ZIP]
+Visit summary
+Next visit: [2026]
+[Facility]
+[Address], [City], OK [ZIP]
+
+=== Document 11 of 12 ===
+
+Coordinator memo: [Person] asked whether the next visit could move to the afternoon. The request was approved.
+Notes from [Person], the sibling of the patient, are attached.
+
+=== Document 12 of 12 ===
+
+[Facility], Orchard Wing census grid
+| Age | Patient |
+| --- | --- |
+| 37 | [Patient] |
+| 54 | [Patient] |
+| 71 | [Patient] |
+Empty beds are left off this sheet.

@@ -1,0 +1,20 @@
+PRIOR AUTHORIZATION REQUEST
+Member: [Member]
+Date of birth: [Age 46–64]
+Member ID: [Member ID]
+Group number: [ID]
+Health plan: Ellery Ridge Health Plan
+Plan fax: [Fax]
+Request date: [2026]
+Requesting clinic: [Facility]
+Clinic address: [Address], [City], SC [ZIP]
+Clinic phone: [Phone]
+Requesting clinician: [Clinician], NPI [NPI]
+
+Clinical summary: the member reports loud snoring and witnessed pauses in breathing. The Epworth Sleepiness Scale score was 15. Body mass index is 36.2, and neck circumference measures 17 inches. Blood pressure is 146/88 mmHg on lisinopril. A home sleep apnea test on [2026-08] showed an apnea-hypopnea index of 22 events per hour, so the sleep physician ordered an in-lab study to titrate therapy.
+
+Service ordered: 95811 attended polysomnography with continuous positive airway pressure titration
+Service date: [2026-10]
+Dx: G47.33 obstructive sleep apnea
+
+The home test result and the documented symptoms are the basis for this request, and the clinic asks the plan to review it on the usual timeline. Questions about this request go to [Clinician], the authorization coordinator, at [Phone].

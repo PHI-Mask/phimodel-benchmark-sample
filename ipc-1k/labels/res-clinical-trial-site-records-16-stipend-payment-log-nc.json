@@ -1,0 +1,536 @@
+{
+ "entry": "res-clinical-trial-site-records-16-stipend-payment-log-nc",
+ "pack": "res-clinical-trial-site-records-v1",
+ "file": "files/res-clinical-trial-site-records-16-stipend-payment-log-nc.txt",
+ "sha256": "309ff026778f35b53ea3c3ec265a6ab5af379ab3f14e0c736073732e55ef971f",
+ "chars": 702,
+ "targets": [
+  {
+   "id": "target-000003",
+   "start": 48,
+   "end": 83,
+   "text": "Larkspur Crossing Clinical Research",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     48,
+     56
+    ],
+    [
+     57,
+     65
+    ],
+    [
+     66,
+     74
+    ],
+    [
+     75,
+     83
+    ]
+   ],
+   "distinctive": [
+    [
+     48,
+     56
+    ],
+    [
+     57,
+     65
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 103,
+   "end": 115,
+   "text": "Kayla Brooks",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     103,
+     108
+    ],
+    [
+     109,
+     115
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 125,
+   "end": 166,
+   "text": "finance@larkspur-crossing.mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     125,
+     132
+    ],
+    [
+     133,
+     141
+    ],
+    [
+     142,
+     150
+    ],
+    [
+     151,
+     154
+    ],
+    [
+     155,
+     162
+    ],
+    [
+     163,
+     166
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 216,
+   "end": 232,
+   "text": "SYN-GNV-984-1211",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     216,
+     219
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     224,
+     227
+    ],
+    [
+     228,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 245,
+   "end": 251,
+   "text": "$75.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     246,
+     248
+    ],
+    [
+     249,
+     251
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 262,
+   "end": 272,
+   "text": "2026-03-27",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 273,
+   "end": 289,
+   "text": "SYN-GNV-984-1214",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     273,
+     276
+    ],
+    [
+     277,
+     280
+    ],
+    [
+     281,
+     284
+    ],
+    [
+     285,
+     289
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 302,
+   "end": 309,
+   "text": "$100.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     303,
+     306
+    ],
+    [
+     307,
+     309
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 325,
+   "end": 329,
+   "text": "4417",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     325,
+     329
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 332,
+   "end": 342,
+   "text": "2026-04-24",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 343,
+   "end": 359,
+   "text": "SYN-GNV-984-1218",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     343,
+     346
+    ],
+    [
+     347,
+     350
+    ],
+    [
+     351,
+     354
+    ],
+    [
+     355,
+     359
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 372,
+   "end": 379,
+   "text": "$150.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     373,
+     376
+    ],
+    [
+     377,
+     379
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 390,
+   "end": 400,
+   "text": "2026-05-22",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 413,
+   "end": 420,
+   "text": "$325.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     414,
+     417
+    ],
+    [
+     418,
+     420
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 439,
+   "end": 454,
+   "text": "Simone Whitcomb",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     439,
+     445
+    ],
+    [
+     446,
+     454
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 467,
+   "end": 483,
+   "text": "SYN-GNV-984-1214",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     467,
+     470
+    ],
+    [
+     471,
+     474
+    ],
+    [
+     475,
+     478
+    ],
+    [
+     479,
+     483
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 524,
+   "end": 539,
+   "text": "Simone Whitcomb",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     524,
+     530
+    ],
+    [
+     531,
+     539
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 19,
+   "text": "STIPEND PAYMENT LOG",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000002",
+   "start": 31,
+   "end": 41,
+   "text": "GNV-614-02",
+   "reason": "protocol-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 235,
+   "end": 242,
+   "text": "Visit 2",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 292,
+   "end": 299,
+   "text": "Visit 3",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 362,
+   "end": 369,
+   "text": "Visit 4",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    262,
+    272
+   ],
+   [
+    332,
+    342
+   ],
+   [
+    390,
+    400
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    262,
+    272
+   ],
+   [
+    332,
+    342
+   ],
+   [
+    390,
+    400
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

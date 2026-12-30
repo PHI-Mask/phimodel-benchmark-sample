@@ -1,0 +1,1078 @@
+{
+ "entry": "med-claims-eob-prior-auth-03-cms1500-physical-therapy-tallow",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-03-cms1500-physical-therapy-tallow.txt",
+ "sha256": "337777205c4f7d5ee51820144a4a56bf8c88ca7d42a6e9b3d55ba9c09c1456d8",
+ "chars": 1367,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 63,
+   "end": 78,
+   "text": "SYN-MEM-6027715",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     63,
+     66
+    ],
+    [
+     67,
+     70
+    ],
+    [
+     71,
+     78
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 100,
+   "end": 114,
+   "text": "SALEH, NADIA R",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     100,
+     105
+    ],
+    [
+     107,
+     112
+    ],
+    [
+     113,
+     114
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 142,
+   "end": 152,
+   "text": "07 22 1986",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     142,
+     144
+    ],
+    [
+     145,
+     147
+    ],
+    [
+     148,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 174,
+   "end": 188,
+   "text": "SALEH, NADIA R",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     174,
+     179
+    ],
+    [
+     181,
+     186
+    ],
+    [
+     187,
+     188
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 235,
+   "end": 249,
+   "text": "SYN-GRP-318440",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     235,
+     238
+    ],
+    [
+     239,
+     242
+    ],
+    [
+     243,
+     249
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 278,
+   "end": 302,
+   "text": "Tallow Hill Medical Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     278,
+     284
+    ],
+    [
+     285,
+     289
+    ],
+    [
+     290,
+     297
+    ],
+    [
+     298,
+     302
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 328,
+   "end": 349,
+   "text": "2290 Winterberry Lane",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     328,
+     332
+    ],
+    [
+     333,
+     344
+    ],
+    [
+     345,
+     349
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 352,
+   "end": 358,
+   "text": "Frisco",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     352,
+     358
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 363,
+   "end": 368,
+   "text": "75034",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     363,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 393,
+   "end": 407,
+   "text": "(972) 555-0129",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     394,
+     397
+    ],
+    [
+     399,
+     402
+    ],
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 591,
+   "end": 601,
+   "text": "Paul Weber",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     591,
+     595
+    ],
+    [
+     596,
+     601
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 612,
+   "end": 627,
+   "text": "SYN-NPI-5520931",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     612,
+     615
+    ],
+    [
+     616,
+     619
+    ],
+    [
+     620,
+     627
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 702,
+   "end": 717,
+   "text": "SYN-PA-26019344",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     702,
+     705
+    ],
+    [
+     706,
+     708
+    ],
+    [
+     709,
+     717
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 748,
+   "end": 764,
+   "text": "SYN-ACCT-4417203",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     748,
+     751
+    ],
+    [
+     752,
+     756
+    ],
+    [
+     757,
+     764
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 817,
+   "end": 827,
+   "text": "Nora Smith",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     817,
+     821
+    ],
+    [
+     822,
+     827
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 833,
+   "end": 848,
+   "text": "SYN-NPI-6148027",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     833,
+     836
+    ],
+    [
+     837,
+     840
+    ],
+    [
+     841,
+     848
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 871,
+   "end": 901,
+   "text": "Tennyson Road Physical Therapy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     871,
+     879
+    ],
+    [
+     880,
+     884
+    ],
+    [
+     885,
+     893
+    ],
+    [
+     894,
+     901
+    ]
+   ],
+   "distinctive": [
+    [
+     871,
+     879
+    ],
+    [
+     880,
+     884
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 903,
+   "end": 938,
+   "text": "2280 Tennyson Road, Plano, TX 75024",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     903,
+     907
+    ],
+    [
+     908,
+     916
+    ],
+    [
+     917,
+     921
+    ],
+    [
+     923,
+     928
+    ],
+    [
+     933,
+     938
+    ]
+   ],
+   "regionParts": [
+    [
+     930,
+     932
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 961,
+   "end": 997,
+   "text": "Ridgeview Spine and Joint Associates",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     961,
+     970
+    ],
+    [
+     971,
+     976
+    ],
+    [
+     977,
+     980
+    ],
+    [
+     981,
+     986
+    ],
+    [
+     987,
+     997
+    ]
+   ],
+   "distinctive": [
+    [
+     961,
+     970
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 999,
+   "end": 1040,
+   "text": "1930 Cedar Springs Road, Dallas, TX 75201",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     999,
+     1003
+    ],
+    [
+     1004,
+     1009
+    ],
+    [
+     1010,
+     1017
+    ],
+    [
+     1018,
+     1022
+    ],
+    [
+     1024,
+     1030
+    ],
+    [
+     1035,
+     1040
+    ]
+   ],
+   "regionParts": [
+    [
+     1032,
+     1034
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 1048,
+   "end": 1062,
+   "text": "(972) 555-0149",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1049,
+     1052
+    ],
+    [
+     1054,
+     1057
+    ],
+    [
+     1058,
+     1062
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1068,
+   "end": 1083,
+   "text": "SYN-NPI-8803346",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1068,
+     1071
+    ],
+    [
+     1072,
+     1075
+    ],
+    [
+     1076,
+     1083
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1094,
+   "end": 1107,
+   "text": "SYN-PYR-40384",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1094,
+     1097
+    ],
+    [
+     1098,
+     1101
+    ],
+    [
+     1102,
+     1107
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1175,
+   "end": 1185,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 1186,
+   "end": 1196,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000036",
+   "start": 1215,
+   "end": 1222,
+   "text": "$184.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1216,
+     1219
+    ],
+    [
+     1220,
+     1222
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1229,
+   "end": 1244,
+   "text": "SYN-NPI-6148027",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1229,
+     1232
+    ],
+    [
+     1233,
+     1236
+    ],
+    [
+     1237,
+     1244
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1245,
+   "end": 1255,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000040",
+   "start": 1256,
+   "end": 1266,
+   "text": "09/14/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000043",
+   "start": 1285,
+   "end": 1292,
+   "text": "$172.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1286,
+     1289
+    ],
+    [
+     1290,
+     1292
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1299,
+   "end": 1314,
+   "text": "SYN-NPI-6148027",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1299,
+     1302
+    ],
+    [
+     1303,
+     1306
+    ],
+    [
+     1307,
+     1314
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1334,
+   "end": 1341,
+   "text": "$356.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1335,
+     1338
+    ],
+    [
+     1339,
+     1341
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1361,
+   "end": 1366,
+   "text": "$0.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1362,
+     1363
+    ],
+    [
+     1364,
+     1366
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000013",
+   "start": 652,
+   "end": 658,
+   "text": "M54.50",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000014",
+   "start": 662,
+   "end": 669,
+   "text": "M25.561",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000026",
+   "start": 1109,
+   "end": 1112,
+   "text": "24A",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 1121,
+   "end": 1124,
+   "text": "24B",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 1131,
+   "end": 1134,
+   "text": "24D",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1141,
+   "end": 1144,
+   "text": "24F",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 1155,
+   "end": 1158,
+   "text": "24G",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 1167,
+   "end": 1170,
+   "text": "24J",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1199,
+   "end": 1201,
+   "text": "11",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000035",
+   "start": 1204,
+   "end": 1209,
+   "text": "97161",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000037",
+   "start": 1225,
+   "end": 1226,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1269,
+   "end": 1271,
+   "text": "11",
+   "reason": "place-of-service-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000042",
+   "start": 1274,
+   "end": 1279,
+   "text": "97110",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000044",
+   "start": 1295,
+   "end": 1296,
+   "text": "2",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    1175,
+    1185
+   ],
+   [
+    1186,
+    1196
+   ],
+   [
+    1245,
+    1255
+   ],
+   [
+    1256,
+    1266
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    1175,
+    1185
+   ],
+   [
+    1186,
+    1196
+   ],
+   [
+    1245,
+    1255
+   ],
+   [
+    1256,
+    1266
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

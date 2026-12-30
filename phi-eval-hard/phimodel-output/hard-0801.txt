@@ -1,0 +1,163 @@
+Scanned packet, 13 pages, text layer
+
+----- Page 1 of 13 -----
+
+HOME HEALTH START OF CARE ASSESSMENT
+Agency: [Facility]
+Agency address: [Address], [City], FL [ZIP]
+Agency telephone: [Phone]
+Patient: [Patient]
+DOB: [Age 85+]
+Age: [Age 85+]
+MRN: [MRN]
+Home address: [Address], [City], FL [ZIP]
+Home phone: [Phone]
+Start of care date: [2026]
+Visit time: 09:40
+Living situation: lives alone in a two-bedroom condominium with one step at the front door and a stair railing on one side only. The unit is upstairs, so the walker stays in the entry closet between visits.
+Emergency contact: [Relative] (daughter), [Phone]. The daughter calls each evening and is not present for daytime visits.
+Homebound status: leaves home only for medical visits and needs a walker plus another person's help on steps. Heart failure, unspecified (I50.9) is the primary diagnosis.
+Medications: furosemide 40 mg by mouth each morning.
+Physician: Dr. [Clinician], [Facility]
+Office telephone: [Phone]
+Assessed by: [Nurse], RN. Initials on the log: [Nurse].
+Access: the side gate is latched; the agency keeps the entry instructions on file.
+Signed: [2026]
+
+----- Page 2 of 13 -----
+
+From: [Person] <[Email]>
+To: [Patient], clinic intake [Email]
+Reply-to: [Email]
+Subject: Referral for [Patient] to the sleep service
+Thank you for the referral. [Facility] will book the first visit and send the intake form to the address on file.
+
+----- Page 3 of 13 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Bill to | Ship to |
+|---|---|
+| [Patient] | [Patient] |
+| [Address] | [Address] |
+| [Address] | [Address] |
+
+| Patient | Ship to |
+|---|---|
+| [Patient] | Cobalt Freight Company |
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 4 of 13 -----
+
+Claim investigation status memo
+Wrenfield Litigation Group
+[Patient]
+Claimant
+Telefon [Phone]
+Send replies to this office and quote the matter name.
+
+----- Page 5 of 13 -----
+
+Here is my son's lab report with personal info removed, can someone explain what the H and L flags mean?
+
+[Facility]
+Phone: [Phone] Fax: [Fax]
+[Address], [City], CO [ZIP]
+
+PATIENT REPORT
+Patient: [REDACTED] [Person]
+DOB: [Age 0–17] Age: [Age 0–17] mo Sex: M
+MRN: [MRN] Accession: [Accession]
+Collected: [2025-09] 07:48 Received: [2025-09] 09:15
+Ordering: [Clinician], MD
+Copy to: [Person] (father)
+
+TEST | RESULT | FLAG | REFERENCE
+Hemoglobin | 9.8 | L | 10.5-13.5 g/dL
+Hematocrit | 29.1 | L | 33.0-39.0 %
+WBC | 11.4 | | 6.0-17.5 K/uL
+Platelets | 318 | | 150-450 K/uL
+Total Bilirubin | 14.2 | H | 0.2-1.0 mg/dL
+TSH | 2.1 | | 0.7-5.0 uIU/mL
+
+Comment: Slight hemolysis noted; bilirubin may be affected.
+
+Electronically signed: [Clinician], MD
+[2025-09] 14:10
+
+----- Page 6 of 13 -----
+
+Gave licence no. [License] as photo ID at registration, plus insurance member id #[Member ID]. Cellulitis, flucloxacillin 500mg qds. Can someone confirm both are on file?
+
+----- Page 7 of 13 -----
+
+Incident en soins de longue durée et suivi
+Numéro de carte santé de lî.-P.-É. [PHN]
+Nom du patient [Patient]
+Numéro de dossier médical: [MRN]
+Date de naissance: [Age 85+]
+Médecin traitant: Dr. [Clinician]
+Observation saisie après le quart
+Aucun changement de mobilité à la réévaluation
+Suivi effectué avant la révision
+
+----- Page 8 of 13 -----
+
+Account summary
+Statement date: [2026-06]
+Account number: [ID]
+[Patient]
+[Address]
+Amount due: $387.86
+Page 9 of 14
+
+----- Page 9 of 13 -----
+
+[Facility], Aspen Wing bed list
+NameBedRoomDoseCount
+[Patient]  105  122  103 mg  120
+[Patient]  112  94  112 mg  94
+[Patient]  119  102  121 mg  104
+Empty beds are left off this sheet.
+
+----- Page 10 of 13 -----
+
+FAMILY CALL
+
+[Person]: he can stay with us until the ramp is built.
+[Person]: we would need a key for the side door.
+[Person]: I will leave one with you on Sunday.
+[Person]: thank you, that helps.
+
+OUTCOME: ramp to be measured next week.
+
+----- Page 11 of 13 -----
+
+Intake form, section B
+Field 1. Participant: [Person]
+Field 2. Birth year: [Age 85+]
+Field 3. Age at diagnosis: 77 years
+Field 4. Guardian: [Person]
+
+----- Page 12 of 13 -----
+
+[Person] 09:14
+The portal is down for me since this morning.
+[Person] 09:16
+Restarting the sync worked on my side.
+
+----- Page 13 of 13 -----
+
+Coverage board
+Patient  Provider  DOB  Cred.
+[Patient]  [Patient]  DOB [Age 46–64]  DPT
+               [Clinician]
+Page 3 of 8

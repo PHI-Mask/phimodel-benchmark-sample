@@ -1,0 +1,112 @@
+Merged chart export, 11 documents
+
+[page 1]
+
+Transcript: [Facility]
+Speaker 2: yes this is [Patient] calling about the refill, and the name on the account is [Patient].
+
+[page 2]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to | 
+--- | --- | ---
+[Patient] | [Facility] | [Phone]
+Plumline LLC | [Address] | [Email]
+[Address] | Account [Account]
+[Address] |  | 
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 3]
+
+EXAMINATION SUMMARY HEADER
+Fairmont Gate Regional Benefits Office
+Veteran name: [Patient]
+Patient/Veteran's Social Security Number: [SSN]
+Date of service: [2026]
+Phone: [Phone]
+Station 384. Benefit type: reopened claim
+
+[page 4]
+
+[Facility], Spruce Unit bed list
+| Pt Name | Dose | Age |
+| --- | --- | --- |
+| [Patient] | 125 mg | [Age 85+] |
+| [Patient] | 98 mg | [Age 85+] |
+| [Patient] | 107 mg | [Age 85+] |
+Keep this sheet with the unit census file.
+
+[page 5]
+
+[Facility] BED ASSIGNMENT GRID
+Bed | Patient | Age | Admit time | Diagnosis | Nurse | Attending
+5-02 | [Patient] | [Age 75–84] | [TIME] | pneumonia | [Nurse], RN | [Clinician], MD
+5-04 | [Patient] | [Age 18–45] | [TIME] | appendicitis, post-op day 1 | [Nurse], RN | [Clinician], MD
+6-11 | [Patient] | [Age 18–45] | [TIME] | asthma exacerbation | [Nurse], RN | [Clinician], MD
+7-03 | [Patient] | [Age 75–84] | [TIME] | urinary tract infection | [Nurse], RN | [Clinician], MD
+7-06 | [Patient] | [Age 65–74] | [TIME] | heart failure with reduced ejection fraction | [Nurse], RN | [Clinician], MD
+Bed moves are confirmed by the charge nurse before the early afternoon bed meeting.
+
+[page 6]
+
+NURSING SHIFT NOTES
+07:40 [Person] 1.25 mg given, [Person] resting.
+08:10 [Person] 500 mg given with food.
+12:30 [Person] aged 69, weight 118 pounds, height 61 inches.
+14:00 Vaccine 0.5 mL IM, lot PN9981K, given to [Person].
+Discharge address for [Person]: [Address].
+Report to Nurse [Nurse].
+
+[page 7]
+
+PLAN NOTICE
+Calderwick Community Support Program
+Full name: [Patient]
+Client’s name: [Patient]
+The eligibility unit reviews new papers as they arrive.
+
+[page 8]
+
+[Person]: sorry I'm late, what did I miss
+[ID]: I'd have taken the left door
+Ticket opened by [Person]
+
+[page 9]
+
+Telehealth visit via video. Consent obtained.
+Patient: [Patient]   DOB: [Age 18–45]   MRN [MRN]
+Provider: [Nurse], NP
+
+Constitutional: Patient appears well. Negative for fever.
+Eyes: No discharge.
+Respiratory: Speaking in full sentences, no audible wheeze.
+Cardiovascular: No reported chest pain.
+Psychiatric/Behavioral: Positive for decreased concentration and sleep disturbance. Negative for suicidal ideas and self-injury. The patient is nervous/anxious.
+PHQ-9: 11   GAD-7: 14
+
+Assessment: Moderate depression with anxious distress.
+Plan: Start sertraline 25 mg daily x 7 d then 50 mg. Therapy referral. RTC 4 wks.
+
+Time spent: 30 min.
+
+[page 10]
+
+ACCOUNT ACTIVITY SUMMARY
+Millbrook Federal Savings Bank
+Phone: [Phone]
+Remit to: [Address], [City], TX [ZIP]
+Beginning balance: $3,892.46
+Total deposits: $2,114.14
+Total withdrawals: $1,040.98
+Ending balance: $4,965.62
+
+[page 11]
+
+Chest pain on exertion in [Person], 45M, last seen at [Facility] (Phone: [Phone], MRN: [MRN]); troponin negative. Next step?

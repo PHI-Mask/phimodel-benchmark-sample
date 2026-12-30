@@ -1,0 +1,158 @@
+Records request: 13 documents attached
+
+PAGE 1 / 13
+
+MENTAL DISORDERS EXAM BANNER
+Ironwood Hollow Claims Processing Center
+[Patient], SSN: [SSN]
+Page 5 of 10, Bates 408479
+Phone: [Phone]
+Station 549. Review type: reopened claim
+
+PAGE 2 / 13
+
+EXAM REVIEW
+[Facility]
+Visit type: Follow-up
+Joint visit
+Partner A
+[Person]
+Partner B
+[Person]
+Follow up as scheduled with the primary office.
+
+PAGE 3 / 13
+
+Fax from : [Fax] [Date] Pg 1/3
+
+FAX COVER SHEET
+
+TO: Dr. [Clinician]
+FAX NO: [Fax]
+PHONE: [Phone]
+FROM: [Facility] - Client Services
+ATTN: [Patient], Results Desk
+DATE: [2024-11]
+PAGES (including cover): 3
+RE: Lab printout - [ID] Pt: [Patient] (MRN [MRN])
+
+URGENT  PLEASE REVIEW
+
+CONFIDENTIALITY NOTICE: This facsimile contains confidential personal health information intended only for the named recipient. If you are not the intended recipient, any review, disclosure or copying is prohibited. If you received this in error, please call [Phone] immediately and destroy all pages.
+
+--- page 2 ---
+Fax from : [Fax]  [Date]  Pg 2/3
+
+[Facility]
+Patient:  [Patient]   Sex: X   DOB: [Age 75–84]
+PHN: [PHN]   MRN: [MRN]
+Ordering: Dr. [Clinician]   cc: Dr. [Clinician]
+Substitute decision maker: [Person] (cell [Phone])
+
+Collected: [2024-11] 08:10
+Reported: [2024-11] 16:47
+
+Test                 Result    Ref Range
+Hemoglobin           108 L     120-160 g/L
+Potassium            5.4 H     3.5-5.0 mmol/L
+Creatinine           141 H     50-110 umol/L
+eGFR                 38 L      >60
+
+[handwritten: call pt re K+]
+
+PAGE 4 / 13
+
+[Facility], Summit Unit bed board
+| Pt Name | Bed | Age | Room |
+| [Patient] | 117 | [Age 85+] | 114 |
+| [Patient] | 124 | [Age 85+] | 122 |
+| [Patient] | 95 | [Age 85+] | 95 |
+Empty beds are left off this sheet.
+
+PAGE 5 / 13
+
+CONSULTATION AND DISCHARGE NOTE
+
+PATIENT NAME: [Patient]
+MEDICAL RECORD NUMBER: [MRN]
+REFERRING PHYSICIAN: DR. [Clinician]
+
+IMPRESSION: Unstable angina, treated with one stent. Discharged on ticagrelor and aspirin.
+
+PAGE 6 / 13
+
+Physiotherapy intake note
+Patient name is [Patient], seen today for a left shoulder review.
+DOB: [Age 65–74]
+Reviewed with Dr. [Clinician]. Physiotherapy six visits.
+
+PAGE 7 / 13
+
+TAX INVOICE
+Millbrook Staffing Partners
+Phone: [Phone]
+Remit to: [Address], [City], GA [ZIP]
+Line item 1: $143.85
+Line item 2: $46.95
+Total due: $190.80
+
+PAGE 8 / 13
+
+Intake card
+Patient name:   [Patient]
+                [Patient]
+Visit date:     [2026]
+Date of birth:  [Age 65–74]
+Unit:           Rm 253-B
+Page 7 of 15
+
+PAGE 9 / 13
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to
+--- | ---
+Ridgeback Hardware Inc. | [Patient]
+[Email] | [Address]
+[City], MB [ZIP]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+PAGE 10 / 13
+
+Intake note
+[Person] signed the consent. The coordinator will send the reminder by letter.
+Note on file: the patient's adult child is [Person].
+
+PAGE 11 / 13
+
+RECEPTA
+Pacjentka: [Patient]
+Data ur.: [DOB]
+Adres: [Address], [Place]
+Rp. Lewotyroksyna 75 µg raz dziennie rano.
+Kontrola za 3 miesiące.
+
+PAGE 12 / 13
+
+Employment history
+Current Employer: [Organization]
+Occupation: pastry chef
+Previous Employer: [Organization]
+Occupation: kitchen porter
+Applicant: [Patient]
+
+PAGE 13 / 13
+
+Dear [Person],
+
+Your biometric identifier, which is [ID], matched our record. The biometric identifier used for verification was [ID].
+
+Please bring your national ID card on [2032-10]. If the device identifier is worn off, the desk can read it for you.
+
+The biometric identifier standard is ISO-30107.

@@ -1,0 +1,167 @@
+Scanned packet, 13 pages, text layer
+
+=== Document 1 of 13 ===
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to | Ship to | 
+--- | --- | ---
+Saltmarsh Logistics Company | Idris Fenwhistle | (587) 555-0166
+8800 Wharf Drive | 903 Cormorant Way | tvandermeer@example.invalid
+Brackett, OH 44115 | Harlow Bay, NS B3H 2M4 | Account 41001
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+=== Document 2 of 13 ===
+
+FOLLOW-UP LETTER
+Veteran: Atharv Theisen
+Social Security Number: 955 28 5331
+Benefits line: (918) 555-0116
+Millstone Ridge Veterans Service Office
+Phone: (918) 555-0114
+Fax: (918) 555-0166
+Station 785. Review type: reopened claim
+
+=== Document 3 of 13 ===
+
+CADDIS CREEK CLINICAL LABORATORY
+62 Alder Mill Court, Hamilton, ON L8P 3W2
+Wound Swab Culture and Susceptibility
+Patient: Andre Greer | Date of birth: 1977-10-07 | Health card: SYN-7204 519 683 QW | Medical record number: SYN-MRN-6551207
+Accession: SYN-MB26-102896 | Ordering provider: Dr. Jonah Adams, MD | Ordering clinic: Sable Hill Medical Group
+Specimen: swab from the left heel wound, 4.2 x 2.8 cm on the requisition
+Collected: 2026-07-30 15:05. Received: 2026-07-30 16:40. Final: 2026-08-01 10:30.
+Organism: Staphylococcus aureus (MSSA), heavy growth
+
+Susceptibility
+Antibiotic                     Interpretation
+Cloxacillin                    S
+Cefazolin                      S
+Clindamycin                    S
+Trimethoprim-sulfamethoxazole  S
+Erythromycin                   R
+Ciprofloxacin                  R
+
+Comments: Cloxacillin is reported in place of oxacillin for this isolate. No inducible clindamycin resistance was detected on the D-test.
+CADDIS CREEK CLINICAL LABORATORY
+Phone (905) 555-0191
+
+=== Document 4 of 13 ===
+
+JOB 0869
+To: Simon Choi
+Fax: 618-555-0144
+Phone: (618) 555-0145
+From: Kaskaskia Family Medicine
+Fax: (618) 555-0104
+Phone: (618) 555-0105
+Date: 2026-08-19  Time: 2:15 PM
+Pages (including cover): 3
+Re: Visit summary from 2026-08-19 for Simon Choi
+Your visit summary and the current medicine list are attached. Call the clinic if any page is missing or unclear.
+This transmission contains confidential health information for the named recipient only.
+
+=== Document 5 of 13 ===
+
+Psychiatry intake - outpatient
+Pt: Evander Pennywhistle-Okafor   DOB 1982-03-19   MRN: 6610442
+Clinician: Dr. Saoirse Valdemar-Lindqvist, Larkspur Wellness Center
+
+MSE:
+Appearance: disheveled, stated age, poor eye contact, malodorous
+Behavior: psychomotor retardation, cooperative
+Speech: soft, slow, latency to respond, decreased amount
+Mood: "I'm just tired of everything"
+Affect: constricted, congruent, dysphoric
+Thought process: linear, goal-directed
+Thought content: passive death wish, no plan or intent; no delusions
+Perception: denies AH/VH, not RIS
+Cognition: A&Ox3, attention intact (serial 7s x5), memory grossly intact
+Insight: fair
+Judgment: fair
+SI: passive, no plan/intent/means. HI: denied.
+PHQ-9 19, GAD-7 14. C-SSRS low risk.
+Dx: MDD recurrent severe F33.2. Start Lexapro 10 mg, safety plan done, f/u 2 wks.
+
+=== Document 6 of 13 ===
+
+Examination
+Patient: Priya Okonkwo-Hale
+Health card: 3307-551-284-QA
+MRN: 0039154
+Home postal code: M4C 2R8
+Positive Murphy sign. Negative McMurray test.
+Babinski sign downgoing bilaterally. Hoffmann sign absent.
+Glasgow Coma Scale 15.
+
+=== Document 7 of 13 ===
+
+Hallo Matthias,
+vielen Dank für deine Anfrage zur Kostenübernahme der Reha. Deine Antragsnummer lautet KV-7730412, wir melden uns innerhalb von zehn Werktagen.
+Hast du Rückfragen? Schreib uns einfach an matthias.brandt@example.org.
+Dein Serviceteam
+
+=== Document 8 of 13 ===
+
+Poster caption, row 2: Lena completing the questionnaire in the clinic room.
+Lena is the guardian named for the patient on the form.
+
+=== Document 9 of 13 ===
+
+Patient: Bram Quillfeather
+Phone: (020) 7946 0407
+Cell: (07700) 900448
+Plan: amlodipine 5 mg daily; BP 142/88; eGFR 61.
+
+=== Document 10 of 13 ===
+
+Rowanvale Cancer Centre, Ottawa
+Oncology unit sign-out, 2026-09-02 at 16:30. Unit phone 613-555-0158.
+Charge RN Kenji Morales, RN. Situation and recommendation are the two columns the day team reads first.
+
+Room	Patient	MRN	DOB	Admitted	Oncologist	Situation	Recommendation	Code	Severity
+5C-12	Gurpreet Booker	SYN-CHT-116630	1969-11-20	2026-08-28	Dr. Rafael Fraser	Cycle 4 day 3 of carboplatin, nausea controlled	Repeat CBC before discharge	Full code	Stable
+5C-14	Terrence Shah	SYN-CHT-778460	1959-10-22	2026-09-01	Dr. Omar Weber	Febrile neutropenia, day 2	Continue cefepime, cultures pending	Full code	Watcher
+5C-16	Rafael Yoon	SYN-CHT-533475	1937-06-14	2026-08-30	Dr. Rafael Fraser	Malignant pleural effusion drained on day 1	Repeat chest film before discharge; NPO not needed	DNR	Stable
+5C-18	Nikolai Larsen	SYN-CHT-416976	1944-11-26	2026-08-25	Dr. Omar Weber	Colon cancer, stage III, adjuvant cycle 6	Continue oxaliplatin as planned	Full code	Stable
+5C-20	Ernest Gutierrez	SYN-CHT-477713	1953-04-22	2026-09-01	Dr. Rafael Fraser	Hypercalcemia, fluids running	Zoledronic acid not repeated this week	Full code	Stable
+5C-22	Sofia Boucher	SYN-CHT-597880	1975-10-05	2026-08-31	Dr. Omar Weber	Breast cancer, pain controlled	Taper oxycodone over 3 days	Full code	Stable
+5C-24	Yuna Boucher	SYN-CHT-245899	1939-06-21	2026-08-27	Dr. Rafael Fraser	Lung cancer, palliative, symptom review	Comfort plan, dexamethasone daily	Comfort measures only	Watcher
+
+=== Document 11 of 13 ===
+
+Intake desk contacts export, 2026-09-30 16:40
+Saved view: All contacts
+Name,Role,Organization,Phone,Email,Notes
+Imran Ortega,Prospect,,972-555-0147,imran.ortega@example.invalid,"Intake call 2026-09-28. Date of loss 2026-09-12. Claim SYN-CLM-7726081 opened with Ashgrove Mutual Indemnity. Asked about contingency fees and was told the first consultation is free. No retainer sent. Not signed yet; follow up by phone one week after the last call."
+Ricardo Ochoa,Treating physician,Ironwood Orthopedic Associates,469-555-0173,,"Seen 2026-09-15."
+Luis Ruiz,At-fault driver,,469-555-0129,,"Insurer: Ashgrove Mutual Indemnity."
+Harbor Gate Lien Services,Lienholder,,214-555-0131,,"Provider lien letter received on the physician's account, balance $4,380.00, dated 2026-09-29."
+
+=== Document 12 of 13 ===
+
+Patient: Priyanka Venkataraghavan
+Date of birth: 1974-02-14
+MRN: SYN-MR-8841305
+Health card no.: 5528 671 094
+Phone: 905-555-0127
+Rheumatology clinic, joint count recorded.
+Scale: DAS28-ESR 3.6 of 9.
+Plan: hold the current dose and repeat labs.
+
+=== Document 13 of 13 ===
+
+Haematology request
+
+| Name | Content |
+|---|---|
+| MRN | 62087XV |
+| Plan ID | PL-4408712-C |
+| Haemoglobin | 112 g/L |
+| Code | E11.9 |

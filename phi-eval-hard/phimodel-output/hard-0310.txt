@@ -1,0 +1,148 @@
+FAX PACKET - 11 PAGES
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Sold to | Bill to | Ship to
+--- | --- | ---
+[Facility] | [Facility] | [Patient]
+[Email] | [Address] | [Address]
+ | [Address] | [Address]
+ |  | [Address]
+ |  | [Phone]
+ |  | [Email]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Account Management
+[2026]
+[Facility]
+[Address], [City], OK [ZIP]
+Phone: [Phone]
+Email: [Email]
+If any detail above is wrong, call the number on your original notice.
+Sincerely,
+[Person]
+Page 9 of 12
+
+[page 3]
+
+NOTICE OF RECEIPT
+Date: [2025-08]
+RE: [Person], SSN [SSN]
+Page 84 of 88, Bates 410858
+Larkmoor Commons Veterans Service Office
+Phone: [Phone]
+Station 714. Program: increase request
+
+[page 4]
+
+Telehealth visit note
+Patient [Patient] agreed to the Consent for Telehealth Services. The Scope of Services were explained. Visit hosted by [Facility].
+
+[page 5]
+
+RESULT OK
+To: [Person], Fairbanks Ruiz PLLC
+Fax: [Fax]
+From: [Person], [Facility]
+Phone: [Phone]
+Pages (including cover): 3
+Date: [2026-08]
+Re: Records request for your client [Patient], File No. [ID]
+Enclosed are the requested discharge pages for [Patient]. The date of birth on the request you sent is [Age 75–84].
+Reach the client at the numbers below.
+Phone: [Phone]
+Email: [Email]
+Protected information for the named counsel only.
+
+[page 6]
+
+[Facility]
+[Address], [City], PA [ZIP]
+Tel [Phone]   Fax [Fax]
+
+[2025-03]
+
+Dr. [Clinician]
+[Facility]
+[Address], [City], PA [ZIP]
+
+RE: [Patient]   DOB [Age 0–17] (5 mo)   Sex: Non-binary
+MRN [MRN]    Member ID: [Member ID]
+Parent/guardian: [Person], [Phone]
+
+Dear Dr. [Clinician],
+
+Thank you for referring [Patient] for evaluation of  brief episodes of stiffening  and eye deviation.  Mother's home video shows  clustered flexor spasms on waking, 3-4 per cluster.
+
+Exam: alert, tracking well, mild axial hypotonia, no focal deficit. Head circumference 43.1 cm (60th %ile).
+
+Impression: possible infantile spasms.  Routine EEG performed today by Dr. [Clinician] showed no hypsarrhythmia, but sleep was brief.
+
+Plan:
+1. Prolonged video EEG admission, scheduled [Date].
+2. MRI brain with sedation, per Dr. [Clinician] (Radiology).
+3. Return precautions reviewed with [Person].
+
+Will update you after results.
+
+Sincerely,
+
+[Clinician], MD
+Pediatric Neurology
+
+cc: [Person] (parent); Dr. [Clinician]
+Dictated but not read.
+
+[page 7]
+
+[Facility], Maple Wing sign-out sheet
+| Name | Age |
+| [Patient] | [Age 85+] |
+| [Patient] | [Age 85+] |
+| [Patient] | [Age 85+] |
+Keep this sheet with the unit census file.
+
+[page 8]
+
+Stonebridge Parkview Trust Company
+[Address], [City] MB [ZIP]
+Private trustee contact: Tel. [Phone]
+Re: Distribution to beneficiary [Patient]
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.
+Page 1 of 1 | Stonebridge Parkview Trust Company
+
+[page 9]
+
+Discharge medication list
+Mrs [Person] was discharged on [Date], [2023-08].
+1. Amlodipine/valsartan 5/160 mg - one tablet each morning.
+2. Warfarin 3 mg - take 1/2 tab on Mondays.
+BP at discharge 118/76, pain 3/10.
+
+[page 10]
+
+[Facility]
+DISCHARGE SUMMARY
+
+PATIENT: [Patient]
+MRN: [MRN]
+VITALS: T 99.0  P 88  R 18  BP 132/70  O2 SAT 97
+DIAGNOSIS: CHOLELITHIASIS
+MEDS: ACETAMINOPHEN AS NEEDED
+
+[page 11]
+
+Hallo [Person],
+vielen Dank für deine Anfrage zur Kostenübernahme der Reha. Deine Antragsnummer lautet [ID], wir melden uns innerhalb von zehn Werktagen.
+Hast du Rückfragen? Schreib uns einfach an [Email].
+Dein Serviceteam

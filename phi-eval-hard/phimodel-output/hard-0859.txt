@@ -1,0 +1,150 @@
+Scanned packet, 11 pages, text layer
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to
+--- | ---
+Cobalt Freight Company | [Patient]
+[Address]
+[City], QC [ZIP]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+Production schedule response
+Ambrey Records Office
+Questions: [Person] (borrower), Tel. [Phone]; E-mail [Email]
+Please keep the file number with any call.
+
+PAGE 3 / 11
+
+Disability examination report, extract
+Veteran: [Patient]   Patient ID: [Health ID]
+Station 987   Visit type: primary care
+Examiner: [Clinician], PsyD
+Examination date: [2026-06]
+Facility: [Facility]
+
+PAGE 4 / 11
+
+[Facility]
+DISCHARGE SUMMARY
+
+Patient: [Patient]    MRN: [MRN]    Acct: [Account]
+DOB: [Age 18–45]    Age/Sex: [Age 18–45] M
+OHIP: [PHN] [CardVersion]
+Admit: [2024] (ED)    Discharge: [2024]    LOS: 2 d
+Attending: Dr. [Clinician]    PCP: Dr. [Clinician]
+Disposition: Home with spouse
+Allergies: NKDA; penicillin (rash)
+
+Admission Diagnosis: Transient ischemic attack, left hemispheric symptoms
+
+Discharge Diagnoses:
+1. Transient ischemic attack (G45.9)
+2. Hypertension, newly diagnosed (I10)
+3. Hyperlipidemia (E78.5)
+
+Consultants: Dr. [Clinician] (Neurology)
+
+HPI: 32M presented to ED with about 40 min of right hand numbness and dysarthria, fully resolved on arrival. CT head negative for acute change. CTA neck unremarkable.
+
+Hospital Course: Admitted to stroke unit. MRI brain DWI negative. Started ASA 81 mg daily and atorvastatin 40 mg nightly. BP 158/98 on admission, improved to 136/84 with amlodipine.
+
+Discharge Medications:
+Drug | Dose | Route | Freq | Status
+Aspirin EC | 81 mg | PO | daily | NEW
+Atorvastatin | 40 mg | PO | nightly | NEW
+Amlodipine | 5 mg | PO | daily | NEW
+
+Pending Results: None
+Follow-up: Neurology clinic [2024-03], [Phone]
+PCP Dr. [Clinician] within 1 wk, [Phone]
+
+Condition at Discharge: Stable, neuro exam nonfocal.
+
+Dictated by: Dr. [Clinician]    D: [2024]    T: [2024]    Job #: [ID]
+Electronically signed
+cc: Dr. [Clinician]; Dr. [Clinician] (Cardiology); [Person] (spouse, NOK) [Phone]
+Page 1 of 2
+
+PAGE 5 / 11
+
+[Facility]
+[Address], [City] SK [ZIP]
+Tel: [Phone]  Fax: [Fax]
+
+ULTRASOUND ABDOMEN LIMITED
+
+Patient: [Patient]
+DOB: [Age 46–64]  Sex: X  Age: [Age 46–64]Y
+MRN: [MRN]  Accession: [Accession]
+Exam date: [2024-11] 09:15
+Referring physician: Dr. [Clinician]
+Ordering clinic: [Facility]
+
+Clinical info: RUQ discomfort, intermittent. Elevated ALT on recent bloodwork. Assess for gallstones.
+
+Comparison: None available.
+
+Report: Liver measures 14.2 cm, homogeneous echotexture, no focal lesion or intrahepatic biliary dilatation. Portal vein patent with hepatopetal flow. Gallbladder distended with a single 6 mm mobile echogenic focus with posterior acoustic shadowing. Wall thickness 2 mm. Negative sonographic Murphy sign per sonographer. Common bile duct 4.1 mm. Right kidney 10.8 cm, no hydronephrosis. Pancreatic head partially obscured by bowel gas.
+
+Impression:
+1. Single mobile gallstone, 6 mm. No sonographic features of acute cholecystitis.
+2. Otherwise unremarkable limited upper abdominal ultrasound.
+
+Report status: FINAL
+Electronically signed by Dr. [Clinician] [2024-11] 16:42
+Page 1 of 1
+
+PAGE 6 / 11
+
+[Facility], Clinic schedule
+Start  Date  Location  Patient  DOB  Record No.
+08:45  [2026]  Bay D, Bed 1  [Patient] "[Patient]"  [1982]  [MRN]
+Service: Blood pressure check
+
+PAGE 7 / 11
+
+Harrow Ridge Cedarbrook Hardware Ltd. | [Address], [City], TX [ZIP] | Main [Phone] | Owner mobile: [Phone] | Re: Supplier credit application for [Person] | Please text the owner first, and send the signed form to the main address above.
+
+PAGE 8 / 11
+
+RE: [Person] | [Age 0–17] | Admitted [2024]
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.
+
+PAGE 9 / 11
+
+Hello, this is [Person]. I had bloods taken at the Elmstead lab last Tuesday and still haven't heard anything.
+Could Nurse [Nurse] or someone at the clinic call me on [Phone]?
+
+PAGE 10 / 11
+
+Recall register extract
+Clinic: [Facility]
+PATIENT  Room  Date of birth
+NAME
+[Patient],  Rm 771-D  DOB [Age 46–64]
+[Patient]
+Page 3 of 4
+
+PAGE 11 / 11
+
+**Patient:** [Patient]
+**DOB:** [Age 18–45]
+**MRN:** [MRN]
+**Discharge plan:** keep the wound dry for 48 hours and change the dressing once a day.
+Medications: amoxicillin 500 mg three times a day for 7 days.
+Call the clinic if you have a fever over 38 C or the redness spreads.
+**Next visit:** with [Clinician], MD, in one week.

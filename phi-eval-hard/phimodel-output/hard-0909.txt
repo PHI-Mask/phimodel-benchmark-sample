@@ -1,0 +1,141 @@
+Scanned packet, 11 pages, text layer
+
+=== Document 1 of 11 ===
+
+OUTPATIENT SUPPLEMENT REVIEW
+Patient:
+  [Patient]
+Date of birth:
+  [Age 65–74]
+MRN:
+  [MRN]
+Clinic:
+  [Facility]
+Clinic address:
+  [Address], [City], GA [ZIP]
+
+Supplements reported at the annual review on [2026-08]. The patient keeps a written list with the pharmacy.
+Current products:
+Glucosamine sulfate 1500 mg daily.
+Coenzyme Q10 100 mg.
+Iron bisglycinate 25 mg every other day.
+Calcium carbonate with vitamin D.
+Folic acid 0.4 mg.
+Creatine monohydrate 5 g after training.
+Stopped last spring: ginkgo biloba 120 mg because of easy bruising.
+Allergy noted: iodine contrast.
+Weight 74.2 kg, height 1.68 m, body mass index 26.3 kg/m2, measured at the same visit.
+Office [Phone]. Reviewed by Dr. [Clinician], MD.
+
+=== Document 2 of 11 ===
+
+RE: [Person] | [Age 0–17] | Visit [2024-05]
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.
+
+=== Document 3 of 11 ===
+
+LABORATORY REQUEST
+Accession: [Accession]   Priority: ROUTINE   Status: COLLECTED
+Patient: [Patient]   MRN: [MRN]   Phone: [Phone]
+Requester: Dr. [Clinician], [Facility]
+Collected: [2026-11] 08:10
+Reason: type 2 diabetes mellitus, E11.9
+Tests:
+  LP-CHOL  Lipid panel
+  HBA1C    Hemoglobin A1c
+
+=== Document 4 of 11 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+[Patient]	Quillfeather Supply Inc.
+[Address]	[Address]
+[City], ON [ZIP]	[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 5 of 11 ===
+
+[Facility], Orchard Unit census board
+Age	Name
+49	[Patient]
+66	[Patient]
+83	[Patient]
+Empty beds are left off this sheet.
+
+=== Document 6 of 11 ===
+
+Glenhollow Cedarbrook Hardware Ltd.
+[Address], [City], IL [ZIP]
+Main [Phone]
+Shop mobile: [Phone]
+Re: Supplier credit application for [Person]
+Please text the owner first, and send the signed form to the main address above.
+
+=== Document 7 of 11 ===
+
+CLINIC ROOM ROSTER
+Unit: Kettle Ridge Renal Suite
+Record no.  Client name  ROOM
+MRN [MRN]  [Patient] 359-D
+                     [Patient]
+Page 8 of 9
+
+=== Document 8 of 11 ===
+
+Subpoena duces tecum response
+Tallowby Claims Service asks that calls go through the front desk first.
+The plaintiff, [Person], can be reached at Tél. [Phone] during business hours.
+
+=== Document 9 of 11 ===
+
+Account profile
+[Person]
+[Address]
+[City], AL [ZIP]
+[Phone]
+[Email]
+Forms to complete
+Next visit: [2026-05]
+
+=== Document 10 of 11 ===
+
+[Facility]
+[Address]
+Tel: [Phone]
+CONSULTATION
+Thank you for referring this patient with perianal disease.
+
+=== Document 11 of 11 ===
+
+MEDICATION ADMINISTRATION RECORD: DAILY GRID
+Facility: [Facility]
+Address: [Address], [City], OH [ZIP]
+Patient: [Patient]
+DOB: [Age 65–74]
+MRN: [MRN]
+Encounter: [Health ID]
+Admitted: [2026-09]
+Age: [Age 65–74]
+Prescriber: Dr. [Clinician], MD
+
+Record date: [2026-09]
+
+Medication           Dose   Route  Freq   06:00  08:00  09:00  20:00
+Pantoprazole         40 mg  PO     daily  [Nurse]     -      -      -
+Metoprolol tartrate  25 mg  PO     BID    -      [Nurse]     -      HELD
+Amlodipine           5 mg   PO     daily  -      -      [Nurse]     -
+
+PRN: acetaminophen 650 mg PO was given at 11:20 for pain scored 5/10. The score was 2/10 when it was reassessed at 12:00.
+Held dose: the 20:00 metoprolol dose was held because the resting heart rate was 54 bpm before the dose was due.
+[Patient] asked whether the held dose could be given later in the evening, and the question was passed to the prescriber.
+Initials key: [Nurse] = [Nurse], RN.

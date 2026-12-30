@@ -1,0 +1,1971 @@
+{
+ "entry": "clinical-portal-message-14-inbasket-billing-proxy-attachment",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-14-inbasket-billing-proxy-attachment.txt",
+ "sha256": "19befac4b6e46e9f8378dc3689d1a0a47b363990beefd0697f152cfba8b47b13",
+ "chars": 3450,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 9,
+   "end": 30,
+   "text": "Florence Adeyemo-Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     9,
+     17
+    ],
+    [
+     18,
+     25
+    ],
+    [
+     26,
+     30
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 39,
+   "end": 49,
+   "text": "01/25/1949",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     39,
+     41
+    ],
+    [
+     42,
+     44
+    ],
+    [
+     45,
+     49
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 58,
+   "end": 67,
+   "text": "041177203",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     58,
+     67
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 154,
+   "end": 167,
+   "text": "Tiberius Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     154,
+     162
+    ],
+    [
+     163,
+     167
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 179,
+   "end": 200,
+   "text": "Florence Adeyemo-Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     179,
+     187
+    ],
+    [
+     188,
+     195
+    ],
+    [
+     196,
+     200
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 203,
+   "end": 232,
+   "text": "tiberius.kask@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-emails",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     203,
+     211
+    ],
+    [
+     212,
+     216
+    ],
+    [
+     217,
+     220
+    ],
+    [
+     221,
+     228
+    ],
+    [
+     229,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 244,
+   "end": 254,
+   "text": "05/06/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 291,
+   "end": 303,
+   "text": "Adeyemo-Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     291,
+     298
+    ],
+    [
+     299,
+     303
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 317,
+   "end": 336,
+   "text": "FlorenceAdeyemoKask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     317,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 351,
+   "end": 359,
+   "text": "florence",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     351,
+     359
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 360,
+   "end": 372,
+   "text": "adeyemo-kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     360,
+     367
+    ],
+    [
+     368,
+     372
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 418,
+   "end": 439,
+   "text": "Florence Adeyemo-Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     418,
+     426
+    ],
+    [
+     427,
+     434
+    ],
+    [
+     435,
+     439
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 447,
+   "end": 460,
+   "text": "Tiberius Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     447,
+     455
+    ],
+    [
+     456,
+     460
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 562,
+   "end": 572,
+   "text": "05/02/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000030",
+   "start": 612,
+   "end": 624,
+   "text": "ST2605-11872",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     612,
+     618
+    ],
+    [
+     619,
+     624
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 644,
+   "end": 653,
+   "text": "G51120983",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     644,
+     653
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 680,
+   "end": 690,
+   "text": "04/02/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 753,
+   "end": 767,
+   "text": "Teaglen Mutual",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     753,
+     760
+    ],
+    [
+     761,
+     767
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 824,
+   "end": 836,
+   "text": "Bartolo Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     824,
+     831
+    ],
+    [
+     832,
+     836
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 859,
+   "end": 871,
+   "text": "TGM661204587",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     859,
+     871
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 896,
+   "end": 903,
+   "text": "G-77104",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     896,
+     897
+    ],
+    [
+     898,
+     903
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 929,
+   "end": 943,
+   "text": "Teaglen Mutual",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     929,
+     936
+    ],
+    [
+     937,
+     943
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1073,
+   "end": 1083,
+   "text": "04/02/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000040",
+   "start": 1129,
+   "end": 1136,
+   "text": "$312.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1130,
+     1133
+    ],
+    [
+     1134,
+     1136
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1137,
+   "end": 1147,
+   "text": "04/02/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000043",
+   "start": 1156,
+   "end": 1177,
+   "text": "Vitamin D, 25-hydroxy",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1156,
+     1163
+    ],
+    [
+     1164,
+     1165
+    ],
+    [
+     1167,
+     1169
+    ],
+    [
+     1170,
+     1177
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1194,
+   "end": 1200,
+   "text": "$58.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1195,
+     1197
+    ],
+    [
+     1198,
+     1200
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1201,
+   "end": 1211,
+   "text": "04/02/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000047",
+   "start": 1220,
+   "end": 1241,
+   "text": "DXA bone density scan",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1220,
+     1223
+    ],
+    [
+     1224,
+     1228
+    ],
+    [
+     1229,
+     1236
+    ],
+    [
+     1237,
+     1241
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1257,
+   "end": 1264,
+   "text": "$146.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1258,
+     1261
+    ],
+    [
+     1262,
+     1264
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 1346,
+   "end": 1353,
+   "text": "$516.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1347,
+     1350
+    ],
+    [
+     1351,
+     1353
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 1486,
+   "end": 1525,
+   "text": "1184 Sorrel Court, Hood River, OR 97031",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1486,
+     1490
+    ],
+    [
+     1491,
+     1497
+    ],
+    [
+     1498,
+     1503
+    ],
+    [
+     1505,
+     1509
+    ],
+    [
+     1510,
+     1515
+    ],
+    [
+     1520,
+     1525
+    ]
+   ],
+   "regionParts": [
+    [
+     1517,
+     1519
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 1543,
+   "end": 1555,
+   "text": "541-555-0106",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1543,
+     1546
+    ],
+    [
+     1547,
+     1550
+    ],
+    [
+     1551,
+     1555
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 1572,
+   "end": 1586,
+   "text": "Teaglen Mutual",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1572,
+     1579
+    ],
+    [
+     1580,
+     1586
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 1731,
+   "end": 1744,
+   "text": "Tiberius Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1731,
+     1739
+    ],
+    [
+     1740,
+     1744
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 1745,
+   "end": 1757,
+   "text": "971-555-0142",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1745,
+     1748
+    ],
+    [
+     1749,
+     1752
+    ],
+    [
+     1753,
+     1757
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1781,
+   "end": 1802,
+   "text": "Florence Adeyemo-Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1781,
+     1789
+    ],
+    [
+     1790,
+     1797
+    ],
+    [
+     1798,
+     1802
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 1813,
+   "end": 1823,
+   "text": "05/07/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000065",
+   "start": 1864,
+   "end": 1876,
+   "text": "Adeyemo-Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1864,
+     1871
+    ],
+    [
+     1872,
+     1876
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 1893,
+   "end": 1901,
+   "text": "Florence",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1893,
+     1901
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 1956,
+   "end": 1973,
+   "text": "Mirefield Imaging",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1956,
+     1965
+    ],
+    [
+     1966,
+     1973
+    ]
+   ],
+   "distinctive": [
+    [
+     1956,
+     1965
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 2200,
+   "end": 2208,
+   "text": "Tiberius",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2200,
+     2208
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2232,
+   "end": 2240,
+   "text": "Florence",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2232,
+     2240
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 2256,
+   "end": 2269,
+   "text": "Gerdina Mirov",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2256,
+     2263
+    ],
+    [
+     2264,
+     2269
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 2294,
+   "end": 2304,
+   "text": "05/08/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000074",
+   "start": 2358,
+   "end": 2372,
+   "text": "Teaglen Mutual",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2358,
+     2365
+    ],
+    [
+     2366,
+     2372
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 2401,
+   "end": 2413,
+   "text": "Bartolo Kask",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2401,
+     2408
+    ],
+    [
+     2409,
+     2413
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 2422,
+   "end": 2434,
+   "text": "TGM661204587",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2422,
+     2434
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 2442,
+   "end": 2449,
+   "text": "G-77104",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2442,
+     2443
+    ],
+    [
+     2444,
+     2449
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 2516,
+   "end": 2533,
+   "text": "Mirefield Imaging",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2516,
+     2525
+    ],
+    [
+     2526,
+     2533
+    ]
+   ],
+   "distinctive": [
+    [
+     2516,
+     2525
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 2578,
+   "end": 2590,
+   "text": "208-555-0193",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2578,
+     2581
+    ],
+    [
+     2582,
+     2585
+    ],
+    [
+     2586,
+     2590
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 2620,
+   "end": 2634,
+   "text": "Teaglen Mutual",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2620,
+     2627
+    ],
+    [
+     2628,
+     2634
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 2703,
+   "end": 2713,
+   "text": "PC-8820417",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2703,
+     2705
+    ],
+    [
+     2706,
+     2713
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 2725,
+   "end": 2737,
+   "text": "ST2605-11872",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2725,
+     2731
+    ],
+    [
+     2732,
+     2737
+    ]
+   ]
+  },
+  {
+   "id": "target-000086",
+   "start": 2787,
+   "end": 2799,
+   "text": "541-555-0106",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2787,
+     2790
+    ],
+    [
+     2791,
+     2794
+    ],
+    [
+     2795,
+     2799
+    ]
+   ]
+  },
+  {
+   "id": "target-000087",
+   "start": 2813,
+   "end": 2826,
+   "text": "Gerdina Mirov",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2813,
+     2820
+    ],
+    [
+     2821,
+     2826
+    ]
+   ]
+  },
+  {
+   "id": "target-000089",
+   "start": 2846,
+   "end": 2873,
+   "text": "Gildersleeve Billing Office",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2846,
+     2858
+    ],
+    [
+     2859,
+     2866
+    ],
+    [
+     2867,
+     2873
+    ]
+   ]
+  },
+  {
+   "id": "target-000090",
+   "start": 2876,
+   "end": 2888,
+   "text": "208-555-0187",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2876,
+     2879
+    ],
+    [
+     2880,
+     2883
+    ],
+    [
+     2884,
+     2888
+    ]
+   ]
+  },
+  {
+   "id": "target-000091",
+   "start": 2895,
+   "end": 2907,
+   "text": "208-555-0188",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2895,
+     2898
+    ],
+    [
+     2899,
+     2902
+    ],
+    [
+     2903,
+     2907
+    ]
+   ]
+  },
+  {
+   "id": "target-000093",
+   "start": 2926,
+   "end": 2936,
+   "text": "05/08/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000094",
+   "start": 2946,
+   "end": 2959,
+   "text": "Gerdina Mirov",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2946,
+     2953
+    ],
+    [
+     2954,
+     2959
+    ]
+   ]
+  },
+  {
+   "id": "target-000095",
+   "start": 2963,
+   "end": 2971,
+   "text": "Tiberius",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2963,
+     2971
+    ]
+   ]
+  },
+  {
+   "id": "target-000096",
+   "start": 3031,
+   "end": 3045,
+   "text": "Teaglen Mutual",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     3031,
+     3038
+    ],
+    [
+     3039,
+     3045
+    ]
+   ]
+  },
+  {
+   "id": "target-000097",
+   "start": 3253,
+   "end": 3270,
+   "text": "Mirefield Imaging",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     3253,
+     3262
+    ],
+    [
+     3263,
+     3270
+    ]
+   ],
+   "distinctive": [
+    [
+     3253,
+     3262
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 7,
+   "text": "Patient",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 34,
+   "end": 37,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 53,
+   "end": 56,
+   "text": "MRN",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 68,
+   "end": 72,
+   "text": "Pool",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 74,
+   "end": 90,
+   "text": "GFP BILLING POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 91,
+   "end": 99,
+   "text": "Priority",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 101,
+   "end": 108,
+   "text": "Routine",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 109,
+   "end": 115,
+   "text": "Status",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 117,
+   "end": 123,
+   "text": "Unread",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 124,
+   "end": 139,
+   "text": "Patient Message",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 148,
+   "end": 152,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 234,
+   "end": 242,
+   "text": "Received",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 264,
+   "end": 271,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 304,
+   "end": 315,
+   "text": "Attachments",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 382,
+   "end": 404,
+   "text": "teaglen_card_front.jpg",
+   "reason": "attachment-filename",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1085,
+   "end": 1090,
+   "text": "99397",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000042",
+   "start": 1149,
+   "end": 1154,
+   "text": "82306",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000046",
+   "start": 1213,
+   "end": 1218,
+   "text": "77080",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000049",
+   "start": 1265,
+   "end": 1274,
+   "text": "Diagnosis",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000050",
+   "start": 1276,
+   "end": 1282,
+   "text": "Z00.00",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000051",
+   "start": 1284,
+   "end": 1289,
+   "text": "M8580",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000052",
+   "start": 1290,
+   "end": 1299,
+   "text": "Total due",
+   "reason": "monetary-amount",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 1759,
+   "end": 1774,
+   "text": "Patient Message",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000060",
+   "start": 1775,
+   "end": 1779,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000062",
+   "start": 1803,
+   "end": 1811,
+   "text": "Received",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 1833,
+   "end": 1840,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000070",
+   "start": 2242,
+   "end": 2255,
+   "text": "Staff Message",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000072",
+   "start": 2271,
+   "end": 2293,
+   "text": "Billing Representative",
+   "reason": "professional-role-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000078",
+   "start": 2451,
+   "end": 2456,
+   "text": "77080",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000081",
+   "start": 2601,
+   "end": 2606,
+   "text": "99397",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000082",
+   "start": 2611,
+   "end": 2616,
+   "text": "82306",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000088",
+   "start": 2829,
+   "end": 2845,
+   "text": "GFP BILLING POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000092",
+   "start": 2909,
+   "end": 2925,
+   "text": "Message to Proxy",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000098",
+   "start": 3433,
+   "end": 3439,
+   "text": "Status",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000099",
+   "start": 3441,
+   "end": 3449,
+   "text": "Resolved",
+   "reason": "workflow-status",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    39,
+    49
+   ],
+   [
+    244,
+    254
+   ],
+   [
+    255,
+    263
+   ],
+   [
+    562,
+    572
+   ],
+   [
+    680,
+    690
+   ],
+   [
+    1073,
+    1083
+   ],
+   [
+    1137,
+    1147
+   ],
+   [
+    1201,
+    1211
+   ],
+   [
+    1813,
+    1823
+   ],
+   [
+    1824,
+    1832
+   ],
+   [
+    2294,
+    2304
+   ],
+   [
+    2305,
+    2313
+   ],
+   [
+    2926,
+    2936
+   ],
+   [
+    2937,
+    2945
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    244,
+    254
+   ],
+   [
+    562,
+    572
+   ],
+   [
+    680,
+    690
+   ],
+   [
+    1073,
+    1083
+   ],
+   [
+    1137,
+    1147
+   ],
+   [
+    1201,
+    1211
+   ],
+   [
+    1813,
+    1823
+   ],
+   [
+    2294,
+    2304
+   ],
+   [
+    2926,
+    2936
+   ]
+  ],
+  "attachments": [
+   [
+    317,
+    349
+   ],
+   [
+    351,
+    380
+   ]
+  ]
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

@@ -1,0 +1,155 @@
+Merged chart export, 12 documents
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Customer             Ship to
+[Patient]   [Facility]
+[Address]  [Address]
+[City], MN [ZIP]    [Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+PSYCHIATRIC EXAM BANNER
+Page 72 of 75, Bates 406527
+Benefits line: [Phone]
+Ironwood Hollow Veterans Service Office
+Phone: [Phone]
+Fax: [Fax]
+Station 501. Review type: survivor benefits
+
+[page 3]
+
+[Facility]
+Urine Culture and Susceptibility, Final Report
+Patient: [Patient]
+Date of birth: [Age 18–45]
+Health card: [PHN]
+Medical record number: [MRN]
+Accession: [Health ID]
+Ordering provider: Dr. [Clinician], MD
+Pathologist: Dr. [Clinician], MD
+Collected: [2026-06] 12:10
+Received: [2026-06] 14:25
+Preliminary report: [2026-06] 09:00
+Final report: [2026-06] 16:05
+
+Specimen: midstream urine, clean catch
+Organism: Enterococcus faecalis, colony count 4 x10^8 CFU/L
+
+Susceptibility
+Antibiotic      Interpretation
+Ampicillin      S
+Penicillin      S
+Nitrofurantoin  S
+Vancomycin      S
+Linezolid       S
+Tetracycline    R
+
+PAGE 2 OF 2
+Patient: [Patient]
+Date of birth: [Age 18–45]
+Medical record number: [MRN]
+Accession: [Health ID]
+
+Comments: Cephalosporins and trimethoprim-sulfamethoxazole are not reported for this organism.
+Approved by: Dr. [Clinician], MD
+[Facility]
+Telephone [Phone], fax [Fax]
+
+[page 4]
+
+PAYSLIP | Verdun Plastiques Ltée | [Address]
+Pay date [2026-02] | Period [2026-01] to [2026-01]
+Employee [Employee] | Employee No. [Employee ID]
+Payroll contact [Person] | Pay frequency biweekly | Province of employment Quebec
+Earnings | Current | YTD
+REG Regular salary | $2,310.00 | $6,930.00
+QPP | $139.22 | $417.66
+QPIP | $11.41 | $34.23
+EI premiums | $30.26 | $90.78
+Federal income tax | $355.74 | $1,067.22
+Quebec income tax | $207.90 | $623.70
+Total deductions | $744.53 | $2,233.59
+Net pay | $1,565.47 | $4,696.41
+Payroll note: QPP and QPIP apply to employees who live in the province, and the two income tax lines are printed separately.
+
+[page 5]
+
+[Facility] - Inpatient Discharge Abstract
+Patient: [Patient]
+MRN: [MRN]
+Health card: [PHN]
+DOB: [Age 18–45]
+Admitted: [2026-04] 12:42
+Discharged: [2026-04]  |  Length of stay: 2 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 42 years
+Principal diagnosis: right inguinal hernia
+Procedure: open inguinal hernia repair
+Prior admission: 2020
+
+[page 6]
+
+Health professional’s progress report (Form 26)
+Worker's name: [Patient]
+Claim number:
+Date of birth: [Age 46–64]
+Chart number: [MRN]
+Work restrictions: Repetitive gripping
+
+[page 7]
+
+HOME VISIT NOTE
+Seen at home on a cold morning.
+
+The tenant with poor balance aged [Age 85+] answered the door.
+Her neighbour, who has a stubborn cough, aged [Age 85+], came across to help.
+The warden reports that a lodger with shingles, aged, [Age 85+], sleeps downstairs.
+Diagnosed with gout aged [Age 85+] and started on tablets.
+The dressing was changed; the wound aged 3 days looks clean.
+
+[page 8]
+
+For refunds, write to [Email] and say which order it is.
+Claims go to [Email] instead.
+
+[page 9]
+
+[Facility], Aspen Unit census board
+Age	Name
+29	[Patient]
+46	[Patient]
+63	[Patient]
+Empty beds are left off this sheet.
+
+[page 10]
+
+CONSULTATION AND DISCHARGE NOTE
+
+PATIENT NAME: [Patient]
+MEDICAL RECORD NUMBER: [MRN]
+REFERRING PHYSICIAN: DR. [Clinician]
+
+IMPRESSION: Unstable angina, treated with one stent. Discharged on ticagrelor and aspirin.
+
+[page 11]
+
+Client: [Patient]
+Mailing address: [Address]
+[Place], MB
+Second-degree AV block noted on the tracing.
+
+[page 12]
+
+[Facility], Patient list
+| Record No. | Patient | DOB |
+| [MRN] | [Patient] (interpreter needed) | [DOB] |
+Visit type: Annual review

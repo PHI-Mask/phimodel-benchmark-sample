@@ -1,0 +1,309 @@
+{
+ "entry": "med-staff-role-signer-lines-08-sw-client-statement",
+ "pack": "med-staff-role-signer-lines-v1",
+ "file": "files/med-staff-role-signer-lines-08-sw-client-statement.txt",
+ "sha256": "3e94ab52f338a8cf043c4e2bc2b8ed3a23313991c19714983378c409a7895fee",
+ "chars": 649,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 48,
+   "end": 62,
+   "text": "Kenneth Tilley",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     48,
+     55
+    ],
+    [
+     56,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 64,
+   "end": 76,
+   "text": "SYN-SRL-6604",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     64,
+     67
+    ],
+    [
+     68,
+     71
+    ],
+    [
+     72,
+     76
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 86,
+   "end": 99,
+   "text": "Wendell Crane",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     86,
+     93
+    ],
+    [
+     94,
+     99
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 110,
+   "end": 126,
+   "text": "SYN-SRL-8203-117",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     110,
+     113
+    ],
+    [
+     114,
+     117
+    ],
+    [
+     118,
+     122
+    ],
+    [
+     123,
+     126
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 139,
+   "end": 153,
+   "text": "Kenneth Tilley",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     139,
+     146
+    ],
+    [
+     147,
+     153
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 156,
+   "end": 166,
+   "text": "10/13/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000009",
+   "start": 198,
+   "end": 211,
+   "text": "Wendell Crane",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     198,
+     205
+    ],
+    [
+     206,
+     211
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 222,
+   "end": 238,
+   "text": "SYN-SRL-8203-117",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     222,
+     225
+    ],
+    [
+     226,
+     229
+    ],
+    [
+     230,
+     234
+    ],
+    [
+     235,
+     238
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 251,
+   "end": 264,
+   "text": "Wendell Crane",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     251,
+     258
+    ],
+    [
+     259,
+     264
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 579,
+   "end": 608,
+   "text": "Granite Street Housing Office",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     579,
+     586
+    ],
+    [
+     587,
+     593
+    ],
+    [
+     594,
+     601
+    ],
+    [
+     602,
+     608
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 36,
+   "end": 46,
+   "text": "Caseworker",
+   "reason": "form-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 128,
+   "end": 138,
+   "text": "Entered by",
+   "reason": "form-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    156,
+    166
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    156,
+    166
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

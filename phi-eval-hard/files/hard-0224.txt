@@ -1,0 +1,130 @@
+Records request: 13 documents attached
+
+[page 1]
+
+PAY ADVICE
+Larchmont Freight Services
+Phone: (602) 555-0181
+Employee: Ayda Herring
+Social Security Number: 982-14-9057
+Pay period: 17 of 26
+Regular earnings: $1,729.47
+Year to date gross: $29,400.99
+
+[page 2]
+
+Appointment list, review
+Patient: Aleeza Engel   VistA ID: E7805
+Appointment date: 05/26/2026
+Station 593   Visit type: primary care
+Clinic: Rowan Basin VA Clinic
+
+[page 3]
+
+Millbrook Riverbend Insurance Brokers | Office (602) 555-0115 | Client: Marisol Washington | Night desk (602) 555-0116 | Please reach Marisol Washington on the number listed first on the intake card.
+
+[page 4]
+
+ELLERWICK DISTRICT HOSPITAL
+DISCHARGE SUMMARY
+
+PATIENT: MEENAKSHI RAGAVELU
+MRN: 3062794
+VITALS: T 99.0  P 88  R 18  BP 132/70  O2 SAT 97
+DIAGNOSIS: CHOLELITHIASIS
+MEDS: ACETAMINOPHEN AS NEEDED
+
+[page 5]
+
+Agent: Best callback?
+Caller: five one nine, five five five, oh one six three.
+Agent: I have five one nine, five five five, oh one six three. Is that right?
+Caller: Yes.
+
+[page 6]
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+| Ship to | Bill to |
+|---|---|
+| Harrow Street Pharmacy | Owen Brightley |
+| 300 Harrow Street | 14 Birchmount Road |
+| Lakefield, NY 12345 | Fernhill, QC H3A 1B2 |
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+[page 7]
+
+Claim investigation memo to file
+Lathmoor Claims Service asks that calls go through the front desk first.
+The borrower, Zacharie Altman, can be reached at Tel. 385-555-0185 during business hours.
+
+[page 8]
+
+NEW PATIENT SUMMARY
+Joint visit
+Partner A | Tejas Welsh, DOB 05/01/1977
+Partner B | Treyson Wisniewski, DOB 10/08/1980
+The sheet was read back to the patient at check-in; the chart opens once the form is complete.
+
+[page 9]
+
+Operative note
+Patient: Barnaby Threlkeld
+The pin was a 2.0mm wire and the second pin went in at 45deg. The pin site is clean.
+
+Leaflets given: one on parole and housing, and one on home safety. Barnaby Threlkeld baked cookies with the group.
+We use cookies on the portal, see the notice. The code for the visit is Z09.
+
+[page 10]
+
+Dear participant,
+Our records for this visit list the following.
+  Postal code: V2C 6P7
+  Site: Willow Bank Community Health Centre
+  Site address: 8240 Prairie Rose Road, North Bay ON P1B 3C2
+Please contact the site with any corrections.
+
+[page 11]
+
+| Name | DOB | Age | Sex |
+| --- | --- | --- | --- |
+| Marguerite Delacroix-Hume | 22/11/1931 | 94 | F |
+| Ignatius Polworth | 08/06/1964 | 61 | M |
+
+[page 12]
+
+<ClinicalDocument xmlns="urn:hl7-org:v3">
+  <realmCode code="CA"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <id root="6c1e90f2-a7d3-4b08-c5e1-3f92d07a8b64"/>
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1" displayName="Summarization of Episode Note"/>
+  <recordTarget>
+    <patientRole>
+      <id root="d84a3c17-0e5f-b2a9-7d46-91c8e3f0a25b"/>
+      <id root="2.16.840.1.113883.19.5" extension="884213"/>
+      <addr><streetAddressLine>52 Tamarack Drive, Brandon, MB R7A 5H2</streetAddressLine></addr>
+      <patient>
+        <name><given>Rosalind</given><family>Haverkamp</family></name>
+        <birthTime value="19720816"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <componentOf>
+    <encompassingEncounter>
+      <id root="2b9f60d8-c1a4-e73d-0f85-b6a4d19c7e30"/>
+    </encompassingEncounter>
+  </componentOf>
+</ClinicalDocument>
+
+[page 13]
+
+Form F-7, section 3
+Name of participant: Mercy Ibarra
+Notes column: the diary review
+Notes from Mercy Ibarra, the next of kin of the patient, are attached.

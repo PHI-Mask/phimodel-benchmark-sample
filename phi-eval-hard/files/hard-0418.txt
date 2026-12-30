@@ -1,0 +1,169 @@
+Records request: 11 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+| Sold to | Bill to | Ship to |
+|---|---|---|
+| Corin Ashgrove | Ridgeback Hardware Inc. | Saltmarsh Logistics Company |
+| 47 Tamarack Lane | 210 Ridgeback Road | 8800 Wharf Drive |
+| Brantley, MB R3T 2H5 | Tolliver, BC V5K 3J2 | Brackett, OH 44115 |
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+[page 2]
+
+Referral follow-up letter
+Lathmoor Navigation Clinic
+Mona Shuman signed the intake form as the nurse navigator.
+Eldon Puga's home line: Teléfono (385) 555-0197
+
+[page 3]
+
+Exam request, worksheet
+Veteran: Bauer Batiste   SSN: XXX-XX-8970
+Examination requested: scars
+VA Form 21-10210, lay or witness statement
+Request date: September 6, 2026
+Requested by: Rowan Bluff Regional Office
+
+[page 4]
+
+Juniper Hollow Medical Center - Inpatient Discharge Abstract
+MRN: SYN-EDT-210056
+| DOB | 1/21/06 |
+| Admitted | 4/21/26 06:48 |
+Discharged: 4/23/26  |  Length of stay: 2 days
+Attending: Dr. Tanya Reynolds, MD  |  Age at admission: 20 years
+Principal diagnosis: acute appendicitis
+Procedure: open appendectomy
+Prior admission: 2024
+
+[page 5]
+
+VITALS AND NEURO CHECKS
+Facility: Halvorsen Ridge Health Centre
+Address: 1140 Maple Grove Road, Kitchener, ON N2G 3L4
+Patient: Samuel Dunbar
+DOB: 1946-03-02
+MRN: SYN-NF-517064
+Encounter: SYN-ENC-6280135
+Health card: SYN-5136 084 219 RW
+Admitted: 2026-09-08
+Age: 80
+
+Chart date: 2026-09-10
+
+Measure  07:00          11:00          15:00          19:00          23:00          01:00
+Temp     36.8 deg C     37.0 deg C     37.4 deg C     37.2 deg C     36.9 deg C     36.7 deg C
+Pulse    74 bpm         78 bpm         81 bpm         76 bpm         70 bpm         72 bpm
+Resp     16/min         18/min         18/min         16/min         16/min         16/min
+BP       142/84 mmHg    138/80 mmHg    130/78 mmHg    134/82 mmHg    128/74 mmHg    124/74 mmHg
+SpO2     95%            96%            96%            97%            97%            97%
+GCS      15 (E4 V5 M6)  15 (E4 V5 M6)  15 (E4 V5 M6)  15 (E4 V5 M6)  14 (E4 V4 M6)  15 (E4 V5 M6)
+By       PC             PC             PC             PC             SP             SP
+
+Samuel asked for the window to be opened at 15:00 and was comfortable with that. At 23:00 the patient was drowsy and slower to answer, and the on-call prescriber was notified and asked for a repeat check. The GCS was back to 15 at 01:00 and was checked again at 03:00.
+Day columns initialed PC: Priscilla Crowell, RN.
+
+PAGE 2 OF 2
+Patient: Samuel Dunbar
+DOB: 1946-03-02
+MRN: SYN-NF-517064
+Health card: SYN-5136 084 219 RW
+
+Measure  03:00          07:00
+Temp     36.6 deg C     36.8 deg C
+Pulse    68 bpm         75 bpm
+BP       126/76 mmHg    130/78 mmHg
+GCS      15 (E4 V5 M6)  15 (E4 V5 M6)
+RASS     0              0
+By       SP             SP
+
+The night columns carry the initials SP, which belong to Sanjay Patel, RN. No new focal deficit was found on the morning check.
+
+[page 6]
+
+Glenhollow Parkview Law Group
+116 Hollis Lane, Vancouver BC V6B 4J8
+Zara Saleh, Counsel of record
+Direct line 778-555-0106
+Email zara.saleh@inbox-union.example.invalid
+Re: Motion schedule for Zara Saleh
+
+[page 7]
+
+Hollis Creek Pediatric Neurology Associates
+2210 Ferrand Parkway, Suite 304, Dunmore, PA 18512
+Phone (570) 555-0183   Fax (570) 555-0184
+
+March 6, 2025
+
+Dr. Renata Okafor-Lindqvist
+Maple Row Family Pediatrics
+415 Winslow Street
+Dunmore, PA 18512
+
+RE:  VOSS, Amara Josephine    DOB: 09/14/2024  (5 mo F)
+Member ID: KQ7742915803    MRN: 4418207
+Parents: Dana and Tobias Voss, 88 Larkspur Lane, Dunmore PA 18512, (570) 555-0127
+
+Dear Dr. Okafor-Lindqvist,
+
+Thank you for referring Amara for evaluation of  brief episodes of  staring and  right arm stiffening.
+
+Her birth and development history are unremarkable. Her exam today was normal: head circumference 42.5 cm (50th %ile), normal tone, symmetric reflexes, no neurocutaneous stigmata. Parents' home video shows  typical infantile  sleep myoclonus, not seizures.
+
+Impression: benign sleep myoclonus of infancy.  No EEG or medication needed.
+
+Plan: reassure parents; return if events occur while awake, increase in frequency, or development slows. Follow up in 3 months.
+
+Sincerely,
+
+Dr. Imran Valdecasas, MD
+Pediatric Neurology
+
+cc: Parents (Dana Voss)
+
+Dictated but not read.
+
+[page 8]
+
+Pharmacy label record - filled on 1/17/23
+Patient: Genevieve Starling
+Warfarin 5 mg tablets: take 1/2 tab Monday and Thursday, 1 tab other days. Dispense lot 62108374, expiry code 20250131.
+
+[page 9]
+
+Day surgery contact sheet
+
+| Field | Entry |
+|---|---|
+| Patient | Kwabena Ostrowski |
+| Emergency contact | Adaeze Ostrowski (sister) |
+| Contact phone | 555-0165 |
+| Admitting nurse | Linnea Forsgren |
+| Staff number | 482-7159 |
+
+Sister will drive the patient home after discharge.
+
+[page 10]
+
+This is a discharge summary on Idris Llewelfryn, hospital number K204871.
+
+He was admitted on 12 January 2026 with gout of the left knee and treated with colchicine. He went home on 15 January 2026.
+
+[page 11]
+
+Evaluation et suivi du nouveau-ne
+Nom du patient :    Lina Serein
+Date de naissance :    2023-08-15
+Date    Heure    Âge (jours)    Poids
+2023-08-16    10:45    1    2960
+2023-08-18    09:35    3    3080

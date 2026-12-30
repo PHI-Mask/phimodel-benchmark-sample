@@ -1,0 +1,172 @@
+Scanned packet, 13 pages, text layer
+
+PAGE 1 / 13
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+[Patient]	[Patient]
+
+[Address]	[Address]
+[City], QC [ZIP]	[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 13
+
+CLAIM INTAKE FORM COPY
+[Facility]
+Phone: [Phone]
+Veteran: [Patient]
+Social Security Number: [SSN]   Date of birth: [Age 65–74]
+Benefits line: [Phone]
+Station 119. Claim type: reopened claim
+
+PAGE 3 / 13
+
+[Facility]
+Complete Blood Count with Differential and Glucose
+Patient:
+  [Patient]
+Date of birth:
+  [Age 46–64]
+Medical record number:
+  [MRN]
+Accession:
+  [Accession]
+Ordering provider:
+  Dr. [Clinician], MD
+Ordering clinic:
+  [Facility]
+Collected:
+  [2026] 6:55 AM
+Received:
+  [2026] 8:30 AM
+Reported:
+  [2026] 10:12 AM
+
+Test	Result	Unit	Reference	Flag	Comment
+WBC	7.4	10^3/uL	4.0-10.5		
+RBC	4.52	10^6/uL	4.20-5.80		
+Hemoglobin	13.9	g/dL	13.5-17.5		
+Hematocrit	39.8	%	38.3-48.6		
+MCV	88	fL	80-100		
+Platelet count	218	10^3/uL	150-450		
+Neutrophils	62	%	40-75		
+Lymphocytes	27	%	20-45		
+Monocytes	9	%	2-10		
+Absolute neutrophils	4.6	10^3/uL	1.8-7.7		
+Glucose	104	mg/dL	70-99	H	Drawn after a
+   ten-hour fast
+
+Comments: Differential percentages are reported as shares of the total white count. Monocytes and lymphocytes are within their intervals.
+Released by [Facility]
+Address: [Address], [City], OH [ZIP]
+Phone [Phone], fax [Fax]
+
+PAGE 4 / 13
+
+Request for medical leave
+
+Name: [Patient]     Staff reference: [ID]
+Employer: [Organization]
+Certificate from: [Facility], dated [2026-06]
+Leave requested: 6 weeks from [2026-06]
+Statutory basis: section 63 of the Employment Rights Act
+
+PAGE 5 / 13
+
+Discharge desk
+
+Patient: [Patient]
+MRN: [MRN]
+Stay [MRN]4 ended this morning. The chart went to coding.
+
+PAGE 6 / 13
+
+[Facility], Orchard Unit census grid
+Resident           Bed   Room   Dose     Count
+[Patient]       93    106    119 mg   96
+[Patient]       100   114    92 mg    106
+[Patient]   107   122    101 mg   116
+Empty beds are left off this sheet.
+
+PAGE 7 / 13
+
+Client: [Patient]
+Mailing address: [Address]
+[Place], MB
+Second-degree AV block noted on the tracing.
+
+PAGE 8 / 13
+
+CARD LETTER
+
+The cardholder's name is [Person].
+
+| Requestor Name | [Person] |
+| Status | Pending |
+
+Screening Report for [Person]. The care plan for [Person], first written last spring, is under review.
+
+Screening Report for Colorectal Cancer.
+
+PAGE 9 / 13
+
+Notice Processing
+Hollis Bend Attorneys at Law
+[Address], [City], IA [ZIP]
+Phone: [Phone]
+Fax: [Fax]
+Email: [Email]
+[2026-05]
+Page 8 of 15
+
+PAGE 10 / 13
+
+speaker 1: what's your date of birth
+speaker 2: um [DOB]
+speaker 1: ok and a phone number where we can reach you
+speaker 2: [Phone]
+speaker 1: thanks, the nurse will call in about 40 minutes
+
+PAGE 11 / 13
+
+Referral letter
+Re: Ms [Patient]
+Dear colleague,
+She was in hospital between [March] and [2021-04], with an earlier short stay in 2019. Troponin was 0.04 ng/mL and ejection fraction 55% on the echo summary. INR checks were in range on 5/7 occasions last month. Could you advise on anticoagulation? Warfarin 1/2 tab on alternate days was used at the time.
+
+PAGE 12 / 13
+
+Endoscopy clinical note
+Patient name: [Patient]
+The patient asked to have a relative present while signing.
+
+Consent for endoscopy
+The patient confirmed the discussion and signed the form.
+Witness signature: [Nurse], RPN, patient’s sister
+Pre-procedure check: Fasting status confirmed.
+
+PAGE 13 / 13
+
+[Facility]
+Acute Medicine
+
+[2026-06]
+
+Dear Dr [Clinician],
+
+Re: Mrs [Patient], DOB [Age 85+]
+
+Thank you for taking over the care of Mrs [Patient], who is [Age 85+], lives alone and was admitted on [June] with a deep vein thrombosis. She was started on apixaban and has a district nurse visit on [June].
+
+Yours sincerely,
+
+[Person]
+Foundation Year 2 doctor

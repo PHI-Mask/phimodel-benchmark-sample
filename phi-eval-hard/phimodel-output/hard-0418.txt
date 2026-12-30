@@ -1,0 +1,169 @@
+Records request: 11 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Sold to | Bill to | Ship to |
+|---|---|---|
+| [Patient] | Ridgeback Hardware Inc. | Saltmarsh Logistics Company |
+| [Address] | [Address] | [Address] |
+| [Address] | [Address] | [Address] |
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+Referral follow-up letter
+[Facility]
+[Person] signed the intake form as the nurse navigator.
+[Person]'s home line: Teléfono [Phone]
+
+[page 3]
+
+Exam request, worksheet
+Veteran: [Patient]   SSN: [Gov ID]
+Examination requested: scars
+VA Form 21-10210, lay or witness statement
+Request date: [2026-09]
+Requested by: Rowan Bluff Regional Office
+
+[page 4]
+
+[Facility] - Inpatient Discharge Abstract
+MRN: [MRN]
+| DOB | [DOB] |
+| Admitted | [Date] |
+Discharged: [Date]  |  Length of stay: 2 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 20 years
+Principal diagnosis: acute appendicitis
+Procedure: open appendectomy
+Prior admission: 2024
+
+[page 5]
+
+VITALS AND NEURO CHECKS
+Facility: [Facility]
+Address: [Address], [City], ON [ZIP]
+Patient: [Patient]
+DOB: [Age 75–84]
+MRN: [MRN]
+Encounter: [Health ID]
+Health card: [PHN]
+Admitted: [2026-09]
+Age: [Age 75–84]
+
+Chart date: [2026-09]
+
+Measure  07:00          11:00          15:00          19:00          23:00          01:00
+Temp     36.8 deg C     37.0 deg C     37.4 deg C     37.2 deg C     36.9 deg C     36.7 deg C
+Pulse    74 bpm         78 bpm         81 bpm         76 bpm         70 bpm         72 bpm
+Resp     16/min         18/min         18/min         16/min         16/min         16/min
+BP       142/84 mmHg    138/80 mmHg    130/78 mmHg    134/82 mmHg    128/74 mmHg    124/74 mmHg
+SpO2     95%            96%            96%            97%            97%            97%
+GCS      15 (E4 V5 M6)  15 (E4 V5 M6)  15 (E4 V5 M6)  15 (E4 V5 M6)  14 (E4 V4 M6)  15 (E4 V5 M6)
+By       [Nurse]             [Nurse]             [Nurse]             [Nurse]             [Nurse]             [Nurse]
+
+[Patient] asked for the window to be opened at 15:00 and was comfortable with that. At 23:00 the patient was drowsy and slower to answer, and the on-call prescriber was notified and asked for a repeat check. The GCS was back to 15 at 01:00 and was checked again at 03:00.
+Day columns initialed [Nurse]: [Nurse], RN.
+
+PAGE 2 OF 2
+Patient: [Patient]
+DOB: [Age 75–84]
+MRN: [MRN]
+Health card: [PHN]
+
+Measure  03:00          07:00
+Temp     36.6 deg C     36.8 deg C
+Pulse    68 bpm         75 bpm
+BP       126/76 mmHg    130/78 mmHg
+GCS      15 (E4 V5 M6)  15 (E4 V5 M6)
+RASS     0              0
+By       [Nurse]             [Nurse]
+
+The night columns carry the initials [Nurse], which belong to [Nurse], RN. No new focal deficit was found on the morning check.
+
+[page 6]
+
+Glenhollow Parkview Law Group
+[Address], [City] BC [ZIP]
+[Person], Counsel of record
+Direct line [Phone]
+Email [Email]
+Re: Motion schedule for [Person]
+
+[page 7]
+
+[Facility]
+[Address], [City], PA [ZIP]
+Phone [Phone]   Fax [Fax]
+
+[2025-03]
+
+Dr. [Clinician]
+[Facility]
+[Address]
+[City], PA [ZIP]
+
+RE:  [Patient]    DOB: [Age 0–17]  (5 mo F)
+Member ID: [Member ID]    MRN: [MRN]
+Parents: [Person] and [Patient], [Address], [City] PA [ZIP], [Phone]
+
+Dear Dr. [Clinician],
+
+Thank you for referring [Patient] for evaluation of  brief episodes of  staring and  right arm stiffening.
+
+Her birth and development history are unremarkable. Her exam today was normal: head circumference 42.5 cm (50th %ile), normal tone, symmetric reflexes, no neurocutaneous stigmata. Parents' home video shows  typical infantile  sleep myoclonus, not seizures.
+
+Impression: benign sleep myoclonus of infancy.  No EEG or medication needed.
+
+Plan: reassure parents; return if events occur while awake, increase in frequency, or development slows. Follow up in 3 months.
+
+Sincerely,
+
+Dr. [Clinician], MD
+Pediatric Neurology
+
+cc: Parents ([Person])
+
+Dictated but not read.
+
+[page 8]
+
+Pharmacy label record - filled on [Date]
+Patient: [Patient]
+Warfarin 5 mg tablets: take 1/2 tab Monday and Thursday, 1 tab other days. Dispense lot 62108374, expiry code 20250131.
+
+[page 9]
+
+Day surgery contact sheet
+
+| Field | Entry |
+|---|---|
+| Patient | [Patient] |
+| Emergency contact | [Relative] (sister) |
+| Contact phone | [Phone] |
+| Admitting nurse | [Clinician] |
+| Staff number | [ID] |
+
+Sister will drive the patient home after discharge.
+
+[page 10]
+
+This is a discharge summary on [Person], hospital number [MRN].
+
+He was admitted on [2026-01] with gout of the left knee and treated with colchicine. He went home on [2026-01].
+
+[page 11]
+
+Evaluation et suivi du nouveau-ne
+Nom du patient :    [Patient]
+Date de naissance :    [Age 0–17]
+Date    Heure    Âge (jours)    Poids
+[2023-08]    10:45    1    2960
+[2023-08]    09:35    3    3080

@@ -1,0 +1,521 @@
+{
+ "entry": "med-claims-eob-prior-auth-15-pa-decision-gait-training-ironwood",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-15-pa-decision-gait-training-ironwood.txt",
+ "sha256": "119577f4237a8d444dd62122431612fe8e9707e3edab16b67b55812f2e7d313b",
+ "chars": 933,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 35,
+   "end": 62,
+   "text": "Ironwood Harbor Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     35,
+     43
+    ],
+    [
+     44,
+     50
+    ],
+    [
+     51,
+     57
+    ],
+    [
+     58,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 73,
+   "end": 84,
+   "text": "Ruth Hollis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     73,
+     77
+    ],
+    [
+     78,
+     84
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 98,
+   "end": 113,
+   "text": "SYN-MEM-5242086",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     98,
+     101
+    ],
+    [
+     102,
+     105
+    ],
+    [
+     106,
+     113
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 127,
+   "end": 142,
+   "text": "SYN-PA-26032491",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     127,
+     130
+    ],
+    [
+     131,
+     133
+    ],
+    [
+     134,
+     142
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 160,
+   "end": 170,
+   "text": "09/23/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 186,
+   "end": 210,
+   "text": "600 Eastbrook Park Drive",
+   "cls": "postal-address",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     186,
+     189
+    ],
+    [
+     190,
+     199
+    ],
+    [
+     200,
+     204
+    ],
+    [
+     205,
+     210
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 244,
+   "end": 258,
+   "text": "(804) 555-0172",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     245,
+     248
+    ],
+    [
+     250,
+     253
+    ],
+    [
+     254,
+     258
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 270,
+   "end": 284,
+   "text": "(804) 555-0174",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     271,
+     274
+    ],
+    [
+     276,
+     279
+    ],
+    [
+     280,
+     284
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 303,
+   "end": 313,
+   "text": "09/16/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 404,
+   "end": 414,
+   "text": "09/28/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 423,
+   "end": 433,
+   "text": "10/15/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 516,
+   "end": 526,
+   "text": "08/12/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 733,
+   "end": 742,
+   "text": "Vera Yoon",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     733,
+     737
+    ],
+    [
+     738,
+     742
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 748,
+   "end": 763,
+   "text": "SYN-NPI-6370812",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     748,
+     751
+    ],
+    [
+     752,
+     755
+    ],
+    [
+     756,
+     763
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 778,
+   "end": 790,
+   "text": "Tobias Vogel",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     778,
+     784
+    ],
+    [
+     785,
+     790
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 212,
+   "end": 220,
+   "text": "Richmond",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     212,
+     220
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 225,
+   "end": 230,
+   "text": "23236",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     225,
+     230
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000010",
+   "start": 334,
+   "end": 339,
+   "text": "97116",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000011",
+   "start": 355,
+   "end": 356,
+   "text": "8",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 388,
+   "end": 389,
+   "text": "8",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 474,
+   "end": 502,
+   "text": "total hip arthroplasty, left",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 556,
+   "end": 565,
+   "text": "fall risk",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 570,
+   "end": 591,
+   "text": "reduced walking speed",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    160,
+    170
+   ],
+   [
+    303,
+    313
+   ],
+   [
+    404,
+    414
+   ],
+   [
+    423,
+    433
+   ],
+   [
+    516,
+    526
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    160,
+    170
+   ],
+   [
+    303,
+    313
+   ],
+   [
+    404,
+    414
+   ],
+   [
+    423,
+    433
+   ],
+   [
+    516,
+    526
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     729,
+     731
+    ],
+    "text": "Dr",
+    "target": [
+     733,
+     742
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

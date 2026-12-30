@@ -1,0 +1,136 @@
+FAX PACKET - 12 PAGES
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Ship to                       Bill to
+[Facility]        [Patient]
+[Address]             [Address]
+[City], NY [ZIP]           [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+CLAIM STATUS HEADER
+Veteran: [Patient]
+Social Security Number: [SSN]   Date of birth: [DOB]
+Form 21-526EZ is enclosed for your records.
+Fairmont Gate Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Station 336. Program: pension
+
+=== Document 3 of 12 ===
+
+[Facility], Orchard Unit bed list
+| Patient | Bed | Age | Room |
+| --- | --- | --- | --- |
+| [Patient] | 93 | [Age 85+] | 95 |
+| [Patient] | 100 | [Age 85+] | 102 |
+| [Patient] | 107 | [Age 85+] | 110 |
+Empty beds are left off this sheet.
+
+=== Document 4 of 12 ===
+
+Exam request, review
+Veteran: [Patient]   SSN: [Gov ID]
+Examination requested: ankle
+VA Form 21-0781, statement in support of claim for PTSD
+Request date: [2026-03]
+Requested by: Dalton Crossing Regional Office
+
+=== Document 5 of 12 ===
+
+/usr/sbin/mysqld, Version: 8.0.36 (MySQL Community Server - GPL). started with:
+Tcp port: 3306  Unix socket: /var/run/mysqld/mysqld.sock
+Time                 Id Command    Argument
+[2026-11]T16:45:40.567761Z	  534 Connect	emr_app@[IP] on emr using TCP/IP
+[2026-11]T16:45:41.831213Z	   42 Query	CALL mpi_find('[Patient]', '[Patient]', '[1943-02]')
+[2026-11]T16:45:44.445288Z	   42 Query	INSERT INTO pt VALUES ([MRN], '[Patient]', '[Patient]', '[1943-02]', '[Address]', '[Phone]', NOW())
+[2026-11]T16:45:44.485588Z	   42 Query	COMMIT
+[2026-11]T16:45:44.521295Z	   42 Query	INSERT INTO audit_event VALUES ('u_10816', 'PT_CREATE', [MRN], NOW())
+[2026-11]T16:45:44.524297Z	   42 Query	COMMIT
+[2026-11]T16:47:39.766892Z	  160 Query	SELECT id, starts_at, room FROM appt_slot WHERE clinic_id = 7 AND day = '[2026-11]'
+[2026-11]T16:50:36.544537Z	  534 Query	SELECT 1
+[2026-11]T16:52:08.076089Z	  160 Query	UPDATE session SET last_seen = NOW() WHERE sid = '40c09707e9ee'
+[2026-11]T16:52:18.129088Z	  534 Query	SELECT count(*) FROM inbox_item WHERE owner_id = 10750 AND read_at IS NULL
+[2026-11]T16:54:41.253763Z	  534 Query	COMMIT
+[2026-11]T17:07:05.656989Z	  534 Query	COMMIT
+[2026-11]T17:12:08.504343Z	  803 Query	COMMIT
+[2026-11]T17:12:30.792197Z	  803 Query	COMMIT
+[2026-11]T17:13:59.926786Z	  534 Query	SELECT id, starts_at, room FROM appt_slot WHERE clinic_id = 32 AND day = '[2026-11]'
+[2026-11]T17:14:44.295744Z	  534 Query	SELECT count(*) FROM inbox_item WHERE owner_id = 10725 AND read_at IS NULL
+[2026-11]T17:15:27.914201Z	  221 Query	CALL mpi_find('[Patient]', '[Patient]', '[1986-02]')
+[2026-11]T17:15:31.590555Z	  221 Query	INSERT INTO pt VALUES ([MRN], '[Patient]', '[Patient]', '[1986-02]', '[Address]', '[Phone]', NOW())
+[2026-11]T17:15:31.620085Z	  221 Query	COMMIT
+[2026-11]T17:15:31.652672Z	  221 Query	INSERT INTO audit_event VALUES ('u_10901', 'PT_CREATE', [MRN], NOW())
+[2026-11]T17:15:31.655769Z	  221 Query	COMMIT
+[2026-11]T17:18:11.651752Z	  534 Query	COMMIT
+[2026-11]T17:18:48.418947Z	  534 Query	UPDATE session SET last_seen = NOW() WHERE sid = 'e8403f600898'
+[2026-11]T17:18:54.990764Z	  803 Query	SELECT 1
+[2026-11]T17:18:55.777256Z	  534 Quit	
+
+=== Document 6 of 12 ===
+
+Cardiology clinic letter
+Dear Dr [Clinician],
+I saw Mrs [Person] again on [Date], [2023-05]. Echo shows EF 50-55%, BP 132/84. She was admitted between [January] and [2022-02] with heart failure. Her device (model 20160923) was interrogated; no alerts.
+Yours sincerely, Dr [Clinician]
+
+=== Document 7 of 12 ===
+
+CLINIC SHEET
+[Facility]
+Visit type: Follow-up
+Joint visit
+Partner A: [Person]
+Partner B: [Person]
+Plan reviewed with the family and the care team.
+
+=== Document 8 of 12 ===
+
+Closing Services
+[2026-01]
+[Patient]
+[Address]
+We have updated the mailing address on file for your matter.
+Sincerely,
+[Person]
+Page 9 of 11
+
+=== Document 9 of 12 ===
+
+Poster caption, row 2: [Patient] completing the questionnaire in the clinic room.
+Listed contact for the patient: [Patient], spouse.
+
+=== Document 10 of 12 ===
+
+Dr. [Clinician], Family Medicine
+[Address]
+[City], AB [ZIP]
+
+Re: [Person]
+Second-degree AV block noted on the tracing.
+
+=== Document 11 of 12 ===
+
+Group session note
+
+Summary: [Person] attended the afternoon session with the facilitator Dr. [Clinician].
+Plan: [Person] will return next week.
+Impression: [Person] joined late and [Person] left early.
+
+=== Document 12 of 12 ===
+
+Ashbourne Cedarbrook Trust Company
+[Address], [City], TX [ZIP]
+Private trustee contact: Tel. [Phone]
+Re: Distribution to beneficiary [Patient]
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.

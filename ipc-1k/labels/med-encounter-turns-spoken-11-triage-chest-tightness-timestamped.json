@@ -1,0 +1,756 @@
+{
+ "entry": "med-encounter-turns-spoken-11-triage-chest-tightness-timestamped",
+ "pack": "new-med-encounter-turns-spoken-v2",
+ "file": "files/med-encounter-turns-spoken-11-triage-chest-tightness-timestamped.txt",
+ "sha256": "43b8e64bab7e8b518785f1981dda88befc61be47e582755abe33732eee767fc2",
+ "chars": 1365,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 20,
+   "text": "Northgate Nurse Line",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     16,
+     20
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 23,
+   "end": 33,
+   "text": "2026-09-12",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000003",
+   "start": 43,
+   "end": 58,
+   "text": "Oksana Kowalski",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 65,
+   "end": 79,
+   "text": "SYN-REF-318407",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     65,
+     68
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     73,
+     79
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 172,
+   "end": 176,
+   "text": "TARA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     172,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 178,
+   "end": 198,
+   "text": "Northgate Nurse Line",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     178,
+     187
+    ],
+    [
+     188,
+     193
+    ],
+    [
+     194,
+     198
+    ]
+   ],
+   "distinctive": [
+    [
+     178,
+     187
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 208,
+   "end": 218,
+   "text": "Tara Vance",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     208,
+     212
+    ],
+    [
+     213,
+     218
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 354,
+   "end": 358,
+   "text": "TARA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     354,
+     358
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 360,
+   "end": 366,
+   "text": "Oksana",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     360,
+     366
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 631,
+   "end": 635,
+   "text": "TARA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     631,
+     635
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 758,
+   "end": 762,
+   "text": "TARA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     758,
+     762
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 957,
+   "end": 961,
+   "text": "TARA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     957,
+     961
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1039,
+   "end": 1075,
+   "text": "December fifth, nineteen ninety-four",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1039,
+     1047
+    ],
+    [
+     1048,
+     1053
+    ],
+    [
+     1055,
+     1063
+    ],
+    [
+     1064,
+     1070
+    ],
+    [
+     1071,
+     1075
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1107,
+   "end": 1155,
+   "text": "three oh six, five five five, zero one four four",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1107,
+     1112
+    ],
+    [
+     1113,
+     1115
+    ],
+    [
+     1116,
+     1119
+    ],
+    [
+     1121,
+     1125
+    ],
+    [
+     1126,
+     1130
+    ],
+    [
+     1131,
+     1135
+    ],
+    [
+     1137,
+     1141
+    ],
+    [
+     1142,
+     1145
+    ],
+    [
+     1146,
+     1150
+    ],
+    [
+     1151,
+     1155
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1192,
+   "end": 1196,
+   "text": "TARA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1192,
+     1196
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1289,
+   "end": 1303,
+   "text": "(306) 555-0141",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1290,
+     1293
+    ],
+    [
+     1295,
+     1298
+    ],
+    [
+     1299,
+     1303
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1359,
+   "end": 1363,
+   "text": "Tara",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1359,
+     1363
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000005",
+   "start": 162,
+   "end": 170,
+   "text": "00:00:00",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 220,
+   "end": 222,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 243,
+   "end": 251,
+   "text": "00:00:06",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 253,
+   "end": 259,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 344,
+   "end": 352,
+   "text": "00:00:13",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 472,
+   "end": 480,
+   "text": "00:00:23",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 482,
+   "end": 488,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 567,
+   "end": 575,
+   "text": "Ventolin",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 621,
+   "end": 629,
+   "text": "00:00:34",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 637,
+   "end": 640,
+   "text": "Are",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 686,
+   "end": 694,
+   "text": "00:00:38",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 696,
+   "end": 702,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 748,
+   "end": 756,
+   "text": "00:00:42",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 764,
+   "end": 771,
+   "text": "Because",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 947,
+   "end": 955,
+   "text": "00:00:57",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 963,
+   "end": 966,
+   "text": "Can",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1021,
+   "end": 1029,
+   "text": "00:01:03",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 1031,
+   "end": 1037,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1078,
+   "end": 1086,
+   "text": "00:01:06",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 1088,
+   "end": 1094,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 1182,
+   "end": 1190,
+   "text": "00:01:14",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1198,
+   "end": 1201,
+   "text": "Got",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1328,
+   "end": 1336,
+   "text": "00:01:24",
+   "reason": "transcript-timestamp",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1338,
+   "end": 1344,
+   "text": "CALLER",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1346,
+   "end": 1350,
+   "text": "Okay",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    23,
+    33
+   ],
+   [
+    162,
+    170
+   ],
+   [
+    243,
+    251
+   ],
+   [
+    344,
+    352
+   ],
+   [
+    472,
+    480
+   ],
+   [
+    621,
+    629
+   ],
+   [
+    686,
+    694
+   ],
+   [
+    748,
+    756
+   ],
+   [
+    947,
+    955
+   ],
+   [
+    1021,
+    1029
+   ],
+   [
+    1078,
+    1086
+   ],
+   [
+    1182,
+    1190
+   ],
+   [
+    1328,
+    1336
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    23,
+    33
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     220,
+     222
+    ],
+    "text": "RN",
+    "target": [
+     208,
+     218
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

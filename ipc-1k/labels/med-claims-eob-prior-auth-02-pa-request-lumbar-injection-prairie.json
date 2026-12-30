@@ -1,0 +1,736 @@
+{
+ "entry": "med-claims-eob-prior-auth-02-pa-request-lumbar-injection-prairie",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-02-pa-request-lumbar-injection-prairie.txt",
+ "sha256": "7e38d33d62bc2b55c9b2940d0bb15b16272313eba7c6fb4f94660ca10df71939",
+ "chars": 1408,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 41,
+   "end": 65,
+   "text": "Prairie Gate Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     41,
+     48
+    ],
+    [
+     49,
+     53
+    ],
+    [
+     54,
+     60
+    ],
+    [
+     61,
+     65
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 78,
+   "end": 92,
+   "text": "(312) 555-0139",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     79,
+     82
+    ],
+    [
+     84,
+     87
+    ],
+    [
+     88,
+     92
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 109,
+   "end": 119,
+   "text": "09/02/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 173,
+   "end": 190,
+   "text": "Gabriela Castillo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     173,
+     181
+    ],
+    [
+     182,
+     190
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 206,
+   "end": 216,
+   "text": "03/14/1968",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     206,
+     208
+    ],
+    [
+     209,
+     211
+    ],
+    [
+     212,
+     216
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 228,
+   "end": 243,
+   "text": "SYN-MEM-7741093",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     228,
+     231
+    ],
+    [
+     232,
+     235
+    ],
+    [
+     236,
+     243
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 258,
+   "end": 272,
+   "text": "SYN-GRP-553018",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     258,
+     261
+    ],
+    [
+     262,
+     265
+    ],
+    [
+     266,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 289,
+   "end": 328,
+   "text": "907 Brayton Court, Naperville, IL 60540",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     289,
+     292
+    ],
+    [
+     293,
+     300
+    ],
+    [
+     301,
+     306
+    ],
+    [
+     308,
+     318
+    ],
+    [
+     323,
+     328
+    ]
+   ],
+   "regionParts": [
+    [
+     320,
+     322
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 343,
+   "end": 357,
+   "text": "(312) 555-0196",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     344,
+     347
+    ],
+    [
+     349,
+     352
+    ],
+    [
+     353,
+     357
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 378,
+   "end": 407,
+   "text": "Marlowe Hill Orthopedic Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     378,
+     385
+    ],
+    [
+     386,
+     390
+    ],
+    [
+     391,
+     401
+    ],
+    [
+     402,
+     407
+    ]
+   ],
+   "distinctive": [
+    [
+     378,
+     385
+    ],
+    [
+     386,
+     390
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 424,
+   "end": 473,
+   "text": "2650 Jarvis Street, Suite 310, Evanston, IL 60201",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     424,
+     428
+    ],
+    [
+     429,
+     435
+    ],
+    [
+     436,
+     442
+    ],
+    [
+     444,
+     449
+    ],
+    [
+     450,
+     453
+    ],
+    [
+     455,
+     463
+    ],
+    [
+     468,
+     473
+    ]
+   ],
+   "regionParts": [
+    [
+     465,
+     467
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 488,
+   "end": 502,
+   "text": "(847) 555-0163",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     489,
+     492
+    ],
+    [
+     494,
+     497
+    ],
+    [
+     498,
+     502
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 529,
+   "end": 540,
+   "text": "Carla Bauer",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     529,
+     534
+    ],
+    [
+     535,
+     540
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 546,
+   "end": 561,
+   "text": "SYN-NPI-6928140",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     546,
+     549
+    ],
+    [
+     550,
+     553
+    ],
+    [
+     554,
+     561
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 589,
+   "end": 599,
+   "text": "Irene Wong",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     589,
+     594
+    ],
+    [
+     595,
+     599
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 613,
+   "end": 627,
+   "text": "(847) 555-0174",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     614,
+     617
+    ],
+    [
+     619,
+     622
+    ],
+    [
+     623,
+     627
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 727,
+   "end": 764,
+   "text": "Fallbrook Ambulatory Procedure Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     727,
+     736
+    ],
+    [
+     737,
+     747
+    ],
+    [
+     748,
+     757
+    ],
+    [
+     758,
+     764
+    ]
+   ],
+   "distinctive": [
+    [
+     727,
+     736
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 766,
+   "end": 807,
+   "text": "1212 Fallbrook Avenue, Oak Park, IL 60302",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     766,
+     770
+    ],
+    [
+     771,
+     780
+    ],
+    [
+     781,
+     787
+    ],
+    [
+     789,
+     792
+    ],
+    [
+     793,
+     797
+    ],
+    [
+     802,
+     807
+    ]
+   ],
+   "regionParts": [
+    [
+     799,
+     801
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 832,
+   "end": 842,
+   "text": "09/24/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000027",
+   "start": 1056,
+   "end": 1066,
+   "text": "08/19/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000017",
+   "start": 648,
+   "end": 653,
+   "text": "62323",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000021",
+   "start": 854,
+   "end": 860,
+   "text": "M54.16",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000022",
+   "start": 861,
+   "end": 881,
+   "text": "lumbar radiculopathy",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 917,
+   "end": 928,
+   "text": "58-year-old",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000024",
+   "start": 945,
+   "end": 952,
+   "text": "7 of 10",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 969,
+   "end": 998,
+   "text": "Six weeks of physical therapy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 1003,
+   "end": 1011,
+   "text": "naproxen",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 1154,
+   "end": 1158,
+   "text": "31.4",
+   "reason": "medical-measurement",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1193,
+   "end": 1224,
+   "text": "reduced knee reflex on the left",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    109,
+    119
+   ],
+   [
+    206,
+    216
+   ],
+   [
+    832,
+    842
+   ],
+   [
+    1056,
+    1066
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    109,
+    119
+   ],
+   [
+    832,
+    842
+   ],
+   [
+    1056,
+    1066
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     525,
+     527
+    ],
+    "text": "Dr",
+    "target": [
+     529,
+     540
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

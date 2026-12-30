@@ -1,0 +1,123 @@
+Records request: 12 documents attached
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to
+Rhea Testwell
+14 Birchmount Road
+Halden, ON K7L 3N6
+
+Ship to
+Quillfeather Supply Inc.
+500 Quillfeather Street
+Westbury, BC V6B 2W9
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+Dunmore Bay Community Clinic
+Outpatient order sheet, Aspen bay
+Medical record no. 3255980
+Patient name: Callum Warner
+Ordered April 12, 2025
+Order line 1: NDC 00378-1805-01 amlodipine besylate tablet, 5 mg
+Order line 2: NDC 51079-0466-20 ibuprofen tablet, 400 mg
+No refills are authorized on this order; renewals go through the prescriber. Filed from the Aspen bay.
+
+=== Document 3 of 12 ===
+
+CLAIM RECORD
+Greyhollow Health Plan
+Name: Arwen Bullard
+Other insured: Aspyn
+The care coordinator reviews any change that arrives in writing.
+
+=== Document 4 of 12 ===
+
+Claim form, reverse side
+Veteran name: Janey Bigelow
+Date signed: January 10, 2026
+SSN: XXX-XX-7655   Ratings: left wrist 20 percent, left knee 30 percent   Combined: 40 percent
+Regional office: Marrow Crossing Regional Office
+
+=== Document 5 of 12 ===
+
+Brightwater Family Medicine - Problem List and Medical History
+Patient: Tariq Ortega
+MRN: SYN-EDT-732710
+DOB: 7/27/57
+Visit date: 01/19/2026
+Hypertension, diagnosed 07/1982
+Last tetanus booster: 09/1979
+Surgical history: ankle fracture fixation
+Medications: losartan 50 mg daily  |  Age: 68 years at visit
+Recent blood pressure 118/76 mmHg. Thyroid nodule first noted in 1983.
+
+=== Document 6 of 12 ===
+
+PAYROLL LETTER TO EMPLOYEE
+Larchmont Logistics Group
+Phone: 813-555-0117
+Re: Gurpreet Michaud
+SSN: ****0740
+Human resources has no open items on the employee named above, and the record is complete.
+Employment status: temporary, full time
+
+=== Document 7 of 12 ===
+
+EXAM SCHEDULING SHEET
+Veteran name: Mick Leatherman
+Patient/Veteran's Social Security Number: 956-24-5304
+Benefits line: (615) 555-0115
+Juniper Hollow Claims Processing Center
+Phone: (615) 555-0113
+Fax: (615) 555-0166
+Station 620. Benefit type: compensation
+
+=== Document 8 of 12 ===
+
+Progress note, 2026-10-26
+Patient: Livia Belrivage
+The patient was discharged to a skilled nursing facility in Modesto.
+Hashimoto thyroiditis on levothyroxine.
+
+=== Document 9 of 12 ===
+
+Occupational injury progress report
+Worker’s name Nora Belcourt
+Claim number: 57192648
+Signed by treating clinician Elise Thornehill
+
+=== Document 10 of 12 ===
+
+Your profile
+Olga Bachman
+440 Quarry Lane
+Edmond, OK 73013
+Visit summary
+Next visit: 09/04/2026
+Waverly Park Pharmacy
+158 Cedar Hollow Road, Suite 362, Moore, OK 73160-8723
+
+=== Document 11 of 12 ===
+
+Coordinator memo: Sanjay asked whether the next visit could move to the afternoon. The request was approved.
+Notes from Sanjay, the sibling of the patient, are attached.
+
+=== Document 12 of 12 ===
+
+Fairlane Senior Living, Orchard Wing census grid
+| Age | Patient |
+| --- | --- |
+| 37 | Amadeus Takahashi |
+| 54 | Elmer Jeanlouis |
+| 71 | Kenda Gwinn |
+Empty beds are left off this sheet.

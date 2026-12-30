@@ -1,0 +1,150 @@
+Scanned packet, 13 pages, text layer
+
+----- Page 1 of 13 -----
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+| Sold to | Bill to | Ship to |
+|---|---|---|
+| Mara Kellison | Northgate Pharmacy Ltd. | Quillfeather Supply Inc. |
+| 882 Larch Avenue NW | 410 Mercer Boulevard | 500 Quillfeather Street |
+| Suite 9 | Kestrel, MB R3C 4T3 | Westbury, BC V6B 2W9 |
+| Calder, AB T2P 0C5 |  |  |
+| (403) 555-0119 |  |  |
+| mkellison@example.invalid |  |  |
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+----- Page 2 of 13 -----
+
+Wound Care Referrals
+Waverly Park Imaging Center
+210 Cedar Hollow Road, Suite 490, Hoover, AL 35226-7914
+Referring clinician: Dr. Karthik Drew, MD
+Referral date: 03/20/2026
+Bastian Mcmaster
+07/15/1984
+218 Birchwood Drive
+Apt 1598C
+Tuscaloosa, AL 35401
+Reason for referral: back pain that runs into the left leg when walking
+Page 8 of 16
+
+----- Page 3 of 13 -----
+
+RADIOLOGY REPORT
+Patient: Michael Alvarez
+DOB: 1980-04-12
+MRN: SYN-RAD-014281
+Accession: SYN-IMG26-01703
+Ordering clinician: Dr. Andrew Robinson, MD
+Examination: CT chest without contrast
+Exam date: 2026-09-01
+Exam time: 08:15
+Comparison: 2025-08-22
+
+FINDINGS
+Thin-section images were obtained through the thorax with coronal and sagittal reformats. A smooth solid nodule in the right lower lobe measures 5 mm. Its contour and density are unchanged. There is no pleural effusion or enlarged mediastinal node. The central airways are patent. No destructive osseous lesion is seen. Mild linear scarring remains at the left base.
+
+IMPRESSION
+Stable small pulmonary nodule. No new focal air-space opacity or acute intrathoracic finding.
+
+----- Page 4 of 13 -----
+
+Appointment list, notes
+Patient: Alyvia Kinsey   VistA ID: K7319
+Appointment date: 08/11/2026
+Station 875   Visit type: primary care
+Clinic: Elkhorn Bend VA Clinic
+
+----- Page 5 of 13 -----
+
+DISCHARGE SUMMARY
+Patient: Odile Marsh
+Discharge facility: Home with family
+58 Alder Crescent, Dunmere
+Diet: low sodium.
+
+----- Page 6 of 13 -----
+
+Benefits referral letter
+Brackwell Health Associates
+Briella Paschal
+Applicant
+Tel. (224) 555-0163
+Send replies to this office and quote the matter name.
+
+----- Page 7 of 13 -----
+
+Ridgeview Parkview Trust Company   375 Eighth Avenue, Ottawa ON K1P 5H5
+Private trustee contact: Tel. 343-555-0104   Re: Distribution to beneficiary Lorraine Kang
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.
+
+----- Page 8 of 13 -----
+
+Special Authorization Request - Prior Therapy
+
+Patient: Zyrelle Vexholm
+
+Previous therapy (drug name and dose)           Intolerant (describe)
+
+Diuretic (Name)                                 Refractory
+
+Antiviral (Name)                                Refractory
+
+Opioid (Name)                                   Sedative (Name)
+
+Analgesic (Name)                                Intolerant
+
+Laxative (Name)                                 Antiemetic (Name)
+
+----- Page 9 of 13 -----
+
+Patient: Wendell Strickmoor
+MRN: 7042816
+
+He finished ceftriaxone and went home to 905 Marshwood Avenue, Dayton, 45410. His wife will help him with the inhaler. He has five days of doxycycline left.
+
+----- Page 10 of 13 -----
+
+JOB 0947
+Page 1 of 3
+To: Shirley Wong, date of birth 09/01/1948
+Fax: 706-555-0146
+From: Ibrahim Singh, Peachtree Ridge Pediatrics
+Phone: (706) 555-0107
+Sent 2026-10-25 at 11:57 AM. Re: lab results from this week.
+Your results are on the following pages. Questions about the values can go to the front desk.
+If you received this fax in error, notify the sender and destroy all pages.
+
+----- Page 11 of 13 -----
+
+Dr. Lee: Good morning. Come in and sit down.
+Marta Quist: Thanks. The walk in was slow with this knee.
+Dr. Lee: How has the swelling been since the last visit?
+Marta Quist: A little better in the mornings, worse by supper.
+Dr. Lee: Are you still icing it?
+Marta Quist: Twice a day, like you said.
+Dr. Lee: Good. The front desk wants to update your file.
+Marta Quist: Sure, go ahead.
+Dr. Lee: Address?
+Marta Quist: 418 Alder Court
+Dr. Lee: Thank you. Keep the brace on for two more weeks.
+
+----- Page 12 of 13 -----
+
+ER+/HER2- breast ca, Oncotype RS 17, Marguerite Thornaby DOB 30/07/1951. Chemo per TAILORx? Patient can be reached at m.thornaby@example.invalid.
+
+----- Page 13 of 13 -----
+
+Evaluation et suivi du nouveau-ne
+Nom du patient :    Lina Serein
+Date de naissance :    2023-08-15
+Date    Heure    Âge (jours)    Poids
+2023-08-16    10:45    1    2960
+2023-08-18    09:35    3    3080

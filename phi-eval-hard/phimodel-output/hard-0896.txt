@@ -1,0 +1,124 @@
+Records request: 12 documents attached
+
+=== Document 1 of 12 ===
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+[Student]	[Student] Bookkeeping
+[Address]	[Address]
+[City], NS [ZIP]	[Address]
+	[Phone]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+=== Document 2 of 12 ===
+
+Home care referral notice
+[Facility] can answer general questions about this matter.
+Questions about the referral packet go to [Student], patient (Tel. [Phone]; E-mail [Email]), who can confirm the next step in writing.
+
+=== Document 3 of 12 ===
+
+Larchmont Riverbend Insurance Brokers
+Office [Phone]
+Client: [Student]
+Night desk [Phone]
+Please reach [Student] on the number listed first on the intake card.
+
+=== Document 4 of 12 ===
+
+[Facility] - Inpatient Discharge Abstract
+Patient: [Student]
+MRN: [MRN]
+DOB: [DOB]
+Admitted: [2026-01] 12:06
+Discharged: [2026-01]  |  Length of stay: 2 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 57 years
+Principal diagnosis: sigmoid diverticulitis
+Procedure: laparoscopic sigmoid colectomy
+Prior admission: 2014
+
+=== Document 5 of 12 ===
+
+Field report, health team visit
+Date: [February]. Village: [Place].
+A young man, [Person], was seen with a painful blister on the lower leg from which a white worm was emerging,
+consistent with Guinea worm disease. The worm was extracted slowly around a stick and the wound dressed.
+Water filters were distributed to 61 households. His mother, [Relative], reports that the family drinks from
+an open pond. The case was reported to the district office and a containment team assigned.
+Reporting officer: Nurse [Nurse].
+
+=== Document 6 of 12 ===
+
+Transfer summary card
+Patient name:   [Student]
+                [Student]
+Visit date:     [2026]
+Date of birth:  [Age 46–64]
+Unit:           Rm 498-C
+Page 1 of 8
+
+=== Document 7 of 12 ===
+
+Attn: [Person]
+Thornbury Kessler LLP
+Fax [Fax]  Page 1 of 4
+Client fax: [Fax]
+From [Student], [Facility]
+Phone [Phone]
+Re: Discharge summary, [Student], dated [2026-10]
+Our release form for [Student] is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page
+
+=== Document 8 of 12 ===
+
+**Referral to:** Cardiology intake
+**Patient name:** [Student]
+**DOB:** [Age 65–74]
+**Phone:** [Phone]
+Address: [Address], [City], WA [ZIP]
+**Emergency contact:** [Relative], [Phone]
+Reason: chest tightness on exertion, two episodes this month.
+Referring clinician: [Clinician], PA
+
+=== Document 9 of 12 ===
+
+PAY ADVICE
+Sable Point Logistics Group
+Phone: [Phone]
+Employee: [Clinician]
+SSN: [Gov ID]
+Pay period: 11 of 26
+Regular earnings: $1,721.93
+Year to date gross: $18,941.23
+
+=== Document 10 of 12 ===
+
+Progress note, [2026-01]
+Patient: [Student]
+The patient lives in [Place] with her daughter.
+History of Lyme disease.
+
+=== Document 11 of 12 ===
+
+Discharge from Hospital
+[Address]
+Phone: [Phone]
+
+Name: [Student]
+Date of birth: [Age 65–74]
+Home address: As above
+Phone: As above
+Walking aid: frame
+
+=== Document 12 of 12 ===
+
+STUDENT RECORD FORM
+Student: [Student] | ID: [ID]
+Return this page to the registrar before classes begin; questions go to the school office.

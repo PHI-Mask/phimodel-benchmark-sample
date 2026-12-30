@@ -1,0 +1,1099 @@
+{
+ "entry": "grounded-structured-065-p20-payer-transitions",
+ "pack": "grounded-structured-v1",
+ "file": "files/grounded-structured-065-p20-payer-transitions.txt",
+ "sha256": "fbead52fe94b351b03e48385c4331c5f409edcdd9f97d389814494427e27fd1f",
+ "chars": 1639,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 85,
+   "end": 121,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000001",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     85,
+     93
+    ],
+    [
+     94,
+     98
+    ],
+    [
+     99,
+     103
+    ],
+    [
+     104,
+     108
+    ],
+    [
+     109,
+     121
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 122,
+   "end": 133,
+   "text": "86887423-06",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000002",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     122,
+     130
+    ],
+    [
+     131,
+     133
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 219,
+   "end": 241,
+   "text": "Jean-Baptiste Lavallée",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000003",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     219,
+     223
+    ],
+    [
+     224,
+     232
+    ],
+    [
+     233,
+     241
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 242,
+   "end": 278,
+   "text": "65e40b58-a42e-4677-8200-d5c58c6eae57",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000004",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     242,
+     250
+    ],
+    [
+     251,
+     255
+    ],
+    [
+     256,
+     260
+    ],
+    [
+     261,
+     265
+    ],
+    [
+     266,
+     278
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 279,
+   "end": 290,
+   "text": "84419496-03",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000005",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     279,
+     287
+    ],
+    [
+     288,
+     290
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 376,
+   "end": 386,
+   "text": "Lan Nguyễn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000006",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     376,
+     379
+    ],
+    [
+     380,
+     386
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 387,
+   "end": 423,
+   "text": "08f91635-9f24-4058-9690-df3cb62810b7",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000007",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     387,
+     395
+    ],
+    [
+     396,
+     400
+    ],
+    [
+     401,
+     405
+    ],
+    [
+     406,
+     410
+    ],
+    [
+     411,
+     423
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 424,
+   "end": 435,
+   "text": "78518350-05",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000008",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     424,
+     432
+    ],
+    [
+     433,
+     435
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 525,
+   "end": 543,
+   "text": "William Sweetgrass",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000009",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     525,
+     532
+    ],
+    [
+     533,
+     543
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 544,
+   "end": 580,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000010",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     544,
+     552
+    ],
+    [
+     553,
+     557
+    ],
+    [
+     558,
+     562
+    ],
+    [
+     563,
+     567
+    ],
+    [
+     568,
+     580
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 581,
+   "end": 592,
+   "text": "86887423-06",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000011",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     581,
+     589
+    ],
+    [
+     590,
+     592
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 682,
+   "end": 704,
+   "text": "Jean-Baptiste Lavallée",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000012",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     682,
+     686
+    ],
+    [
+     687,
+     695
+    ],
+    [
+     696,
+     704
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 705,
+   "end": 741,
+   "text": "65e40b58-a42e-4677-8200-d5c58c6eae57",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000013",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     705,
+     713
+    ],
+    [
+     714,
+     718
+    ],
+    [
+     719,
+     723
+    ],
+    [
+     724,
+     728
+    ],
+    [
+     729,
+     741
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 742,
+   "end": 753,
+   "text": "84419496-03",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000014",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     742,
+     750
+    ],
+    [
+     751,
+     753
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 843,
+   "end": 853,
+   "text": "Lan Nguyễn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000015",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     843,
+     846
+    ],
+    [
+     847,
+     853
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 854,
+   "end": 890,
+   "text": "08f91635-9f24-4058-9690-df3cb62810b7",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000016",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     854,
+     862
+    ],
+    [
+     863,
+     867
+    ],
+    [
+     868,
+     872
+    ],
+    [
+     873,
+     877
+    ],
+    [
+     878,
+     890
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 891,
+   "end": 902,
+   "text": "78518350-05",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000017",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     891,
+     899
+    ],
+    [
+     900,
+     902
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 992,
+   "end": 1010,
+   "text": "William Sweetgrass",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000018",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     992,
+     999
+    ],
+    [
+     1000,
+     1010
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 1011,
+   "end": 1047,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000019",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1011,
+     1019
+    ],
+    [
+     1020,
+     1024
+    ],
+    [
+     1025,
+     1029
+    ],
+    [
+     1030,
+     1034
+    ],
+    [
+     1035,
+     1047
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 1048,
+   "end": 1059,
+   "text": "86887423-06",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000020",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1048,
+     1056
+    ],
+    [
+     1057,
+     1059
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 1149,
+   "end": 1171,
+   "text": "Jean-Baptiste Lavallée",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000021",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1149,
+     1153
+    ],
+    [
+     1154,
+     1162
+    ],
+    [
+     1163,
+     1171
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 1172,
+   "end": 1208,
+   "text": "65e40b58-a42e-4677-8200-d5c58c6eae57",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000022",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1172,
+     1180
+    ],
+    [
+     1181,
+     1185
+    ],
+    [
+     1186,
+     1190
+    ],
+    [
+     1191,
+     1195
+    ],
+    [
+     1196,
+     1208
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 1209,
+   "end": 1220,
+   "text": "84419496-03",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000023",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1209,
+     1217
+    ],
+    [
+     1218,
+     1220
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 1310,
+   "end": 1320,
+   "text": "Lan Nguyễn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000024",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1310,
+     1313
+    ],
+    [
+     1314,
+     1320
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 1321,
+   "end": 1357,
+   "text": "08f91635-9f24-4058-9690-df3cb62810b7",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000025",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1321,
+     1329
+    ],
+    [
+     1330,
+     1334
+    ],
+    [
+     1335,
+     1339
+    ],
+    [
+     1340,
+     1344
+    ],
+    [
+     1345,
+     1357
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 1358,
+   "end": 1369,
+   "text": "78518350-05",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000026",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1358,
+     1366
+    ],
+    [
+     1367,
+     1369
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1459,
+   "end": 1477,
+   "text": "William Sweetgrass",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000027",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1459,
+     1466
+    ],
+    [
+     1467,
+     1477
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1478,
+   "end": 1514,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000028",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1478,
+     1486
+    ],
+    [
+     1487,
+     1491
+    ],
+    [
+     1492,
+     1496
+    ],
+    [
+     1497,
+     1501
+    ],
+    [
+     1502,
+     1514
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 1515,
+   "end": 1526,
+   "text": "86887423-06",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000029",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1515,
+     1523
+    ],
+    [
+     1524,
+     1526
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1616,
+   "end": 1638,
+   "text": "Jean-Baptiste Lavallée",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.text.labelled.000030",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1616,
+     1620
+    ],
+    [
+     1621,
+     1629
+    ],
+    [
+     1630,
+     1638
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [
+  {
+   "start": 85,
+   "end": 121,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 176,
+   "end": 212,
+   "text": "df166300-5a78-3502-a46a-832842197811",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 242,
+   "end": 278,
+   "text": "65e40b58-a42e-4677-8200-d5c58c6eae57",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 333,
+   "end": 369,
+   "text": "df166300-5a78-3502-a46a-832842197811",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 387,
+   "end": 423,
+   "text": "08f91635-9f24-4058-9690-df3cb62810b7",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 478,
+   "end": 514,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 544,
+   "end": 580,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 635,
+   "end": 671,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 705,
+   "end": 741,
+   "text": "65e40b58-a42e-4677-8200-d5c58c6eae57",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 796,
+   "end": 832,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 854,
+   "end": 890,
+   "text": "08f91635-9f24-4058-9690-df3cb62810b7",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 945,
+   "end": 981,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1011,
+   "end": 1047,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1102,
+   "end": 1138,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1172,
+   "end": 1208,
+   "text": "65e40b58-a42e-4677-8200-d5c58c6eae57",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1263,
+   "end": 1299,
+   "text": "8fa6c185-e44e-3e34-8bd8-39be8694f4ce",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1321,
+   "end": 1357,
+   "text": "08f91635-9f24-4058-9690-df3cb62810b7",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1412,
+   "end": 1448,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  },
+  {
+   "start": 1478,
+   "end": 1514,
+   "text": "f2c61d79-e52b-49af-9586-083372ed7318",
+   "labelled": true,
+   "overlapsIdentifier": true
+  },
+  {
+   "start": 1569,
+   "end": 1605,
+   "text": "0133f751-9229-3cfd-815f-b6d4979bdd6a",
+   "labelled": false,
+   "overlapsIdentifier": false
+  }
+ ],
+ "mayHide": {
+  "dates": [
+   [
+    134,
+    154
+   ],
+   [
+    155,
+    175
+   ],
+   [
+    291,
+    311
+   ],
+   [
+    312,
+    332
+   ],
+   [
+    436,
+    456
+   ],
+   [
+    457,
+    477
+   ],
+   [
+    593,
+    613
+   ],
+   [
+    614,
+    634
+   ],
+   [
+    754,
+    774
+   ],
+   [
+    775,
+    795
+   ],
+   [
+    903,
+    923
+   ],
+   [
+    924,
+    944
+   ],
+   [
+    1060,
+    1080
+   ],
+   [
+    1081,
+    1101
+   ],
+   [
+    1221,
+    1241
+   ],
+   [
+    1242,
+    1262
+   ],
+   [
+    1370,
+    1390
+   ],
+   [
+    1391,
+    1411
+   ],
+   [
+    1527,
+    1547
+   ],
+   [
+    1548,
+    1568
+   ]
+  ],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

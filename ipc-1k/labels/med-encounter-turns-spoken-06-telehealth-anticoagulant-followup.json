@@ -1,0 +1,714 @@
+{
+ "entry": "med-encounter-turns-spoken-06-telehealth-anticoagulant-followup",
+ "pack": "new-med-encounter-turns-spoken-v2",
+ "file": "files/med-encounter-turns-spoken-06-telehealth-anticoagulant-followup.txt",
+ "sha256": "2cc0a96b1d7a9a1cbee71c40db35e50dd679d706681b79784c2a6db0537aa073",
+ "chars": 1233,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 24,
+   "text": "Sable Creek Virtual Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     5
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     12,
+     19
+    ],
+    [
+     20,
+     24
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     5
+    ],
+    [
+     6,
+     11
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 74,
+   "end": 84,
+   "text": "09/08/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000003",
+   "start": 94,
+   "end": 104,
+   "text": "Ruth Ellis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     94,
+     98
+    ],
+    [
+     99,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 120,
+   "end": 130,
+   "text": "05/09/1951",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     120,
+     122
+    ],
+    [
+     123,
+     125
+    ],
+    [
+     126,
+     130
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 142,
+   "end": 157,
+   "text": "SYN-MBR-6027413",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     142,
+     145
+    ],
+    [
+     146,
+     149
+    ],
+    [
+     150,
+     157
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 172,
+   "end": 185,
+   "text": "Monica Gaines",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     172,
+     178
+    ],
+    [
+     179,
+     185
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 191,
+   "end": 201,
+   "text": "Ruth Ellis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     191,
+     195
+    ],
+    [
+     196,
+     201
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 203,
+   "end": 217,
+   "text": "Franklin Hogan",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     203,
+     211
+    ],
+    [
+     212,
+     217
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 285,
+   "end": 289,
+   "text": "Ruth",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     285,
+     289
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 330,
+   "end": 338,
+   "text": "Franklin",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     330,
+     338
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 354,
+   "end": 358,
+   "text": "RUTH",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     354,
+     358
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 375,
+   "end": 383,
+   "text": "Franklin",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     375,
+     383
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 430,
+   "end": 438,
+   "text": "Franklin",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     430,
+     438
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 440,
+   "end": 444,
+   "text": "Ruth",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     440,
+     444
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 505,
+   "end": 509,
+   "text": "RUTH",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     505,
+     509
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 681,
+   "end": 689,
+   "text": "FRANKLIN",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     681,
+     689
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 860,
+   "end": 864,
+   "text": "RUTH",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     860,
+     864
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 872,
+   "end": 880,
+   "text": "Franklin",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     872,
+     880
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 891,
+   "end": 939,
+   "text": "three oh three, five five five, zero one two two",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     891,
+     896
+    ],
+    [
+     897,
+     899
+    ],
+    [
+     900,
+     905
+    ],
+    [
+     907,
+     911
+    ],
+    [
+     912,
+     916
+    ],
+    [
+     917,
+     921
+    ],
+    [
+     923,
+     927
+    ],
+    [
+     928,
+     931
+    ],
+    [
+     932,
+     935
+    ],
+    [
+     936,
+     939
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1018,
+   "end": 1035,
+   "text": "the twenty-second",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000033",
+   "start": 1061,
+   "end": 1065,
+   "text": "RUTH",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1061,
+     1065
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1088,
+   "end": 1117,
+   "text": "May ninth, nineteen fifty-one",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1088,
+     1091
+    ],
+    [
+     1092,
+     1097
+    ],
+    [
+     1099,
+     1107
+    ],
+    [
+     1108,
+     1113
+    ],
+    [
+     1114,
+     1117
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000006",
+   "start": 158,
+   "end": 170,
+   "text": "Participants",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 272,
+   "end": 274,
+   "text": "NP",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 360,
+   "end": 361,
+   "text": "I",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 423,
+   "end": 425,
+   "text": "NP",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 511,
+   "end": 513,
+   "text": "No",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 584,
+   "end": 586,
+   "text": "NP",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 613,
+   "end": 621,
+   "text": "apixaban",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 662,
+   "end": 672,
+   "text": "metoprolol",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 691,
+   "end": 694,
+   "text": "She",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 784,
+   "end": 786,
+   "text": "NP",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 866,
+   "end": 870,
+   "text": "Fine",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 969,
+   "end": 971,
+   "text": "NP",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1067,
+   "end": 1071,
+   "text": "Okay",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1141,
+   "end": 1143,
+   "text": "NP",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    74,
+    84
+   ],
+   [
+    120,
+    130
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    74,
+    84
+   ],
+   [
+    1018,
+    1035
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     187,
+     189
+    ],
+    "text": "NP",
+    "target": [
+     172,
+     185
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

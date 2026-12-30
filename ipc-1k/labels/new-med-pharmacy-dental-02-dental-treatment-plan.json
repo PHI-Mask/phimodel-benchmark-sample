@@ -1,0 +1,782 @@
+{
+ "entry": "new-med-pharmacy-dental-02-dental-treatment-plan",
+ "pack": "new-med-pharmacy-dental-records-v1",
+ "file": "files/new-med-pharmacy-dental-02-dental-treatment-plan.txt",
+ "sha256": "d4a4a4c8931eb9a87da39f673a856c0107ae1f48ecd77e03c8dc14fb231c4648",
+ "chars": 838,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 23,
+   "text": "BRIGHTSIDE DENTAL GROUP",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.clinic.name",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     10
+    ],
+    [
+     11,
+     17
+    ],
+    [
+     18,
+     23
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 24,
+   "end": 65,
+   "text": "88 Harbour Street, Suite 200, Halifax, NS",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.clinic.address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     24,
+     26
+    ],
+    [
+     27,
+     34
+    ],
+    [
+     35,
+     41
+    ],
+    [
+     43,
+     48
+    ],
+    [
+     49,
+     52
+    ],
+    [
+     54,
+     61
+    ]
+   ],
+   "regionParts": [
+    [
+     63,
+     65
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 66,
+   "end": 73,
+   "text": "B3J 2R7",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.clinic.postalCode",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     66,
+     69
+    ],
+    [
+     70,
+     73
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 80,
+   "end": 92,
+   "text": "902-555-0191",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.clinic.phone",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     80,
+     83
+    ],
+    [
+     84,
+     87
+    ],
+    [
+     88,
+     92
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 95,
+   "end": 124,
+   "text": "info@brightsidedental.example",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.clinic.email",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     95,
+     99
+    ],
+    [
+     100,
+     116
+    ],
+    [
+     117,
+     124
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 164,
+   "end": 180,
+   "text": "Tomasz Wieczorek",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.name",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     164,
+     170
+    ],
+    [
+     171,
+     180
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 196,
+   "end": 209,
+   "text": "March 9, 1987",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.dateOfBirth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     196,
+     201
+    ],
+    [
+     202,
+     203
+    ],
+    [
+     205,
+     209
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 221,
+   "end": 230,
+   "text": "BD-220471",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.chartNumber",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     221,
+     223
+    ],
+    [
+     224,
+     230
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 240,
+   "end": 264,
+   "text": "Maritime Mutual Benefits",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.insurer.name",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     240,
+     248
+    ],
+    [
+     249,
+     255
+    ],
+    [
+     256,
+     264
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 276,
+   "end": 287,
+   "text": "MMB-5530918",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.insuranceMemberId",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     276,
+     279
+    ],
+    [
+     280,
+     287
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 299,
+   "end": 315,
+   "text": "November 2, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.encounter.planDate",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 338,
+   "end": 351,
+   "text": "Priya Nambiar",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "draft.provider.name",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     338,
+     343
+    ],
+    [
+     344,
+     351
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 569,
+   "end": 578,
+   "text": "$1,180.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.estimate.item1.price",
+   "professional": true,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     570,
+     571
+    ],
+    [
+     572,
+     575
+    ],
+    [
+     576,
+     578
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 622,
+   "end": 631,
+   "text": "$1,420.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.estimate.item2.price",
+   "professional": true,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     623,
+     624
+    ],
+    [
+     625,
+     628
+    ],
+    [
+     629,
+     631
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 675,
+   "end": 682,
+   "text": "$640.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.estimate.item3.price",
+   "professional": true,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     676,
+     679
+    ],
+    [
+     680,
+     682
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 713,
+   "end": 722,
+   "text": "$1,310.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.estimate.insurancePortion",
+   "professional": true,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     714,
+     715
+    ],
+    [
+     716,
+     719
+    ],
+    [
+     720,
+     722
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 741,
+   "end": 750,
+   "text": "$1,930.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.estimate.patientPortion",
+   "professional": true,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     742,
+     743
+    ],
+    [
+     744,
+     747
+    ],
+    [
+     748,
+     750
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 756,
+   "end": 765,
+   "text": "Wieczorek",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.name",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     756,
+     765
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 788,
+   "end": 800,
+   "text": "902-555-0126",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.phone",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     788,
+     791
+    ],
+    [
+     792,
+     795
+    ],
+    [
+     796,
+     800
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 825,
+   "end": 836,
+   "text": "November 16",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.encounter.nextVisitDate",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000004",
+   "start": 74,
+   "end": 79,
+   "text": "Phone",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 126,
+   "end": 153,
+   "text": "TREATMENT PLAN AND ESTIMATE",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 155,
+   "end": 163,
+   "text": "Patient:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 181,
+   "end": 195,
+   "text": "Date of birth:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 210,
+   "end": 220,
+   "text": "Chart no.:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 231,
+   "end": 239,
+   "text": "Insurer:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 266,
+   "end": 275,
+   "text": "member ID",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 288,
+   "end": 298,
+   "text": "Plan date:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 316,
+   "end": 333,
+   "text": "Treating dentist:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 353,
+   "end": 362,
+   "text": "Findings:",
+   "reason": "section-heading",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 363,
+   "end": 381,
+   "text": "deep distal caries",
+   "reason": "medical-condition",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 385,
+   "end": 393,
+   "text": "tooth 46",
+   "reason": "dental-tooth-designation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 443,
+   "end": 451,
+   "text": "tooth 31",
+   "reason": "dental-tooth-designation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 453,
+   "end": 472,
+   "text": "Bleeding on probing",
+   "reason": "medical-finding",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 487,
+   "end": 504,
+   "text": "pockets 4 to 5 mm",
+   "reason": "clinical-measurement",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 507,
+   "end": 525,
+   "text": "Proposed treatment",
+   "reason": "section-heading",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 529,
+   "end": 547,
+   "text": "Root canal therapy",
+   "reason": "medical-procedure",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 582,
+   "end": 597,
+   "text": "Porcelain crown",
+   "reason": "medical-procedure",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 635,
+   "end": 659,
+   "text": "Scaling and root planing",
+   "reason": "medical-procedure",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 684,
+   "end": 712,
+   "text": "Estimated insurance portion:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 724,
+   "end": 740,
+   "text": "Patient portion:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    196,
+    209
+   ],
+   [
+    299,
+    315
+   ],
+   [
+    825,
+    836
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    299,
+    315
+   ],
+   [
+    825,
+    836
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     334,
+     336
+    ],
+    "text": "Dr",
+    "target": [
+     338,
+     351
+    ]
+   },
+   {
+    "word": [
+     752,
+     754
+    ],
+    "text": "Mr",
+    "target": [
+     756,
+     765
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

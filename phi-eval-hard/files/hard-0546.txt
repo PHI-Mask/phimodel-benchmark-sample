@@ -1,0 +1,157 @@
+Merged chart export, 11 documents
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to	Ship to
+Saltmarsh Logistics Company	Idris Fenwhistle
+903 Cormorant Way
+Harlow Bay, NS B3H 2M4
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+[page 2]
+
+Section 1: Signature block
+Date of letter: 02/22/2026
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+SSN: 961-21-5799
+Office: Wexmoor Records Office
+Phone: (267) 555-0194
+Signed: Sloane Windsor, Claims Analyst
+Template revised MAR 2024
+
+[page 3]
+
+Marrow Creek Community Health Center, Care team
+MRN   Patient full name   Born
+SYN-PLR-58675945   ZHANG, Ka "Fred" (new to clinic)   Dec 8, 1993
+Provider   Role
+LIU, Wai "Jim"   NP
+CHEN, Yu   LPN
+Reason: Pain screen
+
+[page 4]
+
+Westbrook Vascular Diagnostic Centre
+4410 - 17 Ave S, Lethbridge AB T1K 0R6
+Tel: 403-555-0168 Fax: 403-555-0169
+
+U S   C A R O T I D   D O P P L E R   R E P 0 R T
+
+Patient name: BRENNAN, TOMAS J
+DOB: 1988-07-30 Sex: M  Age: 36
+MRN: 4471982 Acc#: VD-24-00317
+Exam date: 2024-02-19 Ordering clinic: Ardmore Family Practice
+Referring: Dr. Priya Ostrander
+cc: Dr. Gerald Fenwick; Lorne Brennan (brother)
+
+Clinical info: 36M w/ intermittent L neck pain & transient L hand numbness. Bro. Lorne had carotid surgery 2019, ?family hx.
+
+Comparison: None avail.
+
+Report: Bilat CCA, ICA, ECA & vertebrals ex'd w/ grey scale, colour & spectral Doppler. L ICA PSV 68 cm/s, EDV 19 cm/s, ICA/CCA ratio 1.4. R ICA PSV 61 cm/s. No plaque >l0% stenosis bilat. Vertebral flow antegrade bilat. No dissection flap seen on L.
+
+Impression:
+1. No hemodynamically significant ICA stenosis bilat.
+2. Normal vertebral flow. Clin. corr. recommended.
+
+Sonographer: K. Mhairi Doucette, RVT
+Electronically signed by Dr. Anand Keiller on 2024-02-20 08:52
+Report status: F1NAL  Page 1 of 1
+
+Copy to: Dr. P. Ostrander; Dr. G. Fenwick
+
+[page 5]
+
+LABORATORY REQUEST
+Accession: LO-2026-118842   Priority: ROUTINE   Status: COLLECTED
+Patient: Barnaby Colquhoun   MRN: 6109234   Phone: 425-555-0152
+Requester: Dr. Soraya Pendlebury, Tarnside Medical Group
+Collected: 2026-11-16 08:10
+Reason: type 2 diabetes mellitus, E11.9
+Tests:
+  LP-CHOL  Lipid panel
+  HBA1C    Hemoglobin A1c
+
+[page 6]
+
+JOB 0830
+To: Rebecca Mendoza
+Fax: (252) 555-0142
+From: Pinecrest Cardiology Associates
+Fax: (252) 555-0102
+Email: intake@pinecrestcardiologyassociates.example.invalid
+Status: sent, 4 pages
+Re: Immunization record for Rebecca Mendoza, MRN SYN-FXC-21150461
+The dose history below was current on 2026-10-16. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+[page 7]
+
+Thornbeck Royal Infirmary
+Acute Medicine
+
+9 June 2026
+
+Dear Dr Kilcullan,
+
+Re: Mrs Maureen Ollerenby, DOB 21/11/1934
+
+Thank you for taking over the care of Mrs Ollerenby, who is 91 years old, lives alone and was admitted on 4 June with a deep vein thrombosis. She was started on apixaban and has a district nurse visit on 12 June.
+
+Yours sincerely,
+
+Priyanka Devarajen
+Foundation Year 2 doctor
+
+[page 8]
+
+Progress note, 2024-08-17
+Patient: Yara Lindqvist
+The patient ended up in Fort Collins for two weeks after the fall.
+Exposure during a Norwalk virus outbreak on the ward.
+
+[page 9]
+
+Her residence at Vantrell Inlet Rows ("VIR") was inspected.
+SHARE REGISTER
+14/08/2031  SOLD TO VIR  KELVRIN HASKELIND  65
+The agent filed the quarterly summary ("QS").
+
+[page 10]
+
+Fee statement
+Larkmoor Attorneys at Law
+584 Sorrel Court, Suite 276, Morgantown, WV 26505-7472
+Statement date: 10/14/2026
+Account number: SYN-STM-4116440
+Lorenzo Lunsford
+960 Orchard Terrace
+Charleston, WV 25301
+Amount due: $625.43
+Page 3 of 9
+
+[page 11]
+
+MENTAL DISORDERS EXAMINATION REPORT
+Name of veteran: Thaddeus Oyelaran-Voss
+DOB: 1982-12-03   File no. 57120934
+Examiner: Dr. Marisol Quackenbush
+
+Criterion A: met. Direct exposure to a roadside explosion.
+Criterion B: met. Recurrent nightmares and flashbacks.
+Criterion C: met. Avoids reminders of the event.
+Criterion D: met. Negative beliefs about himself and others.
+Criterion E: not met. Irritability is mild and not frequent.
+Criterion F: met. Duration of more than one month.
+Criterion G: not met. Social and occupational function is only mildly reduced.
+
+Thaddeus Oyelaran-Voss agreed to the summary read back by Dr. Marisol Quackenbush.

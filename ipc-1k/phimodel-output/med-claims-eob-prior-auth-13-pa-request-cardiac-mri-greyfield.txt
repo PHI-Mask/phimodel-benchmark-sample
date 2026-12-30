@@ -1,0 +1,22 @@
+PRIOR AUTHORIZATION REQUEST
+Health plan: Cobble Creek Health Plan
+Requesting clinic: [Facility]
+Clinic address: [Address], [City], MN [ZIP]
+Clinic phone: [Phone]
+Clinic fax: [Fax]
+Requesting clinician: [Clinician], NPI [NPI]
+Coordinator: [Person], direct line [Phone]
+Request date: [2026-09]
+Member: [Member]
+Date of birth: [Age 46–64]
+Member ID: [Member ID]
+Group number: [ID]
+Member phone: [Phone]
+
+Requested service: 75561 cardiac MRI with and without contrast, complex
+Requested date of service: [2026], at the clinic's imaging suite above
+Diagnosis: I42.9 cardiomyopathy, unspecified
+
+Clinical summary: The most recent echocardiogram, on [2026-07], showed an ejection fraction of 45 percent with mild left ventricular dilation. The member reports chest discomfort with exertion, and the NT-proBNP was 312 pg/mL. Current medication includes metoprolol succinate. No focal wall motion abnormality was seen on the prior study, and the symptom pattern has been stable.
+
+This is a standard request. The imaging result will guide the next treatment decision, which fits the plan's 15-day standard timeline.

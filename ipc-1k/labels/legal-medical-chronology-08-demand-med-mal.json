@@ -1,0 +1,1308 @@
+{
+ "entry": "legal-medical-chronology-08-demand-med-mal",
+ "pack": "legal-medical-chronology-v1",
+ "file": "files/legal-medical-chronology-08-demand-med-mal.txt",
+ "sha256": "8e103b01a8d4d9175cd1ea9fce1b4c3e4afdfef1ac02e9fbe3ce72b103abdccc",
+ "chars": 2480,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 23,
+   "end": 54,
+   "text": "Harbison Quayle Trial Attorneys",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     23,
+     31
+    ],
+    [
+     32,
+     38
+    ],
+    [
+     39,
+     44
+    ],
+    [
+     45,
+     54
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 56,
+   "end": 68,
+   "text": "813-555-0158",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     56,
+     59
+    ],
+    [
+     60,
+     63
+    ],
+    [
+     64,
+     68
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 70,
+   "end": 101,
+   "text": "Harbison Quayle Trial Attorneys",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     70,
+     78
+    ],
+    [
+     79,
+     85
+    ],
+    [
+     86,
+     91
+    ],
+    [
+     92,
+     101
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 102,
+   "end": 156,
+   "text": "501 E. Kennedy Ridge Blvd, Suite 1400, Tampa, FL 33602",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     102,
+     105
+    ],
+    [
+     106,
+     107
+    ],
+    [
+     109,
+     116
+    ],
+    [
+     117,
+     122
+    ],
+    [
+     123,
+     127
+    ],
+    [
+     129,
+     134
+    ],
+    [
+     135,
+     139
+    ],
+    [
+     141,
+     146
+    ],
+    [
+     151,
+     156
+    ]
+   ],
+   "regionParts": [
+    [
+     148,
+     150
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 158,
+   "end": 171,
+   "text": "July 28, 2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 218,
+   "end": 234,
+   "text": "Beatriz Calloway",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     218,
+     225
+    ],
+    [
+     226,
+     234
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 264,
+   "end": 291,
+   "text": "Bellhaven Memorial Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     264,
+     273
+    ],
+    [
+     274,
+     282
+    ],
+    [
+     283,
+     291
+    ]
+   ],
+   "distinctive": [
+    [
+     264,
+     273
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 292,
+   "end": 336,
+   "text": "9200 Bellhaven Parkway, Clearwater, FL 33760",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     292,
+     296
+    ],
+    [
+     297,
+     306
+    ],
+    [
+     307,
+     314
+    ],
+    [
+     316,
+     326
+    ],
+    [
+     331,
+     336
+    ]
+   ],
+   "regionParts": [
+    [
+     328,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 394,
+   "end": 408,
+   "text": "Cyrus Hadfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     394,
+     399
+    ],
+    [
+     400,
+     408
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 425,
+   "end": 452,
+   "text": "Bellhaven Memorial Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     425,
+     434
+    ],
+    [
+     435,
+     443
+    ],
+    [
+     444,
+     452
+    ]
+   ],
+   "distinctive": [
+    [
+     425,
+     434
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 465,
+   "end": 479,
+   "text": "BMH-RM-25-0731",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     465,
+     468
+    ],
+    [
+     469,
+     471
+    ],
+    [
+     472,
+     474
+    ],
+    [
+     475,
+     479
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 501,
+   "end": 511,
+   "text": "03/02/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000020",
+   "start": 525,
+   "end": 536,
+   "text": "HPL-9904417",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     525,
+     528
+    ],
+    [
+     529,
+     536
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 547,
+   "end": 555,
+   "text": "Calloway",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     547,
+     555
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 631,
+   "end": 639,
+   "text": "Hadfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     631,
+     639
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 696,
+   "end": 723,
+   "text": "Bellhaven Memorial Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     696,
+     705
+    ],
+    [
+     706,
+     714
+    ],
+    [
+     715,
+     723
+    ]
+   ],
+   "distinctive": [
+    [
+     696,
+     705
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 729,
+   "end": 746,
+   "text": "Wilhelmina Strand",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     729,
+     739
+    ],
+    [
+     740,
+     746
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 755,
+   "end": 771,
+   "text": "Rafferty Okonedo",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     755,
+     763
+    ],
+    [
+     764,
+     771
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 899,
+   "end": 907,
+   "text": "Hadfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     899,
+     907
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 913,
+   "end": 923,
+   "text": "08/12/1961",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     913,
+     915
+    ],
+    [
+     916,
+     918
+    ],
+    [
+     919,
+     923
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 929,
+   "end": 937,
+   "text": "H8130427",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     929,
+     937
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1104,
+   "end": 1110,
+   "text": "Strand",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1104,
+     1110
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1289,
+   "end": 1296,
+   "text": "Okonedo",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1289,
+     1296
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1378,
+   "end": 1386,
+   "text": "Hadfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1378,
+     1386
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1414,
+   "end": 1423,
+   "text": "alteplase",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1414,
+     1423
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1540,
+   "end": 1571,
+   "text": "Harbison Quayle Trial Attorneys",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1540,
+     1548
+    ],
+    [
+     1549,
+     1555
+    ],
+    [
+     1556,
+     1561
+    ],
+    [
+     1562,
+     1571
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1573,
+   "end": 1585,
+   "text": "813-555-0158",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1573,
+     1576
+    ],
+    [
+     1577,
+     1580
+    ],
+    [
+     1581,
+     1585
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1591,
+   "end": 1599,
+   "text": "Hadfield",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1591,
+     1599
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1650,
+   "end": 1660,
+   "text": "03/09/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000044",
+   "start": 1694,
+   "end": 1710,
+   "text": "left hemiparesis",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1694,
+     1698
+    ],
+    [
+     1699,
+     1710
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1725,
+   "end": 1734,
+   "text": "dysphagia",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1725,
+     1734
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1750,
+   "end": 1763,
+   "text": "Lowell Pruitt",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1750,
+     1756
+    ],
+    [
+     1757,
+     1763
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 2006,
+   "end": 2017,
+   "text": "$212,486.55",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2007,
+     2010
+    ],
+    [
+     2011,
+     2014
+    ],
+    [
+     2015,
+     2017
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 2036,
+   "end": 2047,
+   "text": "$498,000.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2037,
+     2040
+    ],
+    [
+     2041,
+     2044
+    ],
+    [
+     2045,
+     2047
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 2112,
+   "end": 2125,
+   "text": "$1,100,000.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2113,
+     2114
+    ],
+    [
+     2115,
+     2118
+    ],
+    [
+     2119,
+     2122
+    ],
+    [
+     2123,
+     2125
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 2424,
+   "end": 2447,
+   "text": "Desmond Achterberg-Ruiz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2424,
+     2431
+    ],
+    [
+     2432,
+     2442
+    ],
+    [
+     2443,
+     2447
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2448,
+   "end": 2479,
+   "text": "Harbison Quayle Trial Attorneys",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2448,
+     2456
+    ],
+    [
+     2457,
+     2463
+    ],
+    [
+     2464,
+     2469
+    ],
+    [
+     2470,
+     2479
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 11,
+   "text": "Page 1 of 2",
+   "reason": "page-count",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 342,
+   "end": 381,
+   "text": "Notice of Intent to Initiate Litigation",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 384,
+   "end": 392,
+   "text": "Claimant",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 411,
+   "end": 423,
+   "text": "Your Insured",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 455,
+   "end": 464,
+   "text": "Claim No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 482,
+   "end": 500,
+   "text": "Date of Occurrence",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 514,
+   "end": 524,
+   "text": "Policy No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 564,
+   "end": 597,
+   "text": "section 766.106, Florida Statutes",
+   "reason": "public-statute-reference",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 862,
+   "end": 880,
+   "text": "section 766.203(2)",
+   "reason": "public-statute-reference",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 909,
+   "end": 912,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 925,
+   "end": 928,
+   "text": "MRN",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 1220,
+   "end": 1236,
+   "text": "HQ 000214-000219",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1356,
+   "end": 1363,
+   "text": "I63.511",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000039",
+   "start": 1517,
+   "end": 1528,
+   "text": "Page 2 of 2",
+   "reason": "page-count",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 1712,
+   "end": 1719,
+   "text": "I69.354",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000047",
+   "start": 1736,
+   "end": 1743,
+   "text": "I69.391",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000055",
+   "start": 1910,
+   "end": 1912,
+   "text": "63",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000052",
+   "start": 2385,
+   "end": 2400,
+   "text": "section 766.204",
+   "reason": "public-statute-reference",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    158,
+    171
+   ],
+   [
+    501,
+    511
+   ],
+   [
+    913,
+    923
+   ],
+   [
+    950,
+    959
+   ],
+   [
+    1268,
+    1278
+   ],
+   [
+    1650,
+    1660
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    158,
+    171
+   ],
+   [
+    501,
+    511
+   ],
+   [
+    1650,
+    1660
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     543,
+     545
+    ],
+    "text": "Ms",
+    "target": [
+     547,
+     555
+    ]
+   },
+   {
+    "word": [
+     627,
+     629
+    ],
+    "text": "Mr",
+    "target": [
+     631,
+     639
+    ]
+   },
+   {
+    "word": [
+     725,
+     727
+    ],
+    "text": "Dr",
+    "target": [
+     729,
+     746
+    ]
+   },
+   {
+    "word": [
+     751,
+     753
+    ],
+    "text": "Dr",
+    "target": [
+     755,
+     771
+    ]
+   },
+   {
+    "word": [
+     895,
+     897
+    ],
+    "text": "Mr",
+    "target": [
+     899,
+     907
+    ]
+   },
+   {
+    "word": [
+     1100,
+     1102
+    ],
+    "text": "Dr",
+    "target": [
+     1104,
+     1110
+    ]
+   },
+   {
+    "word": [
+     1285,
+     1287
+    ],
+    "text": "Dr",
+    "target": [
+     1289,
+     1296
+    ]
+   },
+   {
+    "word": [
+     1374,
+     1376
+    ],
+    "text": "Mr",
+    "target": [
+     1378,
+     1386
+    ]
+   },
+   {
+    "word": [
+     1587,
+     1589
+    ],
+    "text": "Mr",
+    "target": [
+     1591,
+     1599
+    ]
+   },
+   {
+    "word": [
+     1746,
+     1748
+    ],
+    "text": "Dr",
+    "target": [
+     1750,
+     1763
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

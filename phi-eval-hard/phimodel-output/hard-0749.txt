@@ -1,0 +1,190 @@
+FAX PACKET - 13 PAGES
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Ship to	Bill to
+[Patient]	[Facility]
+[Address]	[Address]
+[City], OR [ZIP]	[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+SEXUAL HEALTH SOAP NOTE
+Service: Sexual health
+Encounter date: [2026-07]
+
+IDENTIFICATION
+Patient: [Patient]
+Date of birth: [Age 18–45]
+MRN: [MRN]
+PHN: [PHN]
+Home address: [Address], [City], AB [ZIP]
+Patient phone: [Phone]
+Patient email: [Email]
+Clinician: [Clinician], MD
+Facility: [Facility]
+Office phone: [Phone]
+Office email: [Email]
+
+SUBJECTIVE
+Patient reports two days of burning with urination and urinary frequency after a new sexual partner. There is no fever, flank pain, vomiting, visible blood, genital ulcer, abnormal bleeding, or significant pelvic pain.
+Barrier protection was used inconsistently. Patient requests testing and confidential notification options. There is no known allergy to the proposed treatment and no antibiotic use in the past three months.
+
+OBJECTIVE
+Temperature 36.6 C, BP 110/70, pulse 76. Abdomen was soft with mild suprapubic discomfort and no guarding. There was no costovertebral angle tenderness.
+Urinalysis showed leukocytes without nitrite or blood. Pregnancy test was negative where clinically applicable. Specimens for culture and nucleic acid testing were collected with consent.
+
+ASSESSMENT
+1. Dysuria with mild pyuria. Differential includes uncomplicated cystitis and urethritis; microbiology is pending.
+2. No fever, flank pain, pregnancy concern, pelvic tenderness, or systemic illness to suggest pyelonephritis or pelvic inflammatory disease.
+
+PLAN
+1. Send urine culture and nucleic acid testing. Discussed empiric treatment choices and the patient selected treatment today.
+2. Avoid sexual contact until results are known and the advised treatment interval is complete. Use the confidential partner notification service if a test is positive.
+3. Drink to thirst and use the recommended simple analgesic. Do not use leftover antibiotics.
+4. Return urgently for fever, flank pain, vomiting, worsening pelvic pain, fainting, or pregnancy concern. Clinic will send results through the secure portal.
+
+[page 3]
+
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:[UUID]",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "[UUID]",
+        "name": [{ "use": "official", "family": "[Patient]", "given": ["[Patient]"] }],
+        "birthDate": "[Age 46–64]",
+        "address": [{ "text": "[Address], [City], AB [ZIP]" }]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:[UUID]",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "[UUID]",
+        "status": "finished",
+        "subject": { "reference": "urn:uuid:[UUID]", "display": "[Patient]" },
+        "participant": [{ "individual": { "reference": "urn:uuid:[UUID]" } }]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:[UUID]",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "[UUID]",
+        "status": "final",
+        "code": { "coding": [{ "system": "http://loinc.org", "code": "8480-6", "display": "Systolic blood pressure" }] },
+        "subject": { "reference": "Patient/[UUID]" },
+        "encounter": { "reference": "Encounter/[UUID]" },
+        "valueQuantity": { "value": 128, "unit": "mm[Hg]" }
+      }
+    }
+  ]
+}
+
+[page 4]
+
+Result review | Specimen reconciliation
+Patient information
+Given name: [Patient]
+Surname: [Patient]
+Date of birth: [Age 46–64]
+MRN: [MRN]
+
+Specimen information
+MRN assigning authority: [Facility]
+Reagent lot: 4471290
+Rerun completed on a fresh aliquot.
+
+[page 5]
+
+Redfield Cedarbrook Hardware Ltd.
+[Address], [City], AZ [ZIP]
+Main [Phone]
+Shop mobile: [Phone]
+Re: Supplier credit application for [Person]
+Please text the owner first, and send the signed form to the main address above.
+Page 1 of 1 | Redfield Cedarbrook Hardware Ltd.
+
+[page 6]
+
+SCHOOL REGISTRATION FORM
+Student: [Patient]  ID [ID]
+Families receive a copy of the completed sheet; questions go to the school office.
+
+[page 7]
+
+Dossier de consultation
+[Facility]
+Date de visite: [2024-11]
+Date: [2025-01]
+Approuvé formulaire de consentement: [2025-12]
+Expire: [2026-12]
+SpO2 98%
+
+[page 8]
+
+Dear Doctor,
+
+[Person] grew up in a village near [Place] and has lived in [Place] since 2015.
+She was treated for Lyme disease last summer and has no joint pain now.
+
+Yours sincerely
+
+[page 9]
+
+PAY STATEMENT COPY
+Kestrel Ridge Staffing Partners
+Phone: [Phone]
+[Person]   [ID]   Active
+Pay period: 11 of 26
+Regular earnings: $1,938.13
+Year to date gross: $21,319.43
+
+[page 10]
+
+JOB 0866
+CSID [Phone] RESULT OK
+Cedar Valley Fax Relay, support line [Phone]
+Recipient: [Patient]
+Sender: [Patient], [Facility]
+Phone: [Phone]
+Pages sent: 3 of 3
+Lab results dated [2026-09] are on pages two and three.
+
+[page 11]
+
+Home care visit list
+Unit: [Facility]
+| Patient | DOB | Room | MRN |
+| --- | --- | --- | --- |
+| [Patient] | [Age 65–74] | Rm 780-A  Follow-up visit | [MRN] |
+| [Person]            |            |                           |                 |
+Page 5 of 10
+
+[page 12]
+
+[Facility], Patient census
+Patient no.   Patient   DOB
+[MRN]   [Patient] (walker)   [Age 46–64]
+Reason: Telehealth review
+
+[page 13]
+
+CARE DETAIL
+[Facility]
+Policyholder’s name: [Person]
+Name: [Patient]
+The billing office can send a second copy of this page on request.

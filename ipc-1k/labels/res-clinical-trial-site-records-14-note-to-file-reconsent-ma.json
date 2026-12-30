@@ -1,0 +1,414 @@
+{
+ "entry": "res-clinical-trial-site-records-14-note-to-file-reconsent-ma",
+ "pack": "res-clinical-trial-site-records-v1",
+ "file": "files/res-clinical-trial-site-records-14-note-to-file-reconsent-ma.txt",
+ "sha256": "26274b4f812dfafcee0d80c59a5fd3e520e38b749501146be01a09883340568e",
+ "chars": 953,
+ "targets": [
+  {
+   "id": "target-000003",
+   "start": 39,
+   "end": 71,
+   "text": "Mill Pond Clinical Research Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     39,
+     43
+    ],
+    [
+     44,
+     48
+    ],
+    [
+     49,
+     57
+    ],
+    [
+     58,
+     66
+    ],
+    [
+     67,
+     71
+    ]
+   ],
+   "distinctive": [
+    [
+     39,
+     43
+    ],
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 81,
+   "end": 96,
+   "text": "Ezra Fitzgerald",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     81,
+     85
+    ],
+    [
+     86,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 129,
+   "end": 145,
+   "text": "Trevor Abernathy",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     129,
+     135
+    ],
+    [
+     136,
+     145
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 155,
+   "end": 171,
+   "text": "SYN-HBQ-351-0988",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     155,
+     158
+    ],
+    [
+     159,
+     162
+    ],
+    [
+     163,
+     166
+    ],
+    [
+     167,
+     171
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 187,
+   "end": 197,
+   "text": "1933-12-19",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     187,
+     191
+    ],
+    [
+     192,
+     194
+    ],
+    [
+     195,
+     197
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 203,
+   "end": 205,
+   "text": "92",
+   "cls": "age",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.age-birth-year",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     203,
+     205
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 309,
+   "end": 322,
+   "text": "April 8, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 361,
+   "end": 402,
+   "text": "Commonwealth Bay Independent Review Board",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     361,
+     373
+    ],
+    [
+     374,
+     377
+    ],
+    [
+     378,
+     389
+    ],
+    [
+     390,
+     396
+    ],
+    [
+     397,
+     402
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 406,
+   "end": 420,
+   "text": "March 25, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 454,
+   "end": 468,
+   "text": "March 27, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 624,
+   "end": 629,
+   "text": "11:05",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 633,
+   "end": 646,
+   "text": "April 8, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 12,
+   "text": "NOTE TO FILE",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000002",
+   "start": 22,
+   "end": 32,
+   "text": "HBQ-287-01",
+   "reason": "protocol-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 98,
+   "end": 115,
+   "text": "Study Coordinator",
+   "reason": "staff-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 287,
+   "end": 294,
+   "text": "Visit 6",
+   "reason": "visit-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 728,
+   "end": 755,
+   "text": "Day 84 plus or minus 7 days",
+   "reason": "visit-window",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 863,
+   "end": 874,
+   "text": "Study Day 1",
+   "reason": "study-day",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    187,
+    197
+   ],
+   [
+    309,
+    322
+   ],
+   [
+    406,
+    420
+   ],
+   [
+    454,
+    468
+   ],
+   [
+    624,
+    629
+   ],
+   [
+    633,
+    646
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    309,
+    322
+   ],
+   [
+    406,
+    420
+   ],
+   [
+    454,
+    468
+   ],
+   [
+    633,
+    646
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": [
+   {
+    "word": [
+     630,
+     632
+    ],
+    "text": "on",
+    "left": 629,
+    "right": 633,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

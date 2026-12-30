@@ -1,0 +1,927 @@
+{
+ "entry": "med-claims-eob-prior-auth-14-ub04-outpatient-appendectomy-coldharbor",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-14-ub04-outpatient-appendectomy-coldharbor.txt",
+ "sha256": "4904144ab58b34d60394962284878a970a755b9e1a1a3051fdbab300b140043b",
+ "chars": 1341,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 56,
+   "end": 85,
+   "text": "Coldharbor Community Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     56,
+     66
+    ],
+    [
+     67,
+     76
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "distinctive": [
+    [
+     56,
+     66
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 102,
+   "end": 139,
+   "text": "540 Coldharbor Road, Dayton, OH 45402",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     102,
+     105
+    ],
+    [
+     106,
+     116
+    ],
+    [
+     117,
+     121
+    ],
+    [
+     123,
+     129
+    ],
+    [
+     134,
+     139
+    ]
+   ],
+   "regionParts": [
+    [
+     131,
+     133
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 154,
+   "end": 168,
+   "text": "(937) 555-0123",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     155,
+     158
+    ],
+    [
+     160,
+     163
+    ],
+    [
+     164,
+     168
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 201,
+   "end": 217,
+   "text": "SYN-ACCT-3947268",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     201,
+     204
+    ],
+    [
+     205,
+     209
+    ],
+    [
+     210,
+     217
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 249,
+   "end": 263,
+   "text": "SYN-MRN-730512",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     249,
+     252
+    ],
+    [
+     253,
+     256
+    ],
+    [
+     257,
+     263
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 310,
+   "end": 321,
+   "text": "AZIZ, SAMIR",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     310,
+     314
+    ],
+    [
+     316,
+     321
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 346,
+   "end": 381,
+   "text": "1625 Hadley Court, Toledo, OH 43604",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     346,
+     350
+    ],
+    [
+     351,
+     357
+    ],
+    [
+     358,
+     363
+    ],
+    [
+     365,
+     371
+    ],
+    [
+     376,
+     381
+    ]
+   ],
+   "regionParts": [
+    [
+     373,
+     375
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 401,
+   "end": 411,
+   "text": "11/28/1982",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     401,
+     403
+    ],
+    [
+     404,
+     406
+    ],
+    [
+     407,
+     411
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 427,
+   "end": 450,
+   "text": "Thistlewood Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     427,
+     438
+    ],
+    [
+     439,
+     445
+    ],
+    [
+     446,
+     450
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 472,
+   "end": 487,
+   "text": "SYN-NPI-9830564",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     472,
+     475
+    ],
+    [
+     476,
+     479
+    ],
+    [
+     480,
+     487
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 517,
+   "end": 532,
+   "text": "SYN-MEM-1839052",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     517,
+     520
+    ],
+    [
+     521,
+     524
+    ],
+    [
+     525,
+     532
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 571,
+   "end": 586,
+   "text": "SYN-PA-26029512",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     571,
+     574
+    ],
+    [
+     575,
+     577
+    ],
+    [
+     578,
+     586
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 618,
+   "end": 628,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 637,
+   "end": 647,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 670,
+   "end": 680,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 772,
+   "end": 781,
+   "text": "Nina Tran",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     772,
+     776
+    ],
+    [
+     777,
+     781
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 787,
+   "end": 802,
+   "text": "SYN-NPI-4726081",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     787,
+     790
+    ],
+    [
+     791,
+     794
+    ],
+    [
+     795,
+     802
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 942,
+   "end": 952,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000031",
+   "start": 955,
+   "end": 964,
+   "text": "$2,180.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     956,
+     957
+    ],
+    [
+     958,
+     961
+    ],
+    [
+     962,
+     964
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 989,
+   "end": 999,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000035",
+   "start": 1002,
+   "end": 1009,
+   "text": "$640.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1003,
+     1006
+    ],
+    [
+     1007,
+     1009
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1037,
+   "end": 1047,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000039",
+   "start": 1050,
+   "end": 1057,
+   "text": "$380.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1051,
+     1054
+    ],
+    [
+     1055,
+     1057
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1080,
+   "end": 1090,
+   "text": "08/05/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000043",
+   "start": 1093,
+   "end": 1099,
+   "text": "$96.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1094,
+     1096
+    ],
+    [
+     1097,
+     1099
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1123,
+   "end": 1132,
+   "text": "$3,296.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1124,
+     1125
+    ],
+    [
+     1126,
+     1129
+    ],
+    [
+     1130,
+     1132
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000006",
+   "start": 285,
+   "end": 288,
+   "text": "131",
+   "reason": "bill-type-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000017",
+   "start": 708,
+   "end": 714,
+   "text": "K35.80",
+   "reason": "icd-diagnosis-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000018",
+   "start": 715,
+   "end": 746,
+   "text": "acute appendicitis, unspecified",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 804,
+   "end": 809,
+   "text": "FL 42",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 819,
+   "end": 824,
+   "text": "FL 43",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 839,
+   "end": 844,
+   "text": "FL 44",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 853,
+   "end": 858,
+   "text": "FL 46",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 867,
+   "end": 872,
+   "text": "FL 45",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 885,
+   "end": 890,
+   "text": "FL 47",
+   "reason": "form-field-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 897,
+   "end": 901,
+   "text": "0360",
+   "reason": "revenue-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000028",
+   "start": 930,
+   "end": 935,
+   "text": "44970",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000029",
+   "start": 938,
+   "end": 939,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 965,
+   "end": 969,
+   "text": "0370",
+   "reason": "revenue-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000033",
+   "start": 985,
+   "end": 986,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1010,
+   "end": 1014,
+   "text": "0710",
+   "reason": "revenue-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000037",
+   "start": 1033,
+   "end": 1034,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1058,
+   "end": 1062,
+   "text": "0250",
+   "reason": "revenue-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000041",
+   "start": 1076,
+   "end": 1077,
+   "text": "1",
+   "reason": "claim-unit-count",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 1100,
+   "end": 1104,
+   "text": "0001",
+   "reason": "revenue-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000046",
+   "start": 1184,
+   "end": 1209,
+   "text": "laparoscopic appendectomy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    401,
+    411
+   ],
+   [
+    618,
+    628
+   ],
+   [
+    637,
+    647
+   ],
+   [
+    670,
+    680
+   ],
+   [
+    942,
+    952
+   ],
+   [
+    989,
+    999
+   ],
+   [
+    1037,
+    1047
+   ],
+   [
+    1080,
+    1090
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    618,
+    628
+   ],
+   [
+    637,
+    647
+   ],
+   [
+    670,
+    680
+   ],
+   [
+    942,
+    952
+   ],
+   [
+    989,
+    999
+   ],
+   [
+    1037,
+    1047
+   ],
+   [
+    1080,
+    1090
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     768,
+     770
+    ],
+    "text": "Dr",
+    "target": [
+     772,
+     781
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

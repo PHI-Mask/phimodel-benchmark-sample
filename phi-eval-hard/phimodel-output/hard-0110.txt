@@ -1,0 +1,112 @@
+Records request: 11 documents attached
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Bill to |  |
+|---|---|
+| [Patient] | [Facility] |
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+COMPENSATION PAYMENT RECORD
+Veteran: [Patient]
+Social Security Number: [SSN]
+Form 21-4192 OMB control number 2900-0065
+[Facility]
+Phone: [Phone]
+Fax: [Fax]
+Station 689. Review type: compensation
+
+[page 3]
+
+Exam request, worksheet
+Veteran: [Patient]   SSN: [Gov ID]
+Examination requested: scars
+VA Form 21-10210, lay or witness statement
+Request date: [2026-09]
+Requested by: Rowan Bluff Regional Office
+
+[page 4]
+
+[Facility], Aspen Wing census board
+Name	Bed	Age	Room
+[Patient]	105	[Age 85+]	122
+[Patient]	112	[Age 85+]	94
+[Patient]	119	[Age 85+]	102
+Empty beds are left off this sheet.
+
+[page 5]
+
+OB PRENATAL VISIT | Patient: [Patient] | DOB: [Age 18–45] | MRN: [MRN] | Visit: [2026-09] at 1:05 p.m.
+Practice: [Facility], [Address], [City], CO [ZIP]. Practice phone [Phone].
+Home: [Address], [City], CO [ZIP] | Phone: [Phone] | Email: [Email]
+Insurance: Cobalt Mutual Health Plan, member [Member ID]
+
+HISTORY
+Gravida and para: G3P1011. One earlier term birth and one early pregnancy loss.
+Gestational age 9 weeks 4 days by ultrasound. Estimated due date [2027-04]. Age [Age 18–45] years.
+Weight: pre-pregnancy 85.0 kg, height 1.65 m, BMI 31.2 kg/m2. Blood pressure 118/74.
+Labs: hemoglobin 12.4 g/dL, rubella immune. Glucose screen to be ordered for the second trimester.
+Medication: aspirin 81 mg by mouth once daily, to be started at the next visit.
+
+PLAN
+Return in four weeks. Clinician: [Clinician], MD. Partner [Relative] attended.
+
+[page 6]
+
+Settlement agreement notice of change
+Vesper Claims Service is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: [Person], borrower, Teléfono [Phone]; Correo [Email]
+
+[page 7]
+
+Home visit report
+Patient: [Patient]
+Address: [Address]
+Lives at [Address] with her brother, [Relative].
+A hospital bed goes to the ground floor. She had a rehab stay at [Address], the house of a friend, before the fall.
+
+[page 8]
+
+NEW PATIENT SUMMARY
+Joint visit
+Partner A | [Person], DOB [Age 46–64]
+Partner B | [Person], DOB [DOB]
+The sheet was read back to the patient at check-in; the chart opens once the form is complete.
+
+[page 9]
+
+PAYCHECK DETAIL
+Millbrook Staffing Partners
+Phone: [Phone]
+Employee: [Clinician]
+SSN: [Gov ID]
+Pay period: 23 of 26
+Regular earnings: $2,239.81
+Year to date gross: $51,515.63
+
+[page 10]
+
+Visit summary
+[Person] asked about the sleep diary and the next blood draw.
+[Person], the guardian of the patient, was told the result by phone.
+
+[page 11]
+
+Ashbourne Cedarbrook Trust Company
+[Address], [City], TX [ZIP]
+Private trustee contact: Tel. [Phone]
+Re: Distribution to beneficiary [Patient]
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.

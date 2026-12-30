@@ -1,0 +1,8 @@
+TREATMENT LEDGER AND CHRONOLOGY
+Client: [Client]
+Date | Provider and credential | Visit
+[2026] | [Nurse], NP | Office follow-up, sutures removed
+[2026] | [Person], PA | Wound check and home exercise sheet
+[2026-07] | [Nurse], NP | Discharge from active care
+Prepared by [Clinician] for Brightwater Claims Review Group. Total visits recorded: 3.
+Spouse: [Person], who confirmed the discharge date. Adult child: [Person], who drove the client to the [Date] visit.

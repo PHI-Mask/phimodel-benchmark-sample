@@ -1,0 +1,165 @@
+FAX PACKET - 13 PAGES
+
+----- Page 1 of 13 -----
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to	Ship to
+Cobalt Freight Company	Rhea Testwell
+
+Attn: Mara Kellison	61 Juniper Crescent
+1200 Commerce Drive	Halden, ON K7L 3N6
+Dunmore, PA 18512
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+----- Page 2 of 13 -----
+
+ADDRESS CONFIRMATION LETTER
+Date: 10/11/2026
+Veteran: Shanaya Mccain
+Our ref: VBO-3900 SSN: 953 26 5315
+Form 21-4192 OMB control number 2900-0065
+Cinder Ridge Medical Clinic
+Phone: (602) 555-0156
+Station 927. Review type: increase request
+
+----- Page 3 of 13 -----
+
+From: Owen Fraser <owen.fraser@signal-post.example.invalid>   To: Harbourview Claims Office records desk
+Subject: Re: Work hours for the file of Owen Fraser   Tel. (678) 555-0103
+Please copy the records desk on the reply, since the work mailbox is checked only on weekdays.
+
+----- Page 4 of 13 -----
+
+CLAIM REVIEW
+Ostrandy Health Plan
+Plan group: SUMMIT Villar household, tier PREMIER.
+Name: Klaas Villar
+The member services line will confirm the next step by phone this week.
+
+----- Page 5 of 13 -----
+
+EMPLOYMENT VERIFICATION
+Requester: Sable Point Lending Corp.
+Phone: 617-555-0126
+Subject: Raeleigh Colton
+XXX-XX-0839 (SSN last four)
+Verification result: confirmed, dates only
+Hire date and job title agree with the payroll record.
+
+----- Page 6 of 13 -----
+
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:e0b7461f-82ac-1d39-b4c5-6a0f93e2d718",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "e0b7461f-82ac-1d39-b4c5-6a0f93e2d718",
+        "name": [{ "family": "Brandvold", "given": ["Teodor"] }],
+        "birthDate": "1951-03-19",
+        "address": [{ "text": "9 Quarry Lane, Lethbridge, AB T1J 4P3" }]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3f61d8a2-0c97-e5b4-2a18-d7c4059be136",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "3f61d8a2-0c97-e5b4-2a18-d7c4059be136",
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "44054006", "display": "Type 2 diabetes mellitus" }] },
+        "subject": { "reference": "urn:uuid:e0b7461f-82ac-1d39-b4c5-6a0f93e2d718" }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8d24c0b9-f6a3-07e1-5c92-1b8e4a70d3f5",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "8d24c0b9-f6a3-07e1-5c92-1b8e4a70d3f5",
+        "status": "active",
+        "subject": { "reference": "Patient/e0b7461f-82ac-1d39-b4c5-6a0f93e2d718", "display": "Teodor Brandvold" },
+        "requester": { "reference": "Practitioner/b27e90d4-4a1c-3f68-e0d5-9c61a8f2b473" },
+        "reasonReference": [{ "reference": "Condition/3f61d8a2-0c97-e5b4-2a18-d7c4059be136" }]
+      }
+    }
+  ]
+}
+
+----- Page 7 of 13 -----
+
+Bloc démographique du CRF
+Année de naissance : 1934
+Âge au diagnostic : 57 ans
+Site : Clinique de physiothérapie Bramble Park
+Adresse du site : 3578 rue des Tilleuls, Châteauguay (Québec) J6J 5C2
+
+----- Page 8 of 13 -----
+
+Name: Chinonso Okwudiri
+MRN: 7308461
+Date of admission: 12/1/2025   Date of discharge: 12/6/2025
+
+Sickle cell pain crisis, managed with fluids and hydromorphone. IV fluids were 1/2 NS. No transfusion.
+Discharged home in good condition. Hematology visit with Dr. Rahim Qureshani in 3 weeks.
+
+----- Page 9 of 13 -----
+
+Oncology Letter
+Patient: Dacre Whitlow
+MRN: 7743915
+Female/Unknown
+| Surgical History | Unknown |
+Dacre Whitlow, female, was seen for a metastasis of unknown origin.
+A scan is planned for next month.
+
+----- Page 10 of 13 -----
+
+Dorian Achterberg moved to a flat on Half Moon Street after his divorce. He drives to work and sits in a long lane of traffic each day.
+
+----- Page 11 of 13 -----
+
+PHARMACY PROFILE: ALLERGIES AND INTOLERANCES
+Patient: Marisol Ortiz | DOB: 09/30/1975 | Chart ID: SYN-ALG-226371 | Pharmacy: Ridgecrest Community Pharmacy
+
+Allergy history updated on August 22, 2026 at the counter. Details were verified with the patient at pickup.
+Peanuts: swelling of the lips after a snack bar.
+Tree nuts, including almonds and cashews: hives on the chest.
+Cow's milk protein: bloating and loose stools, an intolerance rather than a true allergy.
+Sesame seed: rash around the mouth.
+Codeine: nausea and itching after a prior course.
+Bee and wasp venom: local swelling of the arm. The patient carries an epinephrine auto-injector.
+Pharmacist: Nathan Greene, PharmD, checked the list.
+Store location: 1420 Harbor Ridge Drive, Seattle, WA 98109. Store line (206) 555-0194.
+
+----- Page 12 of 13 -----
+
+Attn: Yuki Kaur
+Thornbury Kessler LLP
+Fax (618) 555-0122  Page 1 of 4
+Client fax: (618) 555-0164
+From Chloe Brooks, Mississippi Bluffs Dermatology
+Phone (618) 555-0111
+Re: Discharge summary, Diego Bennett, dated 10/24/2026
+Our release form for Diego Bennett is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page
+
+----- Page 13 of 13 -----
+
+Silverbrook Regional Hospital BED ASSIGNMENT SHEET, ED TO WARD
+PAGE 1 OF 2
+Unit: 3 West    Charge nurse: Harjit Pham, RN
+3W-14 | Gertrude Lachance | DOB 1951-08-30 | MRN SYN-MRN-520917 | admitted 2026-10-09 10:12 | post-stroke weakness
+3W-16 | Ines Bergeron | MRN SYN-MRN-520933 | admitted 2026-10-09 11:05 | COPD flare
+
+BED ASSIGNMENT SHEET, ED TO WARD
+PAGE 2 OF 2
+Unit: 3 West    Charge nurse: Harjit Pham, RN
+3W-21 | Layla Kim | MRN SYN-MRN-520948 | admitted 2026-10-09 13:30 | chest infection
+Bed moves after the afternoon huddle are confirmed by phone with the ward clerk.

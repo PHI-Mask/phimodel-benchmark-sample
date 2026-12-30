@@ -1,0 +1,42 @@
+TELEHEALTH INTERPRETER VISIT
+Service: Virtual care service
+Encounter date: 2027-01-26
+
+IDENTIFICATION
+Patient: Eris Vale
+Date of birth: 1993-12-04
+MRN: VQM-MRN-0010
+PHN: 92010-7010
+Home address: 110 Storybook Drive, Alder Prairie, AB T0Z 0A1
+Patient phone: (780) 555-0120
+Patient email: v2-10.patient@mx1.example.com
+Clinician: Nix Calder, NP
+Office phone: (780) 555-0119
+Office email: v2-10.provider@mx1.example.com
+Facility: Cloudberry Virtual Clinic
+Interpreter: Nera Vale
+Interpreter phone: (780) 555-0154
+Interpreter email: interpreter10@mx1.example.com
+Visit code: VT-204
+
+
+SUBJECTIVE
+The patient reports a manageable concern and confirms understanding of the discussion with interpreter assistance.
+Symptoms began gradually and have been stable since the last visit. The patient denies new pain, fever, confusion, or change in function. Appetite and sleep are unchanged unless noted above.
+The patient understands the discussion and asks appropriate questions. No additional history was provided by the patient or support person. The patient remains able to manage usual daily activities and has a clear plan for the next visit.
+
+OBJECTIVE
+The patient is alert and engaged. Findings reviewed today include the consent discussion, connection details, stable vital signs, and a normal general examination.
+Speech is clear, breathing is unlabored, and gait is steady. Vital signs are reviewed in the chart.
+No focal deficit, acute distress, or clinically important change from baseline is observed.
+
+ASSESSMENT
+The patient presents for a telehealth visit with an interpreter. The patient's symptoms are manageable and communication support remains helpful.
+The history is coherent and the findings support continued outpatient management. No urgent clinical concern is identified today.
+The working impression, treatment choices, and follow-up needs were reviewed with the patient.
+
+PLAN
+Continue with continuing the agreed care, arranging interpreter support, and returning as directed.
+Use treatment as directed and report adverse effects or a change in symptoms.
+Return for worsening symptoms, chest pain, severe shortness of breath, new confusion, or inability to manage basic needs.
+Follow up with the named service at the arranged interval. The patient agrees with the plan.

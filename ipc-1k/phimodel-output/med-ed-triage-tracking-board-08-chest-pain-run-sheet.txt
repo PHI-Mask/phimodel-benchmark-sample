@@ -1,0 +1,6 @@
+EMS PATIENT CARE RECORD, [Facility]
+Run [ID] | Unit Medic 14 | [Patient], EMT-Paramedic and [Clinician], EMT
+Patient [Patient] | DOB [Age 46–64] | Age [Age 46–64] | Date [2026] | Dispatched 19:42 | On scene 19:57 | Handover 20:31
+Complaint: crushing chest pressure | BP 162/98 | HR 102 | SpO2 94% room air | Pain 8/10
+Given: nitroglycerin 0.4 mg sublingual (two doses) and aspirin 324 mg. Repeat pain 6/10 after the second nitroglycerin dose, with no change in rhythm on the monitor.
+Receiving facility: [Facility] emergency department. Charge nurse notified by radio on approach.

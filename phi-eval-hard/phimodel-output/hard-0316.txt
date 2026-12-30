@@ -1,0 +1,168 @@
+Scanned packet, 11 pages, text layer
+
+PAGE 1 / 11
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Customer            Ship to
+[Patient]     [Facility]
+[Address]    [Address]
+[City], WV [ZIP]  [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 11
+
+EXAM CONFIRMATION SHEET
+Elkhorn Bend Veterans Service Office
+Phone: [Phone]
+Fax: [Fax]
+[Patient], SSN: [SSN]
+Mail to: [Address], [City], TX [ZIP]
+Station 217. Review type: survivor benefits
+
+PAGE 3 / 11
+
+INPUT AND OUTPUT SHEET
+Facility:
+  [Facility]
+Address:
+  [Address], [City], WA [ZIP]
+Patient:
+  [Patient]
+DOB:
+  [Age 85+]
+MRN:
+  [MRN]
+Encounter:
+  [Health ID]
+Admitted:
+  [2026-09]
+Age:
+  87
+
+Shift date: [2026-09]
+
+| Shift | Intake | Output | Net | By |
+| --- | --- | --- | --- | --- |
+| Day, 07:00 to 19:00 | 1,320 mL | 1,065 mL | +255 mL | [Nurse] |
+| Night, 19:00 to 07:00 | 980 mL | 840 mL | +140 mL | [Nurse] |
+| 24 hours | 2,300 mL | 1,905 mL | +395 mL | - |
+
+Source       Day     Night
+Oral intake  900 mL  560 mL
+IV intake    420 mL  420 mL
+Urine        950 mL  790 mL
+Drain        115 mL  50 mL
+Remarks:
+  Patient refused the afternoon fluid cup twice and then accepted the same juice at 16:30 through a straw.
+
+Urine was pale and clear at each check. The drain was emptied at 07:00 and again at 19:00, and [Patient] sat up for both meals.
+Signed off by [Nurse], RN.
+Night row initials [Nurse]: [Nurse], RN, on duty from 19:00 to 07:00.
+
+PAGE 4 / 11
+
+Transcript: [Facility]
+Speaker 2: yes this is [Patient] calling about the refill, and the name on the account is [Patient].
+
+PAGE 5 / 11
+
+{
+  "resourceType": "MedicationRequest",
+  "id": "[ID]",
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [{ "system": "http://example.org/local-drugs", "code": "DR842", "display": "heparin sodium 5000 UNITS/ML" }],
+    "text": "heparin sodium 5000 UNITS/ML injection"
+  },
+  "subject": { "reference": "Patient/[ID]", "display": "[Patient]" },
+  "authoredOn": "[2026-11]T11:05:00Z",
+  "requester": { "reference": "Practitioner/[ID]", "display": "Dr. [Clinician]" },
+  "reasonReference": [{ "reference": "Condition/[ID]", "display": "Deep vein thrombosis of left leg" }],
+  "dosageInstruction": [{
+    "text": "5000 UNITS subcutaneously every 12 hours",
+    "doseAndRate": [{ "doseQuantity": { "value": 1, "unit": "mL" } }]
+  }],
+  "note": [{ "text": "Patient [Patient] to be monitored for heparin-induced thrombocytopenia." }]
+}
+
+PAGE 6 / 11
+
+Patient: [Patient]
+MRN: [MRN]
+
+adm [Date] dc [Date]
+Dx: diabetic ketoacidosis
+Insulin drip, then insulin glargine. Strength 5/5 throughout, pain 2/10.
+Home with his wife. Dr. [Clinician] to see him in 1 week.
+
+PAGE 7 / 11
+
+Progress note, [2026-11]
+Patient: [Patient]
+The patient was discharged to a skilled nursing facility in [Address].
+Hashimoto thyroiditis on levothyroxine.
+
+PAGE 8 / 11
+
+Here is my lab panel with my info blacked out, can someone explain which values are flagged and what the H/L marks mean?
+
+[Facility]
+[Address], [City], OH [ZIP]
+MRN: [MRN] | Page 1 of l
+_____________________________________________
+
+Patient Name: [REDACTED]
+DOB: [DOB] Sex: M
+Collected: [Date] 0712 Received: [Date]
+Ordering Provider: [Clinician], MD
+Accession #: [Accession]
+
+COMPREHENSIVE METABOLIC PANEL
+Glucose 1O2 H (70-99 mg/dL)
+BUN l8 (7-25 mg/dL)
+Creatinine 1.1 (0.7-1.3 mg/dL)
+ALT 6l (7-55 U/L) H
+Potassium 4.l (3.5-5.2 mmol/L)
+
+HEMOGLOBIN A1c 6.l % H
+
+Comments: Fasting status not confirmed.
+
+cc: [Nurse], NP
+Lab Director: [Clinician], MD
+Phone: [Phone] Fax: [Fax]
+
+PAGE 9 / 11
+
+Estimado participante:
+Los registros de esta visita incluyen lo siguiente.
+  Participante: [Person]
+  Persona de [Age 85+] años
+  Edad al diagnóstico: 51 años
+Comuníquese con el centro si hay alguna corrección.
+
+PAGE 10 / 11
+
+Reply to: Shared intake mailbox [Email]   Westmere Riverbend Ledger Services Inc.
+Re: Joint account paperwork for [Person]   Tel. [Phone]
+Please keep both mailboxes copied on every reply until the joint account is closed.
+
+PAGE 11 / 11
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+| DOB | [Age 65–74] |
+| Collected | [2026-08] 14:28 |
+Received: [2026-08] 15:28  |  Reported: [2026-08]
+Hemoglobin: 12.6 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 6.8 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD

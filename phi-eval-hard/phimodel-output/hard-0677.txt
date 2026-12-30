@@ -1,0 +1,124 @@
+FAX PACKET - 11 PAGES
+
+=== Document 1 of 11 ===
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+[Patient]                Ridgeback Hardware Inc.
+[Address]              [Address]
+[City] MB  [ZIP]          [Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+=== Document 2 of 11 ===
+
+NOTICE OF RECEIPT
+Date: [2025-10]
+21-8940 OMB control number 2900-0404
+Benefits line: [Phone]
+[Facility]
+Phone: [Phone]
+Station 666. Benefit type: compensation
+
+=== Document 3 of 11 ===
+
+Re: [Patient], settlement offer
+The offer is under review by Tennant Ellison Law Office. The other side is based in [Place], Oregon.
+Note on file: the client's next of kin is [Patient].
+
+=== Document 4 of 11 ===
+
+| Drug | Route of Administration | Notes |
+| lisinopril 10 mg | oral | Medication Administration at breakfast |
+| insulin glargine | subcutaneous | per Diabetes Management Plan |
+Resident: [Patient], DOB [DOB]
+Home: [Facility]
+
+=== Document 5 of 11 ===
+
+[Facility] - Operative Report
+MRN: [MRN]
+| DOB | [Age 65–74] |
+| Surgery date | [2026-01] 06:12 |
+Surgeon: Dr. [Clinician], MD  |  Procedure: right total knee replacement
+Findings: bone-on-bone wear in the medial compartment. Estimated blood loss 250 mL.
+Post-op: physiotherapy review on POD 1. Planned discharge on hospital day 3.
+Prior surgery: tonsillectomy in 2014.
+
+=== Document 6 of 11 ===
+
+Patient Name: [Patient]    MRN: [MRN]
+DOB: [Age 0–17] ([Age 0–17] y.o.)   Sex: F
+PCP: Dr. [Clinician]     Visit Date: [2024]
+Location: [Facility], [Address], [City], WA [ZIP]   Ph [Phone]
+
+PROGRESS NOTE - Back Pain
+
+CC: Low back pain x 3 weeks, accompanied by mother ([Patient]).
+
+HPI: Pt is a 16 y.o. varsity volleyball player w/ axial low back pain after tournament. Worse with extension and  prolonged sitting. No numbness, weakness, bowel/bladder change, fever.
+
+Vitals: BP 108/66  HR 72  Temp 98.4 F  Wt 128 lb  Pain 4/10
+
+Exam: Mild paraspinal tenderness L4-L5. Neg SLR bilat. Pain w/ lumbar extension. Strength 5/5.
+
+Assessment: Mechanical low back pain, r/o spondylolysis.
+
+Plan:
+- Lumbar XR ordered (2 views)
+- Ibuprofen 400 mg PO q8h PRN w/ food x 7 days
+- Hold volleyball; PT referral to Dr. [Clinician]
+- Return 2 wks
+
+Electronically signed by Dr. [Clinician], MD at [2024] 14:41
+Printed by [Person], MA on [2024]
+
+=== Document 7 of 11 ===
+
+[Person] [Facility], Harbor Unit census grid
+Name                Bed   Age
+[Patient]   123   [Age 85+]
+[Patient]   94    [Age 85+]
+[Patient]        101   [Age 85+]
+Keep this sheet with the unit census file.
+
+=== Document 8 of 11 ===
+
+RADIOLOGY REPORT
+Patient: [Patient] | DOB: [Age 18–45] | MRN: [MRN] | Accession: [Accession]
+Ordering clinician: Dr. [Clinician], MD
+Examination: CT abdomen and pelvis without IV contrast
+Exam date: [2026]
+Exam time: 14:40
+
+FINDINGS
+Axial noncontrast images demonstrate a 4 x 3 mm calculus at the left ureterovesical junction. Mild upstream hydroureter is present. No right-sided collecting-system dilatation is seen. The urinary bladder is partially distended. The appendix is normal in caliber, and there is no bowel obstruction. No free intraperitoneal gas is present.
+
+IMPRESSION
+Distal left ureteral stone with mild upstream dilatation. No additional acute abdominal finding on this noncontrast examination.
+
+=== Document 9 of 11 ===
+
+Dear participant,
+Our records for this visit list the following.
+  ZIP code: [ZIP]
+  Site: [Facility]
+  Site address: [Address], [City], RI [ZIP]
+Please contact the site with any corrections.
+
+=== Document 10 of 11 ===
+
+Pharmacy dispensing note: Patient [Patient]'s two Ventolin inhalers are ready; his wife will collect them on Friday. Prescriber Dr [Clinician]. Counsel on spacer use. Pharmacy line [Phone].
+
+=== Document 11 of 11 ===
+
+[Facility], Schedule for the day
+Time  Date  Location  Patient  DOB  Record No.
+11:45  [2026-02]  Ward 4 West, Bed 2  [Patient] "[Patient]"  [1990-09]  [MRN]
+Appointment: Wellness check

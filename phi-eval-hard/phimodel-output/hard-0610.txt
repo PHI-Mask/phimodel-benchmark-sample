@@ -1,0 +1,140 @@
+FAX PACKET - 12 PAGES
+
+PAGE 1 / 12
+
+Chat export: [Facility] (page 1 of 2)
+[[2026-09], 7:58:20 AM] [Person] added [Patient] to the group.
+[[2026-09], 7:58:21 AM] Only members of this group can see these messages.
+[[2026-09], 8:02:11 AM] [Person]: Reminder that [Patient]'s school forms are due Friday. Upload them in the portal under the school tab.
+[[2026-09], 8:04:40 AM] [Patient]: Thank you. Can [Patient] still play in the winter league?
+[[2026-09], 8:09:03 AM] [Phone]: Hi, this is [Patient]'s aunt. I am helping with the forms this week.
+[[2026-09], 8:11:17 AM] [Patient]: That is my sister's number, and the forms can go to it.
+[[2026-09], 8:20:55 AM] Sunnyhill Reminder Bot: Front desk hours are 8:00 to 4:30. Call [Phone] for urgent questions.
+[[2026-09], 9:31:06 AM] [Patient]: :smile: ok, I will do them after school.
+[[2026-09], 9:35:22 AM] [Person]: If anything changes overnight, call 911 or the crisis line 988.
+[[2026-09], 9:40:01 AM] [Patient]: Will do. The forms are in the portal under the school tab.
+Chat export: [Facility] (page 2 of 2)
+[[2026-09], 7:12:44 AM] [Person]: As the pediatric nurse for this group, I updated the vaccine record for [Patient]. Please keep the receipt.
+[[2026-09], 8:00:00 AM] [Person] left the group.
+[[2026-09], 8:06:19 AM] [Patient]: [picture not included in this export]
+[[2026-09], 8:08:33 AM] [Person]: Thank you, [Patient]. The lab slip will be ready at 3:30 PM today.
+
+PAGE 2 / 12
+
+From: [Person] <[Email]>
+To: [Person] <[Email]>
+Cc: [Person] <[Email]>
+Subject: Accommodation packet for employee [Employee ID]
+
+Hi [Person],
+
+Please complete accommodation-request-form.pdf. I copied the manager so they can work from manager-guidance.txt; you do not have to relay the process yourself. Your confidential case reference is [Employee ID].
+
+When the upload page asks for a password, enter [Secret]. It will stop working after the first successful sign-in. Send the completed form through the employee portal, not by reply. People Services can help at [Phone].
+
+Thanks,
+[Person]
+People Services Partner
+Paper Bridge Cooperative
+
+PAGE 3 / 12
+
+CLAIM ASSIGNMENT SHEET
+[Patient] | [1957-04] | SSN [SSN]
+Mail to: [Address], [City], AZ [ZIP]
+Cinder Ridge Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Station 123. Review type: increase request
+
+PAGE 4 / 12
+
+Discharge note
+Patient: [Patient]    MRN: [MRN]
+
+Pt is a [Age 85+]-year-old female with atrial fibrillation and hypertension who came in after a fall at home.
+CT head negative. Continued apixaban and metoprolol. Received 5M units of penicillin G in the ED for cellulitis.
+Walked 10 m with PT. Discharged to her daughter's home on [February].
+
+PAGE 5 / 12
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Ship to
+[Facility]
+[Address]
+[City], VT [ZIP]
+
+Bill to
+[Patient]
+[Address]
+[City], NS [ZIP]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+PAGE 6 / 12
+
+[Facility]
+[Address]
+Tel: [Phone]
+
+Patient: [Patient]
+Date of birth: [DOB]
+Address: As above
+
+PAGE 7 / 12
+
+Chemistry panel
+Patient: [Patient]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [N6A]
+| Test | Result | Flag | Reference range |
+| Potassium | 5.6 | H | 3.5-5.1 |
+| Sodium | 131 | L | 135-145 |
+
+PAGE 8 / 12
+
+Visit summary
+Date: [2024-11]
+Patient: [Patient]
+Visits: [2024-09], [2024-10], [2024-11]
+Haemoglobin 131 g/L.
+
+PAGE 9 / 12
+
+Exam request, detail
+Veteran: [Patient]
+Examination requested: sleep apnea
+SSN: [Gov ID]   VA Form 21-4192, request for employment information
+Request date: [2026-05]
+Requested by: Sable Bend Regional Office
+
+PAGE 10 / 12
+
+[Facility], Maple Wing census grid
+| Pt Name | Dose | Age | Count |
+| --- | --- | --- | --- |
+| [Patient] | 117 mg | [Age 18–45] | 108 |
+| [Patient] | 90 mg | [Age 18–45] | 118 |
+| [Patient] | 99 mg | [Age 46–64] | 92 |
+Keep this sheet with the unit census file.
+
+PAGE 11 / 12
+
+{"resourceType":"Patient","text":{"status":"generated","div":"<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><td>Bell palsy improving. [Patient] this week, stable.</td></tr></table></div>"},"name":[{"use":"official","family":"[Patient]","given":["[Patient]"]}],"birthDate":"[Age 18–45]"}
+
+PAGE 12 / 12
+
+REMITTANCE INVOICE
+Brightwater Supply Co.
+Phone: [Phone]
+Remit to: [Address], [City], MA [ZIP]
+Services line 1: $171.18
+Services line 2: $64.26
+Total due: $235.44

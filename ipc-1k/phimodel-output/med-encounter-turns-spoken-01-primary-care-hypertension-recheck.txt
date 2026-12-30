@@ -1,0 +1,23 @@
+[Facility]
+Visit transcript: follow-up for blood pressure
+Date of service: [2026-09]
+Patient: [Patient]
+Date of birth: [Age 46–64]
+Medical record: [MRN]
+Participants: [Clinician], MD; [Patient]; [Person], MA
+Excerpt from a 17-minute recording
+
+DR: Morning, [Patient]. How did the new tablet go this past month?
+[Patient]: Mostly fine. I get some dizziness when I stand up too quick, mostly in the mornings.
+DR: Okay. Let's check your pressure sitting and then standing. [Person] can do the cuff while we talk.
+[Person]: One thirty-eight over eighty-four sitting. Standing at one minute it is one twenty-six over seventy-six.
+DR: So the drop is about twelve points, which is a range where I would rather slow down than push. Are you still taking the ramipril every morning and the amlodipine at night?
+[Patient]: Yes, but I missed two of the evening ones last week when I was at my sister's place.
+DR: Then we keep the ramipril where it is. Your kidney bloodwork from last month looked fine, and your eGFR is in the normal range.
+DR: Before we go further, what date of birth do we have on file for you?
+[Patient]: [DOB].
+DR: What is the best number to reach you if the dizziness gets worse and we cannot reach you?
+[Patient]: [Phone]. That is my cell, and it is the one I answer.
+DR: Good. Keep the appointment for [Date] [Date] with [Person] in the morning.
+[Patient]: Thanks, both of you. I feel better already.
+DR: If the room starts spinning or you feel faint, sit down and call the clinic that day. Do not drive when that happens.

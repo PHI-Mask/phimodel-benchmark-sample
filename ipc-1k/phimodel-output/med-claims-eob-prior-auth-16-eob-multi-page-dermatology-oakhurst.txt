@@ -1,0 +1,26 @@
+EXPLANATION OF BENEFITS
+Plan: Oakhurst Benefit Plan
+Plan phone: [Phone]
+Member: [Member]
+Member ID: [Member ID]
+Claim number: [Policy]
+Statement date: [2026-09]
+Payer ID: SYN-PYR-63019
+
+Provider: [Facility]
+Rendering clinician: [Clinician], NPI [NPI]
+Processed date: [2026-09]
+
+Service | Date of service | Billed | Allowed | Plan paid | Coinsurance
+11102 tangential biopsy of skin | [2026] | $226.00 | $141.25 | $113.00 | $28.25
+88305 pathology, level IV | [2026] | $164.00 | $102.50 | $82.00 | $20.50
+
+Totals: $390.00 billed, $243.75 allowed, $195.00 paid, $48.75 coinsurance.
+Coinsurance is 20 percent of the allowed amount on each line.
+PAGE 2 OF 2
+Member: [Member]
+Claim number: [Policy]
+Member ID: [Member ID]
+
+Remark codes: CO-45 on the difference between the billed and allowed amounts, and PR-2 on coinsurance.
+Remaining balance on this claim: $48.75. Please pay the provider directly, or call the plan phone number on page 1 with questions.

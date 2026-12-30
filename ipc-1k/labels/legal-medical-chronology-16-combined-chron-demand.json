@@ -1,0 +1,2314 @@
+{
+ "entry": "legal-medical-chronology-16-combined-chron-demand",
+ "pack": "legal-medical-chronology-v1",
+ "file": "files/legal-medical-chronology-16-combined-chron-demand.txt",
+ "sha256": "3c13c2698355f7d5a18a1783aa4e37850dde9f994e6074b53d155b56bd93c1a1",
+ "chars": 3037,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 19,
+   "end": 50,
+   "text": "Kilbride Navarro Injury Counsel",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     19,
+     27
+    ],
+    [
+     28,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     50
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 56,
+   "end": 68,
+   "text": "530-555-0108",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     56,
+     59
+    ],
+    [
+     60,
+     63
+    ],
+    [
+     64,
+     68
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 70,
+   "end": 101,
+   "text": "Kilbride Navarro Injury Counsel",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     70,
+     78
+    ],
+    [
+     79,
+     86
+    ],
+    [
+     87,
+     93
+    ],
+    [
+     94,
+     101
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 103,
+   "end": 116,
+   "text": "April 6, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 118,
+   "end": 135,
+   "text": "Everett Pemberton",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     118,
+     125
+    ],
+    [
+     126,
+     135
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 136,
+   "end": 167,
+   "text": "Cascade Summit Mutual Insurance",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     136,
+     143
+    ],
+    [
+     144,
+     150
+    ],
+    [
+     151,
+     157
+    ],
+    [
+     158,
+     167
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 173,
+   "end": 190,
+   "text": "Cassius Thornbury",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     173,
+     180
+    ],
+    [
+     181,
+     190
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 196,
+   "end": 206,
+   "text": "10/02/1969",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     196,
+     198
+    ],
+    [
+     199,
+     201
+    ],
+    [
+     202,
+     206
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 214,
+   "end": 227,
+   "text": "CSM-24-551930",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     214,
+     217
+    ],
+    [
+     218,
+     220
+    ],
+    [
+     221,
+     227
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 238,
+   "end": 247,
+   "text": "Pemberton",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     238,
+     247
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 304,
+   "end": 313,
+   "text": "Thornbury",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     304,
+     313
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 553,
+   "end": 563,
+   "text": "05/18/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000023",
+   "start": 570,
+   "end": 587,
+   "text": "Chidera Nwachukwu",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     570,
+     577
+    ],
+    [
+     578,
+     587
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 590,
+   "end": 620,
+   "text": "Shasta Meridian Medical Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     590,
+     596
+    ],
+    [
+     597,
+     605
+    ],
+    [
+     606,
+     613
+    ],
+    [
+     614,
+     620
+    ]
+   ],
+   "distinctive": [
+    [
+     590,
+     596
+    ],
+    [
+     597,
+     605
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 632,
+   "end": 641,
+   "text": "Thornbury",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     632,
+     641
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 706,
+   "end": 734,
+   "text": "Grade III splenic laceration",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     706,
+     711
+    ],
+    [
+     712,
+     715
+    ],
+    [
+     716,
+     723
+    ],
+    [
+     724,
+     734
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 755,
+   "end": 767,
+   "text": "pneumothorax",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     755,
+     767
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 771,
+   "end": 780,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     771,
+     780
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 799,
+   "end": 809,
+   "text": "05/18/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000031",
+   "start": 812,
+   "end": 826,
+   "text": "Lindahl, Petra",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     812,
+     819
+    ],
+    [
+     821,
+     826
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 832,
+   "end": 862,
+   "text": "Shasta Meridian Medical Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     832,
+     838
+    ],
+    [
+     839,
+     847
+    ],
+    [
+     848,
+     855
+    ],
+    [
+     856,
+     862
+    ]
+   ],
+   "distinctive": [
+    [
+     832,
+     838
+    ],
+    [
+     839,
+     847
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 875,
+   "end": 886,
+   "text": "Splenectomy",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     875,
+     886
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 899,
+   "end": 919,
+   "text": "chest tube placement",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     899,
+     904
+    ],
+    [
+     905,
+     909
+    ],
+    [
+     910,
+     919
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 931,
+   "end": 940,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     931,
+     940
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 959,
+   "end": 969,
+   "text": "05/24/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000039",
+   "start": 972,
+   "end": 977,
+   "text": "Quist",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     972,
+     977
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 985,
+   "end": 1015,
+   "text": "Shasta Meridian Medical Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     985,
+     991
+    ],
+    [
+     992,
+     1000
+    ],
+    [
+     1001,
+     1008
+    ],
+    [
+     1009,
+     1015
+    ]
+   ],
+   "distinctive": [
+    [
+     985,
+     991
+    ],
+    [
+     992,
+     1000
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1088,
+   "end": 1097,
+   "text": "Thornbury",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1088,
+     1097
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1113,
+   "end": 1120,
+   "text": "Lindahl",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1113,
+     1120
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1139,
+   "end": 1148,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1139,
+     1148
+    ]
+   ]
+  },
+  {
+   "id": "target-000046",
+   "start": 1167,
+   "end": 1177,
+   "text": "06/11/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000047",
+   "start": 1180,
+   "end": 1190,
+   "text": "V. Ostrowe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1180,
+     1181
+    ],
+    [
+     1183,
+     1190
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1197,
+   "end": 1224,
+   "text": "Lassen Fork Family Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1197,
+     1203
+    ],
+    [
+     1204,
+     1208
+    ],
+    [
+     1209,
+     1215
+    ],
+    [
+     1216,
+     1224
+    ]
+   ],
+   "distinctive": [
+    [
+     1197,
+     1203
+    ],
+    [
+     1204,
+     1208
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1304,
+   "end": 1312,
+   "text": "apixaban",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1304,
+     1312
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1332,
+   "end": 1341,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1332,
+     1341
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1360,
+   "end": 1370,
+   "text": "06/12/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000053",
+   "start": 1377,
+   "end": 1391,
+   "text": "Milena Radovan",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1377,
+     1383
+    ],
+    [
+     1384,
+     1391
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 1394,
+   "end": 1416,
+   "text": "Redbud Vascular Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1394,
+     1400
+    ],
+    [
+     1401,
+     1409
+    ],
+    [
+     1410,
+     1416
+    ]
+   ],
+   "distinctive": [
+    [
+     1394,
+     1400
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 1454,
+   "end": 1501,
+   "text": "deep vein thrombosis of the left popliteal vein",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1454,
+     1458
+    ],
+    [
+     1459,
+     1463
+    ],
+    [
+     1464,
+     1474
+    ],
+    [
+     1475,
+     1477
+    ],
+    [
+     1478,
+     1481
+    ],
+    [
+     1482,
+     1486
+    ],
+    [
+     1487,
+     1496
+    ],
+    [
+     1497,
+     1501
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 1515,
+   "end": 1524,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1515,
+     1524
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 1561,
+   "end": 1592,
+   "text": "Kilbride Navarro Injury Counsel",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1561,
+     1569
+    ],
+    [
+     1570,
+     1577
+    ],
+    [
+     1578,
+     1584
+    ],
+    [
+     1585,
+     1592
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1598,
+   "end": 1610,
+   "text": "530-555-0108",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1598,
+     1601
+    ],
+    [
+     1602,
+     1605
+    ],
+    [
+     1606,
+     1610
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 1697,
+   "end": 1707,
+   "text": "08/27/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000069",
+   "start": 1714,
+   "end": 1726,
+   "text": "Konrad Sauer",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1714,
+     1720
+    ],
+    [
+     1721,
+     1726
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 1729,
+   "end": 1755,
+   "text": "Cinder Cone Surgical Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1729,
+     1735
+    ],
+    [
+     1736,
+     1740
+    ],
+    [
+     1741,
+     1749
+    ],
+    [
+     1750,
+     1755
+    ]
+   ],
+   "distinctive": [
+    [
+     1729,
+     1735
+    ],
+    [
+     1736,
+     1740
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 1830,
+   "end": 1839,
+   "text": "Thornbury",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1830,
+     1839
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 1864,
+   "end": 1873,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1864,
+     1873
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 1892,
+   "end": 1902,
+   "text": "10/15/2024",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000075",
+   "start": 1909,
+   "end": 1921,
+   "text": "Konrad Sauer",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1909,
+     1915
+    ],
+    [
+     1916,
+     1921
+    ]
+   ]
+  },
+  {
+   "id": "target-000076",
+   "start": 1924,
+   "end": 1950,
+   "text": "Cinder Cone Surgical Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1924,
+     1930
+    ],
+    [
+     1931,
+     1935
+    ],
+    [
+     1936,
+     1944
+    ],
+    [
+     1945,
+     1950
+    ]
+   ],
+   "distinctive": [
+    [
+     1924,
+     1930
+    ],
+    [
+     1931,
+     1935
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 1963,
+   "end": 2002,
+   "text": "Open incisional hernia repair with mesh",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1963,
+     1967
+    ],
+    [
+     1968,
+     1978
+    ],
+    [
+     1979,
+     1985
+    ],
+    [
+     1986,
+     1992
+    ],
+    [
+     1993,
+     1997
+    ],
+    [
+     1998,
+     2002
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 2030,
+   "end": 2039,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2030,
+     2039
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 2204,
+   "end": 2231,
+   "text": "Lassen Fork Family Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2204,
+     2210
+    ],
+    [
+     2211,
+     2215
+    ],
+    [
+     2216,
+     2222
+    ],
+    [
+     2223,
+     2231
+    ]
+   ],
+   "distinctive": [
+    [
+     2204,
+     2210
+    ],
+    [
+     2211,
+     2215
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 2233,
+   "end": 2242,
+   "text": "THORNBURY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2233,
+     2242
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 2274,
+   "end": 2286,
+   "text": "hypertension",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2274,
+     2286
+    ]
+   ]
+  },
+  {
+   "id": "target-000085",
+   "start": 2327,
+   "end": 2342,
+   "text": "prostate cancer",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2327,
+     2335
+    ],
+    [
+     2336,
+     2342
+    ]
+   ]
+  },
+  {
+   "id": "target-000087",
+   "start": 2351,
+   "end": 2373,
+   "text": "Marisela Okonkwo-Dunne",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2351,
+     2359
+    ],
+    [
+     2360,
+     2367
+    ],
+    [
+     2368,
+     2373
+    ]
+   ]
+  },
+  {
+   "id": "target-000088",
+   "start": 2383,
+   "end": 2396,
+   "text": "breast cancer",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2383,
+     2389
+    ],
+    [
+     2390,
+     2396
+    ]
+   ]
+  },
+  {
+   "id": "target-000093",
+   "start": 2620,
+   "end": 2627,
+   "text": "Radovan",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2620,
+     2627
+    ]
+   ]
+  },
+  {
+   "id": "target-000094",
+   "start": 2705,
+   "end": 2714,
+   "text": "Thornbury",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2705,
+     2714
+    ]
+   ]
+  },
+  {
+   "id": "target-000095",
+   "start": 2728,
+   "end": 2736,
+   "text": "apixaban",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2728,
+     2736
+    ]
+   ]
+  },
+  {
+   "id": "target-000096",
+   "start": 2864,
+   "end": 2875,
+   "text": "$148,206.71",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2865,
+     2868
+    ],
+    [
+     2869,
+     2872
+    ],
+    [
+     2873,
+     2875
+    ]
+   ]
+  },
+  {
+   "id": "target-000097",
+   "start": 2915,
+   "end": 2925,
+   "text": "$54,880.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2916,
+     2918
+    ],
+    [
+     2919,
+     2922
+    ],
+    [
+     2923,
+     2925
+    ]
+   ]
+  },
+  {
+   "id": "target-000098",
+   "start": 2937,
+   "end": 2948,
+   "text": "$725,000.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2938,
+     2941
+    ],
+    [
+     2942,
+     2945
+    ],
+    [
+     2946,
+     2948
+    ]
+   ]
+  },
+  {
+   "id": "target-000099",
+   "start": 2991,
+   "end": 3004,
+   "text": "Orla Kilbride",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2991,
+     2995
+    ],
+    [
+     2996,
+     3004
+    ]
+   ]
+  },
+  {
+   "id": "target-000100",
+   "start": 3005,
+   "end": 3036,
+   "text": "Kilbride Navarro Injury Counsel",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     3005,
+     3013
+    ],
+    [
+     3014,
+     3021
+    ],
+    [
+     3022,
+     3028
+    ],
+    [
+     3029,
+     3036
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 11,
+   "text": "Page 1 of 2",
+   "reason": "page-count",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 192,
+   "end": 195,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 208,
+   "end": 213,
+   "text": "claim",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 405,
+   "end": 413,
+   "text": "Claimant",
+   "reason": "legal-role-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 470,
+   "end": 474,
+   "text": "Date",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 477,
+   "end": 485,
+   "text": "Provider",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 488,
+   "end": 496,
+   "text": "Facility",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 499,
+   "end": 504,
+   "text": "Visit",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 507,
+   "end": 514,
+   "text": "Summary",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 517,
+   "end": 522,
+   "text": "Bates",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 736,
+   "end": 744,
+   "text": "S36.032A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000104",
+   "start": 781,
+   "end": 794,
+   "text": "000412-000430",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000034",
+   "start": 888,
+   "end": 893,
+   "text": "38100",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000036",
+   "start": 921,
+   "end": 926,
+   "text": "32551",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000105",
+   "start": 941,
+   "end": 954,
+   "text": "000431-000447",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000041",
+   "start": 1044,
+   "end": 1048,
+   "text": "POD#",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1099,
+   "end": 1101,
+   "text": "pt",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000106",
+   "start": 1149,
+   "end": 1162,
+   "text": "000448-000452",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000049",
+   "start": 1269,
+   "end": 1272,
+   "text": "h/o",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000107",
+   "start": 1342,
+   "end": 1355,
+   "text": "000453-000458",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000055",
+   "start": 1438,
+   "end": 1443,
+   "text": "93971",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000057",
+   "start": 1503,
+   "end": 1510,
+   "text": "I82.432",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000108",
+   "start": 1525,
+   "end": 1538,
+   "text": "000459-000463",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000059",
+   "start": 1542,
+   "end": 1553,
+   "text": "Page 2 of 2",
+   "reason": "page-count",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000062",
+   "start": 1614,
+   "end": 1618,
+   "text": "Date",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000063",
+   "start": 1621,
+   "end": 1629,
+   "text": "Provider",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 1632,
+   "end": 1640,
+   "text": "Facility",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000065",
+   "start": 1643,
+   "end": 1648,
+   "text": "Visit",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 1651,
+   "end": 1658,
+   "text": "Summary",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000067",
+   "start": 1661,
+   "end": 1666,
+   "text": "Bates",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000071",
+   "start": 1818,
+   "end": 1823,
+   "text": "K43.2",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000109",
+   "start": 1874,
+   "end": 1887,
+   "text": "000470-000474",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000078",
+   "start": 2004,
+   "end": 2009,
+   "text": "49594",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000110",
+   "start": 2040,
+   "end": 2053,
+   "text": "000475-000490",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000111",
+   "start": 2243,
+   "end": 2249,
+   "text": "000455",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000082",
+   "start": 2266,
+   "end": 2272,
+   "text": "Mother",
+   "reason": "family-history-row-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000101",
+   "start": 2300,
+   "end": 2302,
+   "text": "78",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000084",
+   "start": 2303,
+   "end": 2309,
+   "text": "Father",
+   "reason": "family-history-row-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000102",
+   "start": 2323,
+   "end": 2325,
+   "text": "81",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000086",
+   "start": 2343,
+   "end": 2349,
+   "text": "Sister",
+   "reason": "family-history-row-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000103",
+   "start": 2379,
+   "end": 2381,
+   "text": "52",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000089",
+   "start": 2458,
+   "end": 2464,
+   "text": "Z82.49",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000090",
+   "start": 2466,
+   "end": 2472,
+   "text": "Z80.42",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000091",
+   "start": 2477,
+   "end": 2482,
+   "text": "Z80.3",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000092",
+   "start": 2500,
+   "end": 2505,
+   "text": "Z83.2",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    103,
+    116
+   ],
+   [
+    196,
+    206
+   ],
+   [
+    553,
+    563
+   ],
+   [
+    799,
+    809
+   ],
+   [
+    959,
+    969
+   ],
+   [
+    1167,
+    1177
+   ],
+   [
+    1360,
+    1370
+   ],
+   [
+    1697,
+    1707
+   ],
+   [
+    1892,
+    1902
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    103,
+    116
+   ],
+   [
+    553,
+    563
+   ],
+   [
+    799,
+    809
+   ],
+   [
+    959,
+    969
+   ],
+   [
+    1167,
+    1177
+   ],
+   [
+    1360,
+    1370
+   ],
+   [
+    1697,
+    1707
+   ],
+   [
+    1892,
+    1902
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     234,
+     236
+    ],
+    "text": "Mr",
+    "target": [
+     238,
+     247
+    ]
+   },
+   {
+    "word": [
+     300,
+     302
+    ],
+    "text": "Mr",
+    "target": [
+     304,
+     313
+    ]
+   },
+   {
+    "word": [
+     566,
+     568
+    ],
+    "text": "Dr",
+    "target": [
+     570,
+     587
+    ]
+   },
+   {
+    "word": [
+     827,
+     829
+    ],
+    "text": "MD",
+    "target": [
+     812,
+     826
+    ]
+   },
+   {
+    "word": [
+     978,
+     982
+    ],
+    "text": "PA-C",
+    "target": [
+     972,
+     977
+    ]
+   },
+   {
+    "word": [
+     1110,
+     1112
+    ],
+    "text": "Dr",
+    "target": [
+     1113,
+     1120
+    ]
+   },
+   {
+    "word": [
+     1192,
+     1194
+    ],
+    "text": "DO",
+    "target": [
+     1180,
+     1190
+    ]
+   },
+   {
+    "word": [
+     1373,
+     1375
+    ],
+    "text": "Dr",
+    "target": [
+     1377,
+     1391
+    ]
+   },
+   {
+    "word": [
+     1710,
+     1712
+    ],
+    "text": "Dr",
+    "target": [
+     1714,
+     1726
+    ]
+   },
+   {
+    "word": [
+     1905,
+     1907
+    ],
+    "text": "Dr",
+    "target": [
+     1909,
+     1921
+    ]
+   },
+   {
+    "word": [
+     2616,
+     2618
+    ],
+    "text": "Dr",
+    "target": [
+     2620,
+     2627
+    ]
+   },
+   {
+    "word": [
+     2701,
+     2703
+    ],
+    "text": "Mr",
+    "target": [
+     2705,
+     2714
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

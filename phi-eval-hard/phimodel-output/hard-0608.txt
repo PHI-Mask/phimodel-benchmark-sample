@@ -1,0 +1,121 @@
+Merged chart export, 13 documents
+
+=== Document 1 of 13 ===
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+| DOB | [Age 0–17] |
+| Collected | [2026-06] 10:44 |
+Received: [2026-06] 11:44  |  Reported: [2026-06]
+Hemoglobin: 14.8 g/dL  (reference 11.5-15.5 g/dL)
+WBC: 10.4 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+=== Document 2 of 13 ===
+
+Unit staffing sheet
+Patient  Clinician  DOB  Cred.
+[Patient]  DOB [Age 46–64]  MSW
+                [Person]
+Page 9 of 13
+
+=== Document 3 of 13 ===
+
+TRANSITION OF CARE NOTE
+Patient: [Patient]
+Facility: Private residence, [Address]
+Home oxygen continues at 2 L/min.
+
+=== Document 4 of 13 ===
+
+[Facility] handover sheet
+Narrative: the patient slipped while reaching for a cupboard and could not get up, and lay on the kitchen floor for about forty minutes before a
+  neighbour called 911. Left hip pain, 5/10 on movement, no head strike reported.
+Date [2026-10]. Dispatched 22:08 for a fall. Left scene 22:31. Arrived ED 22:47. Handover 22:55.
+Ambulance Unit 4417 crewed by [Person] (primary) and [Person] (attendant).
+Patient: [Patient], date of birth [Age 75–84], age [Age 75–84]. Health card [PHN].
+Adult child [Relative] reached at [Phone] and is coming to the emergency department.
+Vitals: BP 146/84 mmHg, HR 88 irregular, RR 22, temperature 36.1 C. Blood glucose not measured on scene.
+
+=== Document 5 of 13 ===
+
+[Facility], Ridge Wing census board
+| Resident | Dose | Age | MRN |
+| [Patient] | 92 mg | 52 | [MRN] |
+| [Patient] | 101 mg | 69 | [MRN] |
+| [Patient] | 110 mg | 86 | [MRN] |
+Confirm each name against the wristband before the round.
+
+=== Document 6 of 13 ===
+
+Ridgeview Oakhurst Housing Authority
+Client: [Patient]
+Agency office: [Address], [City], AZ [ZIP]
+Tel. [Phone]
+Our records show the household moved, and the caseworker will review the benefit amount at the next visit.
+
+=== Document 7 of 13 ===
+
+Appointment list, continuation
+Patient: [Patient]
+Appointment date: [2026-02]
+VistA ID: [Health ID]   Station 713   Benefit type: compensation
+Clinic: [Facility]
+
+=== Document 8 of 13 ===
+
+FROM: [Phone]  TO: [Phone]  PAGES: 2
+RESULT OK
+Re: Referral letter for [Person] dated [2026]
+Contact: [Person]
+Phone: [Phone]
+This is the referral letter and the imaging request that [Person] signed on [2026]. The imaging is due within thirty days.
+This fax is confidential and meant only for the addressee.
+
+=== Document 9 of 13 ===
+
+Dental chart note: Ms [Person], seen on [Date]. Tooth 36 restored; bite-wings x2. Local anaesthetic 1/2 cartridge, lot 33097415. Recall in 6 months.
+
+=== Document 10 of 13 ===
+
+CLAIM SHEET
+[Facility]
+PATIENT OVERVIEW
+Name: [Patient]
+
+COVERAGE OVERVIEW
+Plan group: SUMMIT [Patient] household, tier GOLD.
+The care coordinator can walk through this page by phone.
+
+=== Document 11 of 13 ===
+
+Incident en soins de longue durée et suivi
+Numéro de carte santé de l’Î.-P.-É. [PHN]
+Nom du patient [Patient]
+Numéro de dossier médical: [MRN]
+Date de naissance: [DOB]
+Médecin traitant: Dr. [Clinician]
+Observation saisie après le quart
+Aucun changement de mobilité à la réévaluation
+Suivi effectué avant la révision
+
+=== Document 12 of 13 ===
+
+Progress note, [2026-04]
+Patient: [Patient]
+The patient is now at home in [Place], California, with home care.
+Parkinson disease, stable on carbidopa-levodopa.
+
+=== Document 13 of 13 ===
+
+CARD LETTER
+
+The cardholder's name is [Person].
+
+| Requestor Name | [Person] |
+| Status | Pending |
+
+Screening Report for [Person]. The care plan for [Person], first written last spring, is under review.
+
+Screening Report for Colorectal Cancer.

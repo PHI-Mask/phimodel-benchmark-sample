@@ -1,0 +1,12 @@
+[Facility] PRE-HOSPITAL PATIENT HANDOVER
+Ambulance unit: Medic 22    Run number: [ID]
+Primary paramedic: [Person]
+Attendant: [Patient]
+Patient: [Patient]    Date of birth: [Age 65–74]    Age: [Age 65–74]
+Ontario health card: [PHN]
+Date: [2026-10]
+Dispatched 07:14, on scene 07:22, left scene 07:41, arrived at the emergency department 07:58, handover at 08:06.
+Complaint: chest pressure radiating to the left arm, sweaty and short of breath when the crew arrived.
+Scene vitals: BP 88/54 mmHg, HR 118, SpO2 91% on room air, glucose 3.1 mmol/L. GCS 13 (E3 V4 M6).
+Treatment: ASA 160 mg chewed, oxygen 4 L/min by nasal cannula, 12-lead ECG transmitted to the receiving physician.
+Next of kin: [Relative], adult child, reached at [Phone]. No medication list was available at the scene.

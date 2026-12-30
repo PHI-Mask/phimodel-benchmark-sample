@@ -1,0 +1,134 @@
+FAX PACKET - 11 PAGES
+
+----- Page 1 of 11 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Customer                      Ship to
+[Patient]               [Facility]
+[Address]              [Address]
+[City], WV [ZIP]            [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 11 -----
+
+START OF CARE SUMMARY
+[Facility]
+Home address:
+  [Address], [City], FL [ZIP]
+Patient: [Patient]
+DOB: [Age 85+]   Age: [Age 85+]
+MRN: [MRN]
+Home phone: [Phone]
+Start of care visit: [2026-09] at 10:05
+Emergency contact: [Relative], niece, [Phone], who holds a spare key and lives
+  about twenty minutes away.
+Physician: Dr. [Clinician], [Facility]
+Office telephone: [Phone]
+Homebound: leaving the house takes a standby person on the ramp, and outings are limited to medical appointments.
+Functional status: transfers with a gait belt and standby assist; the bed is raised to the low setting at night.
+Therapy evaluation by [Clinician], DPT, from [Facility]. Plan: physical therapy on three days each week for four weeks, with a home safety review at the first visit.
+Medications reviewed: metoprolol succinate 25 mg each morning. Diagnosis: gait abnormality following a hip fracture repair.
+Signed: [2026-09]
+
+----- Page 3 of 11 -----
+
+Ashbourne Cedarbrook Trust Company
+[Address], [City], TX [ZIP]
+Trust office contact: Tel. [Phone]
+Re: Distribution to beneficiary [Patient]
+The trust deed names the trustee for all payments, and the beneficiary may ask for a statement at any time.
+
+----- Page 4 of 11 -----
+
+BENEFITS SUMMARY OF ELECTIONS
+Fenwick Logistics Group
+Phone: [Phone]
+Participant: [Patient]
+Our benefits file notes that the Social Security number is [SSN] as entered at hire.
+Coverage tier: employee and one dependent
+The employer contribution is shown on the plan summary.
+
+----- Page 5 of 11 -----
+
+[Facility]
+Problem summary, last updated [2025-04] (ICD-10-CM, Juniper floor)
+Medical record no. [MRN]
+Patient: [Patient]
+1. M54.50 Low back pain, unspecified
+2. K21.9 Gastro-esophageal reflux disease without esophagitis
+3. N18.30 Chronic kidney disease, stage 3 unspecified
+Flagged for review at the next chronic care visit. Filed from the Juniper floor.
+Discussed with [Patient] before the referral was sent from the Juniper floor.
+
+----- Page 6 of 11 -----
+
+Notice of representation letter
+Dunmere Claims Service is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: [Person], plaintiff, Telefon [Phone]
+
+----- Page 7 of 11 -----
+
+Wound Care Referrals
+[Facility]
+[Address], [City], AL [ZIP]
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026-03]
+[Patient]
+[Age 18–45]
+[Address]
+[City], AL [ZIP]
+Reason for referral: back pain that runs into the left leg when walking
+Page 8 of 16
+
+----- Page 8 of 11 -----
+
+DISCHARGE SUMMARY
+
+PATIENT NAME: [Patient]
+MEDICAL RECORD NUMBER: [MRN]
+DATE OF ADMISSION: [Date]
+DATE OF DISCHARGE: [Date]
+
+DISCHARGE DIAGNOSIS: Diverticulitis.
+DISCHARGE MEDICATIONS: Ciprofloxacin and metronidazole for 10 days. Pain at discharge 2/10.
+
+----- Page 9 of 11 -----
+
+Narrative: [Person] gave a statement at the office. The meeting with the adjuster took place in [Place], British Columbia.
+Attorney of record: [Person].
+
+----- Page 10 of 11 -----
+
+Cardinal Fax Gateway TRANSMISSION REPORT
+Sent [2026] at 12:44
+To [Phone]  Pages 2  Result OK
+Re: Lab report for [Patient], MRN [MRN]
+Please confirm the fax reached [Patient]. The sending office is [Facility].
+Phone: [Phone]
+
+----- Page 11 of 11 -----
+
+Text backup export. Thread with [Person] (Brightwater Dunn LLP)
+Backed up [2026-09] at 18:05 for [Person]
+Date | Time | Direction | Contact | Message
+[2026-09] | 07:58:02 | IN | [Person] | [Person], the other side sent the records request. Call the office before noon.
+[2026-09] | 08:03:40 | OUT | me | [replying to: [Person], the other side sent the records request.] Will call from my car. Is the deposition still on for [2026-10]?
+[2026-09] | 08:10:12 | IN | [Person] | Yes, [2026-10] at 10:00 AM in our conference room. Bring the lease and the text log you showed me.
+[2026-09] | 08:12:55 | OUT | me | Okay. My number is [Phone] if the office needs me.
+[2026-09] | 08:20:09 | IN | Brightwater Dunn LLP | Please use the firm line, [Phone], for scheduling. Office hours are 8:30 to 5:00.
+[2026-09] | 16:41:33 | OUT | me | Found the old lease. Sending the photo tonight. My email is [Email].
+[2026-09] | 16:45:06 | IN | [Person] | Good. Do not send anything to the other side without asking me first. :warning:
+[2026-09] | 09:12:18 | IN | [Person] | Put the email in the file, not in a text. We keep texts to scheduling.
+[2026-09] | 09:20:44 | OUT | me | Okay. Thanks, [Person].
+[2026-09] | 09:25:03 | IN | Brightwater Dunn LLP | Reminder: the other side's answer to the records request is due [2026-09].
+[2026-09] | 09:31:50 | OUT | me | Received. Who handles the lease questions at the firm?
+[2026-09] | 09:36:20 | IN | [Person] | The managing attorney handles the lease questions, and that is me. Send them to the firm line.
+Messages are stored on this device only.

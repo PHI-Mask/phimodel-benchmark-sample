@@ -1,0 +1,132 @@
+Records request: 11 documents attached
+
+[page 1]
+
+[Facility]
+[Address], [City], ON [ZIP] | Tel [Phone]
+INJURY ASSESSMENT
+Worker: [Resident]
+DOB: [Age 18–45]
+OHIP: [PHN] [CardVersion]
+Chart: [MRN]
+Employer: [Organization]
+Employee no.: [Employee ID]
+WSIB claim no.: [ID]
+Home phone: [Phone]
+Visit: [2026-02] 11:30
+
+Injury date [2026-02]. The worker was on a step ladder reaching for a carton when the ladder shifted, and the worker fell from about 2 m onto the concrete floor. [Person], who was holding the ladder, called the first-aid attendant.
+MSK: left wrist swollen and deformed at the distal radius. Sensation intact in the median nerve distribution. NAD apart from the wrist. ROM not assessed until the splint is removed.
+Left wrist X-ray: displaced distal radius fracture. Closed reduction, then sugar-tong splint applied.
+Restrictions for the warehouse lead role: no ladders, no lifting over 5 kg with the left hand, until [2026-04].
+Health professional's report on file as Form 8 dated [2026-02]. Pain relief: acetaminophen 1 g PRN.
+RN: [Clinician]. Physician: Dr. [Clinician].
+
+CONTINUED, PAGE 2
+Worker: [Resident]
+Chart: [MRN]
+Follow-up on [2026-02]: cast in place, fingers warm and moving, sensation intact.
+Claim file: WSIB claim no.: [ID].
+Re: [Resident], chart [MRN].
+
+[page 2]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to		Ship to
+Cobalt Freight Company		[Resident]
+[Address]
+[City], QC [ZIP]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 3]
+
+Claim form, reverse side
+Veteran name: [Resident]   SSN (last 4): [Gov ID]
+Date signed: [2026-01]
+Regional office station 601   Form status: received
+Regional office: Ironwood Falls Regional Office
+
+[page 4]
+
+Compensation exam worksheet - depressive disorders
+Claimant: [Resident]  Date of birth: [DOB]
+File number: [FILE]
+Examining clinician: Dr. [Clinician]
+
+Criterion A for major depressive disorder: met, five symptoms present over the same two weeks.
+Criterion B for major depressive disorder: met, clinically significant distress is documented.
+Criterion C for major depressive disorder: met, the episode is not due to a substance.
+Criterion D for major depressive disorder: not met, a psychotic disorder is not a better explanation.
+Criterion E for major depressive disorder: met, no prior manic episode.
+
+Reviewed with [Resident] on the day of the exam by Dr. [Clinician].
+
+[page 5]
+
+Pt: [Person]  DOB: [DOB]  MRN [MRN]
+SNF -> ED transfer note 22:15
+Resident reports decreased PO x2d, confusion new. Bed 3, Rm 12A at facility.
+Vitals: BP 92/54 HR 112 RR 24 T 38.4 SpO2 91% RA, GCS 14 (E4V4M6)
+Braden 14, Morse 55 (high fall risk)
+UA: nitrite + LE 3+ WBC >50 bacteria many
+Labs: Na 146 (H) K 3.6 Cl 108 HCO3 20 BUN 38 Cr 1.8 (baseline 0.9) Glu 140
+Hb 10.4 WBC 17.1 Plt 190, lactate 3.1
+eGFR 29. INR 2.3 (on Coumadin)
+CXR no consolidation. ECG AF 110, QTc 462.
+I/O 300/150 over 8h. Urine output 0.3 ml/kg/hr
+ESI 2. 30 ml/kg bolus. Dx N39.0, A41.9, N17.9, I48.91
+
+[page 6]
+
+Intake narrative
+Diagnosed at [Age 85+], the resident started outpatient therapy.
+Now [AGE], she walks with a cane indoors.
+
+[page 7]
+
+EXAM WORKSHEET HEADER
+Hollis Point Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Veteran: [Resident] (SSN [SSN])
+Form 21-526EZ is enclosed for your records.
+Station 478. Program: increase request
+
+[page 8]
+
+NAME          [Person]
+CITY/TOWN        [Place]
+PROVINCE           Alberta
+Seen for Lyme disease follow-up.
+
+[page 9]
+
+JOB 0830
+To: [Resident]
+Fax: [Fax]
+From: [Facility]
+Fax: [Fax]
+Email: [Email]
+Status: sent, 4 pages
+Re: Immunization record for [Resident], MRN [MRN]
+The dose history below was current on [2026-10]. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+[page 10]
+
+Care-plan items, page 1:
+1. Knee pain, improving.
+2. [Person] to return for review in six weeks.
+Note on file: the patient's next of kin is [Person].
+
+[page 11]
+
+Lettre de sortie
+Madame [Person] a été hospitalisée du [2024] au [2024] pour une pneumopathie. Tension à la sortie 125/75. Modèle de pompe 20180531. Contrôle à prévoir dans 6 semaines.

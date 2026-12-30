@@ -1,0 +1,137 @@
+Scanned packet, 13 pages, text layer
+
+----- Page 1 of 13 -----
+
+[Facility], Clinic list
+Patient no.   Patient name   Birth date
+[MRN]   [Patient] ([Patient])   [1960-03]
+Appointment: Lab appointment
+
+----- Page 2 of 13 -----
+
+CORRESPONDENCE COVER
+Date: [2025-06]
+Hollis Point Veterans Service Office
+Phone: [Phone]
+Veteran: [Patient]
+Social Security Number: [SSN]
+Mail to: [Address], [City], CO [ZIP]
+Station 430. Program: reopened claim
+
+----- Page 3 of 13 -----
+
+EXPENSE REPORT
+Practice: [Facility], [Address], [City], OH [ZIP]
+Submit receipts to [Email]
+Employee: [Clinician]
+Period [2026-09] to [2026-09]
+Mileage lines
+[2026-09] Home visit for patient [Patient], 42.6 miles at $0.725 = $30.89
+[2026-09] Travel to county hospital conference, 61.2 miles at $0.725 = $44.37
+Meals and entertainment, clinic lunch meeting [2026-09], receipt [Receipt] = $64.20
+Total claimed $139.46
+Approved by [Clinician] on [2026-10].
+
+----- Page 4 of 13 -----
+
+[Facility]
+Problem list reviewed [2026-02] (SNOMED CT, Granite loft)
+Medical record no. [MRN]
+Patient: [Patient]
+1. SNOMED CT concept 49727002 Cough
+2. SNOMED CT concept 25064002 Headache
+3. SNOMED CT concept 271737000 Anemia
+Copy shared with the referring clinic on request. Filed from the Granite loft.
+Discussed with [Patient] before the referral was sent from the Granite loft.
+
+----- Page 5 of 13 -----
+
+Front-desk intake (scanned form, transcribed)
+
+| Field | Value |
+|---|---|
+| First Name | Not given |
+| Last Name | [Person] |
+| Date of Birth | [Age 46–64] |
+| Age | [Age 46–64] |
+| Gender | Male |
+| Email | [Email] |
+| Phone | [Phone] |
+| Medical Record Number | [MRN] |
+
+Note: the patient declined to give a first name; to be confirmed at the visit.
+
+----- Page 6 of 13 -----
+
+Millbrook Lakeside Marine Supply Ltd.   [Address], [City], MA [ZIP]
+Tel. [Phone]   Re: Account for [Person]
+Reply to Personal mailbox [Email]   Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+
+----- Page 7 of 13 -----
+
+Visit note
+
+[Person] attended for her residence permit medical. Her biometric ID is [ID], and the clinic scanned it at the desk.
+The biometric ID check passed on the first try. Chest film was clear.
+
+----- Page 8 of 13 -----
+
+Narrative: [Person] was admitted for two nights on the ward. Physiotherapy was arranged in [Place], Wisconsin before discharge.
+Countersigned by [Person], clinic nurse.
+
+----- Page 9 of 13 -----
+
+TREATMENT PLAN WITH GOALS
+Clinic: [Facility]
+Client: [Patient]
+Date of birth: [Age 18–45]
+Chart number: [MRN]
+Clinician: [Clinician], RP
+Registration number: [License]
+Plan date: [2026-10]
+
+Diagnostic summary
+Panic disorder with agoraphobic features, moderate severity. PHQ-9 total of 9 and C-SSRS screen negative at this review.
+
+Goals
+1. Reduce panic episodes to one per week.
+2. Return to running three mornings a week.
+3. Restart the weekly budget review with the partner, starting in the first week.
+
+TREATMENT PLAN WITH GOALS, PAGE 2
+Client: [Patient]
+Chart number: [MRN]
+Partner: [Person] will join session 8 of 12 by phone, with the client's agreement. Clinic telephone for questions: [Phone].
+Next review: [2026-11].
+
+----- Page 10 of 13 -----
+
+CLAIMANT PROFILE
+Corrowdale Youth Services Division
+My cousin [Person], who stayed with the applicant during the interview, signed the paper.
+Full name: [Patient]
+The program desk can answer questions about this record on weekdays.
+
+----- Page 11 of 13 -----
+
+RE: [Patient] | [Age 0–17] | Visit [2024-05]
+
+Dear colleague,
+Thank you for seeing this patient. The clinic note and the medication list are enclosed.
+Please call the referral desk with any questions.
+
+----- Page 12 of 13 -----
+
+Please draft a referral letter from this intake and keep the sections as labelled.
+**Goals:** Start physical therapy for lower back pain, twice weekly.
+**Medications:** ibuprofen as needed, no other prescriptions.
+**Allergies:** none known.
+**Follow-up:** Send the letter to the spine clinic this week.
+Patient: [Patient], DOB [Age 18–45], cell [Phone]
+Address: [Address]
+
+----- Page 13 of 13 -----
+
+Claim investigation memo to file
+Vesper Litigation Group can answer general questions about this matter.
+Questions about the interview notes go to [Person], borrower (Teléfono [Phone]; Correo [Email]), who can confirm the next step in writing.

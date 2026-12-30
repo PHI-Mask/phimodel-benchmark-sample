@@ -1,0 +1,456 @@
+{
+ "entry": "x-ml-us-spanish-bilingual-pack-15-public-charge-letter-il",
+ "pack": "x-ml-us-spanish-bilingual-pack-v1",
+ "file": "files/x-ml-us-spanish-bilingual-pack-15-public-charge-letter-il.txt",
+ "sha256": "4d2fdf64722242f59f26702d8819118d09f42a6b7e2088b371efb2dbd6aeb7a4",
+ "chars": 1078,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 43,
+   "end": 72,
+   "text": "Northlake Community Legal Aid",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     43,
+     52
+    ],
+    [
+     53,
+     62
+    ],
+    [
+     63,
+     68
+    ],
+    [
+     69,
+     72
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 94,
+   "end": 140,
+   "text": "300 Civic Plaza, Suite 400, Evanston, IL 60201",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     94,
+     97
+    ],
+    [
+     98,
+     103
+    ],
+    [
+     104,
+     109
+    ],
+    [
+     111,
+     116
+    ],
+    [
+     117,
+     120
+    ],
+    [
+     122,
+     130
+    ],
+    [
+     135,
+     140
+    ]
+   ],
+   "regionParts": [
+    [
+     132,
+     134
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 156,
+   "end": 170,
+   "text": "(847) 555-0149",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     157,
+     160
+    ],
+    [
+     162,
+     165
+    ],
+    [
+     166,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 205,
+   "end": 224,
+   "text": "6 de agosto de 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 251,
+   "end": 272,
+   "text": "Alicia Duran Bermudez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     251,
+     257
+    ],
+    [
+     258,
+     263
+    ],
+    [
+     264,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 310,
+   "end": 330,
+   "text": "16 de agosto de 1961",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     310,
+     312
+    ],
+    [
+     313,
+     315
+    ],
+    [
+     316,
+     322
+    ],
+    [
+     323,
+     325
+    ],
+    [
+     326,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 352,
+   "end": 391,
+   "text": "2742 Dempster Court, Evanston, IL 60201",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     352,
+     356
+    ],
+    [
+     357,
+     365
+    ],
+    [
+     366,
+     371
+    ],
+    [
+     373,
+     381
+    ],
+    [
+     386,
+     391
+    ]
+   ],
+   "regionParts": [
+    [
+     383,
+     385
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 410,
+   "end": 424,
+   "text": "(847) 555-0168",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     411,
+     414
+    ],
+    [
+     416,
+     419
+    ],
+    [
+     420,
+     424
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 433,
+   "end": 454,
+   "text": "Alicia Duran Bermudez",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     433,
+     439
+    ],
+    [
+     440,
+     445
+    ],
+    [
+     446,
+     454
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 860,
+   "end": 884,
+   "text": "30 de septiembre de 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000017",
+   "start": 1015,
+   "end": 1028,
+   "text": "Alma Figueroa",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1015,
+     1019
+    ],
+    [
+     1020,
+     1028
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 1047,
+   "end": 1076,
+   "text": "Northlake Community Legal Aid",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1047,
+     1056
+    ],
+    [
+     1057,
+     1066
+    ],
+    [
+     1067,
+     1072
+    ],
+    [
+     1073,
+     1076
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000009",
+   "start": 425,
+   "end": 432,
+   "text": "Asunto:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 593,
+   "end": 596,
+   "text": "SSI",
+   "reason": "program-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 598,
+   "end": 602,
+   "text": "TANF",
+   "reason": "program-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 760,
+   "end": 810,
+   "text": "Esta carta no es una decisión final sobre su caso.",
+   "reason": "legal-boilerplate",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 917,
+   "end": 927,
+   "text": "septiembre",
+   "reason": "month-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 967,
+   "end": 973,
+   "text": "ingles",
+   "reason": "accent-variant",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    205,
+    224
+   ],
+   [
+    310,
+    330
+   ],
+   [
+    860,
+    884
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    205,
+    224
+   ],
+   [
+    860,
+    884
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

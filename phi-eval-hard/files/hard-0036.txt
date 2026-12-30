@@ -1,0 +1,107 @@
+Records request: 12 documents attached
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Customer	Ship to
+Jonah Pettibone	Westbrook Family Clinic
+2190 Osgood Lane	9 Kingsway Court
+Fairmont, WV 26554	Elmira, ON  N3B 2C7
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+File review status memo
+Vesper Records Office
+Questions: Nataly Mcgough (plaintiff), Tel. 239-555-0166; E-mail nataly.mcgough@mailbox.example.invalid
+Please keep the file number with any call.
+
+=== Document 3 of 12 ===
+
+Disability examination report, findings
+Veteran: Abbi Newman   Patient ID: N9858
+Station 732   Visit type: primary care
+Examiner: Abagail Mosley, NP
+Examination date: 03/18/2026
+Facility: Dalton Basin VA Medical Center
+
+=== Document 4 of 12 ===
+
+Waverly Park Health Campus, Ridge Wing census grid
+| Name | Bed | Room | Dose | Count |
+| --- | --- | --- | --- | --- |
+| Ishika Raymond | 120 | 118 | 116 mg | 114 |
+| Marilou Herring | 91 | 90 | 125 mg | 124 |
+| Sophia Levy | 98 | 98 | 98 mg | 98 |
+Confirm each name against the wristband before the round.
+
+=== Document 5 of 12 ===
+
+Blackwater Parkview Law Group
+301 Sumner Road, Austin, TX 78714
+Harriet Sharma, Counsel of record
+Direct line (737) 555-0104
+Email harriet.sharma@postbox-net.example.invalid
+Re: Motion schedule for Harriet Sharma
+Page 1 of 1 | Blackwater Parkview Law Group
+
+=== Document 6 of 12 ===
+
+Quality report Q2 - Ward 7
+Falls per 1000 bed days fell from 6.1 in Q1 to 4.8 in Q2.
+Index case: Genoveva Ashcombe, 83, MRN 22094716, fell on the ward last Tuesday.
+Home town: Ludlow
+Target for Q3: fewer than 4.0 falls per 1000 bed days.
+
+=== Document 7 of 12 ===
+
+Her residence at Vantrell Inlet Rows ("VIR") was inspected.
+SHARE REGISTER
+14/08/2031  SOLD TO VIR  KELVRIN HASKELIND  65
+The agent filed the quarterly summary ("QS").
+
+=== Document 8 of 12 ===
+
+DISCHARGE SUMMARY
+Patient: Marisol Yeovil
+Facility: Home (self-care), 3 Thistle Court, Ambleford
+No driving for two weeks.
+
+=== Document 9 of 12 ===
+
+Nursing note
+Patient: Gurleen Sandhawalia   Room 412
+
+0610 Gurleen tolerated breakfast, up to the chair with one assist. Dressing dry. Furosemide given. Son at the bedside, will drive her home at noon.
+
+=== Document 10 of 12 ===
+
+Formulaire d'admission, section B
+Champ 1. Participant : Simone Harris
+Champ 2. Code postal : J9X 1T2
+Champ 3. RTA : J9X
+Champ 4. Tuteur : Jerome Flores
+
+=== Document 11 of 12 ===
+
+Gave licence no. TX9921380 as photo ID at registration, plus insurance member id #GK-2276041. Cellulitis, flucloxacillin 500mg qds. Can someone confirm both are on file?
+
+=== Document 12 of 12 ===
+
+MEMO: intake for legal review
+**Client**: Emre Prins
+**Date of birth**: 1977.05.19
+**Address**: 2310 Tallow Hill Drive, Boise, ID 83702
+**Phone**: (360) 555-0172
+**Email**: emre.prins@example.invalid
+Matter: landlord dispute over a lease that ends this autumn.
+Opposing party: Cedar Vale Holdings LLC
+Consulting attorney: Josef Lefevre, Esq.
+Please draft a one-page summary for the file.

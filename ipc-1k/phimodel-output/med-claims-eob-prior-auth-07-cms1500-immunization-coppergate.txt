@@ -1,0 +1,24 @@
+CMS-1500 PROFESSIONAL CLAIM EXTRACT
+1a. Insured's ID number: [Health ID]
+2. Patient's name: [Patient]
+3. Patient's birth date: [DOB]
+4. Insured's name: [Patient]
+5. Patient's address: [Address]
+5. City, state and ZIP: [Place], AZ [ZIP]
+5. Patient's telephone: [Phone]
+11. Insured's policy group or group number: [ID]
+11c. Insurance plan name: Coppergate Health Plan
+31. Signature of physician or supplier: [Clinician], MD
+
+21. Diagnosis codes: A. J06.9  B. Z23
+26. Patient's account number: [ID]
+28. Total charge: $248.00   29. Amount paid: $0.00
+
+24A DATES   24B POS   24D CPT   24F CHARGES   24G UNITS   24J NPI
+[2026] [2026]   11   99214 25   $172.00   1   [NPI]
+[2026] [2026]   11   90471   $28.00   1   [NPI]
+[2026] [2026]   11   90656   $48.00   1   [NPI]
+
+32. Service facility: [Facility], [Address], [City], AZ [ZIP]
+33. Billing provider phone: [Phone], NPI [NPI]
+12. Patient's signature: SIGNATURE ON FILE. 13. Insured's signature: SIGNATURE ON FILE. 27. Accept assignment: YES

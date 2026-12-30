@@ -1,0 +1,131 @@
+Scanned packet, 12 pages, text layer
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+[Patient]	[Facility]
+Plumline LLC	[Address]
+[Address]	[Address]
+[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Cinder Falls Regional Office
+Date of letter: [2026-09]
+Veteran: [Patient]
+SSN: [Gov ID]   Ratings: lumbar spine 70 percent, migraine headaches 50 percent   Combined: 90 percent
+This letter explains the decision on your claim.
+
+[page 3]
+
+Billing statement
+[Facility]
+[Address], [City], AL [ZIP]
+Statement date: [2026]
+Account number: [ID]
+[Patient]
+[Address]
+[Address]
+Amount due: $4,000.01
+Page 3 of 7
+
+[page 4]
+
+[Facility] handover sheet
+Narrative: the patient slipped while reaching for a cupboard and could not get up, and lay on the kitchen floor for about forty minutes before a
+  neighbour called 911. Left hip pain, 5/10 on movement, no head strike reported.
+Date [2026-10]. Dispatched 22:08 for a fall. Left scene 22:31. Arrived ED 22:47. Handover 22:55.
+Ambulance Unit 4417 crewed by [Person] (primary) and [Person] (attendant).
+Patient: [Patient], date of birth [Age 75–84], age [Age 75–84]. Health card [PHN].
+Adult child [Relative] reached at [Phone] and is coming to the emergency department.
+Vitals: BP 146/84 mmHg, HR 88 irregular, RR 22, temperature 36.1 C. Blood glucose not measured on scene.
+
+[page 5]
+
+Weekly team roster
+DOB  Patient  Clinician  Cred.
+DOB [Age 46–64]  [Clinician]  [Pharmacist]  PharmD
+                                  [Clinician]
+Page 2 of 7
+
+[page 6]
+
+PENDING CLAIM HEADER
+21-8940 OMB control number 2900-0404
+Form 21-526EZ is enclosed for your records.
+Larkmoor Commons Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Station 762. Benefit type: compensation
+
+[page 7]
+
+Kestrel Lakeside Marine Supply Ltd.
+[Address], [City] BC [ZIP]
+Tel. [Phone]
+Re: Account for [Patient]
+Reply to Personal mailbox [Email]
+Thank you for the order. The account is current, and a copy of the statement is enclosed for your records.
+Page 1 of 1 | Kestrel Lakeside Marine Supply Ltd.
+
+[page 8]
+
+Nursing note
+Patient: [Patient]   Room 131
+
+0720 [Patient] walked to the bathroom with one assist. BP rose to 150/88 after. Pantoprazole given with breakfast. Husband will drive her home after rounds.
+
+[page 9]
+
+[Facility]
+Pathology and genomics report, North vault
+Subject ID [ID]
+Order no. [Order]
+Specimen collected [2025-04]
+Coded entry: 2160-0 Creatinine, serum
+Second coded entry: 2093-3 Cholesterol, total
+Reference entry: 718-7 Hemoglobin
+Interpretation follows the laboratory's current reporting policy. Filed from the North vault.
+
+[page 10]
+
+PHARMACY PROFILE: ALLERGIES AND INTOLERANCES
+Patient: [Patient] | DOB: [Age 46–64] | Chart ID: [MRN] | Pharmacy: [Facility]
+
+Allergy history updated on [2026-08] at the counter. Details were verified with the patient at pickup.
+Peanuts: swelling of the lips after a snack bar.
+Tree nuts, including almonds and cashews: hives on the chest.
+Cow's milk protein: bloating and loose stools, an intolerance rather than a true allergy.
+Sesame seed: rash around the mouth.
+Codeine: nausea and itching after a prior course.
+Bee and wasp venom: local swelling of the arm. The patient carries an epinephrine auto-injector.
+Pharmacist: [Pharmacist], PharmD, checked the list.
+Store location: [Address], [City], WA [ZIP]. Store line [Phone].
+
+[page 11]
+
+[Facility], Orchard Wing census grid
+| Age | Patient |
+| --- | --- |
+| 37 | [Patient] |
+| 54 | [Patient] |
+| 71 | [Patient] |
+Empty beds are left off this sheet.
+
+[page 12]
+
+RE: [Person] | [Age 0–17] | Visit [2024-04]
+
+To the attending physician:
+This letter follows up on the visit listed above. Imaging was ordered and the plan is unchanged.
+Regards,
+Referral coordinator

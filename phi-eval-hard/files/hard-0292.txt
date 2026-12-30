@@ -1,0 +1,129 @@
+Records request: 12 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to | Ship to
+--- | ---
+Thessaly Vandermeer | Fennimore Medical Group LLC
+15 Quince Boulevard SW | 31 Orchard Road
+Suite 21 | Seaton Falls, NB E1C 4R6
+Orrin, AB T3E 6P1 | Canada
+Canada | 
+(587) 555-0166 | 
+tvandermeer@example.invalid | 
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+[page 2]
+
+ALLERGY AND INTOLERANCE LIST
+Patient: Helena Kowalczyk
+Date of birth: 1968-02-19
+Health card: SYN-4471 082 365 KD
+MRN: SYN-ALG-118204
+Clinic: Brightwater Allergy and Immunology Centre
+Clinic address: 418 Parkview Crescent, Toronto, ON M4N 2P9
+
+Reconciled at the intake visit on 2026-08-14 at 10:20. Entries were confirmed with the patient and checked against the pharmacy profile.
+1. Penicillin: hives and throat tightness. Avoid all penicillin-class antibiotics.
+2. Sulfonamide antibiotics: facial swelling in childhood.
+3. Shellfish, especially shrimp and crab: wheezing within minutes of a meal.
+4. Latex: contact dermatitis at the wrist from examination gloves.
+5. ACE inhibitor intolerance: dry cough, recorded as an intolerance rather than an allergy.
+Reviewed by Dr. Ruth Sandhu, MD. Office 416-555-0164.
+
+[page 3]
+
+Larkspur Ridge Regional Hospital - Inpatient Discharge Abstract
+Patient: Daniel Donnelly
+MRN: SYN-EDT-35838
+Health card: SYN-100002474
+DOB: November 19, 1975
+Admitted: 27-Feb-2026 08:14
+Discharged: 03-Mar-2026  |  Length of stay: 4 days
+Attending: Dr. Robert Herrera, MD  |  Age at admission: 50 years
+Principal diagnosis: sigmoid diverticulitis
+Procedure: laparoscopic sigmoid colectomy
+Prior admission: 2016
+
+[page 4]
+
+﻿Appointment List - Brooks Family Practice,,,,,,,,,,,,,,,
+Printed 46366.659028 by billing,,,,,,,,,,,,,,,
+Appt ID,Appt Date,Start,MRN,Last Name,First Name,DOB,Sex,PHN,Home Phone,Provider,Visit Type,Reason,Status,Fee Code,Billed
+636529,46289,0.6875,90076575,Ndungu,Nyambura,23808,F,469889550,8.255550136E+09,"Agyeman, K",Video,follow-up,Attended,03.03CV,41.86
+636531,46289,0.697917,34901439,Okeke,Ngozi,25788,F,362799539,1.8255550133E+10,"Gagné, G",Video,form completion,Cancelled,,
+637458,46303,0.510417,90076575,Ndungu,Nyambura,23808,F,469889550,8.255550136E+09,"Agyeman, K",Office,lab review,Attended,03.03A,41.86
+638074,46317,0.572917,90076575,Ndungu,Nyambura,23808,F,469889550,8.255550136E+09,"Agyeman, K",Office,ear pain,Attended,03.03A,41.86
+638914,46331,0.458333,34901439,Okeke,Ngozi,25788,F,362799539,1.8255550133E+10,"Gagné, G",Phone,"chest pain, resolved",Attended,03.03CV,41.86
+640637,46359,0.552083,90076575,Ndungu,Nyambura,23808,F,469889550,8.255550136E+09,"Agyeman, K",Phone,follow-up,No-show,,
+,,,,,,,,,,,,,,,
+Total: 6,,,,,,,,,,,,,,,
+
+[page 5]
+
+Millbrook Riverbend Insurance Brokers | Office (602) 555-0115 | Client: Marisol Washington | Night desk (602) 555-0116 | Please reach Marisol Washington on the number listed first on the intake card.
+
+[page 6]
+
+Sleep Clinic Intake
+Larkmoor Pediatric Associates
+792 Sorrel Court, Suite 388, North Little Rock, AR 72116-4236
+Referring clinician: Dr. Michayla Vance, MD
+Referral date: 02/26/2026
+Emmersyn Ernst
+01/01/1966
+580 Hawthorn Circle
+Little Rock, AR 72201
+Reason for referral: ongoing pain in the left knee after a fall on ice
+Page 2 of 10
+
+[page 7]
+
+Contact Date,Time,Method,Contact Name,Relationship,Phone/Email,Outcome,Comment,Patient,DOB,Chart #
+2026-04-13,14:11,Phone,Ã‰mile GagnÃ©,Son,587-555-0115,Reached,Asked for callback re: results â€“ needs ptâ€™s consent first,"GagnÃ©, RenÃ©",07/01/1939,95076808
+2026-06-08,14:17,SMS,Ã‰mile GagnÃ©,Son,587-555-0115,Sent,Appt reminder sent to contact â€“ ptâ€™s request,"GagnÃ©, RenÃ©",07/01/1939,95076808
+2026-11-26,08:25,Phone,RenÃ© GagnÃ©,Self,780-555-0100,Reached,Phoned to go over the plan for AECOPD,"GagnÃ©, RenÃ©",07/01/1939,95076808
+
+[page 8]
+
+Narrative: Kevin Gilmore was admitted for two nights on the ward. Physiotherapy was arranged in Madison, Wisconsin before discharge.
+Countersigned by Lionel Rhoades, clinic nurse.
+
+[page 9]
+
+Respiratory clinic letter
+Dear Dr Haverford,
+Thank you for referring Miss Rhiannon Pugh, seen on Fri 22/09/23 at 14:05 with her father, Gethin Pugh. FEV1/FVC was 0.68, BP 118/74. Salbutamol 100 microgram, two puffs as needed. Appointments office: 020 7946 0143.
+
+[page 10]
+
+DISCHARGE
+Odessa Selwick, MD is the attending.
+Patient Corwin Thistlewood, 76 Pennywhistle Lane, St. Alder, Odessa Selwick, MD.
+
+[page 11]
+
+Dear participant,
+Our records for this visit list the following.
+  Participant: Joan Johnson
+  Visit date: 08/2024
+  City: Hamilton
+  Guardian: Lorraine Rodriguez
+Please contact the site with any corrections.
+
+[page 12]
+
+Hollis Bend Care Center, Cedar Wing census board
+Age	Pt Name
+92	Susana Koenig
+97	Azaan Grimm
+102	Gurnaz Kilgore
+Confirm each name against the wristband before the round.

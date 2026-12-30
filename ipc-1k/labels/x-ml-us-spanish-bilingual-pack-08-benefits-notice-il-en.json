@@ -1,0 +1,538 @@
+{
+ "entry": "x-ml-us-spanish-bilingual-pack-08-benefits-notice-il-en",
+ "pack": "x-ml-us-spanish-bilingual-pack-v1",
+ "file": "files/x-ml-us-spanish-bilingual-pack-08-benefits-notice-il-en.txt",
+ "sha256": "eb105d7da49b54e79b6b0ea09c895b9f2d9867fcf24b66b6e938f39377b77d74",
+ "chars": 819,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 27,
+   "end": 65,
+   "text": "Lakeshore County Family Support Office",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     27,
+     36
+    ],
+    [
+     37,
+     43
+    ],
+    [
+     44,
+     50
+    ],
+    [
+     51,
+     58
+    ],
+    [
+     59,
+     65
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 75,
+   "end": 123,
+   "text": "1400 Commerce Drive, Suite 210, Skokie, IL 60076",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     75,
+     79
+    ],
+    [
+     80,
+     88
+    ],
+    [
+     89,
+     94
+    ],
+    [
+     96,
+     101
+    ],
+    [
+     102,
+     105
+    ],
+    [
+     107,
+     113
+    ],
+    [
+     118,
+     123
+    ]
+   ],
+   "regionParts": [
+    [
+     115,
+     117
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 131,
+   "end": 145,
+   "text": "(847) 555-0124",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     132,
+     135
+    ],
+    [
+     137,
+     140
+    ],
+    [
+     141,
+     145
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 160,
+   "end": 177,
+   "text": "September 2, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 186,
+   "end": 207,
+   "text": "Daniel Herrera Ocampo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     186,
+     192
+    ],
+    [
+     193,
+     200
+    ],
+    [
+     201,
+     207
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 223,
+   "end": 238,
+   "text": "January 5, 1979",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     223,
+     230
+    ],
+    [
+     231,
+     232
+    ],
+    [
+     234,
+     238
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 244,
+   "end": 255,
+   "text": "991-23-4096",
+   "cls": "us-ssn",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.gov-ids",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     244,
+     247
+    ],
+    [
+     248,
+     250
+    ],
+    [
+     251,
+     255
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 267,
+   "end": 279,
+   "text": "SYN-M5530917",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     267,
+     270
+    ],
+    [
+     271,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 293,
+   "end": 307,
+   "text": "SYN-KD-4481027",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     293,
+     296
+    ],
+    [
+     297,
+     299
+    ],
+    [
+     300,
+     307
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 317,
+   "end": 355,
+   "text": "7019 Greenbriar Lane, Skokie, IL 60077",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.street-residential-address",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     317,
+     321
+    ],
+    [
+     322,
+     332
+    ],
+    [
+     333,
+     337
+    ],
+    [
+     339,
+     345
+    ],
+    [
+     350,
+     355
+    ]
+   ],
+   "regionParts": [
+    [
+     347,
+     349
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 363,
+   "end": 377,
+   "text": "(847) 555-0191",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     364,
+     367
+    ],
+    [
+     369,
+     372
+    ],
+    [
+     373,
+     377
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 446,
+   "end": 460,
+   "text": "August 1, 2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000018",
+   "start": 634,
+   "end": 643,
+   "text": "September",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000019",
+   "start": 693,
+   "end": 707,
+   "text": "(847) 555-0124",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     694,
+     697
+    ],
+    [
+     699,
+     702
+    ],
+    [
+     703,
+     707
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 769,
+   "end": 790,
+   "text": "Daniel Herrera Ocampo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     769,
+     775
+    ],
+    [
+     776,
+     783
+    ],
+    [
+     784,
+     790
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 804,
+   "end": 818,
+   "text": "SYN-KD-4481027",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     804,
+     807
+    ],
+    [
+     808,
+     810
+    ],
+    [
+     811,
+     818
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000012",
+   "start": 379,
+   "end": 392,
+   "text": "Benefit type:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 393,
+   "end": 397,
+   "text": "SNAP",
+   "reason": "program-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 402,
+   "end": 410,
+   "text": "Medicaid",
+   "reason": "program-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 476,
+   "end": 480,
+   "text": "TANF",
+   "reason": "program-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 518,
+   "end": 610,
+   "text": "If you disagree with this decision, you may ask for a hearing within 90 days of this notice.",
+   "reason": "legal-boilerplate",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    160,
+    177
+   ],
+   [
+    223,
+    238
+   ],
+   [
+    446,
+    460
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    160,
+    177
+   ],
+   [
+    446,
+    460
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

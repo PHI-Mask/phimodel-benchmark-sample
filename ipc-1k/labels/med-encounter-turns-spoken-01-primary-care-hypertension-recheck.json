@@ -1,0 +1,701 @@
+{
+ "entry": "med-encounter-turns-spoken-01-primary-care-hypertension-recheck",
+ "pack": "new-med-encounter-turns-spoken-v2",
+ "file": "files/med-encounter-turns-spoken-01-primary-care-hypertension-recheck.txt",
+ "sha256": "60319c03f3f9c0eeee62cd8091b0be982ce772c4749065fdca470b3ed453d40d",
+ "chars": 1630,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 29,
+   "text": "Kestrel Ridge Family Practice",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     7
+    ],
+    [
+     8,
+     13
+    ],
+    [
+     14,
+     20
+    ],
+    [
+     21,
+     29
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     7
+    ],
+    [
+     8,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 94,
+   "end": 104,
+   "text": "2026-09-14",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000003",
+   "start": 114,
+   "end": 126,
+   "text": "Marisol Vega",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     114,
+     121
+    ],
+    [
+     122,
+     126
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 142,
+   "end": 152,
+   "text": "1968-03-03",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     142,
+     146
+    ],
+    [
+     147,
+     149
+    ],
+    [
+     150,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 169,
+   "end": 183,
+   "text": "SYN-MRN-204817",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     169,
+     172
+    ],
+    [
+     173,
+     176
+    ],
+    [
+     177,
+     183
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 198,
+   "end": 213,
+   "text": "Andrea Whitcomb",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     198,
+     204
+    ],
+    [
+     205,
+     213
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 219,
+   "end": 231,
+   "text": "Marisol Vega",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     219,
+     226
+    ],
+    [
+     227,
+     231
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 233,
+   "end": 246,
+   "text": "Tessa Mueller",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     233,
+     238
+    ],
+    [
+     239,
+     246
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 300,
+   "end": 307,
+   "text": "Marisol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     300,
+     307
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 352,
+   "end": 359,
+   "text": "Marisol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     352,
+     359
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 509,
+   "end": 514,
+   "text": "Tessa",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     509,
+     514
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 546,
+   "end": 551,
+   "text": "TESSA",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     546,
+     551
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 834,
+   "end": 841,
+   "text": "Marisol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     834,
+     841
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 1133,
+   "end": 1140,
+   "text": "Marisol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1133,
+     1140
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1142,
+   "end": 1175,
+   "text": "March third, nineteen sixty-eight",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1142,
+     1147
+    ],
+    [
+     1148,
+     1153
+    ],
+    [
+     1155,
+     1163
+    ],
+    [
+     1164,
+     1169
+    ],
+    [
+     1170,
+     1175
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1271,
+   "end": 1278,
+   "text": "Marisol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1271,
+     1278
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 1280,
+   "end": 1330,
+   "text": "four oh three, five five five, zero one three nine",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1280,
+     1284
+    ],
+    [
+     1285,
+     1287
+    ],
+    [
+     1288,
+     1293
+    ],
+    [
+     1295,
+     1299
+    ],
+    [
+     1300,
+     1304
+    ],
+    [
+     1305,
+     1309
+    ],
+    [
+     1311,
+     1315
+    ],
+    [
+     1316,
+     1319
+    ],
+    [
+     1320,
+     1325
+    ],
+    [
+     1326,
+     1330
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1412,
+   "end": 1427,
+   "text": "October twelfth",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000034",
+   "start": 1433,
+   "end": 1438,
+   "text": "Tessa",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1433,
+     1438
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1455,
+   "end": 1462,
+   "text": "Marisol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1455,
+     1462
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000006",
+   "start": 184,
+   "end": 196,
+   "text": "Participants",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 287,
+   "end": 289,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 361,
+   "end": 367,
+   "text": "Mostly",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 446,
+   "end": 448,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 553,
+   "end": 556,
+   "text": "One",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 658,
+   "end": 660,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 782,
+   "end": 790,
+   "text": "ramipril",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 813,
+   "end": 823,
+   "text": "amlodipine",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000022",
+   "start": 843,
+   "end": 846,
+   "text": "Yes",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 928,
+   "end": 930,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 949,
+   "end": 957,
+   "text": "ramipril",
+   "reason": "medical-medication",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 1031,
+   "end": 1035,
+   "text": "eGFR",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 1060,
+   "end": 1062,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 1177,
+   "end": 1179,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000032",
+   "start": 1377,
+   "end": 1379,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1464,
+   "end": 1470,
+   "text": "Thanks",
+   "reason": "turn-opening-word",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1508,
+   "end": 1510,
+   "text": "DR",
+   "reason": "speaker-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    94,
+    104
+   ],
+   [
+    142,
+    152
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    94,
+    104
+   ],
+   [
+    1412,
+    1427
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     215,
+     217
+    ],
+    "text": "MD",
+    "target": [
+     198,
+     213
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

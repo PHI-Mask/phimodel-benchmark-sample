@@ -1,0 +1,168 @@
+Records request: 14 documents attached
+
+----- Page 1 of 14 -----
+
+DECISION REVIEW REQUEST RECEIPT
+Fairmont Gate Regional Benefits Office
+Name: [Employee]
+Social Security Number: [SSN]
+Benefits line: [Phone]
+Phone: [Phone]
+Station 384. Benefit type: pension
+
+----- Page 2 of 14 -----
+
+[Facility]
+[Address], [City], ON [ZIP]
+Wound Swab Culture and Susceptibility
+Patient: [Employee] | Date of birth: [DOB] | Health card: [PHN] | Medical record number: [MRN]
+Accession: [Accession] | Ordering provider: Dr. [Clinician], MD | Ordering clinic: [Facility]
+Specimen: swab from the left heel wound, 4.2 x 2.8 cm on the requisition
+Collected: [2026-07] 15:05. Received: [2026-07] 16:40. Final: [2026-08] 10:30.
+Organism: Staphylococcus aureus (MSSA), heavy growth
+
+Susceptibility
+Antibiotic                     Interpretation
+Cloxacillin                    S
+Cefazolin                      S
+Clindamycin                    S
+Trimethoprim-sulfamethoxazole  S
+Erythromycin                   R
+Ciprofloxacin                  R
+
+Comments: Cloxacillin is reported in place of oxacillin for this isolate. No inducible clindamycin resistance was detected on the D-test.
+[Facility]
+Phone [Phone]
+
+----- Page 3 of 14 -----
+
+JOB 0869
+To: [Person]
+Fax: [Fax]
+Phone: [Phone]
+From: [Facility]
+Fax: [Fax]
+Phone: [Phone]
+Date: [2026-08]  Time: 2:15 PM
+Pages (including cover): 3
+Re: Visit summary from [2026-08] for [Person]
+Your visit summary and the current medicine list are attached. Call the clinic if any page is missing or unclear.
+This transmission contains confidential health information for the named recipient only.
+
+----- Page 4 of 14 -----
+
+Transcript: [Facility]
+Speaker 2: yes this is [Employee] calling about the refill, and the name on the account is [Employee].
+
+----- Page 5 of 14 -----
+
+Patient: [Employee]
+Date of birth: [DOB]
+MRN: [MRN]
+Health card no.: [PHN]
+Phone: [Phone]
+Clinic note, atrial fibrillation review.
+Scale: CHA2DS2-VASc 3 of 9.
+Plan: continue anticoagulation and recheck in 6 months.
+
+----- Page 6 of 14 -----
+
+Heart failure clinic
+Patient: [Employee]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [L9T]
+Scale: KCCQ-12
+Score: 66 of 100
+Scale: PHQ-9
+Score: 14
+
+----- Page 7 of 14 -----
+
+OCCUPATIONAL FITNESS AND LUNG FUNCTION REPORT
+Patient: [Employee] | Date of birth: [Age 46–64] | Health card: [PHN] | MRN: [MRN] | Clinic: [Facility]
+
+Spirometry and screening were done on [2026-08] in the fitness lab.
+FEV1 2.8 L, FVC 3.6 L, ratio 0.78, within the predicted range.
+Grip strength 31 kg right hand and 29 kg left hand.
+Hearing threshold 25 dB at 1000 Hz in the right ear.
+Visual acuity 20/30 left eye and 20/25 right eye.
+Waist 92 cm, ankle-brachial index 0.96.
+Lab location: [Address], [City], AB [ZIP]. Reviewed by Dr. [Clinician], MD, respirology. Phone [Phone].
+
+----- Page 8 of 14 -----
+
+AUTHORISATION TO RELEASE HEALTH INFORMATION
+I, [Person], authorise release of my records to my daughter [Relative]. SSN [SSN]. This authorisation is valid for 12 months under form version 20190601.
+Signed this [Date], in the presence of [Employee].
+
+----- Page 9 of 14 -----
+
+Harrow Ridge Cedarbrook Hardware Ltd. | [Address], [City], TX [ZIP] | Main [Phone] | Owner mobile: [Phone] | Re: Supplier credit application for [Person] | Please text the owner first, and send the signed form to the main address above.
+
+----- Page 10 of 14 -----
+
+[Facility]
+[Address], [City], ON [ZIP]
+Telephone: [Phone]
+Email: [Email]
+
+[DATE OF MAILING]
+
+<<PATIENT FULL NAME>>
+{{mailing_address}}
+Member number: {{member_number}}
+
+Dear <<PATIENT FULL NAME>>:
+
+We are writing to tell you that on
+  [EVENT DATE] an unauthorized person
+  signed in to a shared drive account at our clinic and copied intake forms.
+The forms may have included your name, telephone number and mailing address.
+
+We are required to tell you about this under the Personal Health Information Protection Act, 2004. We have also reported the incident to the Information and Privacy Commissioner of Ontario.
+
+What we are doing: we rotated every password on shared accounts, turned on multi-factor sign-in for all staff, and retrained staff on sign-in alerts.
+You may ask for a record of who accessed your file, and we will answer within the time the law sets.
+
+Yours truly,
+
+[Person]
+Clinic Director
+[Facility]
+Questions: call [Phone].
+
+----- Page 11 of 14 -----
+
+Clinic visit transcript
+
+Dr. [Clinician]: Any pain today?
+Patient: A little.
+Dr. [Clinician]: Where does it hurt?
+Patient: Mostly my left shoulder when I lift my arm.
+Dr. [Clinician]: How long has it been going on?
+Patient: About two weeks.
+Dr. [Clinician]: We will start with an exam and then decide about imaging.
+
+----- Page 12 of 14 -----
+
+Lease agreement notice of default
+Holbrand Claims Service asks that calls go through the front desk first.
+The claimant, [Employee], can be reached at Tél. [Phone] during business hours.
+
+----- Page 13 of 14 -----
+
+Intake question (free text), clinic portal
+Patient: [Employee], 31, type 1 diabetes. Lives in [Place], about 90 minutes from the hospital.
+What is the usual insulin infusion approach in DKA when the glucose is only 190 mg/dL and the ketones are high?
+She texted that her pump site failed overnight and she has been vomiting since 6 am.
+
+----- Page 14 of 14 -----
+
+PERSONNEL FILE NOTICE
+Coldwater Freight Services
+Phone: [Phone]
+Re: [Employee]
+SSN (last 4): [Gov ID]
+This notice confirms the employment dates on file and the current pay schedule for the employee named above.
+Employment status: hourly, full time

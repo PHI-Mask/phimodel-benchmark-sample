@@ -1,0 +1,183 @@
+Records request: 12 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to,Ship to
+Thessaly Vandermeer,Fennimore Medical Group LLC
+15 Quince Boulevard SW,31 Orchard Road
+Suite 21,"Seaton Falls, NB E1C 4R6"
+"Orrin, AB T3E 6P1",Canada
+Canada,
+(587) 555-0166,
+tvandermeer@example.invalid,
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+[page 2]
+
+Colleague Dr. Philippa Mwangi, 38F, GP partner, was seen at Ormeside Fertility Clinic on 20 May. AMH low. Her email is pmwangi@example.org. Counsel on egg freezing?
+
+[page 3]
+
+DISABILITY EXAM BANNER
+Elkhorn Bend Veterans Service Office
+Duy Mak, SSN: 952-21-5379
+Form 21-4192 OMB control number 2900-0065
+Phone: (512) 555-0160
+Station 217. Review type: compensation
+
+[page 4]
+
+Here is my pathology report with the personal info removed. Can someone explain what the diagnosis line means and whether the margins matter?
+
+CEDAR RIDGE PATHOLOGY SERVICES
+Surgical Pathology Report
+Suite 310, 1185 Juniper Crescent, Red Deer, AB T4N 6C2
+Tel: (403) 555-0167   Fax: (403) 555-0168
+
+Patient Name:                        Sex: F    Age: 
+MRN:              
+Health Care No.:                     
+DOB:                    
+Ordering Provider: Dr. Marisol Tennant
+Accession No.:                 
+Date Collected: 2024-03-11    Date Received: 2024-03-11
+Date Reported: 2024-03-14
+
+SPECIMEN: Skin, left upper back, excision
+
+CLINICAL HISTORY: Changing pigmented lesion, approx. 9 mm, noted by patient over 8 months. Family history of melanoma (details not provided).
+
+GROSS DESCRIPTION: Received in formalin labelled with patient name and "L upper back" is an ellipse of skin measuring 2.2 x 1.1 x 0.6 cm. Overlying a 0.9 cm tan-brown to dark brown macule with irregular borders. Sectioned and entirely submitted in cassettes A1-A4.
+
+MICROSCOPIC DESCRIPTION: Sections show a junctional and compound melanocytic proliferation with nests of atypical melanocytes extending along the dermoepidermal junction. Mild cytologic atypia with enlarged nuclei and prominent nucleoli is present. Mitoses are rare (<1/mm2), none atypical. Dermal component shows maturation toward the base. No ulceration. Background solar elastosis.
+
+Breslow thickness: 0.4 mm
+Clark level: II
+Mitotic rate: 1/mm2
+Ulceration: Absent
+
+DIAGNOSIS:
+Skin, left upper back, excision:
+- Melanocytic nevus with architectural and cytologic atypia (dysplastic nevus), moderate.
+- Margins: Peripheral and deep margins involved by atypical melanocytic nevus cells, focally within 1 mm of the peripheral margin.
+
+COMMENT: Features are in keeping with a dysplastic nevus. Melanoma is not identified. Given the margin involvement, re-excision with 2 mm margins is recommended to clear the lesion. Correlation with clinical follow-up advised.
+
+Electronically signed by: Dr. Paul Engquist, MD, FRCPC
+Date: 2024-03-14 16:42
+
+Page 1 of 2
+
+[page 5]
+
+Q. Where did you park the delivery van?
+Mikhail Fox: Behind the loading dock, near the cooler.
+Q. Between the two shifts, who walked in through the side entrance?
+Mikhail Fox: Mostly the overnight staff, I would guess, and nobody else came by.
+
+[page 6]
+
+Dossier de consultation
+Clinique Rivage-Nord
+Patient: Daniel Nguyen
+Dossier patient: SYN-DAL-990079 - 07/10/1966
+SpO2 98%
+Visite 3
+
+[page 7]
+
+Psychiatry outpatient note - Dashiell Fairbourne, seen 7/14/23 by video.
+Mood 4/10, sleep poor, no ideation. PHQ-9 12. Sertraline 50 mg since 2018; consider 1/2 tab titration.
+
+[page 8]
+
+Intake card
+Patient name:   Tanisha Herrera-
+                Lee
+Visit date:     09/04/2026
+Date of birth:  10/08/1957
+Unit:           Rm 253-B
+Page 7 of 15
+
+[page 9]
+
+[11:30] Hilary Dunstan: please remove my husband Desmond as emergency contact, his number is 707-555-0133
+[11:31] Agent: Done. I have deleted 707-555-0133.
+--- audit ---
+11:31:04 INFO contact_update subject=Hilary Dunstan field=emergency_contact removed=707-555-0133 http=200
+
+[page 10]
+
+HYGIENE AND MOBILITY SIGN-OFF
+Facility:
+  Brookmere Community Hospital
+Address:
+  29 Tamarack Lane, Hamilton, ON L8P 4W3
+Patient:
+  Ravi Desai
+DOB:
+  1949-06-21
+MRN:
+  SYN-NF-384917
+Encounter:
+  SYN-ENC-8290461
+Health card:
+  SYN-2469 150 713 BV
+Admitted:
+  2026-09-24
+Age:
+  77
+
+Sign-off date: 2026-09-27
+Height 1.72 m, weight 81.4 kg, BMI 27.5 kg/m2
+
+Task: Bathing and skin check
+  Completed: 08:15 by PC
+  Skin: intact over the sacrum with no new redness.
+
+Task: Breakfast intake
+  Completed: 08:40 by PC
+  Intake: 75% of the tray, with the protein shake finished.
+
+Task: Walk in corridor with frame
+  Completed: 11:40 by M.Y.
+  Tolerance: walked with one assist and no chest pressure reported.
+
+Task: Turn to left side
+  Completed: 14:05 by M.Y.
+  Pressure areas checked during the turn.
+
+Task: Oral care
+  Completed: 20:10 by PC
+  Teeth brushed with the patient seated upright.
+
+Key to initials: PC = Paige Chan, RN; M.Y. = Maureen Yang, RPN.
+After the corridor walk with the frame, Ravi asked for a shower chair next time.
+
+[page 11]
+
+DISCHARGE SUMMARY
+Patient: Saoirse Kettle
+Discharge facility: Home or self care, 140 Wicklow Road, Tarrant
+Activity as tolerated.
+
+[page 12]
+
+Statement of fees
+Redbud Attorneys at Law
+690 Pinecrest Loop, Suite 310, Hoover, AL 35226-8698
+Statement date: 09/24/2026
+Account number: SYN-STM-4116714
+Kiri Gallagher
+PO Box 4982
+Tuscaloosa, AL 35401
+Amount due: $783.81
+Page 5 of 11

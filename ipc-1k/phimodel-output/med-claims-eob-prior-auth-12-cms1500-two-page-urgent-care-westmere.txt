@@ -1,0 +1,30 @@
+CMS-1500 PROFESSIONAL CLAIM EXTRACT, PAGE 1
+1a. Insured's ID number: [Health ID]
+2. Patient's name: [Patient]
+3. Patient's birth date: [DOB]
+4. Insured's name: [Patient]
+5. Patient's address: [Address]
+5. City, state and ZIP: [Place], MO [ZIP]
+11. Insured's policy group or group number: [ID]
+11c. Insurance plan name: Westmere Health Benefits
+26. Patient's account number: [ID]
+
+21. Diagnosis codes: A. S93.401A
+
+Box 24
+24A DATES   24B POS   24D CPT   24F CHARGES   24G UNITS   24J NPI
+[2026-08] [2026-08]   20   99213   $148.00   1   [NPI]
+[2026-08] [2026-08]   20   73610   $96.00   1   [NPI]
+[2026-08] [2026-08]   20   29540   $38.00   1   [NPI]
+
+31. Rendering provider: Dr. [Clinician]
+28. Total charge: $282.00   29. Amount paid: $0.00
+32. Service facility: [Facility], [Address], [City], MO [ZIP]
+33. Billing provider phone: [Phone], NPI [NPI]
+
+PAGE 2 OF 2
+2. Patient's name: [Patient]
+1a. Insured's ID number: [Health ID]
+26. Patient's account number: [ID]
+
+Attachment to this claim: the visit note and the imaging report from the same encounter are enclosed. Please direct questions about this attachment to the billing office at the phone number shown on page 1.

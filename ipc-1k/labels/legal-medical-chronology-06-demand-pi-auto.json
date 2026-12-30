@@ -1,0 +1,1914 @@
+{
+ "entry": "legal-medical-chronology-06-demand-pi-auto",
+ "pack": "legal-medical-chronology-v1",
+ "file": "files/legal-medical-chronology-06-demand-pi-auto.txt",
+ "sha256": "67645567abf8505bd61ee37ff5711ecc43b1f98be137bccb6cfbe2366db0f2d6",
+ "chars": 2789,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 24,
+   "text": "Ocotillo Ridge Law Group",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     0,
+     8
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     19,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 25,
+   "end": 82,
+   "text": "4400 N. Saguaro Commons Blvd, Suite 210, Tucson, AZ 85718",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     25,
+     29
+    ],
+    [
+     30,
+     31
+    ],
+    [
+     33,
+     40
+    ],
+    [
+     41,
+     48
+    ],
+    [
+     49,
+     53
+    ],
+    [
+     55,
+     60
+    ],
+    [
+     61,
+     64
+    ],
+    [
+     66,
+     72
+    ],
+    [
+     77,
+     82
+    ]
+   ],
+   "regionParts": [
+    [
+     74,
+     76
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 87,
+   "end": 99,
+   "text": "520-555-0131",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     87,
+     90
+    ],
+    [
+     91,
+     94
+    ],
+    [
+     95,
+     99
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 108,
+   "end": 120,
+   "text": "520-555-0132",
+   "cls": "fax",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     108,
+     111
+    ],
+    [
+     112,
+     115
+    ],
+    [
+     116,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 122,
+   "end": 140,
+   "text": "September 18, 2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 172,
+   "end": 187,
+   "text": "Marcus Delahaye",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     172,
+     178
+    ],
+    [
+     179,
+     187
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 218,
+   "end": 250,
+   "text": "Granite Shoals Indemnity Company",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     218,
+     225
+    ],
+    [
+     226,
+     232
+    ],
+    [
+     233,
+     242
+    ],
+    [
+     243,
+     250
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 251,
+   "end": 265,
+   "text": "P.O. Box 77120",
+   "cls": "postal-address",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     251,
+     252
+    ],
+    [
+     253,
+     254
+    ],
+    [
+     256,
+     259
+    ],
+    [
+     260,
+     265
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 302,
+   "end": 320,
+   "text": "Teodoro Villaseñor",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     302,
+     309
+    ],
+    [
+     310,
+     320
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 337,
+   "end": 355,
+   "text": "Priscilla Oakhurst",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     337,
+     346
+    ],
+    [
+     347,
+     355
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 368,
+   "end": 383,
+   "text": "GSI-2025-118407",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     368,
+     371
+    ],
+    [
+     372,
+     376
+    ],
+    [
+     377,
+     383
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 390,
+   "end": 400,
+   "text": "06/14/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000018",
+   "start": 414,
+   "end": 428,
+   "text": "PAP-7731-40926",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     414,
+     417
+    ],
+    [
+     418,
+     422
+    ],
+    [
+     423,
+     428
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 471,
+   "end": 479,
+   "text": "Delahaye",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     471,
+     479
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 499,
+   "end": 509,
+   "text": "Villaseñor",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     499,
+     509
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 636,
+   "end": 644,
+   "text": "Oakhurst",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     636,
+     644
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 826,
+   "end": 836,
+   "text": "Villaseñor",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     826,
+     836
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 865,
+   "end": 893,
+   "text": "Saguaro Vista Medical Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     865,
+     872
+    ],
+    [
+     873,
+     878
+    ],
+    [
+     879,
+     886
+    ],
+    [
+     887,
+     893
+    ]
+   ],
+   "distinctive": [
+    [
+     865,
+     872
+    ],
+    [
+     873,
+     878
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 925,
+   "end": 950,
+   "text": "left shoulder labral tear",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     925,
+     929
+    ],
+    [
+     930,
+     938
+    ],
+    [
+     939,
+     945
+    ],
+    [
+     946,
+     950
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 963,
+   "end": 978,
+   "text": "cervical sprain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     963,
+     971
+    ],
+    [
+     972,
+     978
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 994,
+   "end": 1007,
+   "text": "rib contusion",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     994,
+     997
+    ],
+    [
+     998,
+     1007
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1061,
+   "end": 1077,
+   "text": "Anika Rademacher",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1061,
+     1066
+    ],
+    [
+     1067,
+     1077
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1081,
+   "end": 1107,
+   "text": "Desert Willow Orthopaedics",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1081,
+     1087
+    ],
+    [
+     1088,
+     1094
+    ],
+    [
+     1095,
+     1107
+    ]
+   ],
+   "distinctive": [
+    [
+     1081,
+     1087
+    ],
+    [
+     1088,
+     1094
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1121,
+   "end": 1147,
+   "text": "arthroscopic labral repair",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1121,
+     1133
+    ],
+    [
+     1134,
+     1140
+    ],
+    [
+     1141,
+     1147
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1159,
+   "end": 1169,
+   "text": "08/19/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000041",
+   "start": 1301,
+   "end": 1329,
+   "text": "Saguaro Vista Medical Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1301,
+     1308
+    ],
+    [
+     1309,
+     1314
+    ],
+    [
+     1315,
+     1322
+    ],
+    [
+     1323,
+     1329
+    ]
+   ],
+   "distinctive": [
+    [
+     1301,
+     1308
+    ],
+    [
+     1309,
+     1314
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1332,
+   "end": 1342,
+   "text": "06/14/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000043",
+   "start": 1345,
+   "end": 1355,
+   "text": "$14,862.40",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1346,
+     1348
+    ],
+    [
+     1349,
+     1352
+    ],
+    [
+     1353,
+     1355
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1360,
+   "end": 1386,
+   "text": "Desert Willow Orthopaedics",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1360,
+     1366
+    ],
+    [
+     1367,
+     1373
+    ],
+    [
+     1374,
+     1386
+    ]
+   ],
+   "distinctive": [
+    [
+     1360,
+     1366
+    ],
+    [
+     1367,
+     1373
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1389,
+   "end": 1399,
+   "text": "06/23/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000046",
+   "start": 1400,
+   "end": 1410,
+   "text": "09/09/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000047",
+   "start": 1413,
+   "end": 1423,
+   "text": "$31,215.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1414,
+     1416
+    ],
+    [
+     1417,
+     1420
+    ],
+    [
+     1421,
+     1423
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1428,
+   "end": 1448,
+   "text": "Tanque Verde Imaging",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1428,
+     1434
+    ],
+    [
+     1435,
+     1440
+    ],
+    [
+     1441,
+     1448
+    ]
+   ],
+   "distinctive": [
+    [
+     1428,
+     1434
+    ],
+    [
+     1435,
+     1440
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 1451,
+   "end": 1461,
+   "text": "07/02/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000050",
+   "start": 1464,
+   "end": 1473,
+   "text": "$2,980.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1465,
+     1466
+    ],
+    [
+     1467,
+     1470
+    ],
+    [
+     1471,
+     1473
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1478,
+   "end": 1502,
+   "text": "Rillito Physical Therapy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1478,
+     1485
+    ],
+    [
+     1486,
+     1494
+    ],
+    [
+     1495,
+     1502
+    ]
+   ],
+   "distinctive": [
+    [
+     1478,
+     1485
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1505,
+   "end": 1515,
+   "text": "06/30/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000053",
+   "start": 1516,
+   "end": 1526,
+   "text": "09/12/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000054",
+   "start": 1529,
+   "end": 1538,
+   "text": "$6,447.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1530,
+     1531
+    ],
+    [
+     1532,
+     1535
+    ],
+    [
+     1536,
+     1538
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 1543,
+   "end": 1565,
+   "text": "Pima Saguaro Ambulance",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1543,
+     1547
+    ],
+    [
+     1548,
+     1555
+    ],
+    [
+     1556,
+     1565
+    ]
+   ],
+   "distinctive": [
+    [
+     1543,
+     1547
+    ],
+    [
+     1548,
+     1555
+    ]
+   ]
+  },
+  {
+   "id": "target-000056",
+   "start": 1568,
+   "end": 1578,
+   "text": "06/14/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000057",
+   "start": 1581,
+   "end": 1590,
+   "text": "$1,740.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1582,
+     1583
+    ],
+    [
+     1584,
+     1587
+    ],
+    [
+     1588,
+     1590
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 1636,
+   "end": 1646,
+   "text": "Villaseñor",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1636,
+     1646
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 1674,
+   "end": 1695,
+   "text": "Sandoval Tile & Stone",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.employer",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1674,
+     1682
+    ],
+    [
+     1683,
+     1687
+    ],
+    [
+     1690,
+     1695
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 1699,
+   "end": 1705,
+   "text": "$29.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1700,
+     1702
+    ],
+    [
+     1703,
+     1705
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 1811,
+   "end": 1821,
+   "text": "$15,340.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1812,
+     1814
+    ],
+    [
+     1815,
+     1818
+    ],
+    [
+     1819,
+     1821
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 1907,
+   "end": 1915,
+   "text": "December",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000065",
+   "start": 1936,
+   "end": 1956,
+   "text": "Bluestem Health Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1936,
+     1944
+    ],
+    [
+     1945,
+     1951
+    ],
+    [
+     1952,
+     1956
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 2029,
+   "end": 2039,
+   "text": "$19,606.12",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2030,
+     2032
+    ],
+    [
+     2033,
+     2036
+    ],
+    [
+     2037,
+     2039
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 2056,
+   "end": 2072,
+   "text": "BHP-4471-0920-01",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2056,
+     2059
+    ],
+    [
+     2060,
+     2064
+    ],
+    [
+     2065,
+     2069
+    ],
+    [
+     2070,
+     2072
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2389,
+   "end": 2400,
+   "text": "$100,000.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     2390,
+     2393
+    ],
+    [
+     2394,
+     2397
+    ],
+    [
+     2398,
+     2400
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 2425,
+   "end": 2433,
+   "text": "Oakhurst",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2425,
+     2433
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 2485,
+   "end": 2501,
+   "text": "October 20, 2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000072",
+   "start": 2596,
+   "end": 2620,
+   "text": "Ocotillo Ridge Law Group",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2596,
+     2604
+    ],
+    [
+     2605,
+     2610
+    ],
+    [
+     2611,
+     2614
+    ],
+    [
+     2615,
+     2620
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 2622,
+   "end": 2639,
+   "text": "Alma R. Castañeda",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2622,
+     2626
+    ],
+    [
+     2627,
+     2628
+    ],
+    [
+     2630,
+     2639
+    ]
+   ]
+  },
+  {
+   "id": "target-000074",
+   "start": 2656,
+   "end": 2668,
+   "text": "520-555-0135",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2656,
+     2659
+    ],
+    [
+     2660,
+     2663
+    ],
+    [
+     2664,
+     2668
+    ]
+   ]
+  },
+  {
+   "id": "target-000075",
+   "start": 2673,
+   "end": 2713,
+   "text": "acastaneda@ocotilloridge.mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     2673,
+     2683
+    ],
+    [
+     2684,
+     2697
+    ],
+    [
+     2698,
+     2701
+    ],
+    [
+     2702,
+     2709
+    ],
+    [
+     2710,
+     2713
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 267,
+   "end": 273,
+   "text": "Austin",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     267,
+     273
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 278,
+   "end": 283,
+   "text": "78755",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     278,
+     283
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000009",
+   "start": 290,
+   "end": 300,
+   "text": "Our Client",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 323,
+   "end": 335,
+   "text": "Your Insured",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 358,
+   "end": 367,
+   "text": "Claim No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 386,
+   "end": 389,
+   "text": "D/L",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 403,
+   "end": 413,
+   "text": "Policy No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 430,
+   "end": 460,
+   "text": "Time-Limited Settlement Demand",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 812,
+   "end": 820,
+   "text": "Injuries",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 952,
+   "end": 960,
+   "text": "S43.432A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000029",
+   "start": 980,
+   "end": 988,
+   "text": "S13.4XXA",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000031",
+   "start": 1009,
+   "end": 1017,
+   "text": "S20.212A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000035",
+   "start": 1149,
+   "end": 1154,
+   "text": "29807",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000037",
+   "start": 1225,
+   "end": 1241,
+   "text": "Medical Specials",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1245,
+   "end": 1253,
+   "text": "Provider",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1256,
+   "end": 1272,
+   "text": "Dates of Service",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1275,
+   "end": 1282,
+   "text": "Charges",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000058",
+   "start": 1608,
+   "end": 1618,
+   "text": "$57,244.90",
+   "reason": "monetary-amount",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 1620,
+   "end": 1630,
+   "text": "Lost Wages",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 1918,
+   "end": 1934,
+   "text": "Health Plan Lien",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 2257,
+   "end": 2263,
+   "text": "Demand",
+   "reason": "document-field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 2754,
+   "end": 2768,
+   "text": "ORLG 0001-0388",
+   "reason": "bates-page-cite",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    122,
+    140
+   ],
+   [
+    390,
+    400
+   ],
+   [
+    1159,
+    1169
+   ],
+   [
+    1332,
+    1342
+   ],
+   [
+    1389,
+    1399
+   ],
+   [
+    1400,
+    1410
+   ],
+   [
+    1451,
+    1461
+   ],
+   [
+    1505,
+    1515
+   ],
+   [
+    1516,
+    1526
+   ],
+   [
+    1568,
+    1578
+   ],
+   [
+    2472,
+    2481
+   ],
+   [
+    2485,
+    2501
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    122,
+    140
+   ],
+   [
+    390,
+    400
+   ],
+   [
+    1159,
+    1169
+   ],
+   [
+    1332,
+    1342
+   ],
+   [
+    1389,
+    1399
+   ],
+   [
+    1400,
+    1410
+   ],
+   [
+    1451,
+    1461
+   ],
+   [
+    1505,
+    1515
+   ],
+   [
+    1516,
+    1526
+   ],
+   [
+    1568,
+    1578
+   ],
+   [
+    2485,
+    2501
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     467,
+     469
+    ],
+    "text": "Mr",
+    "target": [
+     471,
+     479
+    ]
+   },
+   {
+    "word": [
+     495,
+     497
+    ],
+    "text": "Mr",
+    "target": [
+     499,
+     509
+    ]
+   },
+   {
+    "word": [
+     632,
+     634
+    ],
+    "text": "Ms",
+    "target": [
+     636,
+     644
+    ]
+   },
+   {
+    "word": [
+     822,
+     824
+    ],
+    "text": "Mr",
+    "target": [
+     826,
+     836
+    ]
+   },
+   {
+    "word": [
+     1057,
+     1059
+    ],
+    "text": "Dr",
+    "target": [
+     1061,
+     1077
+    ]
+   },
+   {
+    "word": [
+     1632,
+     1634
+    ],
+    "text": "Mr",
+    "target": [
+     1636,
+     1646
+    ]
+   },
+   {
+    "word": [
+     2421,
+     2423
+    ],
+    "text": "Ms",
+    "target": [
+     2425,
+     2433
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

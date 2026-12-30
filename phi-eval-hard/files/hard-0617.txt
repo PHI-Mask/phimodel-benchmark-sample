@@ -1,0 +1,145 @@
+Scanned packet, 12 pages, text layer
+
+----- Page 1 of 12 -----
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+| Bill to | Ship to |
+|---|---|
+| Saltmarsh Logistics Company | Idris Fenwhistle |
+| 8800 Wharf Drive | 903 Cormorant Way |
+| Brackett, OH 44115 | Harlow Bay, NS B3H 2M4 |
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+----- Page 2 of 12 -----
+
+Tallow Ridge Internal Medicine Group, Schedule for the day
+11:15  Oct 4, 2026  Clinic Room 14, Bed 1  Joseph Kowalski "Nicole"  Mar 13, 1978  SYN-PLR-84202133
+Reason: Wound check
+
+----- Page 3 of 12 -----
+
+Disability examination report, detail
+Veteran: Iliya Bledsoe
+Last four of SSN: 7546   Rank SPC   Specialty 68W Combat Medic
+Examiner: Ashar Cook, NP
+Examination date: 08/11/2026
+Facility: Bramwell Crossing VA Medical Center
+
+----- Page 4 of 12 -----
+
+Section 3: Enclosures
+Date of letter: 01/08/2026
+Dear Veteran:
+Our review followed the M21-1 manual on how to weigh lay statements, and the decision reflects that guidance.
+Social Security Number: 965-11-5729
+Office: Lowmarch Records Office
+Phone: (321) 555-0164
+Signed: Henri Rivas, Claims Analyst
+Template revised MAR 2024
+
+----- Page 5 of 12 -----
+
+CLINIC NOTE
+
+Ms. Dalia Merrowind moved to Harlowe Pike, BC last spring. Her visit with Dr. Kim Parrow at Vessmoor Quill Health Centre on May 3rd, 2023 went well. Imaging at Thessaly Down Radiology on 7/7/2023 showed no change.
+
+She attended Emergency on 08/21/2023 with chest pain; the MDT reviewed her on 08/24/2023.
+
+Signed: Ruth Calloway, RN
+
+----- Page 6 of 12 -----
+
+Here's my CBC and iron panel from last week with my personal info blacked out. Can someone explain what the low MCV and ferritin mean?
+
+HARBORLINE REFERENCE LABORATORY
+1190 Crescent Park Dr, Suite 300, Dayton, OH 45409
+
+Patient Name:  [REDACTED]
+DOB:   [REDACTED]     Sex: F
+MRN:[REDACTED]
+Address: [REDACTED]
+Phone:    [REDACTED]
+
+Ordering Provider:  Renata Oyelaran, MD      Collected: 03/11/2024 07:42
+Accession #: [REDACTED]
+Copy To:  Helen Voss-Almeida, DO
+
+TEST                  RESULT    FLAG   UNITS      REFERENCE
+WBC                   6.8              K/uL       4.0-11.0
+RBC                   4.02      L      M/uL       4.20-5.40
+Hemoglobin            11.4      L      g/dL       12.0-15.5
+Hematocrit            35.1      L      %          36.0-46.0
+MCV                   76        L      fL         80-100
+RDW                   15.8      H      %          11.5-14.5
+Platelets             245              K/uL       150-400
+Ferritin              9         L      ng/mL      15-150
+
+Comment: Microcytic indices consistent with reduced iron stores. Clinical correlation advised.
+
+Electronically signed: Tobias Keane, MD, Clinical Pathology
+03/12/2024 14:05
+
+----- Page 7 of 12 -----
+
+# Discharge record
+
+| Field | Value |
+| --- | --- |
+| Patient | Nikolaos Varvarigos |
+| MRN | 5528093 |
+| Age | 95 |
+| Sex | M |
+| Admitted | 2026-07-04 |
+| Discharged | 2026-07-09 |
+| Diagnosis | cellulitis |
+| Medicines | flucloxacillin |
+
+----- Page 8 of 12 -----
+
+Ward 4B handover chat
+Mags: bed 3 obs stable, BP 118/76, can you check her drain?
+Lines: yes, I'll take bay 4 after the ward round
+Mags: thanks, she needs her IV antibiotics at 14:00
+Lines: on it
+
+----- Page 9 of 12 -----
+
+Participant listing
+Status of Beatrice Fountain: active. Site location: Preston, Minnesota. Next visit booked.
+Notes from Beatrice Fountain, the guardian of the patient, are attached.
+
+----- Page 10 of 12 -----
+
+Larchmont Senior Living, Orchard Unit census grid
+Resident           Bed   Room   Dose     Count
+Lidia Gaynor       93    106    119 mg   96
+Sahara Milan       100   114    92 mg    106
+Amardeep Alberts   107   122    101 mg   116
+Empty beds are left off this sheet.
+
+----- Page 11 of 12 -----
+
+Imagerie diagnostique / Diagnostic imaging requisition
+Clinic address: 957 avenue des Nuages-Sereins | Adresse postale du patient : 957 avenue des Nuages-Sereins
+Requested exam: MR Enterography
+Clinical question: Active terminal ileal inflammation
+
+----- Page 12 of 12 -----
+
+<ClinicalDocument>
+<recordTarget><patientRole><patient>
+<name><given>Velmora</given><family>Tressigny</family></name>
+</patient></patientRole></recordTarget>
+<component><section><entry><substanceAdministration classCode="SBADM" moodCode="EVN">
+<routeCode code="C28161" codeSystem="2.16.840.1.113883.3.26.1.1"
+  codeSystemName="National Cancer Institute (NCI) Thesaurus" displayName="Intramuscular Route of Administration" />
+<administrationUnitCode code="C48542" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="National Cancer Institute (NCI) Thesaurus" displayName="Tablet" />
+</substanceAdministration></entry></section></component>
+</ClinicalDocument>

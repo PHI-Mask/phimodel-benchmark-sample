@@ -1,0 +1,11 @@
+STIPEND PAYMENT LOG | Protocol GNV-614-02
+Site: [Facility] | Finance contact: [Person] | Email: [Email]
+Subject ID | Visit | Amount | Method | Date paid
+[ID] | Visit 2 | $75.00 | check | [2026-03]
+[ID] | Visit 3 | $100.00 | prepaid card [Card] | [2026-04]
+[ID] | Visit 4 | $150.00 | check | [2026-05]
+Total paid: $325.00
+Payee on row two: [Person] for subject [ID]. The receipt for that row was signed by [Person].
+PAGE 2 OF 2
+Subject ID | Visit | Amount | Method | Date paid
+Amounts are paid in US dollars and rounded to the cent. The totals agree with the three rows above.

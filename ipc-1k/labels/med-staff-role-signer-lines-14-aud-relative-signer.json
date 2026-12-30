@@ -1,0 +1,333 @@
+{
+ "entry": "med-staff-role-signer-lines-14-aud-relative-signer",
+ "pack": "med-staff-role-signer-lines-v1",
+ "file": "files/med-staff-role-signer-lines-14-aud-relative-signer.txt",
+ "sha256": "cb3ec045d1cf4e43584f97c48fe82a9929719a9c28f86970a5f3efbd8f17870e",
+ "chars": 511,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 44,
+   "end": 56,
+   "text": "Ruben Morrow",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     44,
+     49
+    ],
+    [
+     50,
+     56
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 72,
+   "end": 82,
+   "text": "11/03/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000003",
+   "start": 86,
+   "end": 100,
+   "text": "Ingrid Pollard",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     86,
+     92
+    ],
+    [
+     93,
+     100
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 118,
+   "end": 128,
+   "text": "I. Pollard",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     118,
+     119
+    ],
+    [
+     121,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 130,
+   "end": 142,
+   "text": "SYN-SRL-9934",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     130,
+     133
+    ],
+    [
+     134,
+     137
+    ],
+    [
+     138,
+     142
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 239,
+   "end": 244,
+   "text": "10:12",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000009",
+   "start": 261,
+   "end": 266,
+   "text": "10:40",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 333,
+   "end": 345,
+   "text": "Ruben Morrow",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     333,
+     338
+    ],
+    [
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 380,
+   "end": 391,
+   "text": "Gerald Dunn",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     380,
+     386
+    ],
+    [
+     387,
+     391
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 456,
+   "end": 478,
+   "text": "Fenwick Hearing Supply",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     456,
+     463
+    ],
+    [
+     464,
+     471
+    ],
+    [
+     472,
+     478
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 492,
+   "end": 504,
+   "text": "Imani Tilley",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     492,
+     497
+    ],
+    [
+     498,
+     504
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000004",
+   "start": 102,
+   "end": 105,
+   "text": "AuD",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 107,
+   "end": 117,
+   "text": "Entered by",
+   "reason": "form-label",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 393,
+   "end": 396,
+   "text": "LPN",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 506,
+   "end": 509,
+   "text": "AuD",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    72,
+    82
+   ],
+   [
+    239,
+    244
+   ],
+   [
+    261,
+    266
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    72,
+    82
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     393,
+     396
+    ],
+    "text": "LPN",
+    "target": [
+     380,
+     391
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

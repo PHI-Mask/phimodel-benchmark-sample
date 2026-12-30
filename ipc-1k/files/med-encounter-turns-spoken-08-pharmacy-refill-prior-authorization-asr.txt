@@ -1,0 +1,19 @@
+Phone call transcript, automatic speech recognition output
+Date of call: 09/14/2026
+Pharmacy: Cobalt Street Pharmacy
+Caller: Samir Hassan
+Insurance on file: Brightwater Health Plan
+
+PHARMACIST: Thanks for calling Cobalt Street Pharmacy this is Greg Novak how can I help
+CALLER: Hi this is Samir Hassan calling about my sumatriptan refill
+PHARMACIST: Okay Samir the sumatriptan is ready but the insurance wants a prior auth on the pantoprazole too
+CALLER: Why does it need a prior auth I have had that for years
+PHARMACIST: Brightwater Health Plan switched plans at the start of the year so the form goes to them
+CALLER: My member ID is S Y N M nine three zero two six eight
+PHARMACIST: Got it The Rx number on the bottle is S Y N R X nine zero two one four six
+PHARMACIST: Can you confirm your date of birth for the file
+CALLER: January thirtieth, nineteen eighty-three
+CALLER: My cell is six one four, five five five, zero one three six
+PHARMACIST: The decision should come back by September seventeenth and we will text you when it does
+CALLER: Thanks Greg
+PHARMACIST: Yep call us if the form comes back denied

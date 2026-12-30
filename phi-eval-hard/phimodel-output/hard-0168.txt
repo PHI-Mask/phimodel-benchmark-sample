@@ -1,0 +1,142 @@
+Scanned packet, 12 pages, text layer
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to
+Saltmarsh Logistics Company	[Person]
+[Address]
+[City], OH [ZIP]	[Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+**[Facility]**
+[Address], [City] ON [ZIP]
+Tel: [Phone]  Fax: [Fax]
+
+**US Abdomen Limited**
+
+Patient name: [Patient]
+DOB: [Age 0–17]  Sex: X  Age: [Age 0–17]
+Health card: [PHN]
+Patient ID: [Health ID]
+Accession: [Accession]
+Exam date: [2025-03] 09:40
+Referring: [Facility]
+Ordering clinic: [Facility]
+
+Clinical info: Intermittent right upper quadrant pain after fatty meals, 3 weeks. No fever. Rule out cholelithiasis.
+
+Comparison: None.
+
+Report:
+Liver measures 13.2 cm with homogeneous echotexture. No focal lesion. Gallbladder distended to 6.1 cm, wall 2 mm, no calculi or sludge. Sonographic Murphy sign negative. CBD 3 mm. Right kidney 9.8 cm, left kidney 10.1 cm, no hydronephrosis. Spleen 10.4 cm. No free fluid.
+
+Impression:
+Normal limited upper abdominal ultrasound. No gallstones or biliary dilatation.
+
+Electronically signed by Dr. [Clinician] on [2025-03] 11:12
+Report status: FINAL
+Page 1 of 1
+
+[page 3]
+
+EXAM INTAKE BANNER
+21-8940 OMB control number 2900-0404
+Date of service: [2026]
+Larkmoor Commons Veterans Service Office
+Phone: [Phone]
+Fax: [Fax]
+Station 714. Program: compensation
+
+[page 4]
+
+Disability examination report, reverse side
+Veteran: [Patient]   Patient ID: [Health ID]
+Station 624   Visit type: primary care
+Examiner: [Clinician], MD
+Examination date: [2026]
+Facility: [Facility]
+
+[page 5]
+
+JOB 0476
+Attn: [Clinician]
+Tennant Pruitt Law Group
+Fax [Fax]  Page 1 of 4
+Client fax: [Fax]
+From [Patient], [Facility]
+Phone [Phone]
+Re: Discharge summary, [Patient], dated [2026-10]
+Our release form for [Patient] is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page
+
+[page 6]
+
+[Facility] - Operative Report
+Patient: [Patient]
+MRN: [MRN]
+Health card: [PHN]
+| DOB | [Age 18–45] |
+| Surgery date | [2026-08] 14:44 |
+Surgeon: Dr. [Clinician], MD  |  Procedure: open appendectomy
+Findings: inflamed appendix with fibrinous exudate in the right iliac fossa. Estimated blood loss 25 mL.
+Post-op: wound check on POD 1. Planned discharge on hospital day 4.
+Prior surgery: tonsillectomy in 2019.
+
+[page 7]
+
+Dental chart note: Ms [Person], seen on [Date]. Tooth 36 restored; bite-wings x2. Local anaesthetic 1/2 cartridge, lot 33097415. Recall in 6 months.
+
+[page 8]
+
+Progress note, [2024-11]
+Patient: [Patient]
+The patient lives in [Place] with her daughter.
+History of Lyme disease.
+
+[page 9]
+
+W-4 WITHHOLDING INPUTS
+Employer: [Organization]
+Phone: [Phone]
+SSN: [redacted]
+Filing status: married filing jointly
+The step two box was left unchecked on the worksheet.
+
+[page 10]
+
+[Facility], Daily patient list
+MRN                           PATIENT                           DOB
+[MRN]              [Patient] "[Patient]"           [Age 18–45]
+Reason: Follow-up review
+
+[page 11]
+
+PORTAL MESSAGE
+
+PATIENT: [Patient]
+
+[Patient] was diagnosed in [Patient] on [2022-05] and reports no new pain. She lives in [Place] and asks for a video visit.
+
+Reply sent by Nurse [Nurse], RN on [2023].
+
+[page 12]
+
+Referral Processing
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026-05]
+[Patient]
+[Age 65–74]
+[Address]
+[City], AR [ZIP]
+Reason for referral: follow-up of a wrist fracture that was set in a splint
+Page 6 of 13

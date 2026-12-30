@@ -1,0 +1,124 @@
+Merged chart export, 12 documents
+
+[page 1]
+
+Larkspur Ridge Family Practice - Problem List and Medical History
+MRN: SYN-EDT-669358
+DOB: 1981-03-19
+Visit date: 27/06/2026
+Hypertension, diagnosed 07/2008
+Last tetanus booster: 01/2003
+Surgical history: ankle fracture fixation
+Medications: hydrochlorothiazide 12.5 mg daily  |  Age: 45 years at visit
+Recent blood pressure 142/90 mmHg. Thyroid nodule first noted in 2009.
+
+[page 2]
+
+Manual reconciliation | Lab registration
+Patient information
+Given name: Nerissa
+Surname: Valehurst
+Date of birth: 1982-09-23
+MRN assigning authority: Not recorded
+MRN: 3671142
+
+Specimen status
+Tube received and testing underway.
+
+[page 3]
+
+﻿Appointment List - Peace River Primary Care Clinic,,,,,,,,,,,,,,,
+Printed 46366.454861 by frontdesk02,,,,,,,,,,,,,,,
+Appt ID,Appt Date,Start,MRN,Last Name,First Name,DOB,Sex,PHN,Home Phone,Provider,Visit Type,Reason,Status,Fee Code,Billed
+306951,46246,0.5625,73656666,Reddy,Deepa,31154,F,745324522,7.805550110E+09,"Mwangi, W",Office,lab review,Attended,03.03A,41.86
+309586,46288,0.333333,73656666,Reddy,Deepa,31154,F,745324522,7.805550110E+09,"Mwangi, W",Office,follow-up,Cancelled,,
+311243,46311,0.510417,61908995,Randhawa,Harjit,15097,M,455378178,1.7805550136E+10,"Huang, Q",Video,diabetes follow-up,Attended,03.03CV,41.86
+312414,46330,0.385417,73656666,Reddy,Deepa,31154,F,745324522,7.805550110E+09,"Mwangi, W",Office,ear pain,Attended,03.03A,41.86
+313167,46353,0.333333,61908995,Randhawa,Harjit,15097,M,455378178,1.7805550136E+10,"Huang, Q",Office,follow-up of type 2 diabetes,Attended,03.03A,41.86
+313621,46372,0.447917,73656666,Reddy,Deepa,31154,F,745324522,7.805550110E+09,"Mwangi, W",Office,follow-up,Booked,,
+317658,46444,0.6875,61908995,Randhawa,Harjit,15097,M,455378178,1.7805550136E+10,"Huang, Q",Office,follow-up,Booked,,
+,,,,,,,,,,,,,,,
+Total: 7,,,,,,,,,,,,,,,
+
+[page 4]
+
+sms-gw delivery report, batch 62
+sent_to           template        msg_ref            state
+07700 900117      appt-reminder   MSG-2024-558201    delivered
+07700 900152      appt-reminder   MSG-2024-558202    delivered
+07700 900183      results-ready   MSG-2024-558203    failed
+07700 900117      results-ready   MSG-2024-558204    delivered
+07700 900226      appt-reminder   MSG-2024-558205    queued
+07700 900249      pickup-ready    MSG-2024-558206    delivered
+total 6, delivered 4, failed 1, queued 1
+retry window 30 min
+
+[page 5]
+
+Demand for payment letter
+Lathmoor Litigation Group
+Helene Dolan
+Borrower
+Tel. (385) 555-0161
+E-mail helene.dolan@mailbox.example.invalid
+Send replies to this office and quote the matter name.
+
+[page 6]
+
+DISCHARGE SUMMARY
+Name: Rosalind P.  Age: 4
+Admitted: 2 December 2026  Ward: paediatrics
+Diagnosis: community-acquired pneumonia. Immunisations include Haemophilus influenzae Type B.
+Treatment: oral amoxicillin for five days.
+Follow-up: GP in one week. Parents given safety-netting advice.
+
+[page 7]
+
+Oakhurst Reference Laboratory
+Genomics result summary, Maple loft
+Medical record no. 7585954
+Patient: Terri Mullins
+Specimen collected October 14, 2024
+Coded entry: SNOMED CT concept 44054006 Diabetes mellitus type 2
+Second coded entry: SNOMED CT concept 38341003 Hypertensive disorder, systemic arterial
+Reference entry: SNOMED CT concept 195967001 Asthma
+Assay performed under the laboratory's validated procedure. Filed from the Maple loft.
+
+[page 8]
+
+Does this fit Wilson's disease?
+Ambrose Fenwarden, MRN 3306921
+- caeruloplasmin low
+- ALT raised
+- Kayser-Fleischer rings on slit lamp
+
+[page 9]
+
+Patient: Thandeka Mabuzana   MRN: 6605318
+
+Post op day 2 after laparoscopic appendectomy. Passing gas, eating. Pain controlled with ibuprofen. Platelets 214000, no bleeding. Home today.
+
+[page 10]
+
+Physiotherapy intake note
+Patient name is Corvane Ilsbeth, seen today for a left shoulder review.
+DOB: 07/19/1958
+Reviewed with Dr. Warfarin. Physiotherapy six visits.
+
+[page 11]
+
+Invoice
+Bill to                      Ship to
+Rhea Testwell                 Quillfeather Supply Inc.
+61 Juniper Crescent           500 Quillfeather Street       Tel: (514) 555-0187
+Halden, ON K7L 3N6            Westbury, BC V6B 2W9
+
+[page 12]
+
+Glenhollow Eastgate Pediatric Associates
+346 Maple Avenue, Atlanta, GA 30341
+Tel. (678) 555-0104  Fax (404) 555-0102
+Home fax: (678) 555-0105
+Re: Referral letter for Clara Ogle
+Please keep the attached results in the chart and send a copy to the referring office.
+Page 1 of 1 | Glenhollow Eastgate Pediatric Associates

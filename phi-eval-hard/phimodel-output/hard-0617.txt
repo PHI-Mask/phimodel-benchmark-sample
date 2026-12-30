@@ -1,0 +1,145 @@
+Scanned packet, 12 pages, text layer
+
+----- Page 1 of 12 -----
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Bill to | Ship to |
+|---|---|
+| Saltmarsh Logistics Company | [Patient] |
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+----- Page 2 of 12 -----
+
+[Facility], Schedule for the day
+11:15  [2026-10]  Clinic Room 14, Bed 1  [Person]  [DOB]  [MRN]
+Reason: Wound check
+
+----- Page 3 of 12 -----
+
+Disability examination report, detail
+Veteran: [Patient]
+Last four of SSN: [Gov ID]   Rank SPC   Specialty 68W Combat Medic
+Examiner: [Nurse], NP
+Examination date: [2026]
+Facility: [Facility]
+
+----- Page 4 of 12 -----
+
+Section 3: Enclosures
+Date of letter: [2026]
+Dear Veteran:
+Our review followed the M21-1 manual on how to weigh lay statements, and the decision reflects that guidance.
+Social Security Number: [SSN]
+Office: Lowmarch Records Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+----- Page 5 of 12 -----
+
+CLINIC NOTE
+
+Ms. [Person] moved to [Address], BC last spring. Her visit with Dr. [Clinician] at [Facility] on [2023-05] went well. Imaging at [Facility] on [2023] showed no change.
+
+She attended Emergency on [2023-08] with chest pain; the MDT reviewed her on [2023-08].
+
+Signed: [Nurse], RN
+
+----- Page 6 of 12 -----
+
+Here's my CBC and iron panel from last week with my personal info blacked out. Can someone explain what the low MCV and ferritin mean?
+
+[Facility]
+[Address], [City], OH [ZIP]
+
+Patient Name:  [REDACTED]
+DOB:   [REDACTED]     Sex: F
+MRN:[REDACTED]
+Address: [REDACTED]
+Phone:    [REDACTED]
+
+Ordering Provider:  [Clinician], MD      Collected: [2024] 07:42
+Accession #: [REDACTED]
+Copy To:  [Clinician], DO
+
+TEST                  RESULT    FLAG   UNITS      REFERENCE
+WBC                   6.8              K/uL       4.0-11.0
+RBC                   4.02      L      M/uL       4.20-5.40
+Hemoglobin            11.4      L      g/dL       12.0-15.5
+Hematocrit            35.1      L      %          36.0-46.0
+MCV                   76        L      fL         80-100
+RDW                   15.8      H      %          11.5-14.5
+Platelets             245              K/uL       150-400
+Ferritin              9         L      ng/mL      15-150
+
+Comment: Microcytic indices consistent with reduced iron stores. Clinical correlation advised.
+
+Electronically signed: [Clinician], MD, Clinical Pathology
+[2024] 14:05
+
+----- Page 7 of 12 -----
+
+# Discharge record
+
+| Field | Value |
+| --- | --- |
+| Patient | [Patient] |
+| MRN | [MRN] |
+| Age | [Age 85+] |
+| Sex | M |
+| Admitted | [2026-07] |
+| Discharged | [2026-07] |
+| Diagnosis | cellulitis |
+| Medicines | flucloxacillin |
+
+----- Page 8 of 12 -----
+
+Ward 4B handover chat
+[Person]: bed 3 obs stable, BP 118/76, can you check her drain?
+[Person]: yes, I'll take bay 4 after the ward round
+[Person]: thanks, she needs her IV antibiotics at 14:00
+[Person]: on it
+
+----- Page 9 of 12 -----
+
+Participant listing
+Status of [Person]: active. Site location: [Place], Minnesota. Next visit booked.
+Notes from [Person], the guardian of the patient, are attached.
+
+----- Page 10 of 12 -----
+
+[Facility], Orchard Unit census grid
+Resident           Bed   Room   Dose     Count
+[Patient]       93    106    119 mg   96
+[Patient]       100   114    92 mg    106
+[Patient]   107   122    101 mg   116
+Empty beds are left off this sheet.
+
+----- Page 11 of 12 -----
+
+Imagerie diagnostique / Diagnostic imaging requisition
+Clinic address: [Address] | Adresse postale du patient : [Address]
+Requested exam: MR Enterography
+Clinical question: Active terminal ileal inflammation
+
+----- Page 12 of 12 -----
+
+<ClinicalDocument>
+<recordTarget><patientRole><patient>
+<name><given>[Patient]</given><family>[Patient]</family></name>
+</patient></patientRole></recordTarget>
+<component><section><entry><substanceAdministration classCode="SBADM" moodCode="EVN">
+<routeCode code="C28161" codeSystem="2.16.840.1.113883.3.26.1.1"
+  codeSystemName="National Cancer Institute (NCI) Thesaurus" displayName="Intramuscular Route of Administration" />
+<administrationUnitCode code="C48542" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="National Cancer Institute (NCI) Thesaurus" displayName="Tablet" />
+</substanceAdministration></entry></section></component>
+</ClinicalDocument>

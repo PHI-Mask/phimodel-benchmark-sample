@@ -1,0 +1,136 @@
+FAX PACKET - 11 PAGES
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+71 Millrace Street
+Truro, NS B2N 5E4
+Canada
+Invoice number: 5304189726
+Bill to	Patient
+Corin Ashgrove	Ridgeback Hardware Inc.
+PO Box 8316	210 Ridgeback Road
+Brantley, MB R3T 2H5	Tolliver, BC V5K 3J2
+Details
+Invoice date Apr 14, 2025
+Total in CAD $65.00
+
+[page 2]
+
+PATIENT INTAKE FORM - aeromedical clinic
+Patient name: Odalys Fenwick
+Date of birth: 1978-02-11
+Medical record number: 7305116428
+Health plan beneficiary number: 6420 118 7305 KT
+Driver licence number: NV 29417733
+Certificate licence number: 61420377
+Biometric identifier: FPX-9024417365
+Unique identifier: b1c94e07d2a85f3361e9a4c07b25d8f6903ae14c57d2b8f0e6a319c4d7058e2f
+Kiosk PIN: 4471
+Arrival time: 13:10
+BP 120/80, pulse 64
+
+[page 3]
+
+Forwarded message from Leah Wong   Tel. 902-555-0103
+To: Rahul Kowalski, personal rahul.kowalski@quickmail-ca.example.invalid   Our reply block: Westmere Harbourside Records Office, Tel. 782-555-0102
+Please confirm the mailing address with Leah Wong before the next letter goes out.
+
+[page 4]
+
+CRISIS PLAN SUMMARY, YOUTH
+Client: Zainab Iqbal
+Date of birth: 03/12/2010
+Age: 16
+School: Halden Ridge High School, Grade 11
+Guardian: Samir Iqbal
+Guardian phone: (612) 555-0141
+Clinic: Prairie Shore Family Counseling
+Clinic phone: (612) 555-0175
+Clinician: Darren Brennan, LICSW
+Session date: 09/14/2026
+
+Early warning signs
+Sleeping much more or much less than usual, leaving basketball practice early, and not answering friends for several days in a row.
+
+Safety steps
+1. Stay with a trusted adult and keep sharp objects out of reach.
+2. Call or text 988 for the national crisis line.
+3. Call 911 if the young person is in immediate danger.
+
+Medication
+Sertraline 25 mg each morning, handled by the guardian with the pharmacy. Missed doses are reported at the next visit.
+
+Coping plan
+A short walk with the dog, a shower, and a text to the guardian before bed.
+
+Review
+Next review is set for 10/05/2026 with the guardian present by phone.
+
+[page 5]
+
+Corlin Park Internal Medicine Group, Clinic list
+MRN   Full name   Date of birth
+SYN-PLR-51477982   HANA BINTI JAMAL (Gerry)   Sep 11, 1970
+Appointment: Wellness recheck
+
+[page 6]
+
+Millstream Urgent Care
+Problem list reviewed February 9, 2026 (SNOMED CT, Granite loft)
+Medical record no. 7426140
+Patient: Kelton Mullins
+1. SNOMED CT concept 49727002 Cough
+2. SNOMED CT concept 25064002 Headache
+3. SNOMED CT concept 271737000 Anemia
+Copy shared with the referring clinic on request. Filed from the Granite loft.
+Discussed with Kelton Mullins before the referral was sent from the Granite loft.
+
+[page 7]
+
+Patient: Yahui Kwok, born September 30, 1964, MRN 4410-2287.
+### Plan
+Resume the home exercise program and keep the wound dry for five days.
+Return to clinic for a suture check in ten days.
+__Notes__: Interpreter not needed, patient reads English well.
+Emergency contact: Pushpa Dahal (daughter), cell (415) 555-0118.
+Nurse: Tess Brouwer, RN
+
+[page 8]
+
+Claim investigation memo to file
+Lathmoor Claims Service asks that calls go through the front desk first.
+The borrower, Zacharie Altman, can be reached at Tel. 385-555-0185 during business hours.
+
+[page 9]
+
+CINDER CREEK COMMUNITY HOSPITAL              DISCHARGE SUMMARY
+PATIENT: HAUGENSON,CLIFFORD        MEDICAL RECORD NUMBER: 4829365
+ADMISSION DATE: 05/21/26        ROOM: 207        DISCHARGE DATE: 05/25/26
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: COPD EXACERBATION
+MEDS: PREDNISONE TAPER, ALBUTEROL INHALER
+FOLLOW UP: DR. TOBIAS PELLATHORNE IN 10 DAYS
+
+[page 10]
+
+Clinic visit transcript
+
+Dr. Ines Albescu: Any pain today?
+Patient: A little.
+Dr. Ines Albescu: Where does it hurt?
+Patient: Mostly my left shoulder when I lift my arm.
+Dr. Ines Albescu: How long has it been going on?
+Patient: About two weeks.
+Dr. Ines Albescu: We will start with an exam and then decide about imaging.
+
+[page 11]
+
+EXPLANATION OF BENEFITS
+Plan: Grandad Health Plan
+Plan phone: (807) 555-0193
+Plan fax: (807) 555-0194
+Member: Corisande Haldwyck
+Member phone: (807) 555-0126

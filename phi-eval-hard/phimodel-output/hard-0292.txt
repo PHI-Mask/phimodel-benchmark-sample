@@ -1,0 +1,129 @@
+Records request: 12 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to
+--- | ---
+[Patient] | [Facility]
+[Address] | [Address]
+[Address] | [Address]
+[Address] | Canada
+Canada | 
+[Phone] | 
+[Email] | 
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+ALLERGY AND INTOLERANCE LIST
+Patient: [Patient]
+Date of birth: [Age 46–64]
+Health card: [PHN]
+MRN: [MRN]
+Clinic: [Facility]
+Clinic address: [Address], [City], ON [ZIP]
+
+Reconciled at the intake visit on [2026-08] at 10:20. Entries were confirmed with the patient and checked against the pharmacy profile.
+1. Penicillin: hives and throat tightness. Avoid all penicillin-class antibiotics.
+2. Sulfonamide antibiotics: facial swelling in childhood.
+3. Shellfish, especially shrimp and crab: wheezing within minutes of a meal.
+4. Latex: contact dermatitis at the wrist from examination gloves.
+5. ACE inhibitor intolerance: dry cough, recorded as an intolerance rather than an allergy.
+Reviewed by Dr. [Clinician], MD. Office [Phone].
+
+[page 3]
+
+[Facility] - Inpatient Discharge Abstract
+Patient: [Patient]
+MRN: [MRN]
+Health card: [PHN]
+DOB: [Age 46–64]
+Admitted: [2026-02] 08:14
+Discharged: [2026-03]  |  Length of stay: 4 days
+Attending: Dr. [Clinician], MD  |  Age at admission: 50 years
+Principal diagnosis: sigmoid diverticulitis
+Procedure: laparoscopic sigmoid colectomy
+Prior admission: 2016
+
+[page 4]
+
+﻿Appointment List - [Facility],,,,,,,,,,,,,,,
+Printed 46366.659028 by billing,,,,,,,,,,,,,,,
+Appt ID,Appt Date,Start,MRN,Last Name,First Name,DOB,Sex,PHN,Home Phone,Provider,Visit Type,Reason,Status,Fee Code,Billed
+[ID],[Date],0.6875,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Video,follow-up,Attended,03.03CV,41.86
+[ID],[Date],0.697917,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Video,form completion,Cancelled,,
+[ID],[Date],0.510417,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Office,lab review,Attended,03.03A,41.86
+[ID],[Date],0.572917,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Office,ear pain,Attended,03.03A,41.86
+[ID],[Date],0.458333,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Phone,"chest pain, resolved",Attended,03.03CV,41.86
+[ID],[Date],0.552083,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Phone,follow-up,No-show,,
+,,,,,,,,,,,,,,,
+Total: 6,,,,,,,,,,,,,,,
+
+[page 5]
+
+Millbrook Riverbend Insurance Brokers | Office [Phone] | Client: [Patient] | Night desk [Phone] | Please reach [Patient] on the number listed first on the intake card.
+
+[page 6]
+
+Sleep Clinic Intake
+[Facility]
+[Address], [City], AR [ZIP]
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026-02]
+[Patient]
+[Age 46–64]
+[Address]
+[City], AR [ZIP]
+Reason for referral: ongoing pain in the left knee after a fall on ice
+Page 2 of 10
+
+[page 7]
+
+Contact Date,Time,Method,Contact Name,Relationship,Phone/Email,Outcome,Comment,Patient,DOB,Chart #
+[Date],Phone,[Patient],Son,[Phone],Reached,Asked for callback re: results â€“ needs ptâ€™s consent first,"[Patient]",[DOB],[MRN]
+[Date],SMS,[Patient],Son,[Phone],Sent,Appt reminder sent to contact â€“ ptâ€™s request,"[Patient]",[DOB],[MRN]
+[Date],Phone,[Patient],Self,[Phone],Reached,Phoned to go over the plan for AECOPD,"[Patient]",[DOB],[MRN]
+
+[page 8]
+
+Narrative: [Person] was admitted for two nights on the ward. Physiotherapy was arranged in [Place], Wisconsin before discharge.
+Countersigned by [Person], clinic nurse.
+
+[page 9]
+
+Respiratory clinic letter
+Dear Dr [Clinician],
+Thank you for referring Miss [Person], seen on Fri [Date] with her father, [Relative]. FEV1/FVC was 0.68, BP 118/74. Salbutamol 100 microgram, two puffs as needed. Appointments office: [Phone].
+
+[page 10]
+
+DISCHARGE
+[Clinician], MD is the attending.
+Patient [Patient], [Address], [Place], [Clinician], MD.
+
+[page 11]
+
+Dear participant,
+Our records for this visit list the following.
+  Participant: [Patient]
+  Visit date: 08/2024
+  City: [Place]
+  Guardian: [Person]
+Please contact the site with any corrections.
+
+[page 12]
+
+[Facility], Cedar Wing census board
+Age	Pt Name
+[Age 85+]	[Patient]
+[Age 85+]	[Patient]
+[Age 85+]	[Patient]
+Confirm each name against the wristband before the round.

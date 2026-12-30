@@ -1,0 +1,173 @@
+Merged chart export, 13 documents
+
+PAGE 1 / 13
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+Cobalt Freight Company        [Patient]
+Total in CAD $40.00
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 13
+
+INJURY ASSESSMENT WITH WORK RESTRICTIONS
+[Facility]
+Address: [Address], [City], AB [ZIP]
+Phone: [Phone]
+Patient: [Patient]
+Date of birth: [DOB]
+Alberta health number: [PHN]
+Chart: [MRN]
+Employee no.: [Employee ID]
+Employer: [Organization]
+Home phone: [Phone]
+WCB-Alberta claim no.: [ID]
+Visit: [2026-06] at 10:35
+
+Injury date [2026-06]. A pallet cage tipped onto the worker's right hand while it was being moved by forklift. [Person], a coworker, lifted the cage off the hand.
+MSK: right hand bruised over the back of the hand with a crush injury to the fourth finger nail bed. NAD. ROM of the right hand limited by pain. Capillary refill brisk.
+Imaging: right hand X-ray shows no fracture. Nail bed repaired in clinic under local anaesthetic.
+Assessment: crush injury of the right fourth finger, work-related.
+Restrictions for the rigger role: no gripping with the right hand, no lifting over 5 kg with the right hand, and day shift only until [2026-07].
+Plan: hand therapy once a week; acetaminophen PRN. Review on [2026-07].
+Physician: Dr. [Clinician].
+Re: [Patient], claim [ID].
+
+PAGE 3 / 13
+
+EXAM COVER PAGE
+Kettle Crossing Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Name: [Patient]   SSN: [SSN]   Exam date: [2026]
+Mail to: [Address], [City], MA [ZIP]
+Station 691. Claim type: pension
+
+PAGE 4 / 13
+
+Dermatology Referral Office
+[Facility]
+[Address], [City], IA [ZIP]
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026-05]
+[Patient]
+[Age 65–74]
+[Address]
+[City], IA [ZIP]
+[Phone]
+Reason for referral: back pain that runs into the left leg when walking
+Page 9 of 16
+
+PAGE 5 / 13
+
+[Facility]
+Accession Report, Serum Liver Enzymes
+Patient: [Patient]
+DOB: [Age 18–45]
+Chart number: [MRN]
+Accession no.: [Health ID]
+Specimen type: Serum
+Drawn: [2026-09] 6:40 AM
+Arrived: [2026-09] 8:12 AM
+Signed out: [2026-09] 12:03 PM
+Requesting physician: Dr. [Clinician], MD
+Pathologist: Dr. [Clinician], MD
+Clinic: [Facility]
+
+Test                        Result  Units  Interval  H/L
+Alanine aminotransferase    23      U/L    7-35      
+Aspartate aminotransferase  27      U/L    8-33      
+Alkaline phosphatase        88      U/L    44-147    
+Gamma-glutamyl transferase  61      U/L    9-48      H
+Total bilirubin             0.6     mg/dL  0.1-1.2   
+Albumin                     4.1     g/dL   3.5-5.0   
+
+Comments: Gamma-glutamyl transferase is above its interval. The remaining values are within their reference intervals.
+Verified against the accession log. [Facility] | [Address], [City], OH [ZIP] | [Phone], fax [Fax]
+
+PAGE 6 / 13
+
+[Facility]
+Clinic line [Phone]
+Clinic address: [Address], [City] MB [ZIP]
+Patient: [Patient]
+Contact Clinic line [Phone]
+Intake reason: follow-up for knee pain, referred by the family physician.
+
+PAGE 7 / 13
+
+Family message log shared with the clinic
+Patient: [Patient] (DOB [Age 0–17])
+
+Family chat, Tuesday evening
+[Person]: rash came back on her arms
+[Person]: swelling is down since the cream
+[Person]: itching at night again
+[Person]: hives on her back this morning
+
+Please bring the photos to the next visit.
+
+PAGE 8 / 13
+
+DIETITIAN INTAKE: SUPPLEMENT HISTORY
+Patient: [Patient]
+Date of birth: [Age 18–45]
+MRN: [MRN]
+Clinic: [Facility]
+Clinic address: [Address], [City], IL [ZIP]
+
+Intake completed on [2026] with a 24-hour recall. Products listed by the patient:
+- Vitamin B12 1000 mcg sublingual, most days.
+- Zinc picolinate 15 mg with breakfast.
+- Vitamin C 500 mg chewable.
+- Ashwagandha 300 mg in the evening for sleep.
+- Fish oil 1200 mg on workdays.
+- Multivitamin with iron each morning.
+- Psyllium husk 5 g stirred into water.
+Allergy noted: tree nuts. Weight 79.5 kg, waist 84 cm.
+Dietitian: [Clinician], RD, CDCES. Office [Phone].
+Partner [Relative] helps with meal planning.
+
+PAGE 9 / 13
+
+Quality report Q2 - Ward 7
+Falls per 1000 bed days fell from 6.1 in Q1 to 4.8 in Q2.
+Index case: [Person], 83, MRN [MRN], fell on the ward last Tuesday.
+Home town: [Place]
+Target for Q3: fewer than 4.0 falls per 1000 bed days.
+
+PAGE 10 / 13
+
+**Patient**: [Patient]
+**Date of birth**: [Age 18–45]
+**Insurance ID**: [Policy]
+**Acct number**: [Account]
+Phone: [Phone]
+Address: [Address], [City], WA [ZIP]
+Emergency contact: [Relative], [Phone]
+Pharmacy benefit: plan details to follow from the carrier.
+
+PAGE 11 / 13
+
+Photo caption: [Person] reviewing the sleep diary with the coordinator.
+Note on file: the patient's adult child is [Person].
+
+PAGE 12 / 13
+
+[[Date]] [Clinician] (charge RN) ✚: bed 4 ★Mrs. [Patient]★ DOB [DOB] fall risk
+[[Date]] [Clinician] (charge RN) ✚: her son [Relative]❗ wants a call: [Phone]
+[[Date]] [Patient] ☕: ok will call after rounds. [Patient] MRN #[MRN]
+
+PAGE 13 / 13
+
+Blood tubes to collect before lunch
+TUBE COLOUR          MRN         DOB           PATIENT
+Lavender             [MRN]    [Age 65–74]    [Patient]
+Gold                 [MRN]    [Age 46–64]    [Patient]

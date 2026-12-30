@@ -1,9 +1,20 @@
-Data: files/, labels/ and phimodel-output/
+Data: files/, labels/ and phimodel-output/ in ipc-1k/ and phi-eval-hard/
 
 Copyright (c) 2026 PHI Mask, Inc.
 Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
 Full text: https://creativecommons.org/licenses/by/4.0/legalcode
-All people, places and records in these files are synthetic.
+All people and records in these files are synthetic.
+
+Not under CC BY 4.0: the text of five files in ipc-1k/ (files/ and phimodel-output/), adapted from public examples.
+PHI Mask, Inc. replaced the people and identifiers in them.
+
+  grounded-structured-008-p03-payer-transitions
+  grounded-structured-030-p10-payer-transitions
+  grounded-structured-038-p12-payer-transitions
+  grounded-structured-065-p20-payer-transitions
+  grounded-structured-072-p22-payer-transitions
+    From output of Synthea, https://github.com/synthetichealth/synthea
+    Synthea is copyright The MITRE Corporation, Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
 
 Code: scorer/
 

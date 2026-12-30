@@ -1,0 +1,156 @@
+Records request: 12 documents attached
+
+----- Page 1 of 12 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to                       Ship to
+[Patient]                Cobalt Freight Company
+[Address]            [Address]
+[City], QC [ZIP]          [Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 12 -----
+
+INJURY ASSESSMENT WITH WORK RESTRICTIONS
+[Facility]
+Address: [Address], [City], AB [ZIP]
+Phone: [Phone]
+Patient: [Patient]
+Date of birth: [DOB]
+Alberta health number: [PHN]
+Chart: [MRN]
+Employee no.: [Employee ID]
+Employer: [Organization]
+Home phone: [Phone]
+WCB-Alberta claim no.: [ID]
+Visit: [2026-06] at 10:35
+
+Injury date [2026-06]. A pallet cage tipped onto the worker's right hand while it was being moved by forklift. [Person], a coworker, lifted the cage off the hand.
+MSK: right hand bruised over the back of the hand with a crush injury to the fourth finger nail bed. NAD. ROM of the right hand limited by pain. Capillary refill brisk.
+Imaging: right hand X-ray shows no fracture. Nail bed repaired in clinic under local anaesthetic.
+Assessment: crush injury of the right fourth finger, work-related.
+Restrictions for the rigger role: no gripping with the right hand, no lifting over 5 kg with the right hand, and day shift only until [2026-07].
+Plan: hand therapy once a week; acetaminophen PRN. Review on [2026-07].
+Physician: Dr. [Clinician].
+Re: [Patient], claim [ID].
+
+----- Page 3 of 12 -----
+
+Exam request, review
+Veteran: [Patient]   SSN: [Gov ID]
+Examination requested: ankle
+VA Form 21-0781, statement in support of claim for PTSD
+Request date: [2026-03]
+Requested by: Dalton Crossing Regional Office
+
+----- Page 4 of 12 -----
+
+[Facility]
+BASIC METABOLIC PANEL WITH ADD-ON TESTS
+Collected: [2026] 7:20 AM
+Received: [2026] 9:00 AM
+Reported: [2026] 4:45 PM
+Ordering provider: Dr. [Clinician], MD
+Ordering clinic: [Facility]
+Patient: [Patient]
+Date of birth: [DOB]
+Chart number: [MRN]
+Lab accession: [Accession]
+
+Component            Value  Units   Range      Abnormal
+Glucose              98     mg/dL   70-99      
+Blood urea nitrogen  17     mg/dL   7-20       
+Creatinine           1.31   mg/dL   0.70-1.30  H
+Sodium               141    mmol/L  136-145    
+Potassium            3.9    mmol/L  3.5-5.1    
+Chloride             104    mmol/L  98-107     
+Carbon dioxide       25     mmol/L  22-29      
+Calcium              9.4    mg/dL   8.6-10.2   
+
+Page 2 continued for [Patient], birth date [DOB], chart [MRN], accession [Accession]
+Component       Value  Units  Range    Abnormal
+Hemoglobin A1c  5.9    %      4.8-5.6  H
+Magnesium       2.0    mg/dL  1.7-2.2  
+Phosphorus      3.4    mg/dL  2.5-4.5  
+
+Creatinine sits slightly above its interval on this specimen. Hemoglobin A1c is reported as a percentage of total hemoglobin.
+Questions to the results desk at [Phone], fax [Fax]. [Facility], [Address], [City], FL [ZIP].
+
+----- Page 5 of 12 -----
+
+[Facility], Orchard Unit bed board
+| Age | Pt Name |
+| 73 | [Patient] |
+| 18 | [Patient] |
+| 35 | [Patient] |
+Empty beds are left off this sheet.
+
+----- Page 6 of 12 -----
+
+Claims Review Desk
+Tidewater Point Law Group
+[Address], [City], AL [ZIP]
+[2026]
+[Patient]
+[Address]
+[Address]
+If any detail above is wrong, call the number on your original notice.
+Sincerely,
+[Person]
+Page 2 of 4
+
+----- Page 7 of 12 -----
+
+Clinic visit record
+[Facility] | Visit date: [2024-01]
+Date: [2024-03]
+Approved consent form: [2025-12]
+Expires: [2026-12]
+SpO2 98%
+
+----- Page 8 of 12 -----
+
+[Facility], Clinic schedule
+Slot  Date  Location  Patient  DOB  Record No.
+08:00  [2026-05]  Ward 3 East, Bed 2  [Person] (new to clinic)  [1953]  [MRN]
+Reason: Pain check
+
+----- Page 9 of 12 -----
+
+[ID] subscribed at Tier 1
+[ID] replied to your post
+[ID] followed you
+u/[ID] replied · 119 points
+[ID] started following you
+
+----- Page 10 of 12 -----
+
+Progress note, [2024-08]
+Patient: [Patient]
+The patient ended up in [Place] for two weeks after the fall.
+Exposure during a Norwalk virus outbreak on the ward.
+
+----- Page 11 of 12 -----
+
+DISCHARGE REPORT
+[Facility]
+Visit type: Follow-up
+Identify  [Patient], DOB [Age 18–45]
+Return to clinic if symptoms continue beyond one week.
+
+----- Page 12 of 12 -----
+
+Formulaire d'admission, section B
+Champ 1. Participant : [Person]
+Champ 2. Date de visite : [2025]
+Champ 3. Ville : [Place]
+Champ 4. Code postal : [H2X]
+Champ 5. Site : [Facility]
+Champ 6. Adresse du site : [Address]

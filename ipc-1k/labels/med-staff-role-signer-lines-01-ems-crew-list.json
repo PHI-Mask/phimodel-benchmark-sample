@@ -1,0 +1,344 @@
+{
+ "entry": "med-staff-role-signer-lines-01-ems-crew-list",
+ "pack": "med-staff-role-signer-lines-v1",
+ "file": "files/med-staff-role-signer-lines-01-ems-crew-list.txt",
+ "sha256": "b3c60ba759433a41833d104c155636cc2fa9ac83679fcea694d062da6bd6f9e9",
+ "chars": 901,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 33,
+   "end": 66,
+   "text": "Larkspur Valley Ambulance Service",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     33,
+     41
+    ],
+    [
+     42,
+     48
+    ],
+    [
+     49,
+     58
+    ],
+    [
+     59,
+     66
+    ]
+   ],
+   "distinctive": [
+    [
+     33,
+     41
+    ],
+    [
+     42,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 73,
+   "end": 86,
+   "text": "Dennis Moreno",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     73,
+     79
+    ],
+    [
+     80,
+     86
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 111,
+   "end": 124,
+   "text": "SYN-SRL-48216",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     111,
+     114
+    ],
+    [
+     115,
+     118
+    ],
+    [
+     119,
+     124
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 131,
+   "end": 143,
+   "text": "Hana Simmons",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     131,
+     135
+    ],
+    [
+     136,
+     143
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 168,
+   "end": 181,
+   "text": "SYN-SRL-30955",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     168,
+     171
+    ],
+    [
+     172,
+     175
+    ],
+    [
+     176,
+     181
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 211,
+   "end": 221,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 225,
+   "end": 230,
+   "text": "13:52",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 374,
+   "end": 387,
+   "text": "Rosalind Tate",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     374,
+     382
+    ],
+    [
+     383,
+     387
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 579,
+   "end": 588,
+   "text": "Gwen Tate",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     579,
+     583
+    ],
+    [
+     584,
+     588
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 894,
+   "end": 899,
+   "text": "14:21",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000003",
+   "start": 88,
+   "end": 93,
+   "text": "EMT-P",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 95,
+   "end": 102,
+   "text": "primary",
+   "reason": "crew-role-word",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 145,
+   "end": 148,
+   "text": "EMT",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 150,
+   "end": 159,
+   "text": "attendant",
+   "reason": "crew-role-word",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 188,
+   "end": 196,
+   "text": "Medic 14",
+   "reason": "unit-code",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 389,
+   "end": 395,
+   "text": "81 y/o",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    211,
+    221
+   ],
+   [
+    225,
+    230
+   ],
+   [
+    894,
+    899
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    211,
+    221
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": [
+   {
+    "word": [
+     222,
+     224
+    ],
+    "text": "at",
+    "left": 221,
+    "right": 225,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

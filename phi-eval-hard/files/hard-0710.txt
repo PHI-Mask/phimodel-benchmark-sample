@@ -1,0 +1,161 @@
+Records request: 13 documents attached
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to                       Ship to
+Northgate Pharmacy Ltd.       Jonah Pettibone
+
+410 Mercer Boulevard          2190 Osgood Lane
+Kestrel, MB R3C 4T3           Apt 3
+Canada                        Fairmont, WV 26554
+                              United States
+                              (304) 555-0163
+                              jonah.p@example.invalid
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+[page 2]
+
+Section 2: Dependents
+Enclosures
+Item | Document | Pages
+1 | VA Form 21-8940 (revised JUL 2024) | 2
+2 | Copy of your discharge papers | 3
+3 | Medical evidence summary | 4
+Daytime telephone number: 334-555-0176
+Sent from Stonevale Claims Office | Phone: (228) 555-0142
+Sent on 06/01/2026
+
+[page 3]
+
+Posting my 4 month old's bloodwork with the personal stuff blacked out. The doctor said the thyroid number is "probably fine" but I'm lost, can someone explain?
+
+Eastbrook Diagnostic Laboratories
+Tel: 905-555-0137 Fax: 905-555-0138
+
+Patient Name: [REDACTED]
+Health Card #: [REDACTED]
+MRN: 40817 263
+DOB: 19-Nov-2024
+Sex/Gender: X
+Coll ected: 2025-03-02 08:41
+Ordering MD: Dr. Renata Oyelaran-Pike
+Accession: EL-7731905
+
+Test | Result | Units | Ref. Range | Flag
+TSH | 3.1 | rnIU/L | 0.7-5.5 |
+Free T4 | 14.9 | pmol/L | 11-25 |
+Hemog1obin | 112 | g/L | 105-140 |
+Ferritin | 18 | ug/L | 12-80 | L
+Glucose (random) | 4.6 | mmol/L | 3.3-5.6 |
+
+Comment: Results reviewed. Recheck CBC in 8 wks.
+R e p 0 r t i s s u e d 2025-03-04 1 4:20
+
+cc: Dr. Tobias Wendt, Lakeshore Family Health
+
+[page 4]
+
+Wrenfield Diabetes and Endocrine Clinic, Plan members
+Member no.   Patient name   Date of birth
+SYN-ENR-94443037   Bui Thi Vy (Bob) (large print statement)   1947-08-28
+Service: Vaccine consult
+
+[page 5]
+
+Hollis Bend Care Center, Cedar Wing sign-out sheet
+| Patient | Age | MRN |
+| Mara Ferrante | 90+ | SYN-RAG-31332970 |
+| Sila Rosenfeld | >89 | SYN-RAG-31333979 |
+| Asiyah Krantz | 90+ | SYN-RAG-31334988 |
+Confirm each name against the wristband before the round.
+
+[page 6]
+
+CINDER CREEK COMMUNITY HOSPITAL              DISCHARGE SUMMARY
+PATIENT: MABUZANA,THANDEKA         MEDICAL RECORD NUMBER: 6605318
+REGISTERED BY DR. BENEDIKT HOLMQUISTER        DOB: 08/30/1998
+STATUS: DIS IN
+
+DISCHARGE DIAGNOSIS: ACUTE APPENDICITIS
+MEDS: IBUPROFEN AS NEEDED
+
+[page 7]
+
+Harrow Ridge Parkview Law Group | 153 Eighth Avenue, Ottawa ON K1P 7P9 | Nathan Nakamura, Counsel of record | Direct line 613-555-0105 | Email nathan.nakamura@harrow-ridge-parkview-law-group.example.invalid | Re: Motion schedule for Clara Kaur
+
+[page 8]
+
+<recordTarget><patientRole>
+  <telecom use="HP" value="tel:4165550142"/>
+  <telecom use="WP" value="tel:9055550164"/>
+</patientRole></recordTarget>
+
+PID|1||||Zdenka^Pettersen-Oyelowo||||||||(416)5550127
+PID|2||||Barnabas^Quillfeather||||||||^PRN^PH^^1^613^5550136
+
+[page 9]
+
+Registration
+
+Patient: Delphine Quarmby
+MRN: 50931846
+
+- **Race/Ethnicity:** Cornish
+- **Preferred language:** Welsh
+- **Sexual orientation:** demisexual
+- **Political view:** Liberal Democrat
+- **Religious belief:** Church of Zarnwick
+- **Employment status:** furloughed
+- **Education level:** doctorate
+
+| Question | Answer |
+|---|---|
+| Gender | non-binary |
+| Ethnicity | Cornish |
+
+[page 10]
+
+Bonjour,
+Les données de cette visite comprennent les renseignements suivants.
+  Code postal : J2G 0S7
+  Tuteur : Simone Anderson
+Veuillez communiquer avec le site pour toute correction.
+
+[page 11]
+
+CHART AUDIT EXTRACT
+Patient: Henrik Vasquez-Lund    MRN: SYN-MRN-208431
+DOB 1959-03-23T00:00:00: confirmed with the patient at check-in.
+2023-08-14T09:30:00: triage note entered by RN Priya Castellanos.
+2023-08-14T10:05:00: seen by Dr. Amara Whitfield, cardiology.
+2023-08-14T11:40:00: discharged home with a Holter monitor.
+
+[page 12]
+
+Laboratory Test Request
+
+Patient: Desmerelle Halvicke
+
+Date (2031-10-09)
+Signature
+Sign Above
+
+Courier the completed form to the laboratory.
+
+[page 13]
+
+Karta wizyty
+Przychodnia Lipowa Dolina
+Pacjent: Lucia Ali
+Nr karty: SYN-DAL-293515
+Data urodzenia: 1946-02-03
+SpO2 98%
+ECG

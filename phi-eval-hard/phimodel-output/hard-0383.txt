@@ -1,0 +1,183 @@
+Records request: 12 documents attached
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to,Ship to
+[Patient],[Facility]
+[Address],[Address]
+[Address],"[Address]"
+"[Address]",Canada
+Canada,
+[Phone],
+[Email],
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+Colleague Dr. [Clinician], 38F, GP partner, was seen at [Facility] on [May]. AMH low. Her email is [Email]. Counsel on egg freezing?
+
+[page 3]
+
+DISABILITY EXAM BANNER
+Elkhorn Bend Veterans Service Office
+[Patient], SSN: [SSN]
+Form 21-4192 OMB control number 2900-0065
+Phone: [Phone]
+Station 217. Review type: compensation
+
+[page 4]
+
+Here is my pathology report with the personal info removed. Can someone explain what the diagnosis line means and whether the margins matter?
+
+[Facility]
+Surgical Pathology Report
+[Address], [City], AB [ZIP]
+Tel: [Phone]   Fax: [Fax]
+
+Patient Name:                        Sex: F    Age: 
+MRN:              
+Health Care No.:                     
+DOB:                    
+Ordering Provider: Dr. [Clinician]
+Accession No.:                 
+Date Collected: [2024-03]    Date Received: [2024-03]
+Date Reported: [2024-03]
+
+SPECIMEN: Skin, left upper back, excision
+
+CLINICAL HISTORY: Changing pigmented lesion, approx. 9 mm, noted by patient over 8 months. Family history of melanoma (details not provided).
+
+GROSS DESCRIPTION: Received in formalin labelled with patient name and "L upper back" is an ellipse of skin measuring 2.2 x 1.1 x 0.6 cm. Overlying a 0.9 cm tan-brown to dark brown macule with irregular borders. Sectioned and entirely submitted in cassettes A1-A4.
+
+MICROSCOPIC DESCRIPTION: Sections show a junctional and compound melanocytic proliferation with nests of atypical melanocytes extending along the dermoepidermal junction. Mild cytologic atypia with enlarged nuclei and prominent nucleoli is present. Mitoses are rare (<1/mm2), none atypical. Dermal component shows maturation toward the base. No ulceration. Background solar elastosis.
+
+Breslow thickness: 0.4 mm
+Clark level: II
+Mitotic rate: 1/mm2
+Ulceration: Absent
+
+DIAGNOSIS:
+Skin, left upper back, excision:
+- Melanocytic nevus with architectural and cytologic atypia (dysplastic nevus), moderate.
+- Margins: Peripheral and deep margins involved by atypical melanocytic nevus cells, focally within 1 mm of the peripheral margin.
+
+COMMENT: Features are in keeping with a dysplastic nevus. Melanoma is not identified. Given the margin involvement, re-excision with 2 mm margins is recommended to clear the lesion. Correlation with clinical follow-up advised.
+
+Electronically signed by: Dr. [Clinician], MD, FRCPC
+Date: [2024-03] 16:42
+
+Page 1 of 2
+
+[page 5]
+
+Q. Where did you park the delivery van?
+[Patient]: Behind the loading dock, near the cooler.
+Q. Between the two shifts, who walked in through the side entrance?
+[Patient]: Mostly the overnight staff, I would guess, and nobody else came by.
+
+[page 6]
+
+Dossier de consultation
+[Facility]
+Patient: [Patient]
+Dossier patient: [MRN] - [1966]
+SpO2 98%
+Visite 3
+
+[page 7]
+
+Psychiatry outpatient note - [Person], seen [Date] by video.
+Mood 4/10, sleep poor, no ideation. PHQ-9 12. Sertraline 50 mg since 2018; consider 1/2 tab titration.
+
+[page 8]
+
+Intake card
+Patient name:   [Patient]
+                [Patient]
+Visit date:     [2026]
+Date of birth:  [Age 65–74]
+Unit:           Rm 253-B
+Page 7 of 15
+
+[page 9]
+
+[11:30] [Person]: please remove my husband [Relative] as emergency contact, his number is [Phone]
+[11:31] Agent: Done. I have deleted [Phone].
+--- audit ---
+11:31:04 INFO contact_update subject=[Person] field=emergency_contact removed=[Phone] http=200
+
+[page 10]
+
+HYGIENE AND MOBILITY SIGN-OFF
+Facility:
+  [Facility]
+Address:
+  [Address], [City], ON [ZIP]
+Patient:
+  [Patient]
+DOB:
+  [DOB]
+MRN:
+  [MRN]
+Encounter:
+  [Health ID]
+Health card:
+  [PHN]
+Admitted:
+  [2026-09]
+Age:
+  77
+
+Sign-off date: [2026-09]
+Height 1.72 m, weight 81.4 kg, BMI 27.5 kg/m2
+
+Task: Bathing and skin check
+  Completed: 08:15 by [Nurse]
+  Skin: intact over the sacrum with no new redness.
+
+Task: Breakfast intake
+  Completed: 08:40 by [Nurse]
+  Intake: 75% of the tray, with the protein shake finished.
+
+Task: Walk in corridor with frame
+  Completed: 11:40 by [Clinician]
+  Tolerance: walked with one assist and no chest pressure reported.
+
+Task: Turn to left side
+  Completed: 14:05 by [Clinician]
+  Pressure areas checked during the turn.
+
+Task: Oral care
+  Completed: 20:10 by [Nurse]
+  Teeth brushed with the patient seated upright.
+
+Key to initials: [Nurse] = [Nurse], RN; [Clinician] = [Nurse], RPN.
+After the corridor walk with the frame, [Patient] asked for a shower chair next time.
+
+[page 11]
+
+DISCHARGE SUMMARY
+Patient: [Patient]
+Discharge facility: Home or self care, [Address]
+Activity as tolerated.
+
+[page 12]
+
+Statement of fees
+Redbud Attorneys at Law
+[Address], [City], AL [ZIP]
+Statement date: [2026-09]
+Account number: [ID]
+[Patient]
+[Address]
+[Address]
+Amount due: $783.81
+Page 5 of 11

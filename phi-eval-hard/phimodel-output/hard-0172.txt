@@ -1,0 +1,146 @@
+FAX PACKET - 13 PAGES
+
+=== Document 1 of 13 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Billed to		Shipped to
+[Patient]		Quillfeather Supply Inc.
+Plumline LLC		[Address]
+[Address]		[Address]
+[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 2 of 13 ===
+
+PENDING CLAIM HEADER
+Name: [Patient]
+Date of birth: [Age 46–64]   SSN: [SSN]
+Mail to: [Address], [City], CO [ZIP]
+Hollis Point Benefits Counseling Office
+Phone: [Phone]
+Fax: [Fax]
+Station 238. Program: increase request
+
+=== Document 3 of 13 ===
+
+[Facility]
+[Address], [City] SK [ZIP]
+Tel: [Phone] Fax: [Fax]
+
+CT Abdomen Pelvis w contrast
+
+Patient: [Patient]
+DOB:[Age 18–45] Sex:X Age: [Age 18–45]Y
+MRN: [MRN] Accession: [Health ID]
+Exam date: [2025-02] 08:52
+Referring: Dr. [Clinician]
+cc: Dr. [Clinician], Family Practice
+Ordering clinic: [Facility]
+
+Clinical info: 36Y with 2 wks right flank pain and intermittent nausea. R/O nephrolithiasis.
+
+Comparison: None available.
+
+Report: Helical CT abdomen/pelvis after IV contrast. Liver, spleen, pancreas and adrenals unremarkable. Right kidney: 4 mm nonobstructing calculus, lower pole. No hydronephrosis. Left kidney normal. Ureters not dilated. Bladder decompressed. Bowel without obstruction or wall thickening. No free fluid. Pelvic organs unremarkable.
+
+Impression:
+1. 4 mm nonobstructing right lower pole renal calculus.
+2. No hydronephrosis or obstructive uropathy.
+3. No acute abdominopelvic process.
+
+Electronically signed by Dr. [Clinician] on [2025-02] 14:37
+Dictated by: [Clinician] Transcribed by: [Clinician]
+Report status: FINAL
+Page 1 of 2
+
+cc: Dr. [Clinician]
+
+=== Document 4 of 13 ===
+
+Disability examination report, reverse side
+Veteran: [Patient]   Patient ID: [Health ID]
+Station 624   Visit type: primary care
+Examiner: [Clinician], MD
+Examination date: [2026]
+Facility: [Facility]
+
+=== Document 5 of 13 ===
+
+PATIENT REVIEW
+Brennock Hill Health Plan
+Name: [Patient]
+Guarantor’s name: [Person]
+Our claims team reviews any change that arrives in writing.
+
+=== Document 6 of 13 ===
+
+District nurse note: visited [Clinician] at her house on [Address]. The front step is broken; she uses the back door.
+
+=== Document 7 of 13 ===
+
+RESULT OK
+Recipient | [Patient] | Fax | [Fax]
+Sender | [Facility] | Phone | [Phone]
+Sent | [2026-09] 12:59 PM
+Re: Records for [Person], Claim No. [ID]
+Please forward the deposition summary once it is ready. [Person] has asked that copies go only to counsel.
+This communication may be privileged. Read it only if you are the intended recipient.
+
+=== Document 8 of 13 ===
+
+Haematology clinic letter.
+Dear colleague, [Patient] attended after her brother had recurrent nosebleeds and testing elsewhere showed a deficiency of Factor V.
+[Patient] is asymptomatic, on no hormonal therapy, and her own coagulation screen is pending. We will write again with the result.
+
+=== Document 9 of 13 ===
+
+[Facility]
+
+Re: [Person]
+DOB: [Age 46–64]
+
+Admission date: [2026]
+Discharge date: [2026]
+
+Ms [Person] was treated for acute glaucoma.
+
+=== Document 10 of 13 ===
+
+Hello,
+
+My father, [Relative] (born [DOB]), needs his repeat prescription moved to the new pharmacy.
+
+Thank you
+
+=== Document 11 of 13 ===
+
+INVOICE
+Kittiwake Distribution Ltd.
+Remit to: [Address], [City], NS [ZIP]
+Phone: [Phone]
+Bill to: [Patient]
+Visa | [ID] | Approved
+Line item 1: $153.59
+Line item 2: $243.13
+Total due: $396.72
+
+=== Document 12 of 13 ===
+
+CLAIM EXTRACT (professional)
+PATIENT: [Patient]   MRN: [MRN]
+DOS: [Date]   RENDERING: Dr. [Clinician]
+CPT 99214 x1   Rx on file: oxycodone/acetaminophen 5/325 mg, 1 tab q6h prn
+
+=== Document 13 of 13 ===
+
+Social services referral letter
+Ebbford Case Management Services is copying this notice to the file.
+Enclosed is the copy you asked for.
+cc: [Patient], applicant, Tél. [Phone]; Courriel [Email]

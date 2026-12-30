@@ -1,0 +1,165 @@
+FAX PACKET - 13 PAGES
+
+----- Page 1 of 13 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+Cobalt Freight Company	[Patient]
+
+Attn: [Patient]	[Address]
+[Address]	[Address]
+[Address]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 13 -----
+
+ADDRESS CONFIRMATION LETTER
+Date: [2026]
+Veteran: [Patient]
+Our ref: [ID] SSN: [SSN]
+Form 21-4192 OMB control number 2900-0065
+[Facility]
+Phone: [Phone]
+Station 927. Review type: increase request
+
+----- Page 3 of 13 -----
+
+From: [Person] <[Email]>   To: Harbourview Claims Office records desk
+Subject: Re: Work hours for the file of [Person]   Tel. [Phone]
+Please copy the records desk on the reply, since the work mailbox is checked only on weekdays.
+
+----- Page 4 of 13 -----
+
+CLAIM REVIEW
+Ostrandy Health Plan
+Plan group: SUMMIT [Patient] household, tier PREMIER.
+Name: [Patient]
+The member services line will confirm the next step by phone this week.
+
+----- Page 5 of 13 -----
+
+EMPLOYMENT VERIFICATION
+Requester: Sable Point Lending Corp.
+Phone: [Phone]
+Subject: [Person]
+[SSN] (SSN last four)
+Verification result: confirmed, dates only
+Hire date and job title agree with the payroll record.
+
+----- Page 6 of 13 -----
+
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:[UUID]",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "[UUID]",
+        "name": [{ "family": "[Patient]", "given": ["[Patient]"] }],
+        "birthDate": "[DOB]",
+        "address": [{ "text": "[Address], [City], AB [ZIP]" }]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:[UUID]",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "[UUID]",
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "44054006", "display": "Type 2 diabetes mellitus" }] },
+        "subject": { "reference": "urn:uuid:[UUID]" }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:[UUID]",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "[UUID]",
+        "status": "active",
+        "subject": { "reference": "Patient/[UUID]", "display": "[Patient]" },
+        "requester": { "reference": "Practitioner/[UUID]" },
+        "reasonReference": [{ "reference": "Condition/[UUID]" }]
+      }
+    }
+  ]
+}
+
+----- Page 7 of 13 -----
+
+Bloc démographique du CRF
+Année de naissance : [Age 85+]
+Âge au diagnostic : 57 ans
+Site : [Facility]
+Adresse du site : [Address]
+
+----- Page 8 of 13 -----
+
+Name: [Patient]
+MRN: [MRN]
+Date of admission: [2025]   Date of discharge: [2025]
+
+Sickle cell pain crisis, managed with fluids and hydromorphone. IV fluids were 1/2 NS. No transfusion.
+Discharged home in good condition. Hematology visit with Dr. [Clinician] in 3 weeks.
+
+----- Page 9 of 13 -----
+
+Oncology Letter
+Patient: [Patient]
+MRN: [MRN]
+Female/Unknown
+| Surgical History | Unknown |
+[Patient], female, was seen for a metastasis of unknown origin.
+A scan is planned for next month.
+
+----- Page 10 of 13 -----
+
+[Person] moved to a flat on [Address] after his divorce. He drives to work and sits in a long lane of traffic each day.
+
+----- Page 11 of 13 -----
+
+PHARMACY PROFILE: ALLERGIES AND INTOLERANCES
+Patient: [Patient] | DOB: [Age 46–64] | Chart ID: [MRN] | Pharmacy: [Facility]
+
+Allergy history updated on [2026-08] at the counter. Details were verified with the patient at pickup.
+Peanuts: swelling of the lips after a snack bar.
+Tree nuts, including almonds and cashews: hives on the chest.
+Cow's milk protein: bloating and loose stools, an intolerance rather than a true allergy.
+Sesame seed: rash around the mouth.
+Codeine: nausea and itching after a prior course.
+Bee and wasp venom: local swelling of the arm. The patient carries an epinephrine auto-injector.
+Pharmacist: [Pharmacist], PharmD, checked the list.
+Store location: [Address], [City], WA [ZIP]. Store line [Phone].
+
+----- Page 12 of 13 -----
+
+Attn: [Person]
+Thornbury Kessler LLP
+Fax [Fax]  Page 1 of 4
+Client fax: [Fax]
+From [Patient], [Facility]
+Phone [Phone]
+Re: Discharge summary, [Patient], dated [2026-10]
+Our release form for [Patient] is signed and attached. Send copies to the client's own fax only with the client's written consent.
+Sent with cover page
+
+----- Page 13 of 13 -----
+
+[Facility] BED ASSIGNMENT SHEET, ED TO WARD
+PAGE 1 OF 2
+Unit: 3 West    Charge nurse: [Nurse], RN
+3W-14 | [Person] | DOB [DOB] | MRN [MRN] | admitted [2026-10] 10:12 | post-stroke weakness
+3W-16 | [Person] | MRN [MRN] | admitted [2026-10] 11:05 | COPD flare
+
+BED ASSIGNMENT SHEET, ED TO WARD
+PAGE 2 OF 2
+Unit: 3 West    Charge nurse: [Nurse], RN
+3W-21 | [Person] | MRN [MRN] | admitted [2026-10] 13:30 | chest infection
+Bed moves after the afternoon huddle are confirmed by phone with the ward clerk.

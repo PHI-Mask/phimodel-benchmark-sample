@@ -1,0 +1,159 @@
+FAX PACKET - 11 PAGES
+
+=== Document 1 of 11 ===
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Sold to | Bill to | Ship to
+--- | --- | ---
+[Patient] | Ridgeback Hardware Inc. | Saltmarsh Logistics Company
+[Address]
+[City], MB [ZIP] | [Address] | [Address]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+=== Document 2 of 11 ===
+
+[Facility]
+[Address], [City], OH [ZIP]
+Ph: [Phone]   Fax: [Fax]
+
+US CAROTID DOPPLER BILATERAL
+
+Patient name: [Patient]
+DOB: [Age 0–17]   Sex/Age: M/[Age 0–17]
+MRN: [MRN]   Accession: [Accession]
+Exam date: [2025-07]
+Referring physician: [Clinician], MD
+cc: [Clinician], MD; [Clinician], MD
+Ordering clinic: [Facility]
+
+CLINICAL HISTORY: 4-month-old former 31-week preterm male, prior left radial arterial line placed 6 weeks of life. Evaluate for flow asymmetry. Mother reports intermittent pallor during feeds.
+
+TECHNIQUE: Grayscale, color and spectral Doppler of bilateral common carotid, internal and external carotid arteries and vertebral arteries.
+
+COMPARISON: None available.
+
+FINDINGS:
+Right common carotid artery: Patent. Peak systolic velocity 62 cm/s. End diastolic velocity 14 cm/s. No plaque or thrombus.
+Left common carotid artery: Patent. Peak systolic velocity 58 cm/s. End diastolic velocity 13 cm/s.
+Internal carotid arteries: Antegrade flow bilaterally with normal waveforms.
+Vertebral arteries: Antegrade flow bilaterally.
+Thyroid: Symmetric, unremarkable.
+
+IMPRESSION: Patent bilateral carotid and vertebral arteries with normal flow. No stenosis or thrombus.
+
+Report status: FINAL
+Electronically signed by Dr. [Clinician] on [Date]
+Page 1 of 1
+
+=== Document 3 of 11 ===
+
+EXAMINATION SUMMARY HEADER
+Larkmoor Commons Claims Processing Center
+Veteran: [Patient] (SSN [SSN])
+Date of service: [2026-09]
+Phone: [Phone]
+Station 762. Program: survivor benefits
+
+=== Document 4 of 11 ===
+
+Blackwater Parkview Law Group
+[Address], [City], TX [ZIP]
+[Clinician], Counsel of record
+Direct line [Phone]
+Email [Email]
+Re: Motion schedule for [Patient]
+Page 1 of 1 | Blackwater Parkview Law Group
+
+=== Document 5 of 11 ===
+
+Claim form, item list
+Veteran name: [Patient]   SSN (last 4): [Gov ID]
+Date signed: [2026-04]
+Regional office station 883   Form status: received
+Regional office: Pendle Falls Regional Office
+
+=== Document 6 of 11 ===
+
+PAIN REASSESSMENT GRID WITH INTERVENTIONS
+Facility:
+  [Facility]
+Address:
+  [Address], [City], ON [ZIP]
+Patient:
+  [Patient]
+DOB:
+  [Age 75–84]
+MRN:
+  [MRN]
+Encounter:
+  [Health ID]
+Health card:
+  [PHN]
+Admitted:
+  [2026-09]
+Age:
+  84
+
+Grid date: [2026-09]
+
+Time   Pain  Site       Intervention             Reassessed  Score  By
+08:10  6/10  right hip  acetaminophen 650 mg PO  08:40       3/10   [Nurse]
+12:05  5/10  right hip  ice pack applied         12:35       4/10   [Nurse]
+16:20  7/10  right hip  oxycodone 2.5 mg PO      16:50       4/10   [Nurse]
+20:45  3/10  right hip  none                     -           -      [Nurse]
+
+[Patient] rated the hip 3/10 at the evening check and asked for an extra blanket.
+Pain scores recorded by [Nurse], RN.
+
+=== Document 7 of 11 ===
+
+VISIT NOTE
+[Facility]
+BENEFICIARY DETAILS
+Name: [Patient]
+
+VISIT DETAILS
+Guarantor: [Person]
+The member services line keeps a copy of this page on file.
+
+=== Document 8 of 11 ===
+
+[Facility], Ridge Unit bed list
+Pt NameDoseAgeMRN
+[Patient]  104 mg  40  [MRN]
+[Patient]  113 mg  57  [MRN]
+[Patient]  122 mg  74  [MRN]
+Confirm each name against the wristband before the round.
+
+=== Document 9 of 11 ===
+
+[Facility], Roster extract
+MRN: [MRN]
+Name: [Person]
+DOB: [Age 75–84]
+Room: Day Surgery 2, Bed 4
+Type: Results reassessment
+
+=== Document 10 of 11 ===
+
+[Facility] - Laboratory Requisition and Results
+Patient: [Patient]
+MRN: [MRN]
+DOB: [DOB]
+Collected: [2026-07] 12:06
+Received: [2026-07] 13:06  |  Reported: [2026-07]
+Hemoglobin: 11.2 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 4.6 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+=== Document 11 of 11 ===
+
+Psychiatry outpatient note - [Person], seen [Date] by video.
+Mood 4/10, sleep poor, no ideation. PHQ-9 12. Sertraline 50 mg since 2018; consider 1/2 tab titration.

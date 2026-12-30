@@ -1,0 +1,114 @@
+Records request: 11 documents attached
+
+[page 1]
+
+GROWTH SUMMARY
+Patient: [Patient] | DOB: [Age 0–17] | MRN: [MRN] | Visit: [2026-04] | Clinic: [Facility]
+
+
+MEASUREMENTS
+Weight 13.1 kg, 40th centile. Length 94.2 cm, 75th centile. Weight for length 31st centile. BMI 14.8 kg/m2, 20th centile.
+
+SUMMARY
+The child is 2 years 7 months old. Growth since the last review follows the same channel, and appetite and sleep are reported as normal. A parent, [Relative], attended and asked about iron-rich foods, which were discussed in detail.
+
+PLAN
+Repeat growth measures at the next visit and recheck sooner if weight gain slows. [Person] went over the results with the family before signing this summary.
+
+[page 2]
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+| Bill to | Ship to |
+|---|---|
+| [Patient] | Quillfeather Supply Inc. |
+
+| [Address] | [Address] |
+| [Address] | [Address] |
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 3]
+
+Claim form, part two
+Veteran name: [Patient]   SSN: [Gov ID]
+Date signed: [2026-07]
+VA Form 21-10210, lay or witness statement
+Regional office: Lowry Crossing Regional Office
+
+[page 4]
+
+[Facility], Laurel Unit bed board
+| Resident | Bed | Room | Dose | Count |
+| [Patient] | 108 | 102 | 96 mg | 90 |
+| [Patient] | 115 | 110 | 105 mg | 100 |
+| [Patient] | 122 | 118 | 114 mg | 110 |
+Confirm each name against the wristband before the round.
+
+[page 5]
+
+Blue Creek Fax Services SEND RESULT
+Sent [2026-08] at 13:34
+To Oakhurst Vance Law Group
+Fax [Fax]
+Pages 4, Result OK
+Document: Signed fee agreement copy for the file.
+Sent by [Facility].
+Phone: [Phone]
+
+[page 6]
+
+Kestrel Cedarbrook Hardware Ltd.   [Address], [City] BC [ZIP]
+Main [Phone]   Owner mobile: [Phone]
+Re: Supplier credit application for [Person]   Please text the owner first, and send the signed form to the main address above.
+
+[page 7]
+
+[Facility] - Laboratory Requisition and Results
+MRN: [MRN]
+DOB: [Age 75–84]  |  Collected: [2026-05] 07:01
+Received: [2026-05] 08:01  |  Reported: [2026-05]
+Hemoglobin: 14.7 g/dL  (reference 12.0-16.0 g/dL)
+WBC: 10.1 K/uL  (reference 4.0-11.0 K/uL)
+Ordering clinician: Dr. [Clinician], MD
+
+[page 8]
+
+[Person]: I cannot open the export file on my laptop, the progress bar stops at half.
+[Person]: Same here, it stops at half for me too.
+
+[page 9]
+
+Patient: [Patient]
+MRN: [MRN]
+Attending: Dr. [Clinician]
+PCP: Dr. [Clinician]
+
+Dx: diabetic ketoacidosis
+Gap closed overnight. Now on insulin glargine at bedtime. Eating full meals. Home with teaching from the diabetes nurse.
+
+[page 10]
+
+Intake sheet
+Household member: [Patient]
+Household size: three.
+Payment schedule: the spring intake.
+Notes from [Patient], the emergency contact of the client, are attached.
+
+[page 11]
+
+Bilan inflammatoire / referral attachment
+Patient information
+Given name: [Patient]
+Surname: [Patient]
+Date of birth: [Age 46–64]
+MRN: [MRN]
+MRN assigning authority: [Facility]
+
+Commentaire du laboratoire
+Le prélèvement a été reçu congelé.

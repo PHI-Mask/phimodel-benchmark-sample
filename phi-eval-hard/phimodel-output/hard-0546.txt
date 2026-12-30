@@ -1,0 +1,157 @@
+Merged chart export, 11 documents
+
+[page 1]
+
+Invoice
+Wrenfield Tools Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to	Ship to
+Saltmarsh Logistics Company	[Patient]
+[Address]
+[City], NS [ZIP]
+Details
+Invoice date [2025-04]
+Total in CAD $65.00
+
+[page 2]
+
+Section 1: Signature block
+Date of letter: [2026-02]
+Dear Veteran:
+We met our duty to assist under 38 CFR 3.159 by requesting the records you named, and those records are weighed in this decision.
+SSN: [SSN]
+Office: Wexmoor Records Office
+Phone: [Phone]
+Signed: [Clinician], Claims Analyst
+Template revised MAR 2024
+
+[page 3]
+
+[Facility], Care team
+MRN   Patient full name   Born
+[MRN]   [Patient] (new to clinic)   [1993-12]
+Provider   Role
+[Clinician], [Nurse]   NP
+[Patient]   LPN
+Reason: Pain screen
+
+[page 4]
+
+[Facility]
+[Address], [City] AB [ZIP]
+Tel: [Phone] Fax: [Fax]
+
+U S   C A R O T I D   D O P P L E R   R E P 0 R T
+
+Patient name: [Patient]
+DOB: [Age 18–45] Sex: M  Age: [Age 18–45]
+MRN: [MRN] Acc#: [Accession]
+Exam date: [2024-02] Ordering clinic: [Facility]
+Referring: Dr. [Clinician]
+cc: Dr. [Clinician]; [Person] (brother)
+
+Clinical info: 36M w/ intermittent L neck pain & transient L hand numbness. Bro. [Person] had carotid surgery 2019, ?family hx.
+
+Comparison: None avail.
+
+Report: Bilat CCA, ICA, ECA & vertebrals ex'd w/ grey scale, colour & spectral Doppler. L ICA PSV 68 cm/s, EDV 19 cm/s, ICA/CCA ratio 1.4. R ICA PSV 61 cm/s. No plaque >l0% stenosis bilat. Vertebral flow antegrade bilat. No dissection flap seen on L.
+
+Impression:
+1. No hemodynamically significant ICA stenosis bilat.
+2. Normal vertebral flow. Clin. corr. recommended.
+
+Sonographer: [Clinician], RVT
+Electronically signed by Dr. [Clinician] on [2024-02] 08:52
+Report status: F1NAL  Page 1 of 1
+
+Copy to: Dr. [Clinician]; Dr. [Clinician]
+
+[page 5]
+
+LABORATORY REQUEST
+Accession: [Accession]   Priority: ROUTINE   Status: COLLECTED
+Patient: [Patient]   MRN: [MRN]   Phone: [Phone]
+Requester: Dr. [Clinician], [Facility]
+Collected: [2026-11] 08:10
+Reason: type 2 diabetes mellitus, E11.9
+Tests:
+  LP-CHOL  Lipid panel
+  HBA1C    Hemoglobin A1c
+
+[page 6]
+
+JOB 0830
+To: [Patient]
+Fax: [Fax]
+From: [Facility]
+Fax: [Fax]
+Email: [Email]
+Status: sent, 4 pages
+Re: Immunization record for [Patient], MRN [MRN]
+The dose history below was current on [2026-10]. Booster dates were checked against the state schedule and no dose is overdue.
+Do not forward this fax without the clinic's permission.
+
+[page 7]
+
+[Facility]
+Acute Medicine
+
+[2026-06]
+
+Dear Dr [Clinician],
+
+Re: Mrs [Patient], DOB [Age 85+]
+
+Thank you for taking over the care of Mrs [Patient], who is [Age 85+] years old, lives alone and was admitted on [June] with a deep vein thrombosis. She was started on apixaban and has a district nurse visit on [June].
+
+Yours sincerely,
+
+[Person]
+Foundation Year 2 doctor
+
+[page 8]
+
+Progress note, [2024-08]
+Patient: [Patient]
+The patient ended up in [Place] for two weeks after the fall.
+Exposure during a Norwalk virus outbreak on the ward.
+
+[page 9]
+
+Her residence at [Place] ("[Place]") was inspected.
+SHARE REGISTER
+[2031-08]  SOLD TO [Place]  [Person]  65
+The agent filed the quarterly summary ("QS").
+
+[page 10]
+
+Fee statement
+Larkmoor Attorneys at Law
+[Address], [City], WV [ZIP]
+Statement date: [2026-10]
+Account number: [ID]
+[Patient]
+[Address]
+[Address]
+Amount due: $625.43
+Page 3 of 9
+
+[page 11]
+
+MENTAL DISORDERS EXAMINATION REPORT
+Name of veteran: [Patient]
+DOB: [Age 18–45]   File no. [FILE]
+Examiner: Dr. [Clinician]
+
+Criterion A: met. Direct exposure to a roadside explosion.
+Criterion B: met. Recurrent nightmares and flashbacks.
+Criterion C: met. Avoids reminders of the event.
+Criterion D: met. Negative beliefs about himself and others.
+Criterion E: not met. Irritability is mild and not frequent.
+Criterion F: met. Duration of more than one month.
+Criterion G: not met. Social and occupational function is only mildly reduced.
+
+[Patient] agreed to the summary read back by Dr. [Clinician].

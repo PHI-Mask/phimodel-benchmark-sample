@@ -1,0 +1,142 @@
+Scanned packet, 12 pages, text layer
+
+PAGE 1 / 12
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to,Ship to
+Cobalt Freight Company,[Patient]
+[Address],[Address]
+"[Address]","[Address]"
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+PAGE 2 / 12
+
+Intake letter
+[Facility] can answer general questions about this matter.
+Questions about the referral packet go to [Patient], applicant (Tél. [Phone]; Courriel [Email]), who can confirm the next step in writing.
+
+PAGE 3 / 12
+
+APPLICATION HEADER SHEET
+Dalton Vale Benefits Counseling Office
+Phone: [Phone]
+Veteran: [Patient]
+Social Security Number: [SSN]   Date of birth: [Age 46–64]
+Form 21-8940 OMB control number 2900-0404
+Station 854. Program: reopened claim
+
+PAGE 4 / 12
+
+Disability examination report, item list
+Veteran: [Patient]
+Patient ID: [Health ID]   Rank SPC   Specialty 68W Combat Medic
+Examiner: [Clinician], LCSW
+Examination date: [2026-05]
+Facility: [Facility]
+
+PAGE 5 / 12
+
+Firm-wide lien tracker, flattened from the spreadsheet, updated [2026-10]
+Client,Matter No,Member ID,Provider,Billed,Lien Amount,Status,Last Update,Notes
+"[Patient]",[ID],[Member ID],Harbor Gate Lien Services,"$3,912.40","$1,875.00",open,[2026-10],Payoff letter requested
+"[Patient]",[ID],[Member ID],[Facility],"$7,240.00","$2,600.00",pending,[2026-09],Reduction request sent
+"[Patient]",[ID],[Member ID],Harbor Gate Lien Services,"$2,205.00",$980.00,paid,[2026-08],Paid in full and closed
+"[Patient]",[ID],[Member ID],[Facility],"$5,130.00","$1,190.00",negotiating,[2026-10],Counteroffer sent at sixty percent
+TOTAL,,,,"$18,487.40","$6,645.00",,,
+* Balances as of the last payoff letter on file. Interest is not included in lien amounts.
+
+PAGE 6 / 12
+
+[Facility], Maple Unit bed list
+| Pt Name | Bed | Age |
+| --- | --- | --- |
+| [Patient] | 99 | [Age 85+] |
+| [Patient] | 106 | [Age 85+] |
+| [Patient] | 113 | [Age 85+] |
+Keep this sheet with the unit census file.
+
+PAGE 7 / 12
+
+Millbrook Cedarbrook Hardware Ltd.
+[Address], [City] ON [ZIP]
+Main [Phone]
+Owner mobile: [Phone]
+Re: Supplier credit application for [Patient]
+Please text the owner first, and send the signed form to the main address above.
+Page 1 of 1 | Millbrook Cedarbrook Hardware Ltd.
+
+PAGE 8 / 12
+
+Patient Name: [Patient]
+MRN: [MRN]
+DOB: [DOB] ([Age 0–17] y.o.)  Sex: M
+PCP: Dr. [Clinician]
+Visit Date: [2024]
+Location: [Facility], [Address], [City], OH [ZIP]
+Phone: [Phone]
+
+PROGRESS NOTE - Low back pain
+
+Chief complaint: Low back pain x 3 wks, accompanied by mother ([Patient]).
+
+HPI: Junior varsity wrestler. Gradual onset of axial LBP after increased conditioning. Worse with extension and after practice. Denies numbness, weakness, bowel/bladder change, fever, night pain.
+
+Vitals: BP 112/68, HR 64, Temp 98.2 F, Wt 148 lb, Ht 5'9", SpO2 99%
+
+Exam: Mild paraspinal tenderness L4-L5. Pain with lumbar extension. Neuro intact, SLR negative bilat.
+
+Assessment: Mechanical low back pain; r/o spondylolysis if no improvement.
+
+Plan:
+- Ibuprofen 400 mg PO q8h PRN with food x 10 days
+- Hold wrestling x 2 wks; PT referral
+- Return 3 wks; lumbar x-ray if persistent
+
+Electronically signed by Dr. [Clinician], MD at [2024] 15:41
+Printed by [Person], MA on [2024]
+
+PAGE 9 / 12
+
+Estimado participante:
+Los registros de esta visita incluyen lo siguiente.
+  Persona [AGE]
+  Edad al diagnóstico: 54 años
+  Tutor: [Person]
+Comuníquese con el centro si hay alguna corrección.
+
+PAGE 10 / 12
+
+RESULT OK
+Page 1 of 3
+To: [Patient], date of birth [DOB]
+Fax: [Fax]
+From: [Person], [Facility]
+Phone: [Phone]
+Sent [2026] at 3:05 PM. Re: lab results from this week.
+Your results are on the following pages. Questions about the values can go to the front desk.
+If you received this fax in error, notify the sender and destroy all pages.
+
+PAGE 11 / 12
+
+Two charts on one page
+
+Patient: [Patient], MRN: [MRN]
+Patient: [Patient], MRN: [MRN]
+Shared cot tag [ID] was removed.
+
+PAGE 12 / 12
+
+Accounts awaiting a password reset
+
+| **User ID** | **Reset sent** |
+| :--- | :---: |
+| [ID] | Yes |
+| [ID] | No |
+| [ID] | Yes |

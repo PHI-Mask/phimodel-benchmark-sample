@@ -1,0 +1,404 @@
+{
+ "entry": "ent-hr-leave-disability-benefit-forms-10-child-coverage-verification-form",
+ "pack": "ent-hr-leave-disability-benefit-forms-v1",
+ "file": "files/ent-hr-leave-disability-benefit-forms-10-child-coverage-verification-form.txt",
+ "sha256": "4df87ee9588983c232c34f4841a7680050b018e78b7a30a16d57c6179fa6f251",
+ "chars": 510,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 30,
+   "text": "Pinecrest Group Benefits Corp.",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     16,
+     24
+    ],
+    [
+     25,
+     29
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 65,
+   "end": 75,
+   "text": "08/24/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 86,
+   "end": 99,
+   "text": "Lucia Trevino",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     86,
+     91
+    ],
+    [
+     92,
+     99
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 115,
+   "end": 128,
+   "text": "SYN-WRK-80352",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     115,
+     118
+    ],
+    [
+     119,
+     122
+    ],
+    [
+     123,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 140,
+   "end": 151,
+   "text": "Jerome Ware",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     140,
+     146
+    ],
+    [
+     147,
+     151
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 163,
+   "end": 173,
+   "text": "02/27/2020",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unknown-id-code-numbers",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     163,
+     165
+    ],
+    [
+     166,
+     168
+    ],
+    [
+     169,
+     173
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 193,
+   "end": 197,
+   "text": "6081",
+   "cls": "us-ssn",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "client.records.gov-ids",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     193,
+     197
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 217,
+   "end": 251,
+   "text": "Cottonwood Trail Elementary School",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     217,
+     227
+    ],
+    [
+     228,
+     233
+    ],
+    [
+     234,
+     244
+    ],
+    [
+     245,
+     251
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 299,
+   "end": 309,
+   "text": "08/18/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 345,
+   "end": 355,
+   "text": "09/01/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 385,
+   "end": 399,
+   "text": "(817) 555-0188",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     386,
+     389
+    ],
+    [
+     391,
+     394
+    ],
+    [
+     395,
+     399
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 428,
+   "end": 439,
+   "text": "Oscar Vance",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     428,
+     433
+    ],
+    [
+     434,
+     439
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 471,
+   "end": 508,
+   "text": "enroll.help@pinecrest.mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     471,
+     477
+    ],
+    [
+     478,
+     482
+    ],
+    [
+     483,
+     492
+    ],
+    [
+     493,
+     496
+    ],
+    [
+     497,
+     504
+    ],
+    [
+     505,
+     508
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 33,
+   "end": 55,
+   "text": "Dependent verification",
+   "reason": "form-name",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 58,
+   "end": 62,
+   "text": "DV-2",
+   "reason": "form-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 441,
+   "end": 462,
+   "text": "enrollment specialist",
+   "reason": "job-title",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    65,
+    75
+   ],
+   [
+    163,
+    173
+   ],
+   [
+    299,
+    309
+   ],
+   [
+    345,
+    355
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    65,
+    75
+   ],
+   [
+    299,
+    309
+   ],
+   [
+    345,
+    355
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

@@ -1,0 +1,9 @@
+SCREENING AND ENROLLMENT LOG
+Protocol VLN-0912-01. Site [Facility], [Address], [City], PA [ZIP].
+Phone: [Phone]
+Screening window: 28 days before Day 1. Day 1 is the randomization visit.
+Screening No.     Subject ID          Initials   Birth date    Consent date  Result
+[ID]     [ID]     [Person]       [Age 65–74]    [2026-02]    Enrolled, Day 1 completed
+[ID]     (no subject ID)     [Person]       [Age 18–45]    [2026-02]    Screen fail: creatinine clearance below the protocol minimum
+[ID]     [ID]     [Person]    [Age 46–64]    [2026-02]    Eligible, consent withdrawn before Day 1
+Log kept by [Person], Study Coordinator. Staff initials on this page: [Person].

@@ -1,0 +1,138 @@
+{
+ "entry": "clinical-precision-samesurname-000",
+ "pack": "clinical-precision-notes-v1",
+ "file": "files/clinical-precision-samesurname-000.txt",
+ "sha256": "0953d5fc2f20dc370f7359a9b64258ad4ffb28dbe82b388ff7d01063eea46eb9",
+ "chars": 122,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 12,
+   "end": 25,
+   "text": "Tobias Pellow",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     12,
+     18
+    ],
+    [
+     19,
+     25
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 57,
+   "end": 64,
+   "text": "Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     57,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 89,
+   "end": 96,
+   "text": "Addison",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     89,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 104,
+   "end": 110,
+   "text": "Tobias",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     104,
+     110
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000003",
+   "start": 69,
+   "end": 83,
+   "text": "Addison crisis",
+   "reason": "medical-eponym",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     53,
+     55
+    ],
+    "text": "Dr",
+    "target": [
+     57,
+     64
+    ]
+   },
+   {
+    "word": [
+     85,
+     87
+    ],
+    "text": "Dr",
+    "target": [
+     89,
+     96
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

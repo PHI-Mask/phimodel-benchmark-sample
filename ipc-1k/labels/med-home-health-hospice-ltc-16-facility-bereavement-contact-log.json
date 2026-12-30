@@ -1,0 +1,611 @@
+{
+ "entry": "med-home-health-hospice-ltc-16-facility-bereavement-contact-log",
+ "pack": "med-home-health-hospice-ltc-v1",
+ "file": "files/med-home-health-hospice-ltc-16-facility-bereavement-contact-log.txt",
+ "sha256": "3acea87325df368d84248607849d428a07ddd3d83a2415adcd4715a31b34423e",
+ "chars": 940,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 54,
+   "end": 81,
+   "text": "Lakeside Bridge Care Center",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     54,
+     62
+    ],
+    [
+     63,
+     69
+    ],
+    [
+     70,
+     74
+    ],
+    [
+     75,
+     81
+    ]
+   ],
+   "distinctive": [
+    [
+     54,
+     62
+    ],
+    [
+     63,
+     69
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 102,
+   "end": 116,
+   "text": "(816) 555-0159",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     103,
+     106
+    ],
+    [
+     108,
+     111
+    ],
+    [
+     112,
+     116
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 127,
+   "end": 139,
+   "text": "Rafael Greer",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     127,
+     133
+    ],
+    [
+     134,
+     139
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 145,
+   "end": 155,
+   "text": "04/08/1942",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     145,
+     147
+    ],
+    [
+     148,
+     150
+    ],
+    [
+     151,
+     155
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 171,
+   "end": 185,
+   "text": "SYN-HSL-318004",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     171,
+     174
+    ],
+    [
+     175,
+     178
+    ],
+    [
+     179,
+     185
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 201,
+   "end": 211,
+   "text": "10/19/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000009",
+   "start": 215,
+   "end": 220,
+   "text": "04:35",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 305,
+   "end": 315,
+   "text": "10/19/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 318,
+   "end": 333,
+   "text": "Wayne Armstrong",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     318,
+     323
+    ],
+    [
+     324,
+     333
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 342,
+   "end": 356,
+   "text": "(816) 555-0196",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     343,
+     346
+    ],
+    [
+     348,
+     351
+    ],
+    [
+     352,
+     356
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 417,
+   "end": 427,
+   "text": "10/20/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 430,
+   "end": 442,
+   "text": "Colleen Pace",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     430,
+     437
+    ],
+    [
+     438,
+     442
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 456,
+   "end": 470,
+   "text": "(816) 555-0128",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     457,
+     460
+    ],
+    [
+     462,
+     465
+    ],
+    [
+     466,
+     470
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 549,
+   "end": 559,
+   "text": "Cyrus Lamb",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     549,
+     554
+    ],
+    [
+     555,
+     559
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 576,
+   "end": 578,
+   "text": "CL",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     576,
+     578
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 592,
+   "end": 602,
+   "text": "10/20/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 645,
+   "end": 657,
+   "text": "Rafael Greer",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     645,
+     651
+    ],
+    [
+     652,
+     657
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 663,
+   "end": 677,
+   "text": "SYN-HSL-318004",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     663,
+     666
+    ],
+    [
+     667,
+     670
+    ],
+    [
+     671,
+     677
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 716,
+   "end": 731,
+   "text": "Wayne Armstrong",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     716,
+     721
+    ],
+    [
+     722,
+     731
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 735,
+   "end": 749,
+   "text": "(816) 555-0196",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     736,
+     739
+    ],
+    [
+     741,
+     744
+    ],
+    [
+     745,
+     749
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 753,
+   "end": 763,
+   "text": "10/21/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 43,
+   "text": "FAMILY CONTACT LOG AFTER A RESIDENT'S DEATH",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 163,
+   "end": 165,
+   "text": "84",
+   "reason": "age-under-ninety",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000010",
+   "start": 227,
+   "end": 229,
+   "text": "18",
+   "reason": "room-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000018",
+   "start": 561,
+   "end": 564,
+   "text": "LSW",
+   "reason": "professional-credential",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    145,
+    155
+   ],
+   [
+    201,
+    211
+   ],
+   [
+    215,
+    220
+   ],
+   [
+    305,
+    315
+   ],
+   [
+    417,
+    427
+   ],
+   [
+    592,
+    602
+   ],
+   [
+    753,
+    763
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    201,
+    211
+   ],
+   [
+    305,
+    315
+   ],
+   [
+    417,
+    427
+   ],
+   [
+    592,
+    602
+   ],
+   [
+    753,
+    763
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": [
+   {
+    "word": [
+     212,
+     214
+    ],
+    "text": "at",
+    "left": 211,
+    "right": 215,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

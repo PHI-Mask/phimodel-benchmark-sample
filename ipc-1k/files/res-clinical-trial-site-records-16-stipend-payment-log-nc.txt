@@ -1,0 +1,11 @@
+STIPEND PAYMENT LOG | Protocol GNV-614-02
+Site: Larkspur Crossing Clinical Research | Finance contact: Kayla Brooks | Email: finance@larkspur-crossing.mx1.example.com
+Subject ID | Visit | Amount | Method | Date paid
+SYN-GNV-984-1211 | Visit 2 | $75.00 | check | 2026-03-27
+SYN-GNV-984-1214 | Visit 3 | $100.00 | prepaid card 4417 | 2026-04-24
+SYN-GNV-984-1218 | Visit 4 | $150.00 | check | 2026-05-22
+Total paid: $325.00
+Payee on row two: Simone Whitcomb for subject SYN-GNV-984-1214. The receipt for that row was signed by Simone Whitcomb.
+PAGE 2 OF 2
+Subject ID | Visit | Amount | Method | Date paid
+Amounts are paid in US dollars and rounded to the cent. The totals agree with the three rows above.

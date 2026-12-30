@@ -1,0 +1,369 @@
+{
+ "entry": "med-staff-role-signer-lines-11-chron-ledger-tabular",
+ "pack": "med-staff-role-signer-lines-v1",
+ "file": "files/med-staff-role-signer-lines-11-chron-ledger-tabular.txt",
+ "sha256": "b5fcc564dfa71d424e7aaa6024a9182791c4c8f08e64e87fcb5b18c6118dfbe5",
+ "chars": 493,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 40,
+   "end": 53,
+   "text": "Thomas Foster",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     40,
+     46
+    ],
+    [
+     47,
+     53
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 93,
+   "end": 103,
+   "text": "05/12/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000003",
+   "start": 106,
+   "end": 115,
+   "text": "Ruth Pham",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     106,
+     110
+    ],
+    [
+     111,
+     115
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 156,
+   "end": 166,
+   "text": "06/03/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000006",
+   "start": 169,
+   "end": 180,
+   "text": "Vikram Lowe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     169,
+     175
+    ],
+    [
+     176,
+     180
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 223,
+   "end": 233,
+   "text": "07/21/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000009",
+   "start": 236,
+   "end": 245,
+   "text": "Ruth Pham",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     236,
+     240
+    ],
+    [
+     241,
+     245
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 291,
+   "end": 303,
+   "text": "Kenneth Ruiz",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     291,
+     298
+    ],
+    [
+     299,
+     303
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 308,
+   "end": 339,
+   "text": "Brightwater Claims Review Group",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     308,
+     319
+    ],
+    [
+     320,
+     326
+    ],
+    [
+     327,
+     333
+    ],
+    [
+     334,
+     339
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 375,
+   "end": 389,
+   "text": "Yolanda Foster",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     375,
+     382
+    ],
+    [
+     383,
+     389
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 438,
+   "end": 451,
+   "text": "Hallie Foster",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     438,
+     444
+    ],
+    [
+     445,
+     451
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 481,
+   "end": 485,
+   "text": "June",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000004",
+   "start": 117,
+   "end": 119,
+   "text": "NP",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 182,
+   "end": 184,
+   "text": "PA",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 247,
+   "end": 249,
+   "text": "NP",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    93,
+    103
+   ],
+   [
+    156,
+    166
+   ],
+   [
+    223,
+    233
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    93,
+    103
+   ],
+   [
+    156,
+    166
+   ],
+   [
+    223,
+    233
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     117,
+     119
+    ],
+    "text": "NP",
+    "target": [
+     106,
+     115
+    ]
+   },
+   {
+    "word": [
+     182,
+     184
+    ],
+    "text": "PA",
+    "target": [
+     169,
+     180
+    ]
+   },
+   {
+    "word": [
+     247,
+     249
+    ],
+    "text": "NP",
+    "target": [
+     236,
+     245
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

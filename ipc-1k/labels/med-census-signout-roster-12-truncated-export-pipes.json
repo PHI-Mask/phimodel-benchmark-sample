@@ -1,0 +1,2426 @@
+{
+ "entry": "med-census-signout-roster-12-truncated-export-pipes",
+ "pack": "med-census-signout-roster-v1",
+ "file": "files/med-census-signout-roster-12-truncated-export-pipes.txt",
+ "sha256": "0a7cfcc45f2d393a0718ef0805936f3a027ef24b96a5daa0ba8f95e48af14129",
+ "chars": 1913,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 22,
+   "text": "Juniper Ridge Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     7
+    ],
+    [
+     8,
+     13
+    ],
+    [
+     14,
+     22
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     7
+    ],
+    [
+     8,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "target-000127",
+   "start": 24,
+   "end": 30,
+   "text": "Denver",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.text.labelled.000127",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     24,
+     30
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 58,
+   "end": 68,
+   "text": "09/02/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 72,
+   "end": 77,
+   "text": "06:20",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 90,
+   "end": 104,
+   "text": "(303) 555-0191",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     91,
+     94
+    ],
+    [
+     96,
+     99
+    ],
+    [
+     100,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 253,
+   "end": 264,
+   "text": "HANSE, KHAL",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     253,
+     258
+    ],
+    [
+     260,
+     264
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 267,
+   "end": 281,
+   "text": "SYN-MRN-645623",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     267,
+     270
+    ],
+    [
+     271,
+     274
+    ],
+    [
+     275,
+     281
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 284,
+   "end": 294,
+   "text": "02/05/1973",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     284,
+     286
+    ],
+    [
+     287,
+     289
+    ],
+    [
+     290,
+     294
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 302,
+   "end": 312,
+   "text": "08/31/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 319,
+   "end": 330,
+   "text": "Hana Suzuki",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     319,
+     323
+    ],
+    [
+     324,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 391,
+   "end": 402,
+   "text": "VILLA, OLIV",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     391,
+     396
+    ],
+    [
+     398,
+     402
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 405,
+   "end": 419,
+   "text": "SYN-MRN-981186",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     405,
+     408
+    ],
+    [
+     409,
+     412
+    ],
+    [
+     413,
+     419
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 422,
+   "end": 432,
+   "text": "11/01/1947",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     422,
+     424
+    ],
+    [
+     425,
+     427
+    ],
+    [
+     428,
+     432
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 440,
+   "end": 450,
+   "text": "08/27/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000022",
+   "start": 457,
+   "end": 467,
+   "text": "Mei Greene",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     457,
+     460
+    ],
+    [
+     461,
+     467
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 520,
+   "end": 528,
+   "text": "JU, NIKO",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     520,
+     522
+    ],
+    [
+     524,
+     528
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 531,
+   "end": 545,
+   "text": "SYN-MRN-821333",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     531,
+     534
+    ],
+    [
+     535,
+     538
+    ],
+    [
+     539,
+     545
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 548,
+   "end": 558,
+   "text": "01/10/1996",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     548,
+     550
+    ],
+    [
+     551,
+     553
+    ],
+    [
+     554,
+     558
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 566,
+   "end": 576,
+   "text": "09/01/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000032",
+   "start": 583,
+   "end": 594,
+   "text": "Hana Suzuki",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     583,
+     587
+    ],
+    [
+     588,
+     594
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 655,
+   "end": 665,
+   "text": "KELL, LAKS",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     655,
+     659
+    ],
+    [
+     661,
+     665
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 668,
+   "end": 682,
+   "text": "SYN-MRN-890616",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     668,
+     671
+    ],
+    [
+     672,
+     675
+    ],
+    [
+     676,
+     682
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 685,
+   "end": 695,
+   "text": "02/02/1992",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     685,
+     687
+    ],
+    [
+     688,
+     690
+    ],
+    [
+     691,
+     695
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 703,
+   "end": 713,
+   "text": "08/29/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000042",
+   "start": 720,
+   "end": 730,
+   "text": "Mei Greene",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     720,
+     723
+    ],
+    [
+     724,
+     730
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 788,
+   "end": 797,
+   "text": "ELL, HENR",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     788,
+     791
+    ],
+    [
+     793,
+     797
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 800,
+   "end": 814,
+   "text": "SYN-MRN-666327",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     800,
+     803
+    ],
+    [
+     804,
+     807
+    ],
+    [
+     808,
+     814
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 817,
+   "end": 827,
+   "text": "01/21/1993",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     817,
+     819
+    ],
+    [
+     820,
+     822
+    ],
+    [
+     823,
+     827
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 835,
+   "end": 845,
+   "text": "08/24/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000052",
+   "start": 852,
+   "end": 863,
+   "text": "Hana Suzuki",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     852,
+     856
+    ],
+    [
+     857,
+     863
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 943,
+   "end": 953,
+   "text": "JACKS, KEN",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     943,
+     948
+    ],
+    [
+     950,
+     953
+    ]
+   ]
+  },
+  {
+   "id": "target-000058",
+   "start": 956,
+   "end": 970,
+   "text": "SYN-MRN-732919",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     956,
+     959
+    ],
+    [
+     960,
+     963
+    ],
+    [
+     964,
+     970
+    ]
+   ]
+  },
+  {
+   "id": "target-000059",
+   "start": 973,
+   "end": 983,
+   "text": "10/26/1964",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     973,
+     975
+    ],
+    [
+     976,
+     978
+    ],
+    [
+     979,
+     983
+    ]
+   ]
+  },
+  {
+   "id": "target-000061",
+   "start": 991,
+   "end": 1001,
+   "text": "08/30/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000062",
+   "start": 1008,
+   "end": 1018,
+   "text": "Mei Greene",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1008,
+     1011
+    ],
+    [
+     1012,
+     1018
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 1087,
+   "end": 1095,
+   "text": "CHE, YUS",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1087,
+     1090
+    ],
+    [
+     1092,
+     1095
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 1098,
+   "end": 1112,
+   "text": "SYN-MRN-679349",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1098,
+     1101
+    ],
+    [
+     1102,
+     1105
+    ],
+    [
+     1106,
+     1112
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 1115,
+   "end": 1125,
+   "text": "10/24/1964",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1115,
+     1117
+    ],
+    [
+     1118,
+     1120
+    ],
+    [
+     1121,
+     1125
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 1133,
+   "end": 1143,
+   "text": "08/28/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000072",
+   "start": 1150,
+   "end": 1161,
+   "text": "Hana Suzuki",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1150,
+     1154
+    ],
+    [
+     1155,
+     1161
+    ]
+   ]
+  },
+  {
+   "id": "target-000078",
+   "start": 1227,
+   "end": 1237,
+   "text": "LARS, MURR",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1227,
+     1231
+    ],
+    [
+     1233,
+     1237
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 1240,
+   "end": 1254,
+   "text": "SYN-MRN-569288",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1240,
+     1243
+    ],
+    [
+     1244,
+     1247
+    ],
+    [
+     1248,
+     1254
+    ]
+   ]
+  },
+  {
+   "id": "target-000080",
+   "start": 1257,
+   "end": 1267,
+   "text": "03/12/1946",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1257,
+     1259
+    ],
+    [
+     1260,
+     1262
+    ],
+    [
+     1263,
+     1267
+    ]
+   ]
+  },
+  {
+   "id": "target-000082",
+   "start": 1275,
+   "end": 1285,
+   "text": "08/31/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000083",
+   "start": 1292,
+   "end": 1302,
+   "text": "Mei Greene",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1292,
+     1295
+    ],
+    [
+     1296,
+     1302
+    ]
+   ]
+  },
+  {
+   "id": "target-000088",
+   "start": 1367,
+   "end": 1377,
+   "text": "CHEN, NADI",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1367,
+     1371
+    ],
+    [
+     1373,
+     1377
+    ]
+   ]
+  },
+  {
+   "id": "target-000089",
+   "start": 1380,
+   "end": 1394,
+   "text": "SYN-MRN-424619",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1380,
+     1383
+    ],
+    [
+     1384,
+     1387
+    ],
+    [
+     1388,
+     1394
+    ]
+   ]
+  },
+  {
+   "id": "target-000090",
+   "start": 1397,
+   "end": 1407,
+   "text": "04/14/1954",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1397,
+     1399
+    ],
+    [
+     1400,
+     1402
+    ],
+    [
+     1403,
+     1407
+    ]
+   ]
+  },
+  {
+   "id": "target-000092",
+   "start": 1415,
+   "end": 1425,
+   "text": "08/26/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000093",
+   "start": 1432,
+   "end": 1443,
+   "text": "Hana Suzuki",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1432,
+     1436
+    ],
+    [
+     1437,
+     1443
+    ]
+   ]
+  },
+  {
+   "id": "target-000098",
+   "start": 1508,
+   "end": 1517,
+   "text": "COLE, AMI",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1508,
+     1512
+    ],
+    [
+     1514,
+     1517
+    ]
+   ]
+  },
+  {
+   "id": "target-000099",
+   "start": 1520,
+   "end": 1534,
+   "text": "SYN-MRN-889670",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1520,
+     1523
+    ],
+    [
+     1524,
+     1527
+    ],
+    [
+     1528,
+     1534
+    ]
+   ]
+  },
+  {
+   "id": "target-000100",
+   "start": 1537,
+   "end": 1547,
+   "text": "07/28/1986",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1537,
+     1539
+    ],
+    [
+     1540,
+     1542
+    ],
+    [
+     1543,
+     1547
+    ]
+   ]
+  },
+  {
+   "id": "target-000102",
+   "start": 1555,
+   "end": 1565,
+   "text": "09/01/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000103",
+   "start": 1572,
+   "end": 1582,
+   "text": "Mei Greene",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1572,
+     1575
+    ],
+    [
+     1576,
+     1582
+    ]
+   ]
+  },
+  {
+   "id": "target-000108",
+   "start": 1645,
+   "end": 1654,
+   "text": "SIMM, THU",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1645,
+     1649
+    ],
+    [
+     1651,
+     1654
+    ]
+   ]
+  },
+  {
+   "id": "target-000109",
+   "start": 1657,
+   "end": 1671,
+   "text": "SYN-MRN-807573",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1657,
+     1660
+    ],
+    [
+     1661,
+     1664
+    ],
+    [
+     1665,
+     1671
+    ]
+   ]
+  },
+  {
+   "id": "target-000110",
+   "start": 1674,
+   "end": 1684,
+   "text": "09/16/1949",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1674,
+     1676
+    ],
+    [
+     1677,
+     1679
+    ],
+    [
+     1680,
+     1684
+    ]
+   ]
+  },
+  {
+   "id": "target-000112",
+   "start": 1692,
+   "end": 1702,
+   "text": "08/23/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000113",
+   "start": 1709,
+   "end": 1720,
+   "text": "Hana Suzuki",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1709,
+     1713
+    ],
+    [
+     1714,
+     1720
+    ]
+   ]
+  },
+  {
+   "id": "target-000118",
+   "start": 1780,
+   "end": 1788,
+   "text": "ZH, YOUS",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1780,
+     1782
+    ],
+    [
+     1784,
+     1788
+    ]
+   ]
+  },
+  {
+   "id": "target-000119",
+   "start": 1791,
+   "end": 1805,
+   "text": "SYN-MRN-246216",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1791,
+     1794
+    ],
+    [
+     1795,
+     1798
+    ],
+    [
+     1799,
+     1805
+    ]
+   ]
+  },
+  {
+   "id": "target-000120",
+   "start": 1808,
+   "end": 1818,
+   "text": "04/15/1945",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1808,
+     1810
+    ],
+    [
+     1811,
+     1813
+    ],
+    [
+     1814,
+     1818
+    ]
+   ]
+  },
+  {
+   "id": "target-000122",
+   "start": 1826,
+   "end": 1836,
+   "text": "08/29/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000123",
+   "start": 1843,
+   "end": 1853,
+   "text": "Mei Greene",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1843,
+     1846
+    ],
+    [
+     1847,
+     1853
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 42,
+   "end": 49,
+   "text": "6 South",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 244,
+   "end": 250,
+   "text": "6S-601",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000010",
+   "start": 297,
+   "end": 299,
+   "text": "53",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000013",
+   "start": 333,
+   "end": 345,
+   "text": "Hyponatremia",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 359,
+   "end": 368,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 371,
+   "end": 377,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 382,
+   "end": 388,
+   "text": "6S-603",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000020",
+   "start": 435,
+   "end": 437,
+   "text": "78",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000023",
+   "start": 470,
+   "end": 490,
+   "text": "Aspiration pneumonia",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000024",
+   "start": 493,
+   "end": 496,
+   "text": "DNR",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 499,
+   "end": 506,
+   "text": "Watcher",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 511,
+   "end": 517,
+   "text": "6S-605",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000030",
+   "start": 561,
+   "end": 563,
+   "text": "30",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000033",
+   "start": 597,
+   "end": 607,
+   "text": "Chest pain",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000034",
+   "start": 623,
+   "end": 632,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 635,
+   "end": 641,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 646,
+   "end": 652,
+   "text": "6S-607",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000040",
+   "start": 698,
+   "end": 700,
+   "text": "34",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000043",
+   "start": 733,
+   "end": 743,
+   "text": "Cellulitis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000044",
+   "start": 756,
+   "end": 765,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000045",
+   "start": 768,
+   "end": 774,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000046",
+   "start": 779,
+   "end": 785,
+   "text": "6S-609",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000050",
+   "start": 830,
+   "end": 832,
+   "text": "33",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000053",
+   "start": 866,
+   "end": 889,
+   "text": "Urinary tract infection",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000054",
+   "start": 892,
+   "end": 919,
+   "text": "Limited code: no intubation",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 922,
+   "end": 929,
+   "text": "Watcher",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000056",
+   "start": 934,
+   "end": 940,
+   "text": "6S-611",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000060",
+   "start": 986,
+   "end": 988,
+   "text": "61",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000063",
+   "start": 1021,
+   "end": 1042,
+   "text": "Diabetic ketoacidosis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 1055,
+   "end": 1064,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000065",
+   "start": 1067,
+   "end": 1073,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 1078,
+   "end": 1084,
+   "text": "6S-613",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000070",
+   "start": 1128,
+   "end": 1130,
+   "text": "61",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000073",
+   "start": 1164,
+   "end": 1178,
+   "text": "Atrial flutter",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000074",
+   "start": 1183,
+   "end": 1192,
+   "text": "diltiazem",
+   "reason": "medical-medication",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000075",
+   "start": 1195,
+   "end": 1204,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 1207,
+   "end": 1213,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000077",
+   "start": 1218,
+   "end": 1224,
+   "text": "6S-615",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000081",
+   "start": 1270,
+   "end": 1272,
+   "text": "80",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000084",
+   "start": 1305,
+   "end": 1320,
+   "text": "Gastroenteritis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000085",
+   "start": 1335,
+   "end": 1344,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000086",
+   "start": 1347,
+   "end": 1353,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000087",
+   "start": 1358,
+   "end": 1364,
+   "text": "6S-617",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000091",
+   "start": 1410,
+   "end": 1412,
+   "text": "72",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000094",
+   "start": 1446,
+   "end": 1472,
+   "text": "Heart failure exacerbation",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000095",
+   "start": 1475,
+   "end": 1484,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000096",
+   "start": 1487,
+   "end": 1494,
+   "text": "Watcher",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000097",
+   "start": 1499,
+   "end": 1505,
+   "text": "6S-619",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000101",
+   "start": 1550,
+   "end": 1552,
+   "text": "40",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000104",
+   "start": 1585,
+   "end": 1602,
+   "text": "Ureteral calculus",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000105",
+   "start": 1613,
+   "end": 1622,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000106",
+   "start": 1625,
+   "end": 1631,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000107",
+   "start": 1636,
+   "end": 1642,
+   "text": "6S-621",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000111",
+   "start": 1687,
+   "end": 1689,
+   "text": "76",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000114",
+   "start": 1723,
+   "end": 1734,
+   "text": "Cholangitis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000115",
+   "start": 1748,
+   "end": 1757,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000116",
+   "start": 1760,
+   "end": 1766,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000117",
+   "start": 1771,
+   "end": 1777,
+   "text": "6S-623",
+   "reason": "room-bed-number",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000121",
+   "start": 1821,
+   "end": 1823,
+   "text": "81",
+   "reason": "age-under-ninety",
+   "forbidden": "person-name",
+   "row": "skip"
+  },
+  {
+   "id": "target-000124",
+   "start": 1856,
+   "end": 1881,
+   "text": "Transient ischemic attack",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000125",
+   "start": 1892,
+   "end": 1901,
+   "text": "Full code",
+   "reason": "code-status",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000126",
+   "start": 1904,
+   "end": 1910,
+   "text": "Stable",
+   "reason": "illness-severity",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    58,
+    68
+   ],
+   [
+    72,
+    77
+   ],
+   [
+    284,
+    294
+   ],
+   [
+    302,
+    312
+   ],
+   [
+    422,
+    432
+   ],
+   [
+    440,
+    450
+   ],
+   [
+    548,
+    558
+   ],
+   [
+    566,
+    576
+   ],
+   [
+    685,
+    695
+   ],
+   [
+    703,
+    713
+   ],
+   [
+    817,
+    827
+   ],
+   [
+    835,
+    845
+   ],
+   [
+    973,
+    983
+   ],
+   [
+    991,
+    1001
+   ],
+   [
+    1115,
+    1125
+   ],
+   [
+    1133,
+    1143
+   ],
+   [
+    1257,
+    1267
+   ],
+   [
+    1275,
+    1285
+   ],
+   [
+    1397,
+    1407
+   ],
+   [
+    1415,
+    1425
+   ],
+   [
+    1537,
+    1547
+   ],
+   [
+    1555,
+    1565
+   ],
+   [
+    1674,
+    1684
+   ],
+   [
+    1692,
+    1702
+   ],
+   [
+    1808,
+    1818
+   ],
+   [
+    1826,
+    1836
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    58,
+    68
+   ],
+   [
+    302,
+    312
+   ],
+   [
+    440,
+    450
+   ],
+   [
+    566,
+    576
+   ],
+   [
+    703,
+    713
+   ],
+   [
+    835,
+    845
+   ],
+   [
+    991,
+    1001
+   ],
+   [
+    1133,
+    1143
+   ],
+   [
+    1275,
+    1285
+   ],
+   [
+    1415,
+    1425
+   ],
+   [
+    1555,
+    1565
+   ],
+   [
+    1692,
+    1702
+   ],
+   [
+    1826,
+    1836
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     315,
+     317
+    ],
+    "text": "Dr",
+    "target": [
+     319,
+     330
+    ]
+   },
+   {
+    "word": [
+     453,
+     455
+    ],
+    "text": "Dr",
+    "target": [
+     457,
+     467
+    ]
+   },
+   {
+    "word": [
+     579,
+     581
+    ],
+    "text": "Dr",
+    "target": [
+     583,
+     594
+    ]
+   },
+   {
+    "word": [
+     716,
+     718
+    ],
+    "text": "Dr",
+    "target": [
+     720,
+     730
+    ]
+   },
+   {
+    "word": [
+     848,
+     850
+    ],
+    "text": "Dr",
+    "target": [
+     852,
+     863
+    ]
+   },
+   {
+    "word": [
+     1004,
+     1006
+    ],
+    "text": "Dr",
+    "target": [
+     1008,
+     1018
+    ]
+   },
+   {
+    "word": [
+     1146,
+     1148
+    ],
+    "text": "Dr",
+    "target": [
+     1150,
+     1161
+    ]
+   },
+   {
+    "word": [
+     1288,
+     1290
+    ],
+    "text": "Dr",
+    "target": [
+     1292,
+     1302
+    ]
+   },
+   {
+    "word": [
+     1428,
+     1430
+    ],
+    "text": "Dr",
+    "target": [
+     1432,
+     1443
+    ]
+   },
+   {
+    "word": [
+     1568,
+     1570
+    ],
+    "text": "Dr",
+    "target": [
+     1572,
+     1582
+    ]
+   },
+   {
+    "word": [
+     1705,
+     1707
+    ],
+    "text": "Dr",
+    "target": [
+     1709,
+     1720
+    ]
+   },
+   {
+    "word": [
+     1839,
+     1841
+    ],
+    "text": "Dr",
+    "target": [
+     1843,
+     1853
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     69,
+     71
+    ],
+    "text": "at",
+    "left": 68,
+    "right": 72,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

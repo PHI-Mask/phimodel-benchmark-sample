@@ -1,0 +1,164 @@
+Records request: 11 documents attached
+
+[page 1]
+
+Invoice
+Larkspur Parts Corporation
+Invoice number: [Invoice]
+Bill to	Ship to	
+[Patient]	Quillfeather Supply Inc.	[Phone]
+[Address]	[Address]	[Email]
+[City], ON [ZIP]	[Address]	Account [ID]
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+[page 2]
+
+Appointment list, extract
+Patient: [Patient]
+Appointment date: [2026]
+VistA ID: [Health ID]   Rank SrA   Specialty 3D0X2 Cyber Systems Operator
+Clinic: [Facility]
+
+[page 3]
+
+To: [Clinician], Brandvold Pace Law Office
+Fax: [Fax]
+From: [Person], [Facility]
+Phone: [Phone]
+Pages (including cover): 3
+Date: [2026-08]
+Re: Records request for your client [Patient], File No. [ID]
+Enclosed are the requested discharge pages for [Patient]. The date of birth on the request you sent is [Age 65–74].
+Reach the client at the numbers below.
+Phone: [Phone]
+Email: [Email]
+Protected information for the named counsel only.
+
+[page 4]
+
+EXAMINATION REPORT
+Name: [Patient]   SSN: [SSN]   Exam date: [2026]
+Form 21-4192 OMB control number 2900-0065
+Glenrock Point Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Station 407. Claim type: survivor benefits
+
+[page 5]
+
+Do Not Resuscitate Order | [Facility] | [Address], [City], VA [ZIP]
+Patient: [Patient] | MRN: [MRN]
+Home: [Address], [City], VA [ZIP] | Telephone: [Phone] | Born: [DOB]
+Order: no chest compressions and no intubation if the patient's breathing or heartbeat stops. Oxygen and comfort medicines should continue.
+The patient has end-stage COPD with recurrent pneumonia. This order follows the patient's current care plan, and other treatment continues unless the patient or the agent says otherwise.
+Health care agent: [Person] | Address: [Address], [City], VA [ZIP] | Telephone: [Phone]
+Physician: Dr. [Clinician], MD | Order date: [2026-01] | Time: 09:50
+Agent signature date: [2026-01] | DNR-VA-3 (Rev. 2022)
+
+[page 6]
+
+NURSING HANDOVER, EMERGENCY ROOM
+From: [Nurse], BSN, RN
+To: [Nurse], RN
+Charge: [Nurse], RN, reviewed the plan at the bedside.
+Patient: [Patient], [Age 85+] y/o, in ED 12. MRN [MRN].
+Family: [Person] (spouse) is at the bedside and asked about the discharge plan. Their adult child, [Relative], is on the way from out of state.
+Fall at home on [2026-10] at 22:10. CT head ordered and read as no acute bleed. No anticoagulant is listed on the medication sheet. Keep the patient nothing by mouth until the swallow screen is done.
+Consulting service: [Facility] will see the patient in the morning.
+
+[page 7]
+
+Registration summary
+Patient: [Patient]
+Health card: [PHN]
+MRN: [MRN]
+Home postal code: [K7L]
+Patient Access Representative: front desk, east entrance
+Sent: registration packet
+
+[page 8]
+
+From: [Person] <[Email]>
+To: AIM FORMS POOL
+Sent: [2026-09] 12:31 PM
+Subject: FMLA paperwork and work note - [Person]
+Attachments: [Patient]_work_note.pdf; work_note_template.pdf
+
+Hi Dr. [Clinician],
+
+My employer, [Organization], needs the FMLA certification (form WH-380-E) filled out for my back. HR gave me until [2026] to turn it in. I attached the work note you wrote me on [2026-09] and the template HR sent over.
+
+The dates I need covered are [2026-09] to [2026-10] for continuous leave, and then intermittent leave for physical therapy twice a week after that. My job is loading at the docks and driving a forklift, so there is no light duty for me there. My supervisor said the form should list the diagnosis from the MRI of the lumbar spine on [2026].
+
+Can you fax it straight to HR? Their fax number is on page 1 of the form. Or I can pick it up, whichever is faster. I have been out since [2026-09] and my pay stops after [2026] unless the paperwork is in, so anything you can do to hurry it helps.
+
+Thanks,
+[Person]
+
+--- Reply above this line ---
+From: [Person], Forms Coordinator
+To: [Person]
+Sent: [2026-09] 9:05 AM
+Subject: RE: FMLA paperwork and work note - [Person]
+
+Hi [Person],
+
+I received your FMLA form and the work note. Dr. [Clinician] will complete the WH-380-E by [2026], ahead of your HR deadline. There is no fee for Family and Medical Leave Act paperwork. Once it is signed I will fax it to the HR number on page 1 and post a copy to your portal under Letters.
+
+The diagnosis on the form will be lumbar disc herniation with radiculopathy, M51.16, with M62830 as secondary, based on the MRI report.
+
+To finish it, I need you to confirm two things by replying here:
+1. Your job title at [Organization], and whether lifting over 25 pounds is an essential function.
+2. That the leave runs [2026-09] through [2026-10] continuous, then intermittent for therapy twice weekly for about eight weeks.
+
+We have your phone as [Phone] in case the doctor has questions.
+[Person]
+Forms Coordinator | AIM FORMS POOL
+[Facility] | [Phone] | Fax [Fax]
+
+From: [Person] <[Email]>
+Sent: [2026-09] 6:48 PM
+Subject: RE: FMLA paperwork and work note - [Person]
+
+Hi [Person],
+
+1. Dock lead, second shift. Yes, lifting up to 50 pounds is in the job description.
+2. Yes, those dates are right.
+
+Thanks for doing this so fast.
+[Person]
+
+Sent through Lanternway Portal for [Facility].
+
+[page 9]
+
+Dr. [Clinician]: Good morning. Come in and sit down.
+[Person]: Thanks. The walk in was slow with this knee.
+Dr. [Clinician]: How has the swelling been since the last visit?
+[Person]: A little better in the mornings, worse by supper.
+Dr. [Clinician]: Are you still icing it?
+[Person]: Twice a day, like you said.
+Dr. [Clinician]: Good. The front desk wants to update your file.
+[Person]: Sure, go ahead.
+Dr. [Clinician]: Can I get your address, please?
+[Person]: [Address], [City] AB [ZIP]
+Dr. [Clinician]: Got it. We will mail the results there.
+
+[page 10]
+
+Discharges today, 4 West
+
+[Person]   MRN [MRN]   DOB [Age 18–45]
+Home with her sister, ondansetron script given. Diagnosis was gastroenteritis. Dr. [Clinician] signed the orders at 10:40.
+
+[page 11]
+
+Accounts awaiting a password reset
+
+| **User ID** | **Reset sent** |
+| :--- | :---: |
+| [ID] | Yes |
+| [ID] | No |
+| [ID] | Yes |

@@ -1,0 +1,1881 @@
+{
+ "entry": "clinical-portal-message-12-pasted-avs-question",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-12-pasted-avs-question.txt",
+ "sha256": "fe2f23b70ce5820d0cb01573c005ec529f7dffadc899f4597fab73299f69c4a1",
+ "chars": 3389,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 6,
+   "end": 31,
+   "text": "Ottoline Szabados-Tannous",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     6,
+     14
+    ],
+    [
+     15,
+     23
+    ],
+    [
+     24,
+     31
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 33,
+   "end": 60,
+   "text": "ottoline.st@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     33,
+     41
+    ],
+    [
+     42,
+     44
+    ],
+    [
+     45,
+     48
+    ],
+    [
+     49,
+     56
+    ],
+    [
+     57,
+     60
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 91,
+   "end": 104,
+   "text": "Thu 4/16/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 162,
+   "end": 178,
+   "text": "Szabados-Tannous",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     162,
+     170
+    ],
+    [
+     171,
+     178
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 184,
+   "end": 191,
+   "text": "Asquith",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     184,
+     191
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 262,
+   "end": 272,
+   "text": "04/14/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000016",
+   "start": 455,
+   "end": 480,
+   "text": "Ottoline Szabados-Tannous",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     455,
+     463
+    ],
+    [
+     464,
+     472
+    ],
+    [
+     473,
+     480
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 488,
+   "end": 498,
+   "text": "09/03/1961",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     488,
+     490
+    ],
+    [
+     491,
+     493
+    ],
+    [
+     494,
+     498
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 506,
+   "end": 516,
+   "text": "PM40926618",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     506,
+     516
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 529,
+   "end": 539,
+   "text": "04/14/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000024",
+   "start": 552,
+   "end": 567,
+   "text": "Isidore Asquith",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     552,
+     559
+    ],
+    [
+     560,
+     567
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 572,
+   "end": 596,
+   "text": "Pemberwick Medical Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     572,
+     582
+    ],
+    [
+     583,
+     590
+    ],
+    [
+     591,
+     596
+    ]
+   ],
+   "distinctive": [
+    [
+     572,
+     582
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 598,
+   "end": 633,
+   "text": "1900 Larkhaven Road, Bend, OR 97701",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     598,
+     602
+    ],
+    [
+     603,
+     612
+    ],
+    [
+     613,
+     617
+    ],
+    [
+     619,
+     623
+    ],
+    [
+     628,
+     633
+    ]
+   ],
+   "regionParts": [
+    [
+     625,
+     627
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 636,
+   "end": 650,
+   "text": "(541) 555-0161",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     637,
+     640
+    ],
+    [
+     642,
+     645
+    ],
+    [
+     646,
+     650
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 672,
+   "end": 694,
+   "text": "Essential hypertension",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     672,
+     681
+    ],
+    [
+     682,
+     694
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 703,
+   "end": 735,
+   "text": "Chronic kidney disease, stage 3a",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     703,
+     710
+    ],
+    [
+     711,
+     717
+    ],
+    [
+     718,
+     725
+    ],
+    [
+     727,
+     732
+    ],
+    [
+     733,
+     735
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 747,
+   "end": 767,
+   "text": "Vitamin D deficiency",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     747,
+     754
+    ],
+    [
+     755,
+     756
+    ],
+    [
+     757,
+     767
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 795,
+   "end": 812,
+   "text": "Electrocardiogram",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     795,
+     812
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 823,
+   "end": 841,
+   "text": "Urine microalbumin",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     823,
+     828
+    ],
+    [
+     829,
+     841
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 880,
+   "end": 901,
+   "text": "losartan 50 mg tablet",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     880,
+     888
+    ],
+    [
+     889,
+     891
+    ],
+    [
+     892,
+     894
+    ],
+    [
+     895,
+     901
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 943,
+   "end": 975,
+   "text": "hydrochlorothiazide 25 mg tablet",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     943,
+     962
+    ],
+    [
+     963,
+     965
+    ],
+    [
+     966,
+     968
+    ],
+    [
+     969,
+     975
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 986,
+   "end": 1007,
+   "text": "vitamin D3 2000 units",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     986,
+     993
+    ],
+    [
+     994,
+     996
+    ],
+    [
+     997,
+     1001
+    ],
+    [
+     1002,
+     1007
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1046,
+   "end": 1067,
+   "text": "basic metabolic panel",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1046,
+     1051
+    ],
+    [
+     1052,
+     1061
+    ],
+    [
+     1062,
+     1067
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1087,
+   "end": 1097,
+   "text": "04/28/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000044",
+   "start": 1121,
+   "end": 1134,
+   "text": "Tue 5/12/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000045",
+   "start": 1151,
+   "end": 1166,
+   "text": "Isidore Asquith",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1151,
+     1158
+    ],
+    [
+     1159,
+     1166
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1191,
+   "end": 1218,
+   "text": "Thistlecombe Pharmacy #2208",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1191,
+     1203
+    ],
+    [
+     1204,
+     1212
+    ],
+    [
+     1214,
+     1218
+    ]
+   ],
+   "distinctive": [
+    [
+     1191,
+     1203
+    ],
+    [
+     1213,
+     1218
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1220,
+   "end": 1249,
+   "text": "410 Merrow St, Bend, OR 97702",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1220,
+     1223
+    ],
+    [
+     1224,
+     1230
+    ],
+    [
+     1231,
+     1233
+    ],
+    [
+     1235,
+     1239
+    ],
+    [
+     1244,
+     1249
+    ]
+   ],
+   "regionParts": [
+    [
+     1241,
+     1243
+    ]
+   ]
+  },
+  {
+   "id": "target-000049",
+   "start": 1251,
+   "end": 1265,
+   "text": "(541) 555-0179",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1252,
+     1255
+    ],
+    [
+     1257,
+     1260
+    ],
+    [
+     1261,
+     1265
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1407,
+   "end": 1417,
+   "text": "04/15/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000051",
+   "start": 1707,
+   "end": 1734,
+   "text": "Thistlecombe Pharmacy #2208",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1707,
+     1719
+    ],
+    [
+     1720,
+     1728
+    ],
+    [
+     1730,
+     1734
+    ]
+   ],
+   "distinctive": [
+    [
+     1707,
+     1719
+    ],
+    [
+     1729,
+     1734
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1746,
+   "end": 1760,
+   "text": "(541) 555-0179",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1747,
+     1750
+    ],
+    [
+     1752,
+     1755
+    ],
+    [
+     1756,
+     1760
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 1802,
+   "end": 1814,
+   "text": "541-555-0103",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1802,
+     1805
+    ],
+    [
+     1806,
+     1809
+    ],
+    [
+     1810,
+     1814
+    ]
+   ]
+  },
+  {
+   "id": "target-000054",
+   "start": 2019,
+   "end": 2027,
+   "text": "Ottoline",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2019,
+     2027
+    ]
+   ]
+  },
+  {
+   "id": "target-000057",
+   "start": 2066,
+   "end": 2083,
+   "text": "Rosheen Ablewhite",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2066,
+     2073
+    ],
+    [
+     2074,
+     2083
+    ]
+   ]
+  },
+  {
+   "id": "target-000060",
+   "start": 2092,
+   "end": 2117,
+   "text": "Ottoline Szabados-Tannous",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2092,
+     2100
+    ],
+    [
+     2101,
+     2109
+    ],
+    [
+     2110,
+     2117
+    ]
+   ]
+  },
+  {
+   "id": "target-000062",
+   "start": 2124,
+   "end": 2137,
+   "text": "Fri 4/17/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000065",
+   "start": 2199,
+   "end": 2215,
+   "text": "Szabados-Tannous",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2199,
+     2207
+    ],
+    [
+     2208,
+     2215
+    ]
+   ]
+  },
+  {
+   "id": "target-000066",
+   "start": 2220,
+   "end": 2228,
+   "text": "Ottoline",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     2220,
+     2228
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 2325,
+   "end": 2346,
+   "text": "losartan 50 mg tablet",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2325,
+     2333
+    ],
+    [
+     2334,
+     2336
+    ],
+    [
+     2337,
+     2339
+    ],
+    [
+     2340,
+     2346
+    ]
+   ]
+  },
+  {
+   "id": "target-000068",
+   "start": 2364,
+   "end": 2371,
+   "text": "Asquith",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2364,
+     2371
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 2612,
+   "end": 2639,
+   "text": "Thistlecombe Pharmacy #2208",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     2612,
+     2624
+    ],
+    [
+     2625,
+     2633
+    ],
+    [
+     2635,
+     2639
+    ]
+   ],
+   "distinctive": [
+    [
+     2612,
+     2624
+    ],
+    [
+     2634,
+     2639
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 2643,
+   "end": 2657,
+   "text": "(541) 555-0179",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2644,
+     2647
+    ],
+    [
+     2649,
+     2652
+    ],
+    [
+     2653,
+     2657
+    ]
+   ]
+  },
+  {
+   "id": "target-000071",
+   "start": 2797,
+   "end": 2804,
+   "text": "Asquith",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     2797,
+     2804
+    ]
+   ]
+  },
+  {
+   "id": "target-000072",
+   "start": 3037,
+   "end": 3058,
+   "text": "basic metabolic panel",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     3037,
+     3042
+    ],
+    [
+     3043,
+     3052
+    ],
+    [
+     3053,
+     3058
+    ]
+   ]
+  },
+  {
+   "id": "target-000073",
+   "start": 3062,
+   "end": 3072,
+   "text": "04/28/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000074",
+   "start": 3105,
+   "end": 3118,
+   "text": "Tue 5/12/2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000075",
+   "start": 3178,
+   "end": 3190,
+   "text": "541-555-0160",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3178,
+     3181
+    ],
+    [
+     3182,
+     3185
+    ],
+    [
+     3186,
+     3190
+    ]
+   ]
+  },
+  {
+   "id": "target-000077",
+   "start": 3209,
+   "end": 3226,
+   "text": "Rosheen Ablewhite",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3209,
+     3216
+    ],
+    [
+     3217,
+     3226
+    ]
+   ]
+  },
+  {
+   "id": "target-000079",
+   "start": 3231,
+   "end": 3255,
+   "text": "Pemberwick Medical Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     3231,
+     3241
+    ],
+    [
+     3242,
+     3249
+    ],
+    [
+     3250,
+     3255
+    ]
+   ],
+   "distinctive": [
+    [
+     3231,
+     3241
+    ]
+   ]
+  },
+  {
+   "id": "target-000081",
+   "start": 3277,
+   "end": 3291,
+   "text": "(541) 555-0161",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3278,
+     3281
+    ],
+    [
+     3283,
+     3286
+    ],
+    [
+     3287,
+     3291
+    ]
+   ]
+  },
+  {
+   "id": "target-000083",
+   "start": 3326,
+   "end": 3350,
+   "text": "Pemberwick Medical Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     3326,
+     3336
+    ],
+    [
+     3337,
+     3344
+    ],
+    [
+     3345,
+     3350
+    ]
+   ],
+   "distinctive": [
+    [
+     3326,
+     3336
+    ]
+   ]
+  },
+  {
+   "id": "target-000084",
+   "start": 3352,
+   "end": 3387,
+   "text": "1900 Larkhaven Road, Bend, OR 97701",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3352,
+     3356
+    ],
+    [
+     3357,
+     3366
+    ],
+    [
+     3367,
+     3371
+    ],
+    [
+     3373,
+     3377
+    ],
+    [
+     3382,
+     3387
+    ]
+   ],
+   "regionParts": [
+    [
+     3379,
+     3381
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 4,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 62,
+   "end": 64,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 66,
+   "end": 84,
+   "text": "PMG CARE TEAM POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 85,
+   "end": 89,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 113,
+   "end": 120,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 140,
+   "end": 159,
+   "text": "After Visit Summary",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 225,
+   "end": 244,
+   "text": "After Visit Summary",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 410,
+   "end": 429,
+   "text": "After Visit Summary",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 435,
+   "end": 454,
+   "text": "AFTER VISIT SUMMARY",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 483,
+   "end": 486,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 501,
+   "end": 504,
+   "text": "MRN",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 517,
+   "end": 527,
+   "text": "Visit date",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 542,
+   "end": 550,
+   "text": "Provider",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 569,
+   "end": 571,
+   "text": "MD",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000030",
+   "start": 696,
+   "end": 699,
+   "text": "I10",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000032",
+   "start": 737,
+   "end": 743,
+   "text": "N18.31",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000034",
+   "start": 769,
+   "end": 773,
+   "text": "E559",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000036",
+   "start": 814,
+   "end": 819,
+   "text": "93000",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000038",
+   "start": 843,
+   "end": 848,
+   "text": "82043",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000046",
+   "start": 1168,
+   "end": 1170,
+   "text": "MD",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000055",
+   "start": 2033,
+   "end": 2054,
+   "text": "Reply above this line",
+   "reason": "email-thread-marker",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000056",
+   "start": 2060,
+   "end": 2064,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000058",
+   "start": 2085,
+   "end": 2087,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000059",
+   "start": 2088,
+   "end": 2090,
+   "text": "To",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000061",
+   "start": 2118,
+   "end": 2122,
+   "text": "Sent",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000063",
+   "start": 2146,
+   "end": 2153,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 2177,
+   "end": 2196,
+   "text": "After Visit Summary",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000076",
+   "start": 3204,
+   "end": 3206,
+   "text": "ER",
+   "reason": "clinical-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000078",
+   "start": 3228,
+   "end": 3230,
+   "text": "RN",
+   "reason": "professional-descriptor",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000080",
+   "start": 3258,
+   "end": 3276,
+   "text": "PMG CARE TEAM POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000082",
+   "start": 3303,
+   "end": 3324,
+   "text": "Kestrelline Messenger",
+   "reason": "professional-vendor-name",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    95,
+    104
+   ],
+   [
+    105,
+    112
+   ],
+   [
+    262,
+    272
+   ],
+   [
+    488,
+    498
+   ],
+   [
+    529,
+    539
+   ],
+   [
+    1087,
+    1097
+   ],
+   [
+    1125,
+    1134
+   ],
+   [
+    1138,
+    1145
+   ],
+   [
+    1407,
+    1417
+   ],
+   [
+    2128,
+    2137
+   ],
+   [
+    2138,
+    2145
+   ],
+   [
+    3062,
+    3072
+   ],
+   [
+    3109,
+    3118
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    91,
+    104
+   ],
+   [
+    262,
+    272
+   ],
+   [
+    529,
+    539
+   ],
+   [
+    1087,
+    1097
+   ],
+   [
+    1121,
+    1134
+   ],
+   [
+    1407,
+    1417
+   ],
+   [
+    2124,
+    2137
+   ],
+   [
+    3062,
+    3072
+   ],
+   [
+    3105,
+    3118
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     180,
+     182
+    ],
+    "text": "Dr",
+    "target": [
+     184,
+     191
+    ]
+   },
+   {
+    "word": [
+     569,
+     571
+    ],
+    "text": "MD",
+    "target": [
+     552,
+     567
+    ]
+   },
+   {
+    "word": [
+     1168,
+     1170
+    ],
+    "text": "MD",
+    "target": [
+     1151,
+     1166
+    ]
+   },
+   {
+    "word": [
+     2085,
+     2087
+    ],
+    "text": "RN",
+    "target": [
+     2066,
+     2083
+    ]
+   },
+   {
+    "word": [
+     2360,
+     2362
+    ],
+    "text": "Dr",
+    "target": [
+     2364,
+     2371
+    ]
+   },
+   {
+    "word": [
+     2793,
+     2795
+    ],
+    "text": "Dr",
+    "target": [
+     2797,
+     2804
+    ]
+   },
+   {
+    "word": [
+     3228,
+     3230
+    ],
+    "text": "RN",
+    "target": [
+     3209,
+     3226
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     1135,
+     1137
+    ],
+    "text": "at",
+    "left": 1134,
+    "right": 1138,
+    "rightIsTarget": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,790 @@
+{
+ "entry": "new-med-pharmacy-dental-01-rx-label-refill",
+ "pack": "new-med-pharmacy-dental-records-v1",
+ "file": "files/new-med-pharmacy-dental-01-rx-label-refill.txt",
+ "sha256": "d8c7eb33dd2a7f6815c6821815ca4a631806de14b94fe7b5d6731001b4d7efb8",
+ "chars": 879,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 25,
+   "text": "LAKESHORE FAMILY PHARMACY",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.organization.name",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     9
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     17,
+     25
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 26,
+   "end": 54,
+   "text": "214 Birchwood Avenue, Unit 3",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.pharmacy.address.street",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     26,
+     29
+    ],
+    [
+     30,
+     39
+    ],
+    [
+     40,
+     46
+    ],
+    [
+     48,
+     52
+    ],
+    [
+     53,
+     54
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 56,
+   "end": 63,
+   "text": "Kelowna",
+   "cls": "place",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.pharmacy.address.city",
+   "professional": true,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     56,
+     63
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 68,
+   "end": 75,
+   "text": "V1Y 4K2",
+   "cls": "postal-code",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.pharmacy.address.postalCode",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     68,
+     71
+    ],
+    [
+     72,
+     75
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 80,
+   "end": 94,
+   "text": "(250) 555-0148",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.pharmacy.phone",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     81,
+     84
+    ],
+    [
+     86,
+     89
+    ],
+    [
+     90,
+     94
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 101,
+   "end": 115,
+   "text": "(250) 555-0149",
+   "cls": "fax",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.pharmacy.fax",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     102,
+     105
+    ],
+    [
+     107,
+     110
+    ],
+    [
+     111,
+     115
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 140,
+   "end": 154,
+   "text": "Dana Whitcombe",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "draft.pharmacist.name",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     140,
+     144
+    ],
+    [
+     145,
+     154
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 219,
+   "end": 229,
+   "text": "2026-11-03",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.document.sentDate",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000017",
+   "start": 239,
+   "end": 252,
+   "text": "Imran Qureshi",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "draft.prescriber.name",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     239,
+     244
+    ],
+    [
+     245,
+     252
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 254,
+   "end": 278,
+   "text": "Cedarview Medical Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "draft.prescriber.organization",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     254,
+     263
+    ],
+    [
+     264,
+     271
+    ],
+    [
+     272,
+     278
+    ]
+   ],
+   "distinctive": [
+    [
+     254,
+     263
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 283,
+   "end": 302,
+   "text": "Margaret L. Okonkwo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.name",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     283,
+     291
+    ],
+    [
+     292,
+     293
+    ],
+    [
+     295,
+     302
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 308,
+   "end": 318,
+   "text": "1951-04-17",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.dob",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     308,
+     312
+    ],
+    [
+     313,
+     315
+    ],
+    [
+     316,
+     318
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 324,
+   "end": 336,
+   "text": "9876 543 210",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.phn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     324,
+     328
+    ],
+    [
+     329,
+     332
+    ],
+    [
+     333,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 349,
+   "end": 363,
+   "text": "(250) 555-0173",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.patient.homePhone",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     350,
+     353
+    ],
+    [
+     355,
+     358
+    ],
+    [
+     359,
+     363
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 369,
+   "end": 376,
+   "text": "4471920",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     369,
+     376
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 379,
+   "end": 388,
+   "text": "Metformin",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.medication",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     379,
+     388
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 389,
+   "end": 395,
+   "text": "500 mg",
+   "cls": "measurement",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.dose",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     389,
+     392
+    ],
+    [
+     393,
+     395
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 447,
+   "end": 454,
+   "text": "4471921",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     447,
+     454
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 457,
+   "end": 469,
+   "text": "Atorvastatin",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.medication",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     457,
+     469
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 470,
+   "end": 475,
+   "text": "20 mg",
+   "cls": "measurement",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.dose",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     470,
+     472
+    ],
+    [
+     473,
+     475
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 523,
+   "end": 533,
+   "text": "2026-08-05",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.prescription.lastFilled",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000038",
+   "start": 579,
+   "end": 585,
+   "text": "nausea",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.encounter.symptom",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     579,
+     585
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 611,
+   "end": 620,
+   "text": "September",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "draft.encounter.doseChange.date",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000040",
+   "start": 701,
+   "end": 714,
+   "text": "Chidi Okonkwo",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "draft.patient.familyContact.name",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     701,
+     706
+    ],
+    [
+     707,
+     714
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000006",
+   "start": 76,
+   "end": 79,
+   "text": "Tel",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000008",
+   "start": 97,
+   "end": 100,
+   "text": "Fax",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 118,
+   "end": 138,
+   "text": "Pharmacist in charge",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 156,
+   "end": 166,
+   "text": "B.Sc.Pharm",
+   "reason": "credential-abbreviation",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 168,
+   "end": 207,
+   "text": "REFILL AUTHORIZATION - FAX BACK REQUEST",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 208,
+   "end": 217,
+   "text": "Date sent",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 231,
+   "end": 234,
+   "text": "To:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 279,
+   "end": 282,
+   "text": "Re:",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 304,
+   "end": 307,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 320,
+   "end": 323,
+   "text": "PHN",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 337,
+   "end": 347,
+   "text": "Home phone",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 365,
+   "end": 369,
+   "text": "Rx #",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000031",
+   "start": 405,
+   "end": 433,
+   "text": "1 tab twice daily with meals",
+   "reason": "medication-instructions",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000035",
+   "start": 510,
+   "end": 521,
+   "text": "Last filled",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 558,
+   "end": 573,
+   "text": "Patient reports",
+   "reason": "section-heading",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 756,
+   "end": 765,
+   "text": "Authorize",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 814,
+   "end": 834,
+   "text": "Prescriber signature",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    219,
+    229
+   ],
+   [
+    308,
+    318
+   ],
+   [
+    523,
+    533
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    219,
+    229
+   ],
+   [
+    523,
+    533
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     235,
+     237
+    ],
+    "text": "Dr",
+    "target": [
+     239,
+     252
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

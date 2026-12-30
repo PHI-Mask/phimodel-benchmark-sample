@@ -1,0 +1,867 @@
+{
+ "entry": "clinical-portal-message-05-reschedule-informal-dates",
+ "pack": "clinical-portal-messages-v1",
+ "file": "files/clinical-portal-message-05-reschedule-informal-dates.txt",
+ "sha256": "10cf43b65a554e409650e4f041ba8edf7e8498a3a52808e374883282d9a792c9",
+ "chars": 1668,
+ "targets": [
+  {
+   "id": "target-000002",
+   "start": 6,
+   "end": 22,
+   "text": "October 12, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 40,
+   "end": 58,
+   "text": "Savannah Ekpenyong",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     40,
+     48
+    ],
+    [
+     49,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 60,
+   "end": 87,
+   "text": "savannah.ek@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     60,
+     68
+    ],
+    [
+     69,
+     71
+    ],
+    [
+     72,
+     75
+    ],
+    [
+     76,
+     83
+    ],
+    [
+     84,
+     87
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 121,
+   "end": 130,
+   "text": "Ekpenyong",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     121,
+     130
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 164,
+   "end": 172,
+   "text": "Abernook",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     164,
+     172
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 176,
+   "end": 187,
+   "text": "Thurs 10/15",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000010",
+   "start": 307,
+   "end": 317,
+   "text": "Tues 10/20",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000011",
+   "start": 321,
+   "end": 330,
+   "text": "Wed 10/21",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 373,
+   "end": 379,
+   "text": "Oct 26",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 383,
+   "end": 389,
+   "text": "Oct 27",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 448,
+   "end": 462,
+   "text": "hypothyroidism",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     448,
+     462
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 471,
+   "end": 491,
+   "text": "levothyroxine 75 mcg",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     471,
+     484
+    ],
+    [
+     485,
+     487
+    ],
+    [
+     488,
+     491
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 515,
+   "end": 518,
+   "text": "TSH",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     515,
+     518
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 657,
+   "end": 674,
+   "text": "Declan O’Brannick",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     657,
+     663
+    ],
+    [
+     664,
+     665
+    ],
+    [
+     666,
+     674
+    ]
+   ]
+  },
+  {
+   "id": "target-000018",
+   "start": 771,
+   "end": 783,
+   "text": "603-555-0137",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.unassigned-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     771,
+     774
+    ],
+    [
+     775,
+     778
+    ],
+    [
+     779,
+     783
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 857,
+   "end": 865,
+   "text": "Savannah",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     857,
+     865
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 893,
+   "end": 909,
+   "text": "October 13, 2026",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000024",
+   "start": 927,
+   "end": 941,
+   "text": "Maelle Penvose",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     927,
+     933
+    ],
+    [
+     934,
+     941
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 978,
+   "end": 987,
+   "text": "Ekpenyong",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     978,
+     987
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 992,
+   "end": 1000,
+   "text": "Savannah",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     992,
+     1000
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 1018,
+   "end": 1027,
+   "text": "Wed 10/21",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000029",
+   "start": 1048,
+   "end": 1056,
+   "text": "Abernook",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1048,
+     1056
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1075,
+   "end": 1086,
+   "text": "Thurs 10/15",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000031",
+   "start": 1116,
+   "end": 1119,
+   "text": "TSH",
+   "cls": "medical-lab",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     1116,
+     1119
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1296,
+   "end": 1302,
+   "text": "Declan",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1296,
+     1302
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1504,
+   "end": 1518,
+   "text": "(603) 555-0109",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1505,
+     1508
+    ],
+    [
+     1510,
+     1513
+    ],
+    [
+     1514,
+     1518
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1558,
+   "end": 1564,
+   "text": "Maelle",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1558,
+     1564
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1607,
+   "end": 1632,
+   "text": "Ashvale Internal Medicine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1607,
+     1614
+    ],
+    [
+     1615,
+     1623
+    ],
+    [
+     1624,
+     1632
+    ]
+   ],
+   "distinctive": [
+    [
+     1607,
+     1614
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1655,
+   "end": 1667,
+   "text": "802-555-0156",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1655,
+     1658
+    ],
+    [
+     1659,
+     1662
+    ],
+    [
+     1663,
+     1667
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 4,
+   "text": "Date",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000003",
+   "start": 34,
+   "end": 38,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 89,
+   "end": 96,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 866,
+   "end": 885,
+   "text": "Sent from my iPhone",
+   "reason": "transmission-marker",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000021",
+   "start": 887,
+   "end": 891,
+   "text": "Date",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000023",
+   "start": 921,
+   "end": 925,
+   "text": "From",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000025",
+   "start": 942,
+   "end": 949,
+   "text": "Subject",
+   "reason": "email-header-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000033",
+   "start": 1387,
+   "end": 1402,
+   "text": "Wednesday 11/11",
+   "reason": "response-date",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000036",
+   "start": 1577,
+   "end": 1606,
+   "text": "Patient Access Representative",
+   "reason": "professional-role-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1635,
+   "end": 1654,
+   "text": "AIM FRONT DESK POOL",
+   "reason": "mailbox-label",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    6,
+    22
+   ],
+   [
+    26,
+    33
+   ],
+   [
+    191,
+    195
+   ],
+   [
+    373,
+    379
+   ],
+   [
+    383,
+    389
+   ],
+   [
+    893,
+    909
+   ],
+   [
+    913,
+    920
+   ],
+   [
+    1031,
+    1038
+   ],
+   [
+    1218,
+    1222
+   ],
+   [
+    1226,
+    1231
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    6,
+    22
+   ],
+   [
+    176,
+    187
+   ],
+   [
+    307,
+    317
+   ],
+   [
+    321,
+    330
+   ],
+   [
+    373,
+    379
+   ],
+   [
+    383,
+    389
+   ],
+   [
+    893,
+    909
+   ],
+   [
+    1018,
+    1027
+   ],
+   [
+    1075,
+    1086
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     160,
+     162
+    ],
+    "text": "Dr",
+    "target": [
+     164,
+     172
+    ]
+   },
+   {
+    "word": [
+     1044,
+     1046
+    ],
+    "text": "Dr",
+    "target": [
+     1048,
+     1056
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     23,
+     25
+    ],
+    "text": "at",
+    "left": 22,
+    "right": 26,
+    "rightIsTarget": false
+   },
+   {
+    "word": [
+     188,
+     190
+    ],
+    "text": "at",
+    "left": 187,
+    "right": 191,
+    "rightIsTarget": false
+   },
+   {
+    "word": [
+     910,
+     912
+    ],
+    "text": "at",
+    "left": 909,
+    "right": 913,
+    "rightIsTarget": false
+   },
+   {
+    "word": [
+     1028,
+     1030
+    ],
+    "text": "at",
+    "left": 1027,
+    "right": 1031,
+    "rightIsTarget": false
+   }
+  ]
+ }
+}

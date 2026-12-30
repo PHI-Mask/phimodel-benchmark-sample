@@ -1,0 +1,963 @@
+{
+ "entry": "res-ibd-longitudinal-bundle-13-crohn-colitis-airdrie-endoscopy-ct",
+ "pack": "res-ibd-longitudinal-bundle-v1",
+ "file": "files/res-ibd-longitudinal-bundle-13-crohn-colitis-airdrie-endoscopy-ct.txt",
+ "sha256": "131ced76482be1b6b960477074ae1912c5b2f12f119511baebc6fc78ef0ead4d",
+ "chars": 1849,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 78,
+   "end": 85,
+   "text": "Airdrie",
+   "cls": "place",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     78,
+     85
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 99,
+   "end": 102,
+   "text": "T4A",
+   "cls": "postal-code",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.city-state-zip",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     99,
+     102
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 135,
+   "end": 145,
+   "text": "2018-10-22",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000004",
+   "start": 160,
+   "end": 193,
+   "text": "Ashgrove Digestive Endoscopy Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     160,
+     168
+    ],
+    [
+     169,
+     178
+    ],
+    [
+     179,
+     188
+    ],
+    [
+     189,
+     193
+    ]
+   ],
+   "distinctive": [
+    [
+     160,
+     168
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 208,
+   "end": 223,
+   "text": "Hector Espinoza",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     208,
+     214
+    ],
+    [
+     215,
+     223
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 237,
+   "end": 254,
+   "text": "Sergio Villanueva",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     237,
+     243
+    ],
+    [
+     244,
+     254
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 270,
+   "end": 280,
+   "text": "1961-09-11",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     270,
+     274
+    ],
+    [
+     275,
+     277
+    ],
+    [
+     278,
+     280
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 286,
+   "end": 300,
+   "text": "SYN-IBD-827659",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     286,
+     289
+    ],
+    [
+     290,
+     293
+    ],
+    [
+     294,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 318,
+   "end": 332,
+   "text": "SYN-75190 4482",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     318,
+     321
+    ],
+    [
+     322,
+     327
+    ],
+    [
+     328,
+     332
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 340,
+   "end": 352,
+   "text": "403-555-0166",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-phone-fax",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     340,
+     343
+    ],
+    [
+     344,
+     347
+    ],
+    [
+     348,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 360,
+   "end": 393,
+   "text": "sergio.villanueva@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.contact.personal-email",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     360,
+     366
+    ],
+    [
+     367,
+     377
+    ],
+    [
+     378,
+     381
+    ],
+    [
+     382,
+     389
+    ],
+    [
+     390,
+     393
+    ]
+   ]
+  },
+  {
+   "id": "target-000020",
+   "start": 673,
+   "end": 683,
+   "text": "2021-03-15",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000021",
+   "start": 698,
+   "end": 721,
+   "text": "Larkspur Imaging Centre",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     698,
+     706
+    ],
+    [
+     707,
+     714
+    ],
+    [
+     715,
+     721
+    ]
+   ],
+   "distinctive": [
+    [
+     698,
+     706
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 731,
+   "end": 748,
+   "text": "Sergio Villanueva",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     731,
+     737
+    ],
+    [
+     738,
+     748
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 764,
+   "end": 774,
+   "text": "1961-09-11",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     764,
+     768
+    ],
+    [
+     769,
+     771
+    ],
+    [
+     772,
+     774
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 780,
+   "end": 794,
+   "text": "SYN-IBD-827659",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     780,
+     783
+    ],
+    [
+     784,
+     787
+    ],
+    [
+     788,
+     794
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 812,
+   "end": 826,
+   "text": "SYN-75190 4482",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     812,
+     815
+    ],
+    [
+     816,
+     821
+    ],
+    [
+     822,
+     826
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 1024,
+   "end": 1034,
+   "text": "2025-02-04",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000031",
+   "start": 1049,
+   "end": 1082,
+   "text": "Ashgrove Digestive Endoscopy Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1049,
+     1057
+    ],
+    [
+     1058,
+     1067
+    ],
+    [
+     1068,
+     1077
+    ],
+    [
+     1078,
+     1082
+    ]
+   ],
+   "distinctive": [
+    [
+     1049,
+     1057
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 1097,
+   "end": 1112,
+   "text": "Hector Espinoza",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1097,
+     1103
+    ],
+    [
+     1104,
+     1112
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1126,
+   "end": 1143,
+   "text": "Sergio Villanueva",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1126,
+     1132
+    ],
+    [
+     1133,
+     1143
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1159,
+   "end": 1169,
+   "text": "1961-09-11",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     1159,
+     1163
+    ],
+    [
+     1164,
+     1166
+    ],
+    [
+     1167,
+     1169
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1175,
+   "end": 1189,
+   "text": "SYN-IBD-827659",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1175,
+     1178
+    ],
+    [
+     1179,
+     1182
+    ],
+    [
+     1183,
+     1189
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1207,
+   "end": 1221,
+   "text": "SYN-75190 4482",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.insurance-health-card",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1207,
+     1210
+    ],
+    [
+     1211,
+     1216
+    ],
+    [
+     1217,
+     1221
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1575,
+   "end": 1587,
+   "text": "403-555-0136",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1575,
+     1578
+    ],
+    [
+     1579,
+     1582
+    ],
+    [
+     1583,
+     1587
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1612,
+   "end": 1624,
+   "text": "403-555-0139",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1612,
+     1615
+    ],
+    [
+     1616,
+     1619
+    ],
+    [
+     1620,
+     1624
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000012",
+   "start": 406,
+   "end": 417,
+   "text": "Colonoscopy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 425,
+   "end": 430,
+   "text": "cecum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 463,
+   "end": 478,
+   "text": "aphthous ulcers",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 486,
+   "end": 501,
+   "text": "ascending colon",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000016",
+   "start": 508,
+   "end": 525,
+   "text": "deep linear ulcer",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000017",
+   "start": 533,
+   "end": 546,
+   "text": "sigmoid colon",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 567,
+   "end": 580,
+   "text": "Crohn colitis",
+   "reason": "medical-condition",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000019",
+   "start": 611,
+   "end": 627,
+   "text": "transverse colon",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000026",
+   "start": 827,
+   "end": 842,
+   "text": "CT enterography",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000027",
+   "start": 849,
+   "end": 865,
+   "text": "mural thickening",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000028",
+   "start": 887,
+   "end": 901,
+   "text": "terminal ileum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000029",
+   "start": 907,
+   "end": 931,
+   "text": "mesenteric fat stranding",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000037",
+   "start": 1233,
+   "end": 1244,
+   "text": "Colonoscopy",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000038",
+   "start": 1250,
+   "end": 1291,
+   "text": "Simple Endoscopic Score for Crohn disease",
+   "reason": "medical-assessment",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000039",
+   "start": 1310,
+   "end": 1315,
+   "text": "ileum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000040",
+   "start": 1324,
+   "end": 1330,
+   "text": "rectum",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000041",
+   "start": 1421,
+   "end": 1436,
+   "text": "aphthous ulcers",
+   "reason": "medical-finding",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000042",
+   "start": 1455,
+   "end": 1470,
+   "text": "ascending colon",
+   "reason": "medical-anatomy",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000043",
+   "start": 1519,
+   "end": 1534,
+   "text": "CT enterography",
+   "reason": "medical-procedure",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    135,
+    145
+   ],
+   [
+    270,
+    280
+   ],
+   [
+    673,
+    683
+   ],
+   [
+    764,
+    774
+   ],
+   [
+    1024,
+    1034
+   ],
+   [
+    1159,
+    1169
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    135,
+    145
+   ],
+   [
+    673,
+    683
+   ],
+   [
+    1024,
+    1034
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     204,
+     206
+    ],
+    "text": "Dr",
+    "target": [
+     208,
+     223
+    ]
+   },
+   {
+    "word": [
+     225,
+     227
+    ],
+    "text": "MD",
+    "target": [
+     208,
+     223
+    ]
+   },
+   {
+    "word": [
+     1093,
+     1095
+    ],
+    "text": "Dr",
+    "target": [
+     1097,
+     1112
+    ]
+   },
+   {
+    "word": [
+     1114,
+     1116
+    ],
+    "text": "MD",
+    "target": [
+     1097,
+     1112
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

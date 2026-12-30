@@ -1,0 +1,140 @@
+Merged chart export, 12 documents
+
+=== Document 1 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+Bill to | Ship to | 
+--- | --- | ---
+Cobalt Freight Company | [Patient] | [Phone]
+Attn: [Patient] | [Address] | [Email]
+[Address] | Account [ID]
+[Address] |  | 
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+=== Document 2 of 12 ===
+
+[Facility]
+OCCUPATIONAL HEALTH SOAP NOTE
+Clinic address: [Address], [City], AB [ZIP]
+Clinic phone: [Phone]
+Patient: [Patient]
+DOB: [Age 18–45]
+Alberta health no.: [PHN]
+Chart: [MRN]
+Employee no.: [Employee ID]
+Employer: [Organization]
+Visit: [2026-06] 08:40
+Seen by: [Nurse], RN
+
+S: c/o low back pain since lifting a 25 kg drum at work on [2026-05]. Pain right greater than left, 6/10 at worst, worse with bending and with sitting over 30 minutes. Denies numbness, tingling, bowel or bladder change. Taking ibuprofen PRN with partial relief.
+O: NAD, walks without an aid.
+MSK: Lumbar ROM: flexion 50 deg with pain at end range, extension 15 deg. SLR negative both sides. Paraspinal tenderness at L4-L5 on the right. Strength 5/5 in both lower limbs, reflexes symmetric.
+A: lumbar strain, acute and mechanical, work-related. No red flags on screening.
+P: Reviewed with Dr. [Clinician]. Physiotherapy six visits. Continue ibuprofen TID with food for 7 days. Restriction for the millwright role: no lifting over 10 kg and no repetitive bending. Recheck on [2026-06].
+Chart copy: [Patient], [MRN].
+
+=== Document 3 of 12 ===
+
+DIETITIAN INTAKE: SUPPLEMENT HISTORY
+Patient: [Patient]
+Date of birth: [Age 18–45]
+MRN: [MRN]
+Clinic: [Facility]
+Clinic address: [Address], [City], IL [ZIP]
+
+Intake completed on [2026] with a 24-hour recall. Products listed by the patient:
+- Vitamin B12 1000 mcg sublingual, most days.
+- Zinc picolinate 15 mg with breakfast.
+- Vitamin C 500 mg chewable.
+- Ashwagandha 300 mg in the evening for sleep.
+- Fish oil 1200 mg on workdays.
+- Multivitamin with iron each morning.
+- Psyllium husk 5 g stirred into water.
+Allergy noted: tree nuts. Weight 79.5 kg, waist 84 cm.
+Dietitian: [Clinician], RD, CDCES. Office [Phone].
+Partner [Relative] helps with meal planning.
+
+=== Document 4 of 12 ===
+
+Specialty Intake
+[Facility]
+[Address], [City], WV [ZIP]
+Referring clinician: Dr. [Clinician], MD
+Referral date: [2026]
+[Patient]
+[Age 75–84]
+[Address]
+[City], WV [ZIP]
+[Phone]
+[Email]
+Reason for referral: numbness in two fingers of the right hand at night
+Page 5 of 12
+
+=== Document 5 of 12 ===
+
+Ashbourne Riverbend Insurance Brokers | Office [Phone] | Client: [Patient] | Home [Phone] | Please reach [Patient] on the number listed first on the intake card.
+
+=== Document 6 of 12 ===
+
+PATIENT DETAIL
+[Facility]
+ACCOUNT INFORMATION
+Name: [Patient]
+
+CARE INFORMATION
+Subscriber’s name: [Person]
+The records office is open for walk-in questions on weekdays.
+
+=== Document 7 of 12 ===
+
+Lab order table
+Unit: Sedgewick Ridge Respiratory Hall
+| Record no. | Name | Date of birth | Bed |
+| --- | --- | --- | --- |
+| [MRN] | [Patient] | [Age 65–74] | Rm 743-D |
+|                 | [Patient]           |            |          |
+Page 4 of 9
+
+=== Document 8 of 12 ===
+
+Insured name            [Person]
+Patient address       [Address]
+Second-degree AV block noted on the tracing.
+
+=== Document 9 of 12 ===
+
+Intake narrative
+Diagnosed at [Age 85+], the resident started outpatient therapy.
+Now [AGE], she walks with a cane indoors.
+
+=== Document 10 of 12 ===
+
+Phone message. Caller named [Patient] says her father [Relative] is more confused since starting oxybutynin. Call back at [Phone].
+
+Route to Dr. [Clinician].
+
+=== Document 11 of 12 ===
+
+Visit summary
+Date: [2024-11]
+Patient: [Patient]
+Visits: [2024-09], [2024-10], [2024-11]
+Haemoglobin 131 g/L.
+
+=== Document 12 of 12 ===
+
+CLAIM STATUS HEADER
+Veteran: [Patient]
+Social Security Number: [SSN]   Date of birth: [DOB]
+Form 21-526EZ is enclosed for your records.
+Fairmont Gate Claims Processing Center
+Phone: [Phone]
+Fax: [Fax]
+Station 336. Program: pension

@@ -1,0 +1,411 @@
+{
+ "entry": "res-clinical-trial-site-records-12-training-log-continued-nc",
+ "pack": "res-clinical-trial-site-records-v1",
+ "file": "files/res-clinical-trial-site-records-12-training-log-continued-nc.txt",
+ "sha256": "17e22cd8f9c8fa41964cf9a394c097683eb49e9fbdb88258e2b209cbacdd3136",
+ "chars": 690,
+ "targets": [
+  {
+   "id": "target-000003",
+   "start": 42,
+   "end": 77,
+   "text": "Larkspur Crossing Clinical Research",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     42,
+     50
+    ],
+    [
+     51,
+     59
+    ],
+    [
+     60,
+     68
+    ],
+    [
+     69,
+     77
+    ]
+   ],
+   "distinctive": [
+    [
+     42,
+     50
+    ],
+    [
+     51,
+     59
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 163,
+   "end": 173,
+   "text": "2026-02-03",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000005",
+   "start": 226,
+   "end": 236,
+   "text": "Nora Singh",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     226,
+     230
+    ],
+    [
+     231,
+     236
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 268,
+   "end": 279,
+   "text": "Greta Mehta",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     268,
+     273
+    ],
+    [
+     274,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 280,
+   "end": 283,
+   "text": "GMH",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     280,
+     283
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 285,
+   "end": 297,
+   "text": "Paulo Dubois",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     285,
+     290
+    ],
+    [
+     291,
+     297
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 298,
+   "end": 301,
+   "text": "PDU",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     298,
+     301
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 303,
+   "end": 313,
+   "text": "2026-04-15",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 401,
+   "end": 412,
+   "text": "Greta Mehta",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     401,
+     406
+    ],
+    [
+     407,
+     412
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 482,
+   "end": 517,
+   "text": "Larkspur Crossing Clinical Research",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     482,
+     490
+    ],
+    [
+     491,
+     499
+    ],
+    [
+     500,
+     508
+    ],
+    [
+     509,
+     517
+    ]
+   ],
+   "distinctive": [
+    [
+     482,
+     490
+    ],
+    [
+     491,
+     499
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 518,
+   "end": 528,
+   "text": "2026-05-06",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000018",
+   "start": 580,
+   "end": 590,
+   "text": "Nora Singh",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     580,
+     584
+    ],
+    [
+     585,
+     590
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 591,
+   "end": 594,
+   "text": "NSI",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     591,
+     594
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 12,
+   "text": "TRAINING LOG",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000002",
+   "start": 24,
+   "end": 34,
+   "text": "GNV-614-02",
+   "reason": "protocol-number",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 238,
+   "end": 255,
+   "text": "Study Coordinator",
+   "reason": "staff-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000012",
+   "start": 363,
+   "end": 390,
+   "text": "Day 56 plus or minus 5 days",
+   "reason": "visit-window",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000014",
+   "start": 414,
+   "end": 430,
+   "text": "Sub-Investigator",
+   "reason": "staff-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 464,
+   "end": 474,
+   "text": "GNV-614-02",
+   "reason": "protocol-number",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    163,
+    173
+   ],
+   [
+    303,
+    313
+   ],
+   [
+    518,
+    528
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    163,
+    173
+   ],
+   [
+    303,
+    313
+   ],
+   [
+    518,
+    528
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

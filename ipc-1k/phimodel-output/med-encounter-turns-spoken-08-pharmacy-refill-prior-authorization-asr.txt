@@ -1,0 +1,19 @@
+Phone call transcript, automatic speech recognition output
+Date of call: [2026-09]
+Pharmacy: [Facility]
+Caller: [Member]
+Insurance on file: Brightwater Health Plan
+
+PHARMACIST: Thanks for calling [Facility] this is [Clinician] how can I help
+CALLER: Hi this is [Member] calling about my sumatriptan refill
+PHARMACIST: Okay [Member] the sumatriptan is ready but the insurance wants a prior auth on the pantoprazole too
+CALLER: Why does it need a prior auth I have had that for years
+PHARMACIST: Brightwater Health Plan switched plans at the start of the year so the form goes to them
+CALLER: My member ID is [Health ID]
+PHARMACIST: Got it The Rx number on the bottle is [ID]
+PHARMACIST: Can you confirm your date of birth for the file
+CALLER: [DOB]
+CALLER: My cell is [Phone]
+PHARMACIST: The decision should come back by [Date] [Date] and we will text you when it does
+CALLER: Thanks [Clinician]
+PHARMACIST: Yep call us if the form comes back denied

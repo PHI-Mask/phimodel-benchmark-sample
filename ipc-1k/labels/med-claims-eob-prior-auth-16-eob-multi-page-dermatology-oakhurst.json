@@ -1,0 +1,798 @@
+{
+ "entry": "med-claims-eob-prior-auth-16-eob-multi-page-dermatology-oakhurst",
+ "pack": "new-med-claims-eob-prior-auth-v1",
+ "file": "files/med-claims-eob-prior-auth-16-eob-multi-page-dermatology-oakhurst.txt",
+ "sha256": "5e4dcf071f6747fc737d5c0579da81527d835856dbc58376978d8f124abbadfc",
+ "chars": 1025,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 30,
+   "end": 51,
+   "text": "Oakhurst Benefit Plan",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     30,
+     38
+    ],
+    [
+     39,
+     46
+    ],
+    [
+     47,
+     51
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 64,
+   "end": 78,
+   "text": "(407) 555-0198",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     65,
+     68
+    ],
+    [
+     70,
+     73
+    ],
+    [
+     74,
+     78
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 87,
+   "end": 98,
+   "text": "Priya Patel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     87,
+     92
+    ],
+    [
+     93,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 110,
+   "end": 125,
+   "text": "SYN-MEM-8861035",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     110,
+     113
+    ],
+    [
+     114,
+     117
+    ],
+    [
+     118,
+     125
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 140,
+   "end": 157,
+   "text": "SYN-CLM-260137215",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     140,
+     143
+    ],
+    [
+     144,
+     147
+    ],
+    [
+     148,
+     157
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 174,
+   "end": 184,
+   "text": "09/21/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000007",
+   "start": 195,
+   "end": 208,
+   "text": "SYN-PYR-63019",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     195,
+     198
+    ],
+    [
+     199,
+     202
+    ],
+    [
+     203,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 220,
+   "end": 244,
+   "text": "Hollins Park Dermatology",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     220,
+     227
+    ],
+    [
+     228,
+     232
+    ],
+    [
+     233,
+     244
+    ]
+   ],
+   "distinctive": [
+    [
+     220,
+     227
+    ],
+    [
+     228,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 266,
+   "end": 279,
+   "text": "Cole Robinson",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     266,
+     270
+    ],
+    [
+     271,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 285,
+   "end": 300,
+   "text": "SYN-NPI-2185940",
+   "cls": "generic-identifier",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.bar-license-npi",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     285,
+     288
+    ],
+    [
+     289,
+     292
+    ],
+    [
+     293,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 317,
+   "end": 327,
+   "text": "09/18/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000013",
+   "start": 434,
+   "end": 444,
+   "text": "09/03/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 447,
+   "end": 454,
+   "text": "$226.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     448,
+     451
+    ],
+    [
+     452,
+     454
+    ]
+   ]
+  },
+  {
+   "id": "target-000015",
+   "start": 457,
+   "end": 464,
+   "text": "$141.25",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     458,
+     461
+    ],
+    [
+     462,
+     464
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 467,
+   "end": 474,
+   "text": "$113.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     468,
+     471
+    ],
+    [
+     472,
+     474
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 477,
+   "end": 483,
+   "text": "$28.25",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     478,
+     480
+    ],
+    [
+     481,
+     483
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 512,
+   "end": 522,
+   "text": "09/03/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000020",
+   "start": 525,
+   "end": 532,
+   "text": "$164.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     526,
+     529
+    ],
+    [
+     530,
+     532
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 535,
+   "end": 542,
+   "text": "$102.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     536,
+     539
+    ],
+    [
+     540,
+     542
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 545,
+   "end": 551,
+   "text": "$82.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     546,
+     548
+    ],
+    [
+     549,
+     551
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 554,
+   "end": 560,
+   "text": "$20.50",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     555,
+     557
+    ],
+    [
+     558,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 570,
+   "end": 577,
+   "text": "$390.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     571,
+     574
+    ],
+    [
+     575,
+     577
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 586,
+   "end": 593,
+   "text": "$243.75",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     587,
+     590
+    ],
+    [
+     591,
+     593
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 603,
+   "end": 610,
+   "text": "$195.00",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     604,
+     607
+    ],
+    [
+     608,
+     610
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 617,
+   "end": 623,
+   "text": "$48.75",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     618,
+     620
+    ],
+    [
+     621,
+     623
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 719,
+   "end": 730,
+   "text": "Priya Patel",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     719,
+     724
+    ],
+    [
+     725,
+     730
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 745,
+   "end": 762,
+   "text": "SYN-CLM-260137215",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     745,
+     748
+    ],
+    [
+     749,
+     752
+    ],
+    [
+     753,
+     762
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 774,
+   "end": 789,
+   "text": "SYN-MEM-8861035",
+   "cls": "health-plan-id",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.account-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     774,
+     777
+    ],
+    [
+     778,
+     781
+    ],
+    [
+     782,
+     789
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 927,
+   "end": 933,
+   "text": "$48.75",
+   "cls": "price",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "other",
+   "row": "keep",
+   "scored": [
+    [
+     928,
+     930
+    ],
+    [
+     931,
+     933
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000012",
+   "start": 400,
+   "end": 405,
+   "text": "11102",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000018",
+   "start": 484,
+   "end": 489,
+   "text": "88305",
+   "reason": "cpt-procedure-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000031",
+   "start": 805,
+   "end": 810,
+   "text": "CO-45",
+   "reason": "claim-adjustment-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000032",
+   "start": 873,
+   "end": 877,
+   "text": "PR-2",
+   "reason": "claim-adjustment-code",
+   "forbidden": "person-name",
+   "row": "neg-code"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    174,
+    184
+   ],
+   [
+    317,
+    327
+   ],
+   [
+    434,
+    444
+   ],
+   [
+    512,
+    522
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    174,
+    184
+   ],
+   [
+    317,
+    327
+   ],
+   [
+    434,
+    444
+   ],
+   [
+    512,
+    522
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [],
+  "connectors": []
+ }
+}

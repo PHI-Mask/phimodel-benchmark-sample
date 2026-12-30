@@ -1,0 +1,144 @@
+Scanned packet, 12 pages, text layer
+
+=== Document 1 of 12 ===
+
+Juniper Glen Medical Center, Maple Unit bed board
+| Patient | Bed | Age | Room |
+| Amira Paxton | 99 | 63 | 90 |
+| Emile Bigelow | 106 | 80 | 98 |
+| Kevin Haro | 113 | 25 | 106 |
+Keep this sheet with the unit census file.
+
+=== Document 2 of 12 ===
+
+RIDGEBACK PATHOLOGY ASSOCIATES
+3115 Cannon Hollow Road, Columbus, OH 43219
+Phone (614) 555-0153 | Fax (614) 555-0154
+
+Patient: Layla Saleh | Date of birth: 02/17/1969 | MRN: SYN-MRN-5832709 | Accession: SYN-RX26-226490
+
+Dear Layla Saleh,
+
+Your hemoglobin A1c and related chemistry values from the sample collected on 07/14/2026 at 9:40 AM are shown below, with the reference intervals our laboratory uses. The report was released on 07/15/2026 at 11:05 AM. Your ordering clinician is Dr. Chloe Stewart, MD, at Bluestem Family Clinic.
+
+| Test | Result | Unit | Reference | Flag |
+| --- | --- | --- | --- | --- |
+| Hemoglobin A1c | 6.2 | % | 4.8-5.6 | H |
+| Glucose, fasting | 118 | mg/dL | 70-99 | H |
+| Creatinine | 0.82 | mg/dL | 0.57-1.00 |  |
+| Albumin | 4.4 | g/dL | 3.5-5.0 |  |
+
+Please discuss the HbA1c result with your clinician. The laboratory can be reached at (614) 555-0153.
+
+Sincerely,
+RIDGEBACK PATHOLOGY ASSOCIATES Client Services
+
+=== Document 3 of 12 ===
+
+Northcote Crossing Regional Office
+Date of letter: August 20, 2026
+Veteran: Caliana Tiffany   SSN: XXX-XX-9674
+VA Form 21-0966, intent to file a claim for compensation and/or pension
+This letter explains the decision on your claim.
+
+=== Document 4 of 12 ===
+
+Invoice
+Larkspur Parts Corporation
+29 Quarry Street
+Dartmouth, NS B2Y 4T6
+Canada
+Invoice number: 8172640935
+Bill to	Ship to
+Cobalt Freight Company	Owen Brightley
+14 Birchmount Road
+Fernhill, QC H3A 1B2
+Details
+Invoice date Mar 31, 2025
+Total in CAD $40.00
+
+=== Document 5 of 12 ===
+
+Workplace vaccination record
+Name: Kasimir Oduya-Reeve
+Staff ID: KO-1120473
+Employer: Brightwater Estuary Wind Energy Partners Ltd
+Vaccine: hepatitis B, dose 2 of 3, given 10 July 2026.
+Given at Southmoor Occupational Health Service. Guidance from CDC.
+
+=== Document 6 of 12 ===
+
+PAY ADVICE
+Sable Point Logistics Group
+Phone: (612) 555-0139
+Employee: Jamey Munguia
+SSN: ****0962
+Pay period: 11 of 26
+Regular earnings: $1,721.93
+Year to date gross: $18,941.23
+
+=== Document 7 of 12 ===
+
+RADIOLOGY REPORT
+Patient: Daniel Morgan
+DOB: 1984-02-16
+MRN: SYN-RAD-134281
+Accession: SYN-IMG26-13703
+Ordering clinician: Dr. Anthony Harris, MD
+Examination: CT abdomen and pelvis with contrast
+Exam date: 2026-09-13
+Exam time: 18:05
+
+FINDINGS
+This addendum corrects a transcribed measurement in the signed report. The images were reviewed again. The appendiceal tip is air filled, without adjacent inflammatory change. No periappendiceal collection or free air is seen. The remainder of the findings and the original impression are unchanged.
+
+ADDENDUM
+Addendum date: 2026-09-14
+Correction
+The maximum appendiceal diameter is 6 mm, not 16 mm. No CT evidence of acute appendicitis. This correction replaces only the stated measurement.
+
+=== Document 8 of 12 ===
+
+Nursing discharge note
+Gurleen Sandhawalia 92-year-old female rm 412, discharged home at 14:30 with her son.
+IV removed, site clean. Teaching on furosemide done, patient verbalized understanding.
+Belongings and prescriptions given. Follow up with Dr. Tobias Pellathorne on May 22.
+
+=== Document 9 of 12 ===
+
+speaker 1: what's your date of birth
+speaker 2: um oh four, twenty-two, nineteen seventy-seven
+speaker 1: ok and a phone number where we can reach you
+speaker 2: six one two, um, five five five ... oh one four two
+speaker 1: thanks, the nurse will call in about 40 minutes
+
+=== Document 10 of 12 ===
+
+Progress note, 2026-04-22
+Patient: Marisol Kulkarni
+The patient is now at home in Modesto, California, with home care.
+Parkinson disease, stable on carbidopa-levodopa.
+
+=== Document 11 of 12 ===
+
+DISCHARGE PLANNING LIST
+Unit: Beacon Vale Pain Lodge
+ROOM  Client  Record no.
+      name
+Rm 507-D  SANDHU,  MRN SYN-WTB-1091320
+          AMIT
+Page 3 of 5
+
+=== Document 12 of 12 ===
+
+Dr. Lee: Good morning. Come in and sit down.
+Ingrid Solheim: Thanks. The walk in was slow with this knee.
+Dr. Lee: How has the swelling been since the last visit?
+Ingrid Solheim: A little better in the mornings, worse by supper.
+Dr. Lee: Are you still icing it?
+Ingrid Solheim: Twice a day, like you said.
+Dr. Lee: Good. The front desk wants to update your file.
+Ingrid Solheim: Sure, go ahead.
+Dr. Lee: Can I get your address, please?
+Ingrid Solheim: 61 Cedar Ridge Road, Medley Falls AB T0K 1A9
+Dr. Lee: Got it. We will mail the results there.

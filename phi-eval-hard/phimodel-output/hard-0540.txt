@@ -1,0 +1,114 @@
+Records request: 11 documents attached
+
+----- Page 1 of 11 -----
+
+Invoice
+Larkspur Parts Corporation
+[Address]
+[City], NS [ZIP]
+Canada
+Invoice number: [Invoice]
+[Person]        Quillfeather Supply Inc.
+Details
+Invoice date [2025-03]
+Total in CAD $40.00
+
+----- Page 2 of 11 -----
+
+AUDIOLOGY EXAMINATION REPORT
+Clinic: [Facility]
+Veteran statement, in the veteran's own words:
+I am [Employee]. I was in a field artillery battery and the guns were loud every day. The left ear has gotten worse, and a steady ringing wakes me most nights.
+Exam completed [2026-08] at 10:30 by [Clinician], AuD.
+Audiology assistant: [Person]. Entered by [Person], [License].
+Air conduction thresholds were checked at 250 Hz, 500 Hz, 1000 Hz, 2000 Hz, 3000 Hz, 4000 Hz, 6000 Hz and 8000 Hz on each side. Word recognition was good on the right and reduced on the left. Middle ear pressure was normal on both sides.
+Impression: sensorineural loss in both ears, deeper on the left, in keeping with the noise history. Amplification options were reviewed, and a fitting visit is planned.
+[Person], the veteran's spouse, attended the visit and asked about tinnitus management.
+
+----- Page 3 of 11 -----
+
+MEDICAL OFFICE LEASE (EXCERPT)
+Landlord: Umana Medical Properties, LLC (EIN [EIN])
+Tenant: [Facility] c/o Pruett Lindahl LLP, [Address], [City], CO [ZIP], attention [Person].
+Premises: [Address], [City], CO [ZIP].
+Term: [2026-03] through [2036-02]. Base rent is $9,850.00 per month. Base Year is 2026.
+Section 14.1 Notices. Landlord notices go to [Person] at [Address], [City], CO [ZIP], telephone [Phone].
+--- page 2 of the lease excerpt ---
+MEDICAL OFFICE LEASE (EXCERPT), continued
+Tenant: [Facility]
+Article 9 governs repairs to the premises. Exhibit C lists the parking spaces.
+Signed for the landlord: Umana Medical Properties, LLC
+By: [Person], Manager
+Signed for the tenant: [Facility]
+By: ______________________
+
+----- Page 4 of 11 -----
+
+[Facility], Daily patient list
+MRN                           NAME                              DOB
+[MRN]              [Person] [[Person]]             [Age 18–45]
+Type: Dressing review
+
+----- Page 5 of 11 -----
+
+Larchmont Riverbend Insurance Brokers
+Office [Phone]
+Client: [Employee]
+Home [Phone]
+Please reach [Employee] on the number listed first on the intake card.
+
+----- Page 6 of 11 -----
+
+Intake note
+[Person] signed the consent. The coordinator will send the reminder by letter.
+Note on file: the patient's adult child is [Person].
+
+----- Page 7 of 11 -----
+
+[Facility], Maple Unit census board
+Resident	Bed	Age	Room
+[Employee]	99	39	102
+[Employee]	106	56	110
+[Employee]	113	73	118
+Keep this sheet with the unit census file.
+
+----- Page 8 of 11 -----
+
+Cabinet de la Dre [Clinician] - compte rendu (modèle 2020)
+Je reçois Mme [Person] ([Age 18–45]), qui habite à [Place], pour une otite moyenne évoluant depuis 48 heures.
+Prescription : amoxicilline 1 g, 2 fois par jour pendant 6 jours. Prochain rendez-vous dans 2 mois.
+Tél. portable : [Phone]
+
+----- Page 9 of 11 -----
+
+Employee Immunization Record
+Employee: [Clinician]
+Employee health record no: [MRN]
+Vaccine: seasonal influenza, lot recorded on card
+Administered by: [Nurse], RN, Employee Health
+Site: left deltoid
+Reaction: none noted
+Date given: [2026-10]
+
+----- Page 10 of 11 -----
+
+RESULT OK
+Recipient | [Employee] | Fax | [Fax]
+Sender | [Facility] | Phone | [Phone]
+Sent | [2026-09] 12:59 PM
+Re: Records for [Person], Claim No. [ID]
+Please forward the deposition summary once it is ready. [Person] has asked that copies go only to counsel.
+This communication may be privileged. Read it only if you are the intended recipient.
+
+----- Page 11 of 11 -----
+
+Case Intake Office
+[2026-05]
+[Employee]
+[Address]
+[City], WV [ZIP]
+[Phone]
+This notice does not change any deadline already set on your file.
+Sincerely,
+[Person]
+Page 4 of 5

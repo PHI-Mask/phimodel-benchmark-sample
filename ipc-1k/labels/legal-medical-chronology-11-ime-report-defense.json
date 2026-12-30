@@ -1,0 +1,1736 @@
+{
+ "entry": "legal-medical-chronology-11-ime-report-defense",
+ "pack": "legal-medical-chronology-v1",
+ "file": "files/legal-medical-chronology-11-ime-report-defense.txt",
+ "sha256": "ac8f734b59304ec82583d6f4ca53458a3b1111678b21a34890822972fbd2e034",
+ "chars": 3312,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 0,
+   "end": 40,
+   "text": "Keystone Independent Medical Evaluations",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     0,
+     8
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     21,
+     28
+    ],
+    [
+     29,
+     40
+    ]
+   ],
+   "distinctive": [
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 41,
+   "end": 97,
+   "text": "600 Grant Ridge Avenue, Suite 1200, Pittsburgh, PA 15219",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-chambers-address",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     41,
+     44
+    ],
+    [
+     45,
+     50
+    ],
+    [
+     51,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     65,
+     70
+    ],
+    [
+     71,
+     75
+    ],
+    [
+     77,
+     87
+    ],
+    [
+     92,
+     97
+    ]
+   ],
+   "regionParts": [
+    [
+     89,
+     91
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 98,
+   "end": 110,
+   "text": "412-555-0186",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.office-phone-fax-website",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     98,
+     101
+    ],
+    [
+     102,
+     105
+    ],
+    [
+     106,
+     110
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 155,
+   "end": 170,
+   "text": "Dorian Kettleby",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     155,
+     161
+    ],
+    [
+     162,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 176,
+   "end": 186,
+   "text": "03/14/1977",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.exact-dates-of-birth",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     176,
+     178
+    ],
+    [
+     179,
+     181
+    ],
+    [
+     182,
+     186
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 203,
+   "end": 213,
+   "text": "01/18/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000012",
+   "start": 235,
+   "end": 245,
+   "text": "10/06/2025",
+   "cls": "date",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 260,
+   "end": 279,
+   "text": "Ambrose Tillinghast",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     260,
+     267
+    ],
+    [
+     268,
+     279
+    ]
+   ]
+  },
+  {
+   "id": "target-000016",
+   "start": 294,
+   "end": 309,
+   "text": "Percival Haight",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "officer-of-the-court",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     294,
+     302
+    ],
+    [
+     303,
+     309
+    ]
+   ]
+  },
+  {
+   "id": "target-000017",
+   "start": 311,
+   "end": 331,
+   "text": "Brack & Halloway LLP",
+   "cls": "organization",
+   "treat": "keep",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     311,
+     316
+    ],
+    [
+     319,
+     327
+    ],
+    [
+     328,
+     331
+    ]
+   ]
+  },
+  {
+   "id": "target-000019",
+   "start": 343,
+   "end": 358,
+   "text": "TRV-PI-25-08811",
+   "cls": "generic-identifier",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.records.case-matter-mrn",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     343,
+     346
+    ],
+    [
+     347,
+     349
+    ],
+    [
+     350,
+     352
+    ],
+    [
+     353,
+     358
+    ]
+   ]
+  },
+  {
+   "id": "target-000021",
+   "start": 543,
+   "end": 551,
+   "text": "Kettleby",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     543,
+     551
+    ]
+   ]
+  },
+  {
+   "id": "target-000022",
+   "start": 661,
+   "end": 679,
+   "text": "Felicity Arkwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     661,
+     669
+    ],
+    [
+     670,
+     679
+    ]
+   ]
+  },
+  {
+   "id": "target-000023",
+   "start": 681,
+   "end": 709,
+   "text": "Riverbend Community Hospital",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     681,
+     690
+    ],
+    [
+     691,
+     700
+    ],
+    [
+     701,
+     709
+    ]
+   ],
+   "distinctive": [
+    [
+     681,
+     690
+    ]
+   ]
+  },
+  {
+   "id": "target-000024",
+   "start": 740,
+   "end": 748,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     740,
+     748
+    ]
+   ]
+  },
+  {
+   "id": "target-000025",
+   "start": 770,
+   "end": 786,
+   "text": "Nakashima, Doran",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     770,
+     779
+    ],
+    [
+     781,
+     786
+    ]
+   ]
+  },
+  {
+   "id": "target-000026",
+   "start": 791,
+   "end": 813,
+   "text": "Laurel Highlands Spine",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     791,
+     797
+    ],
+    [
+     798,
+     807
+    ],
+    [
+     808,
+     813
+    ]
+   ],
+   "distinctive": [
+    [
+     791,
+     797
+    ],
+    [
+     798,
+     807
+    ]
+   ]
+  },
+  {
+   "id": "target-000027",
+   "start": 844,
+   "end": 852,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     844,
+     852
+    ]
+   ]
+  },
+  {
+   "id": "target-000028",
+   "start": 874,
+   "end": 885,
+   "text": "P. Vukovich",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     874,
+     875
+    ],
+    [
+     877,
+     885
+    ]
+   ]
+  },
+  {
+   "id": "target-000029",
+   "start": 891,
+   "end": 918,
+   "text": "Allegheny Crest Pain Clinic",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     891,
+     900
+    ],
+    [
+     901,
+     906
+    ],
+    [
+     907,
+     911
+    ],
+    [
+     912,
+     918
+    ]
+   ],
+   "distinctive": [
+    [
+     891,
+     900
+    ],
+    [
+     901,
+     906
+    ]
+   ]
+  },
+  {
+   "id": "target-000030",
+   "start": 937,
+   "end": 945,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     937,
+     945
+    ]
+   ]
+  },
+  {
+   "id": "target-000031",
+   "start": 967,
+   "end": 975,
+   "text": "Sorensen",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     967,
+     975
+    ]
+   ]
+  },
+  {
+   "id": "target-000032",
+   "start": 982,
+   "end": 1005,
+   "text": "Brightmoor Walk-In Care",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     982,
+     992
+    ],
+    [
+     993,
+     997
+    ],
+    [
+     998,
+     1000
+    ],
+    [
+     1001,
+     1005
+    ]
+   ],
+   "distinctive": [
+    [
+     982,
+     992
+    ]
+   ]
+  },
+  {
+   "id": "target-000033",
+   "start": 1019,
+   "end": 1027,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1019,
+     1027
+    ]
+   ]
+  },
+  {
+   "id": "target-000034",
+   "start": 1053,
+   "end": 1067,
+   "text": "Calvin Okereke",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1053,
+     1059
+    ],
+    [
+     1060,
+     1067
+    ]
+   ]
+  },
+  {
+   "id": "target-000035",
+   "start": 1069,
+   "end": 1095,
+   "text": "Fernhollow Family Practice",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1069,
+     1079
+    ],
+    [
+     1080,
+     1086
+    ],
+    [
+     1087,
+     1095
+    ]
+   ],
+   "distinctive": [
+    [
+     1069,
+     1079
+    ]
+   ]
+  },
+  {
+   "id": "target-000036",
+   "start": 1152,
+   "end": 1160,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1152,
+     1160
+    ]
+   ]
+  },
+  {
+   "id": "target-000037",
+   "start": 1182,
+   "end": 1197,
+   "text": "Haverford, Lise",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1182,
+     1191
+    ],
+    [
+     1193,
+     1197
+    ]
+   ]
+  },
+  {
+   "id": "target-000038",
+   "start": 1202,
+   "end": 1221,
+   "text": "Tri-County Open MRI",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1202,
+     1205
+    ],
+    [
+     1206,
+     1212
+    ],
+    [
+     1213,
+     1217
+    ],
+    [
+     1218,
+     1221
+    ]
+   ],
+   "distinctive": [
+    [
+     1202,
+     1205
+    ]
+   ]
+  },
+  {
+   "id": "target-000039",
+   "start": 1242,
+   "end": 1250,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1242,
+     1250
+    ]
+   ]
+  },
+  {
+   "id": "target-000040",
+   "start": 1276,
+   "end": 1294,
+   "text": "Rosamund Thackeray",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1276,
+     1284
+    ],
+    [
+     1285,
+     1294
+    ]
+   ]
+  },
+  {
+   "id": "target-000041",
+   "start": 1296,
+   "end": 1316,
+   "text": "Kinetic Path Therapy",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1296,
+     1303
+    ],
+    [
+     1304,
+     1308
+    ],
+    [
+     1309,
+     1316
+    ]
+   ],
+   "distinctive": [
+    [
+     1296,
+     1303
+    ],
+    [
+     1304,
+     1308
+    ]
+   ]
+  },
+  {
+   "id": "target-000042",
+   "start": 1353,
+   "end": 1361,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1353,
+     1361
+    ]
+   ]
+  },
+  {
+   "id": "target-000043",
+   "start": 1383,
+   "end": 1398,
+   "text": "M. Delgado-Rios",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1383,
+     1384
+    ],
+    [
+     1386,
+     1393
+    ],
+    [
+     1394,
+     1398
+    ]
+   ]
+  },
+  {
+   "id": "target-000044",
+   "start": 1404,
+   "end": 1421,
+   "text": "Steel Valley PM&R",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     1404,
+     1409
+    ],
+    [
+     1410,
+     1416
+    ],
+    [
+     1417,
+     1419
+    ],
+    [
+     1420,
+     1421
+    ]
+   ],
+   "distinctive": [
+    [
+     1404,
+     1409
+    ],
+    [
+     1410,
+     1416
+    ]
+   ]
+  },
+  {
+   "id": "target-000045",
+   "start": 1445,
+   "end": 1453,
+   "text": "KETTLEBY",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     1445,
+     1453
+    ]
+   ]
+  },
+  {
+   "id": "target-000047",
+   "start": 1632,
+   "end": 1641,
+   "text": "Arkwright",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1632,
+     1641
+    ]
+   ]
+  },
+  {
+   "id": "target-000048",
+   "start": 1654,
+   "end": 1667,
+   "text": "lumbar strain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1654,
+     1660
+    ],
+    [
+     1661,
+     1667
+    ]
+   ]
+  },
+  {
+   "id": "target-000050",
+   "start": 1713,
+   "end": 1734,
+   "text": "chronic low back pain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1713,
+     1720
+    ],
+    [
+     1721,
+     1724
+    ],
+    [
+     1725,
+     1729
+    ],
+    [
+     1730,
+     1734
+    ]
+   ]
+  },
+  {
+   "id": "target-000051",
+   "start": 1813,
+   "end": 1821,
+   "text": "tramadol",
+   "cls": "medical-medication",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1813,
+     1821
+    ]
+   ]
+  },
+  {
+   "id": "target-000052",
+   "start": 1882,
+   "end": 1891,
+   "text": "Nakashima",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     1882,
+     1891
+    ]
+   ]
+  },
+  {
+   "id": "target-000053",
+   "start": 1898,
+   "end": 1934,
+   "text": "multilevel degenerative disc disease",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     1898,
+     1908
+    ],
+    [
+     1909,
+     1921
+    ],
+    [
+     1922,
+     1926
+    ],
+    [
+     1927,
+     1934
+    ]
+   ]
+  },
+  {
+   "id": "target-000055",
+   "start": 2016,
+   "end": 2050,
+   "text": "lumbar epidural steroid injections",
+   "cls": "medical-procedure",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2016,
+     2022
+    ],
+    [
+     2023,
+     2031
+    ],
+    [
+     2032,
+     2039
+    ],
+    [
+     2040,
+     2050
+    ]
+   ]
+  },
+  {
+   "id": "target-000063",
+   "start": 2679,
+   "end": 2692,
+   "text": "lumbar strain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     2679,
+     2685
+    ],
+    [
+     2686,
+     2692
+    ]
+   ]
+  },
+  {
+   "id": "target-000067",
+   "start": 3042,
+   "end": 3063,
+   "text": "chronic low back pain",
+   "cls": "medical-condition",
+   "treat": "keep",
+   "subject": "data-subject",
+   "owner": "client-data",
+   "dataKind": "client.medical.clinical-content",
+   "professional": false,
+   "tier": "indirect",
+   "row": "keep",
+   "scored": [
+    [
+     3042,
+     3049
+    ],
+    [
+     3050,
+     3053
+    ],
+    [
+     3054,
+     3058
+    ],
+    [
+     3059,
+     3063
+    ]
+   ]
+  },
+  {
+   "id": "target-000069",
+   "start": 3222,
+   "end": 3241,
+   "text": "Ambrose Tillinghast",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     3222,
+     3229
+    ],
+    [
+     3230,
+     3241
+    ]
+   ]
+  },
+  {
+   "id": "target-000070",
+   "start": 3295,
+   "end": 3311,
+   "text": "October 20, 2025",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000004",
+   "start": 112,
+   "end": 143,
+   "text": "INDEPENDENT MEDICAL EXAMINATION",
+   "reason": "document-title",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000005",
+   "start": 145,
+   "end": 153,
+   "text": "Examinee",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 171,
+   "end": 174,
+   "text": "DOB",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000009",
+   "start": 187,
+   "end": 201,
+   "text": "Date of injury",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000011",
+   "start": 214,
+   "end": 233,
+   "text": "Date of examination",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000013",
+   "start": 246,
+   "end": 254,
+   "text": "Examiner",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000015",
+   "start": 280,
+   "end": 292,
+   "text": "Requested by",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000018",
+   "start": 332,
+   "end": 341,
+   "text": "Claim No.",
+   "reason": "field-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000020",
+   "start": 375,
+   "end": 387,
+   "text": "the examinee",
+   "reason": "legal-role-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000071",
+   "start": 749,
+   "end": 765,
+   "text": "MR_000001-000046",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000072",
+   "start": 853,
+   "end": 869,
+   "text": "MR_000047-000102",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000073",
+   "start": 946,
+   "end": 962,
+   "text": "MR_000103-000131",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000074",
+   "start": 1028,
+   "end": 1044,
+   "text": "MR_000132-000140",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000075",
+   "start": 1161,
+   "end": 1177,
+   "text": "MR_000141-000288",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000076",
+   "start": 1251,
+   "end": 1267,
+   "text": "MR_000289-000291",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000077",
+   "start": 1362,
+   "end": 1378,
+   "text": "MR_000292-000377",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000078",
+   "start": 1454,
+   "end": 1470,
+   "text": "MR_000378-000391",
+   "reason": "production-page-number",
+   "forbidden": null,
+   "row": "skip"
+  },
+  {
+   "id": "target-000046",
+   "start": 1482,
+   "end": 1494,
+   "text": "The examinee",
+   "reason": "legal-role-label",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000049",
+   "start": 1669,
+   "end": 1677,
+   "text": "S39.012A",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000054",
+   "start": 1991,
+   "end": 1997,
+   "text": "M51.36",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000056",
+   "start": 2052,
+   "end": 2057,
+   "text": "62323",
+   "reason": "cpt-procedure-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000057",
+   "start": 2134,
+   "end": 2140,
+   "text": "M54.50",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000058",
+   "start": 2142,
+   "end": 2149,
+   "text": "M47.816",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000059",
+   "start": 2154,
+   "end": 2160,
+   "text": "G89.29",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000060",
+   "start": 2197,
+   "end": 2202,
+   "text": "M54.5",
+   "reason": "icd-diagnosis-code",
+   "forbidden": null,
+   "row": "neg-code"
+  },
+  {
+   "id": "target-000061",
+   "start": 2496,
+   "end": 2503,
+   "text": "Waddell",
+   "reason": "medical-eponym",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000062",
+   "start": 2597,
+   "end": 2644,
+   "text": "Within a reasonable degree of medical certainty",
+   "reason": "legal-boilerplate",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000064",
+   "start": 2922,
+   "end": 2989,
+   "text": "AMA Guides to the Evaluation of Permanent Impairment, Sixth Edition",
+   "reason": "impairment-guide-reference",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000065",
+   "start": 2991,
+   "end": 3001,
+   "text": "Table 17-4",
+   "reason": "impairment-guide-reference",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000066",
+   "start": 3017,
+   "end": 3024,
+   "text": "Class 1",
+   "reason": "impairment-guide-reference",
+   "forbidden": null,
+   "row": "neg"
+  },
+  {
+   "id": "target-000068",
+   "start": 3073,
+   "end": 3080,
+   "text": "Grade C",
+   "reason": "impairment-guide-reference",
+   "forbidden": null,
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    176,
+    186
+   ],
+   [
+    203,
+    213
+   ],
+   [
+    235,
+    245
+   ],
+   [
+    3295,
+    3311
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    203,
+    213
+   ],
+   [
+    235,
+    245
+   ],
+   [
+    3295,
+    3311
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     256,
+     258
+    ],
+    "text": "Dr",
+    "target": [
+     260,
+     279
+    ]
+   },
+   {
+    "word": [
+     539,
+     541
+    ],
+    "text": "Mr",
+    "target": [
+     543,
+     551
+    ]
+   },
+   {
+    "word": [
+     657,
+     659
+    ],
+    "text": "Dr",
+    "target": [
+     661,
+     679
+    ]
+   },
+   {
+    "word": [
+     787,
+     789
+    ],
+    "text": "MD",
+    "target": [
+     770,
+     786
+    ]
+   },
+   {
+    "word": [
+     887,
+     889
+    ],
+    "text": "DO",
+    "target": [
+     874,
+     885
+    ]
+   },
+   {
+    "word": [
+     976,
+     980
+    ],
+    "text": "PA-C",
+    "target": [
+     967,
+     975
+    ]
+   },
+   {
+    "word": [
+     1049,
+     1051
+    ],
+    "text": "Dr",
+    "target": [
+     1053,
+     1067
+    ]
+   },
+   {
+    "word": [
+     1198,
+     1200
+    ],
+    "text": "MD",
+    "target": [
+     1182,
+     1197
+    ]
+   },
+   {
+    "word": [
+     1272,
+     1274
+    ],
+    "text": "Dr",
+    "target": [
+     1276,
+     1294
+    ]
+   },
+   {
+    "word": [
+     1400,
+     1402
+    ],
+    "text": "DO",
+    "target": [
+     1383,
+     1398
+    ]
+   },
+   {
+    "word": [
+     1628,
+     1630
+    ],
+    "text": "Dr",
+    "target": [
+     1632,
+     1641
+    ]
+   },
+   {
+    "word": [
+     1878,
+     1880
+    ],
+    "text": "Dr",
+    "target": [
+     1882,
+     1891
+    ]
+   },
+   {
+    "word": [
+     3243,
+     3245
+    ],
+    "text": "MD",
+    "target": [
+     3222,
+     3241
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

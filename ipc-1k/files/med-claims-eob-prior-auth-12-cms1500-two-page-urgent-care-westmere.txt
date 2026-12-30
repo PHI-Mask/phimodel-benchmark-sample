@@ -1,0 +1,30 @@
+CMS-1500 PROFESSIONAL CLAIM EXTRACT, PAGE 1
+1a. Insured's ID number: SYN-MEM-7316402
+2. Patient's name: JEFFERSON, MARCUS T
+3. Patient's birth date: 03 05 1990
+4. Insured's name: JEFFERSON, MARCUS T
+5. Patient's address: 1409 Crestview Lane
+5. City, state and ZIP: Jefferson City, MO 65109
+11. Insured's policy group or group number: SYN-GRP-502713
+11c. Insurance plan name: Westmere Health Benefits
+26. Patient's account number: SYN-ACCT-7206819
+
+21. Diagnosis codes: A. S93.401A
+
+Box 24
+24A DATES   24B POS   24D CPT   24F CHARGES   24G UNITS   24J NPI
+08/22/2026 08/22/2026   20   99213   $148.00   1   SYN-NPI-3381946
+08/22/2026 08/22/2026   20   73610   $96.00   1   SYN-NPI-3381946
+08/22/2026 08/22/2026   20   29540   $38.00   1   SYN-NPI-3381946
+
+31. Rendering provider: Dr. Ruben Maldonado
+28. Total charge: $282.00   29. Amount paid: $0.00
+32. Service facility: Alder Point Urgent Care, 2201 Broadway Terrace, Columbia, MO 65201
+33. Billing provider phone: (573) 555-0166, NPI SYN-NPI-5051276
+
+PAGE 2 OF 2
+2. Patient's name: JEFFERSON, MARCUS T
+1a. Insured's ID number: SYN-MEM-7316402
+26. Patient's account number: SYN-ACCT-7206819
+
+Attachment to this claim: the visit note and the imaging report from the same encounter are enclosed. Please direct questions about this attachment to the billing office at the phone number shown on page 1.

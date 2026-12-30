@@ -1,0 +1,366 @@
+{
+ "entry": "med-staff-role-signer-lines-06-ed-board-rn-patient",
+ "pack": "med-staff-role-signer-lines-v1",
+ "file": "files/med-staff-role-signer-lines-06-ed-board-rn-patient.txt",
+ "sha256": "ada795b3f4421588cc2f421a4a11dfd5ea9956760cbdd19608e52c59fe557e4c",
+ "chars": 681,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 49,
+   "end": 62,
+   "text": "Yolanda Rivas",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     49,
+     56
+    ],
+    [
+     57,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 82,
+   "end": 95,
+   "text": "Renata Acosta",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     82,
+     88
+    ],
+    [
+     89,
+     95
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 114,
+   "end": 127,
+   "text": "Sadie Crowley",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "professional.details.name-professional-title",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     114,
+     119
+    ],
+    [
+     120,
+     127
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 157,
+   "end": 169,
+   "text": "Celia Hollis",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.names.full-legal-names",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     157,
+     162
+    ],
+    [
+     163,
+     169
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 176,
+   "end": 191,
+   "text": "SYN-SRL-9051436",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.records.medical-record-number",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     176,
+     179
+    ],
+    [
+     180,
+     183
+    ],
+    [
+     184,
+     191
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 321,
+   "end": 337,
+   "text": "Tobias Kimbrough",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     321,
+     327
+    ],
+    [
+     328,
+     337
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 375,
+   "end": 391,
+   "text": "Joanna Kimbrough",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "third-party",
+   "owner": "unsure",
+   "dataKind": "unsure.other",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     375,
+     381
+    ],
+    [
+     382,
+     391
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 424,
+   "end": 429,
+   "text": "21:05",
+   "cls": "time",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "other",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000014",
+   "start": 433,
+   "end": 443,
+   "text": "09/30/2026",
+   "cls": "date",
+   "treat": "keep",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "client.context.event-date-time-duration",
+   "professional": false,
+   "tier": "indirect",
+   "row": "skip",
+   "scored": []
+  },
+  {
+   "id": "target-000015",
+   "start": 617,
+   "end": 645,
+   "text": "Halvorsen Hand Surgery Group",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "professional.details.firm-clinic-court",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     617,
+     626
+    ],
+    [
+     627,
+     631
+    ],
+    [
+     632,
+     639
+    ],
+    [
+     640,
+     645
+    ]
+   ],
+   "distinctive": [
+    [
+     617,
+     626
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [
+  {
+   "id": "target-000002",
+   "start": 64,
+   "end": 66,
+   "text": "RN",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000004",
+   "start": 97,
+   "end": 99,
+   "text": "RN",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000006",
+   "start": 129,
+   "end": 131,
+   "text": "RN",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000007",
+   "start": 152,
+   "end": 154,
+   "text": "C7",
+   "reason": "unit-code",
+   "forbidden": "person-name",
+   "row": "neg"
+  },
+  {
+   "id": "target-000010",
+   "start": 210,
+   "end": 212,
+   "text": "RN",
+   "reason": "staff-credential",
+   "forbidden": "person-name",
+   "row": "neg"
+  }
+ ],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    424,
+    429
+   ],
+   [
+    433,
+    443
+   ]
+  ],
+  "codes": [],
+  "visits": [
+   [
+    433,
+    443
+   ]
+  ],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     64,
+     66
+    ],
+    "text": "RN",
+    "target": [
+     49,
+     62
+    ]
+   },
+   {
+    "word": [
+     97,
+     99
+    ],
+    "text": "RN",
+    "target": [
+     82,
+     95
+    ]
+   },
+   {
+    "word": [
+     129,
+     131
+    ],
+    "text": "RN",
+    "target": [
+     114,
+     127
+    ]
+   }
+  ],
+  "connectors": [
+   {
+    "word": [
+     430,
+     432
+    ],
+    "text": "on",
+    "left": 429,
+    "right": 433,
+    "rightIsTarget": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+Merged chart export, 12 documents
+
+[page 1]
+
+[Facility] - Problem List and Medical History
+MRN: [MRN]
+DOB: [Age 18–45]
+Visit date: [2026-06]
+Hypertension, diagnosed 07/2008
+Last tetanus booster: 01/2003
+Surgical history: ankle fracture fixation
+Medications: hydrochlorothiazide 12.5 mg daily  |  Age: [Age 18–45] years at visit
+Recent blood pressure 142/90 mmHg. Thyroid nodule first noted in 2009.
+
+[page 2]
+
+Manual reconciliation | Lab registration
+Patient information
+Given name: [Patient]
+Surname: [Patient]
+Date of birth: [Age 18–45]
+MRN assigning authority: Not recorded
+MRN: [MRN]
+
+Specimen status
+Tube received and testing underway.
+
+[page 3]
+
+﻿Appointment List - [Facility],,,,,,,,,,,,,,,
+Printed 46366.454861 by frontdesk02,,,,,,,,,,,,,,,
+Appt ID,Appt Date,Start,MRN,Last Name,First Name,DOB,Sex,PHN,Home Phone,Provider,Visit Type,Reason,Status,Fee Code,Billed
+[ID],[Date],0.5625,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Office,lab review,Attended,03.03A,41.86
+[ID],[Date],0.333333,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Office,follow-up,Cancelled,,
+[ID],[Date],0.510417,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Video,diabetes follow-up,Attended,03.03CV,41.86
+[ID],[Date],0.385417,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Office,ear pain,Attended,03.03A,41.86
+[ID],[Date],0.333333,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Office,follow-up of type 2 diabetes,Attended,03.03A,41.86
+[ID],[Date],0.447917,[MRN],[Patient],[Patient],[DOB],F,[PHN],[Phone],"[Patient]",Office,follow-up,Booked,,
+[ID],[Date],0.6875,[MRN],[Patient],[Patient],[DOB],M,[PHN],[Phone],"[Patient]",Office,follow-up,Booked,,
+,,,,,,,,,,,,,,,
+Total: 7,,,,,,,,,,,,,,,
+
+[page 4]
+
+sms-gw delivery report, batch 62
+sent_to           template        msg_ref            state
+[Phone]      appt-reminder   [ID]    delivered
+[Phone]      appt-reminder   [ID]    delivered
+[Phone]      results-ready   [ID]    failed
+[Phone]      results-ready   [ID]    delivered
+[Phone]      appt-reminder   [ID]    queued
+[Phone]      pickup-ready    [ID]    delivered
+total 6, delivered 4, failed 1, queued 1
+retry window 30 min
+
+[page 5]
+
+Demand for payment letter
+Lathmoor Litigation Group
+[Person]
+Borrower
+Tel. [Phone]
+E-mail [Email]
+Send replies to this office and quote the matter name.
+
+[page 6]
+
+DISCHARGE SUMMARY
+Name: [Person]  Age: [Age 0–17]
+Admitted: [2026-12]  Ward: paediatrics
+Diagnosis: community-acquired pneumonia. Immunisations include Haemophilus influenzae Type B.
+Treatment: oral amoxicillin for five days.
+Follow-up: GP in one week. Parents given safety-netting advice.
+
+[page 7]
+
+[Facility]
+Genomics result summary, Maple loft
+Medical record no. [MRN]
+Patient: [Patient]
+Specimen collected [2024-10]
+Coded entry: SNOMED CT concept 44054006 Diabetes mellitus type 2
+Second coded entry: SNOMED CT concept 38341003 Hypertensive disorder, systemic arterial
+Reference entry: SNOMED CT concept 195967001 Asthma
+Assay performed under the laboratory's validated procedure. Filed from the Maple loft.
+
+[page 8]
+
+Does this fit Wilson's disease?
+[Patient], MRN [MRN]
+- caeruloplasmin low
+- ALT raised
+- Kayser-Fleischer rings on slit lamp
+
+[page 9]
+
+Patient: [Patient]   MRN: [MRN]
+
+Post op day 2 after laparoscopic appendectomy. Passing gas, eating. Pain controlled with ibuprofen. Platelets 214000, no bleeding. Home today.
+
+[page 10]
+
+Physiotherapy intake note
+Patient name is [Patient], seen today for a left shoulder review.
+DOB: [Age 65–74]
+Reviewed with Dr. [Clinician]. Physiotherapy six visits.
+
+[page 11]
+
+Invoice
+Bill to                      Ship to
+[Patient]                 Quillfeather Supply Inc.
+[Address]       Tel: [Phone]
+[City], ON [ZIP]            [Address]
+
+[page 12]
+
+[Facility]
+[Address], [City], GA [ZIP]
+Tel. [Phone]  Fax [Fax]
+Home fax: [Fax]
+Re: Referral letter for [Person]
+Please keep the attached results in the chart and send a copy to the referring office.
+Page 1 of 1 | [Facility]

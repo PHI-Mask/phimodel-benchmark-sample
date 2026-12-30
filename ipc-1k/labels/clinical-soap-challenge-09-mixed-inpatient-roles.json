@@ -1,0 +1,473 @@
+{
+ "entry": "clinical-soap-challenge-09-mixed-inpatient-roles",
+ "pack": "clinical-soap-notes-v2",
+ "file": "files/clinical-soap-challenge-09-mixed-inpatient-roles.txt",
+ "sha256": "93e438e1bb9f074b647888ef74023b2405a74e42274bab9a9ab442630bebca96",
+ "chars": 2243,
+ "targets": [
+  {
+   "id": "target-000001",
+   "start": 105,
+   "end": 113,
+   "text": "Mica Sol",
+   "cls": "person-name",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.patient-name.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     105,
+     109
+    ],
+    [
+     110,
+     113
+    ]
+   ]
+  },
+  {
+   "id": "target-000002",
+   "start": 129,
+   "end": 139,
+   "text": "1948-08-26",
+   "cls": "date-of-birth",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.date-of-birth.1",
+   "professional": false,
+   "tier": "indirect",
+   "row": "ind",
+   "scored": [
+    [
+     129,
+     133
+    ],
+    [
+     134,
+     136
+    ],
+    [
+     137,
+     139
+    ]
+   ]
+  },
+  {
+   "id": "target-000003",
+   "start": 145,
+   "end": 157,
+   "text": "VQM-MRN-0009",
+   "cls": "medical-record-number",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.medical-record-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     145,
+     148
+    ],
+    [
+     149,
+     152
+    ],
+    [
+     153,
+     157
+    ]
+   ]
+  },
+  {
+   "id": "target-000004",
+   "start": 163,
+   "end": 173,
+   "text": "92009-7009",
+   "cls": "canadian-phn",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.provincial-health-number.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     163,
+     168
+    ],
+    [
+     169,
+     173
+    ]
+   ]
+  },
+  {
+   "id": "target-000005",
+   "start": 188,
+   "end": 233,
+   "text": "109 Nowhere Avenue, Alder Prairie, AB T0Z 0A1",
+   "cls": "postal-address",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.home-address.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     188,
+     191
+    ],
+    [
+     192,
+     199
+    ],
+    [
+     200,
+     206
+    ],
+    [
+     208,
+     213
+    ],
+    [
+     214,
+     221
+    ],
+    [
+     226,
+     229
+    ],
+    [
+     230,
+     233
+    ]
+   ],
+   "regionParts": [
+    [
+     223,
+     225
+    ]
+   ]
+  },
+  {
+   "id": "target-000006",
+   "start": 249,
+   "end": 263,
+   "text": "(780) 555-0118",
+   "cls": "phone",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.patient-phone.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     250,
+     253
+    ],
+    [
+     255,
+     258
+    ],
+    [
+     259,
+     263
+    ]
+   ]
+  },
+  {
+   "id": "target-000007",
+   "start": 279,
+   "end": 308,
+   "text": "v2-09.patient@mx1.example.com",
+   "cls": "email",
+   "treat": "mask",
+   "subject": "patient",
+   "owner": "client-data",
+   "dataKind": "clinical-note.identification.patient-email.1",
+   "professional": false,
+   "tier": "direct",
+   "row": "direct",
+   "scored": [
+    [
+     279,
+     281
+    ],
+    [
+     282,
+     284
+    ],
+    [
+     285,
+     292
+    ],
+    [
+     293,
+     296
+    ],
+    [
+     297,
+     304
+    ],
+    [
+     305,
+     308
+    ]
+   ]
+  },
+  {
+   "id": "target-000008",
+   "start": 320,
+   "end": 330,
+   "text": "Wren Alder",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.clinician-name.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     320,
+     324
+    ],
+    [
+     325,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "target-000009",
+   "start": 349,
+   "end": 363,
+   "text": "(780) 555-0117",
+   "cls": "phone",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.office-phone.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     350,
+     353
+    ],
+    [
+     355,
+     358
+    ],
+    [
+     359,
+     363
+    ]
+   ]
+  },
+  {
+   "id": "target-000010",
+   "start": 378,
+   "end": 408,
+   "text": "v2-09.provider@mx1.example.com",
+   "cls": "email",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.office-email.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     378,
+     380
+    ],
+    [
+     381,
+     383
+    ],
+    [
+     384,
+     392
+    ],
+    [
+     393,
+     396
+    ],
+    [
+     397,
+     404
+    ],
+    [
+     405,
+     408
+    ]
+   ]
+  },
+  {
+   "id": "target-000011",
+   "start": 419,
+   "end": 444,
+   "text": "Hearthline Inpatient Unit",
+   "cls": "organization",
+   "treat": "mask",
+   "subject": "organization",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.facility.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "fac",
+   "scored": [
+    [
+     419,
+     429
+    ],
+    [
+     430,
+     439
+    ],
+    [
+     440,
+     444
+    ]
+   ],
+   "distinctive": [
+    [
+     419,
+     429
+    ]
+   ]
+  },
+  {
+   "id": "target-000012",
+   "start": 456,
+   "end": 465,
+   "text": "Vela Moss",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.attending-provider.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     456,
+     460
+    ],
+    [
+     461,
+     465
+    ]
+   ]
+  },
+  {
+   "id": "target-000013",
+   "start": 478,
+   "end": 487,
+   "text": "Ilex Brin",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.consultant-provider.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     478,
+     482
+    ],
+    [
+     483,
+     487
+    ]
+   ]
+  },
+  {
+   "id": "target-000014",
+   "start": 503,
+   "end": 513,
+   "text": "Orris Wren",
+   "cls": "person-name",
+   "treat": "keep",
+   "subject": "provider",
+   "owner": "professional-data",
+   "dataKind": "clinical-note.identification.bedside-nurse.1",
+   "professional": true,
+   "tier": "indirect",
+   "row": "clin",
+   "scored": [
+    [
+     503,
+     508
+    ],
+    [
+     509,
+     513
+    ]
+   ]
+  }
+ ],
+ "knownNegatives": [],
+ "recordIds": [],
+ "mayHide": {
+  "dates": [
+   [
+    69,
+    79
+   ],
+   [
+    129,
+    139
+   ]
+  ],
+  "codes": [],
+  "visits": [],
+  "attachments": []
+ },
+ "joinedWords": {
+  "honour": [
+   {
+    "word": [
+     332,
+     334
+    ],
+    "text": "MD",
+    "target": [
+     320,
+     330
+    ]
+   },
+   {
+    "word": [
+     515,
+     517
+    ],
+    "text": "RN",
+    "target": [
+     503,
+     513
+    ]
+   }
+  ],
+  "connectors": []
+ }
+}

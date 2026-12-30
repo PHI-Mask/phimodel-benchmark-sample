@@ -1,0 +1,21 @@
+[Facility]
+[Address], [City], BC [ZIP]
+Tel [Phone]   Fax [Fax]   Pharmacist in charge: [Clinician], B.Sc.Pharm
+
+REFILL AUTHORIZATION - FAX BACK REQUEST
+Date sent: [2026-11]
+
+To: Dr. [Clinician], [Facility]
+Re: [Patient], DOB [Age 75–84], PHN [PHN]
+Home phone: [Phone]
+
+Rx #[Rx]   Metformin 500 mg tablets, 1 tab twice daily with meals, qty 180
+Rx #[Rx]   Atorvastatin 20 mg tablets, 1 tab at bedtime, qty 90
+Last filled: [2026-08]. No refills remaining.
+
+Patient reports mild nausea since the dose change in [Date]. Please advise
+whether to continue metformin at the current dose. Her daughter, [Relative],
+picks up the prescriptions on Fridays.
+
+Authorize: [ ] Yes   [ ] No   [ ] Change to: ____________
+Prescriber signature: ______________________   Date: ___________
