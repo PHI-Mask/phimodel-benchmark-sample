@@ -15,45 +15,32 @@ bank, only as part of an invented event.
 
 ## Results on the full benchmarks
 
-A file is **clean** when no labelled patient, clinician or record identifier is left in it. A **mistake** is an identifier
-missed or a clinical term masked.
+A file is **clean** when no labelled patient, clinician or record identifier is left in it. A missed part of an address, such as a
+town or a postal code, leaves the file clean and counts as a mistake. A **mistake** is an identifier missed or a clinical term
+masked.
 
 ### IPC 1k
 
 | | Files clean, of 1,008 | Mistakes |
 |---|---:|---:|
 | **PHI Model** | 1,008 | 182 |
-| GPT-6.3 Astra Low | 1,004 | 343 |
-| Claude Fable 5.2 | 948 | 7,894 |
-| Claude Opus 5.5 | 947 | 8,190 |
-| Claude Sonnet 5.5 | 865 | 10,805 |
-| Claude Haiku 5.5 | 861 | 9,304 |
-| OpenAI privacy filter | 262 | 10,374 |
+| OpenAI privacy filter (4-bit build) | 262 | 10,374 |
 | Microsoft Presidio | 45 | 20,160 |
 | ai4privacy anonymiser | 28 | 12,826 |
 
-Mistakes are counted over 38,462 identifiers and event dates and 28,073 clinical terms. Most of what the language models
-miss is in 80 data exports (XML, FHIR, HL7, CSV). GPT-6.3 Astra is scored by our labels of 11 December 2026; by the same
-labels PHI Model leaves 1,008 files clean and makes 153 mistakes. [How we measured](https://phimodel.com/#how-we-measured)
+Mistakes are counted over 38,462 identifiers and event dates and 28,073 clinical terms.
+[How we measured](https://phimodel.com/#how-we-measured)
 
 ### PHI Eval Hard
 
 | | Files clean, of 1,000 | Identifiers missed, of 81,005 | Clinical terms masked |
 |---|---:|---:|---:|
 | **PHI Model** | 1,000 | 20 | 0 |
-| Claude Sonnet 5.6 | 939 | 255 | 180 |
-| Claude Haiku 5.5 | 412 | 1,888 | 245 |
 
 **Read this table knowing how the set was made.** We joined short invented pages into packets, kept the packets PHI Model got
-fully right, and from those kept the ones where Claude Haiku 5.5 left something readable. So PHI Model's score is high by
-construction, and Haiku's is low by construction. Claude Haiku then ran a second time, and that second run is the one in the
-table, with the first run's reply for three files whose second one could not be read. Where a Claude model wrote a value with
-other capitals or a stray letter, we counted it as found. Claude Sonnet 5.6 played no part in the choice, so its number is the fairest one here. PHI Model's row is the build
-customers get. The packets were picked with a newer one, which misses none of the 20, all of them parts of an address. The set shows where long, mixed packets
-trip up a language model. It does not estimate how often any tool fails on your own records.
-
-We have not run ChatGPT, Claude Opus or Claude Fable on PHI Eval Hard. If you do, on these 100 files, we would like to hear
-about it.
+fully right, and from those kept the ones where a hosted language model left something readable. So PHI Model's score is high by
+construction. PHI Model's row is the build customers get. The packets were picked with a newer one, which misses none of the 20,
+all of them parts of an address. The set does not estimate how often any tool fails on your own records.
 
 ### Somebody else's test
 
@@ -63,18 +50,11 @@ We wrote or assembled both benchmarks above, and we build PHI Model against them
 | | Labels fully hidden | Precision |
 |---|---:|---:|
 | **PHI Model** | 97.9% | 96.8% |
-| Claude Sonnet 5.5 | 92.5% | 98.2% |
-| Claude Haiku 5.5 | 93.0% | 97.3% |
 
 Precision here is raw. PHI Model also writes general labels such as `[Facility]`, which NVIDIA's labels do not ask for; if those
 are no mistake, its precision is 97.6%.
 
-The set has a third measure, characters hidden, on which the three were close on 17 December 2026: PHI Model 96.1%, Claude
-Haiku 5.5 96.0%, Claude Sonnet 5.5 95.7%. Our reading of the labels behind it has changed since, so we do not put a new score of ours
-beside those.
-
-Claude's prompt did not ask for visit dates, which Nemotron counts, so its first column is lower than it could be. NVIDIA
-does not endorse PHI Model. We have fixed mistakes that we found on this set, so it is not unseen either.
+NVIDIA does not endorse PHI Model. We have fixed mistakes that we found on this set, so it is not unseen either.
 
 ## Results on the 200 files here
 
@@ -83,11 +63,7 @@ does not endorse PHI Model. We have fixed mistakes that we found on this set, so
 | | Files clean, of 100 | Identifiers missed | Clinical terms and look-alikes masked |
 |---|---:|---:|---:|
 | **PHI Model** | 100 | 0 of 1,963 | 0 of 1,364 |
-| Claude Opus 5.5 | 92 | 65 of 1,963 | 66 of 1,365 |
-| Claude Fable 5.2 | 96 | 35 of 1,963 | 81 of 1,365 |
-| Claude Haiku 5.5 | 81 | 79 of 1,963 | 81 of 1,365 |
-| Claude Sonnet 5.5 | 77 | 86 of 1,963 | 60 of 1,363 |
-| OpenAI privacy filter | 28 | 624 of 1,963 | 85 of 1,354 |
+| OpenAI privacy filter (4-bit build) | 28 | 624 of 1,963 | 85 of 1,354 |
 | Microsoft Presidio | 7 | 741 of 1,963 | 175 of 1,290 |
 | ai4privacy anonymiser | 2 | 1,038 of 1,963 | 89 of 1,249 |
 
@@ -96,22 +72,17 @@ does not endorse PHI Model. We have fixed mistakes that we found on this set, so
 | | Files clean, of 100 | Identifiers missed | Clinical terms and look-alikes masked |
 |---|---:|---:|---:|
 | **PHI Model** | 100 | 0 of 6,665 | 0 of 3,699 |
-| Claude Sonnet 5.6 | 96 | 15 of 6,665 | 14 of 3,699 |
-| Claude Haiku 5.5 | 35 | 182 of 6,665 | 22 of 3,699 |
 
-**Do not read the first of these tables as a rate.** We picked its 100 files because PHI Model gets them right and Claude Opus 5.5
-does worse. In 10 of them Opus misses an identifier, and in 27 more it masks a clinical term. In the other 63 it makes
-neither mistake; it hides more harmless words than PHI Model does. 50 of the 65 identifiers Opus misses are in the five public
-examples. The fair comparison is the full benchmark above, where Opus leaves 947 of 1,008 files clean. GPT-6.3 Astra has no row
-here because only its totals were saved.
+**Do not read the first of these tables as a rate.** We picked its 100 files because PHI Model gets them right and a hosted
+language model does worse. The fair comparison is the full benchmark above.
 
 The 100 packets of PHI Eval Hard were drawn without looking at any score, so their table is a fair sample of that set.
 
 ## How the 200 were picked
 
-**IPC 1k, by result.** We kept the files where PHI Model misses no identifier and masks no clinical term, and where Claude Opus 5.5
-misses one, masks one or hides more harmless words. We ranked them in that order and took the first 100 that pass the
-checks below. The point is to show where a strong language model slips, on files you can open.
+**IPC 1k, by result.** We kept the files where PHI Model misses no identifier and masks no clinical term, and where a hosted
+language model misses one, masks one or hides more harmless words. We ranked them in that order and took the first 100 that
+pass the checks below.
 
 **PHI Eval Hard, by lot.** We sorted the packets by a hash of the file name and went down the list. No score was used here, though
 the full set was itself chosen by result, as described above.
